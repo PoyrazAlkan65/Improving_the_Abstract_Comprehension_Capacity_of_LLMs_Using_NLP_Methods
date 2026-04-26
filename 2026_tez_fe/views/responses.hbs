@@ -1,0 +1,135 @@
+{{!-- Sayfa başlığı --}}
+<div class="app-content-header">
+  <div class="container-fluid">
+    <div class="row">
+      <div class="col-sm-6"><h3 class="mb-0">Sorgular</h3></div>
+      <div class="col-sm-6">
+        <ol class="breadcrumb float-sm-end">
+          <li class="breadcrumb-item"><a href="/">Dashboard</a></li>
+          <li class="breadcrumb-item active">Sorgular</li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="app-content">
+  <div class="container-fluid">
+
+    {{!-- Filtreler --}}
+    <div class="card mb-3">
+      <div class="card-body py-2">
+        <form method="GET" action="/responses" class="row g-2 align-items-end">
+          <div class="col-auto">
+            <label class="form-label mb-0 small">Model</label>
+            <select name="model" class="form-select form-select-sm">
+              <option value="">Tümü</option>
+              {{#each models}}
+                <option value="{{this}}" {{#if (eq this ../filters.model)}}selected{{/if}}>{{this}}</option>
+              {{/each}}
+            </select>
+          </div>
+          <div class="col-auto">
+            <label class="form-label mb-0 small">Prompt Türü</label>
+            <select name="prompt_type" class="form-select form-select-sm">
+              <option value="">Tümü</option>
+              <option value="original" {{#if (eq filters.prompt_type 'original')}}selected{{/if}}>original</option>
+              <option value="ner"      {{#if (eq filters.prompt_type 'ner')}}selected{{/if}}>ner</option>
+              <option value="nerw2v"   {{#if (eq filters.prompt_type 'nerw2v')}}selected{{/if}}>nerw2v</option>
+            </select>
+          </div>
+          <div class="col-auto">
+            <label class="form-label mb-0 small">Sonuç</label>
+            <select name="correct" class="form-select form-select-sm">
+              <option value="">Tümü</option>
+              <option value="true"  {{#if (eq filters.correct 'true')}}selected{{/if}}>✓ Doğru</option>
+              <option value="false" {{#if (eq filters.correct 'false')}}selected{{/if}}>✗ Yanlış</option>
+            </select>
+          </div>
+          <div class="col-auto">
+            <button type="submit" class="btn btn-sm btn-primary">Filtrele</button>
+            <a href="/responses" class="btn btn-sm btn-outline-secondary ms-1">Sıfırla</a>
+          </div>
+          <div class="col-auto ms-auto">
+            <span class="text-muted small">
+              {{pagination.from}}–{{pagination.to}} / {{pagination.totalRecords}} kayıt
+            </span>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    {{!-- Tablo --}}
+    <div class="card">
+      <div class="card-body p-0">
+        <table class="table table-sm table-hover mb-0">
+          <thead class="table-light">
+            <tr>
+              <th>#</th>
+              <th>Soru</th>
+              <th>Soru Önizleme</th>
+              <th>Model</th>
+              <th>Prompt</th>
+              <th class="text-center">Tahmin</th>
+              <th class="text-center">Sonuç</th>
+              <th>Tarih</th>
+              <th></th>
+            </tr>
+          </thead>
+          <tbody>
+            {{#each rows}}
+            <tr>
+              <td class="text-muted small">{{id}}</td>
+              <td><strong>Q{{question_id}}</strong></td>
+              <td class="text-muted small" style="max-width:280px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;">
+                {{truncate input_preview 100}}
+              </td>
+              <td><small>{{modelShort model}}</small></td>
+              <td><span class="badge bg-{{promptColor prompt_type}}">{{prompt_type}}</span></td>
+              <td class="text-center"><strong>{{predicted}}</strong></td>
+              <td class="text-center">
+                {{#if is_correct}}
+                  <span class="badge bg-success">✓</span>
+                {{else}}
+                  <span class="badge bg-danger">✗</span>
+                {{/if}}
+              </td>
+              <td class="text-muted small">{{formatDate created_at}}</td>
+              <td>
+                <a href="/responses/{{id}}" class="btn btn-xs btn-outline-primary py-0 px-2 small">
+                  <i class="bi bi-eye"></i>
+                </a>
+              </td>
+            </tr>
+            {{else}}
+            <tr><td colspan="9" class="text-center text-muted py-4">Kayıt bulunamadı.</td></tr>
+            {{/each}}
+          </tbody>
+        </table>
+      </div>
+
+      {{!-- Sayfalama --}}
+      {{#if pagination.total}}
+      <div class="card-footer d-flex justify-content-between align-items-center">
+        <span class="text-muted small">Sayfa {{pagination.current}} / {{pagination.total}}</span>
+        <nav>
+          <ul class="pagination pagination-sm mb-0">
+            <li class="page-item {{#unless pagination.hasPrev}}disabled{{/unless}}">
+              <a class="page-link" href="?model={{filters.model}}&prompt_type={{filters.prompt_type}}&correct={{filters.correct}}&page={{pagination.prev}}">
+                <i class="bi bi-chevron-left"></i>
+              </a>
+            </li>
+            <li class="page-item {{#unless pagination.hasNext}}disabled{{/unless}}">
+              <a class="page-link" href="?model={{filters.model}}&prompt_type={{filters.prompt_type}}&correct={{filters.correct}}&page={{pagination.next}}">
+                <i class="bi bi-chevron-right"></i>
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+      {{/if}}
+
+    </div>
+
+  </div>
+</div>

@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tez Dashboard</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+
+  <!-- Ana Uygulama -->
+  <div id="app">
+
+    <!-- Header -->
+    <header>
+      <div class="header-left">
+        <span class="logo">TEZ Dashboard</span>
+        <span id="status-badge" class="badge badge-green">Bağlı</span>
+      </div>
+      <div class="header-right">
+        <span id="progress-text" class="progress-text">Yükleniyor...</span>
+        <div class="progress-bar-wrap">
+          <div id="progress-bar" class="progress-bar" style="width:0%"></div>
+        </div>
+        <span id="refresh-countdown" class="countdown">5s</span>
+        <a href="/api/export" class="btn-icon" title="Excel Export" style="text-decoration:none">⬇ Excel</a>
+        <button id="btn-refresh" class="btn-icon" title="Yenile">↻</button>
+      </div>
+    </header>
+
+    <!-- İstatistik Kartları -->
+    <div class="stats-row">
+      <div class="stat-card">
+        <div class="stat-value" id="stat-total">—</div>
+        <div class="stat-label">Toplam Yanıt</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-value" id="stat-correct">—</div>
+        <div class="stat-label">Doğru</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-value" id="stat-accuracy">—</div>
+        <div class="stat-label">Genel Başarı</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-value" id="stat-remaining">—</div>
+        <div class="stat-label">Kalan İstek</div>
+      </div>
+    </div>
+
+    <!-- Grafikler -->
+    <div class="charts-row">
+      <div class="chart-card">
+        <h3>Model Başarı Oranları (%)</h3>
+        <canvas id="chart-accuracy"></canvas>
+      </div>
+      <div class="chart-card">
+        <h3>Prompt Tipi Karşılaştırması</h3>
+        <canvas id="chart-prompt"></canvas>
+      </div>
+    </div>
+
+    <!-- Detay Tabloları -->
+    <div class="tables-row">
+      <div class="table-card">
+        <h3>Model Detayları</h3>
+        <table>
+          <thead>
+            <tr>
+              <th>Model</th>
+              <th class="text-center">Toplam</th>
+              <th class="text-center">Doğru</th>
+              <th class="text-center">Başarım</th>
+            </tr>
+          </thead>
+          <tbody id="model-detail-body"></tbody>
+        </table>
+      </div>
+      <div class="table-card">
+        <h3>Prompt Tipi Detayları</h3>
+        <table>
+          <thead>
+            <tr>
+              <th>Prompt Türü</th>
+              <th class="text-center">Toplam</th>
+              <th class="text-center">Doğru</th>
+              <th class="text-center">Başarım</th>
+            </tr>
+          </thead>
+          <tbody id="prompt-detail-body"></tbody>
+        </table>
+      </div>
+      <div class="table-card matrix-card">
+        <h3>Model × Prompt Matrix (%)</h3>
+        <div id="matrix-wrap"></div>
+      </div>
+    </div>
+
+    <!-- Canlı Kayıt Akışı -->
+    <div class="feed-card">
+      <div class="feed-header">
+        <h3>Canlı Kayıt Akışı <span class="feed-subtitle">(son 30 kayıt)</span></h3>
+        <div class="filter-row">
+          <select id="filter-model">
+            <option value="">Tüm Modeller</option>
+          </select>
+          <select id="filter-prompt">
+            <option value="">Tüm Prompt Tipleri</option>
+            <option value="original">original</option>
+            <option value="ner">ner</option>
+            <option value="nerw2v">nerw2v</option>
+          </select>
+          <select id="filter-correct">
+            <option value="">Tümü</option>
+            <option value="true">Doğru</option>
+            <option value="false">Yanlış</option>
+          </select>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table id="feed-table">
+          <thead>
+            <tr>
+              <th>Zaman</th>
+              <th>Soru</th>
+              <th>Prompt</th>
+              <th>Model</th>
+              <th>Tahmin</th>
+              <th>Sonuç</th>
+            </tr>
+          </thead>
+          <tbody id="feed-body"></tbody>
+        </table>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="/src/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,218 @@
+{{!-- Sayfa başlığı --}}
+<div class="app-content-header">
+  <div class="container-fluid">
+    <div class="row">
+      <div class="col-sm-6"><h3 class="mb-0">Dashboard</h3></div>
+      <div class="col-sm-6">
+        <ol class="breadcrumb float-sm-end">
+          <li class="breadcrumb-item active">Dashboard</li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="app-content">
+  <div class="container-fluid">
+
+    {{!-- İstatistik Kartları --}}
+    <div class="row">
+
+      <div class="col-lg-3 col-6">
+        <div class="info-box mb-3">
+          <span class="info-box-icon text-bg-primary shadow-sm"><i class="bi bi-chat-dots"></i></span>
+          <div class="info-box-content">
+            <span class="info-box-text">Toplam Yanıt</span>
+            <span class="info-box-number">{{overview.totalResponses}}</span>
+            <div class="progress my-1" style="height:4px;">
+              <div class="progress-bar bg-primary" style="width:{{overview.completionPct}}%"></div>
+            </div>
+            <span class="progress-description">{{overview.completionPct}}% tamamlandı ({{overview.totalExpected}} hedef)</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-3 col-6">
+        <div class="info-box mb-3">
+          <span class="info-box-icon text-bg-success shadow-sm"><i class="bi bi-check-circle"></i></span>
+          <div class="info-box-content">
+            <span class="info-box-text">Doğru Yanıt</span>
+            <span class="info-box-number">{{overview.correctCount}}</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-3 col-6">
+        <div class="info-box mb-3">
+          <span class="info-box-icon text-bg-warning shadow-sm"><i class="bi bi-percent"></i></span>
+          <div class="info-box-content">
+            <span class="info-box-text">Genel Başarım</span>
+            <span class="info-box-number">{{overview.overallPct}}%</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-3 col-6">
+        <div class="info-box mb-3">
+          <span class="info-box-icon text-bg-info shadow-sm"><i class="bi bi-diagram-3"></i></span>
+          <div class="info-box-content">
+            <span class="info-box-text">Model Sayısı</span>
+            <span class="info-box-number">6</span>
+            <span class="progress-description">3 prompt türü</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    {{!-- Grafikler --}}
+    <div class="row">
+      <div class="col-md-7">
+        <div class="card card-outline card-primary mb-4">
+          <div class="card-header">
+            <h5 class="card-title mb-0"><i class="bi bi-bar-chart-horizontal me-2"></i>Model Başarım Oranları (%)</h5>
+          </div>
+          <div class="card-body">
+            <canvas id="modelChart" style="max-height:280px;"></canvas>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-5">
+        <div class="card card-outline card-info mb-4">
+          <div class="card-header">
+            <h5 class="card-title mb-0"><i class="bi bi-bar-chart me-2"></i>Prompt Türü Başarımı (%)</h5>
+          </div>
+          <div class="card-body">
+            <canvas id="promptChart" style="max-height:280px;"></canvas>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    {{!-- Tablo: Model detayları --}}
+    <div class="row">
+      <div class="col-md-6">
+        <div class="card mb-4">
+          <div class="card-header"><h5 class="card-title mb-0">Model Detayları</h5></div>
+          <div class="card-body p-0">
+            <table class="table table-sm table-hover mb-0">
+              <thead class="table-light">
+                <tr><th>Model</th><th class="text-center">Toplam</th><th class="text-center">Doğru</th><th class="text-center">Başarım</th></tr>
+              </thead>
+              <tbody>
+                {{#each byModel}}
+                <tr>
+                  <td><small>{{modelShort model}}</small></td>
+                  <td class="text-center">{{total}}</td>
+                  <td class="text-center">{{correct}}</td>
+                  <td class="text-center">
+                    <span class="badge bg-primary">{{pct}}%</span>
+                  </td>
+                </tr>
+                {{/each}}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6">
+        <div class="card mb-4">
+          <div class="card-header"><h5 class="card-title mb-0">Prompt Türü Detayları</h5></div>
+          <div class="card-body p-0">
+            <table class="table table-sm table-hover mb-0">
+              <thead class="table-light">
+                <tr><th>Prompt Türü</th><th class="text-center">Toplam</th><th class="text-center">Doğru</th><th class="text-center">Başarım</th></tr>
+              </thead>
+              <tbody>
+                {{#each byPrompt}}
+                <tr>
+                  <td><span class="badge bg-{{promptColor prompt_type}}">{{prompt_type}}</span></td>
+                  <td class="text-center">{{total}}</td>
+                  <td class="text-center">{{correct}}</td>
+                  <td class="text-center">
+                    <span class="badge bg-info">{{pct}}%</span>
+                  </td>
+                </tr>
+                {{/each}}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    {{!-- Son işlemler --}}
+    <div class="card mb-4">
+      <div class="card-header d-flex justify-content-between align-items-center">
+        <h5 class="card-title mb-0">Son İşlemler</h5>
+        <a href="/responses" class="btn btn-sm btn-outline-primary">Tümünü Gör</a>
+      </div>
+      <div class="card-body p-0">
+        <table class="table table-sm table-hover mb-0">
+          <thead class="table-light">
+            <tr>
+              <th>#</th><th>Soru</th><th>Model</th><th>Prompt</th>
+              <th class="text-center">Tahmin</th><th class="text-center">Sonuç</th><th>Tarih</th><th></th>
+            </tr>
+          </thead>
+          <tbody>
+            {{#each recent}}
+            <tr>
+              <td class="text-muted small">{{id}}</td>
+              <td>Q{{question_id}}</td>
+              <td><small>{{modelShort model}}</small></td>
+              <td><span class="badge bg-{{promptColor prompt_type}}">{{prompt_type}}</span></td>
+              <td class="text-center"><strong>{{predicted}}</strong></td>
+              <td class="text-center">
+                {{#if is_correct}}
+                  <span class="badge bg-success">✓</span>
+                {{else}}
+                  <span class="badge bg-danger">✗</span>
+                {{/if}}
+              </td>
+              <td class="text-muted small">{{formatDate created_at}}</td>
+              <td><a href="/responses/{{id}}" class="btn btn-xs btn-outline-secondary py-0 px-1">Detay</a></td>
+            </tr>
+            {{/each}}
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  const MODEL_COLORS  = ['#3b82f6','#10b981','#f59e0b','#ef4444','#8b5cf6','#ec4899'];
+  const PROMPT_COLORS = ['#64748b','#0ea5e9','#6366f1'];
+
+  const mData = {{{modelChartJson}}};
+  new Chart(document.getElementById('modelChart'), {
+    type: 'bar',
+    data: {
+      labels: mData.labels,
+      datasets: [{ label: 'Başarım (%)', data: mData.data, backgroundColor: MODEL_COLORS }],
+    },
+    options: {
+      indexAxis: 'y',
+      scales: { x: { min: 0, max: 100, ticks: { callback: v => v + '%' } } },
+      plugins: { legend: { display: false } },
+    },
+  });
+
+  const pData = {{{promptChartJson}}};
+  new Chart(document.getElementById('promptChart'), {
+    type: 'bar',
+    data: {
+      labels: pData.labels,
+      datasets: [{ label: 'Başarım (%)', data: pData.data, backgroundColor: PROMPT_COLORS }],
+    },
+    options: {
+      scales: { y: { min: 0, max: 100, ticks: { callback: v => v + '%' } } },
+      plugins: { legend: { display: false } },
+    },
+  });
+});
+</script>

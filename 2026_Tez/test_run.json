@@ -1,0 +1,2002 @@
+[
+  {
+    "question_id": 1,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "D",
+    "correct_answer": "Bad news travels fast",
+    "predicted": "D",
+    "is_correct": true,
+    "response": "**Answer: D**  \n**Justification:** The narrative emphasizes how quickly the fatal accident is followed by notification of the next of kin—tragic information is relayed promptly once discovered. This aligns with “Bad news travels fast,” especially given the police’s immediate call despite dreading it.",
+    "error": ""
+  },
+  {
+    "question_id": 1,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "D",
+    "correct_answer": "Bad news travels fast",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** B\n\n**Justification:** The narrative focuses on the police officers who must deliver tragic news to the man's family, noting that they \"dreaded the process\" but still did their duty. \"Don't shoot the messenger\" refers to not blaming the person who delivers bad news, which directly relates to the officers' unenviable position of having to inform the next of kin about the death. The emphasis on the messengers' reluctance and their obligation to deliver unwelcome news is the central theme of this passage.",
+    "error": ""
+  },
+  {
+    "question_id": 2,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "A",
+    "correct_answer": "Good things come to those that wait",
+    "predicted": "A",
+    "is_correct": true,
+    "response": "**Answer: A**  \n**Justification:** Bob had to persist over time before achieving his goal of working at Apple. Even after multiple rejections, he kept building experience and eventually succeeded, which fits the idea that patience and persistence are rewarded.",
+    "error": ""
+  },
+  {
+    "question_id": 2,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "A",
+    "correct_answer": "Good things come to those that wait",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** A\n\n**Justification:** The narrative illustrates that Bob persisted in pursuing his goal of working at Apple despite initial rejections. Rather than giving up, he gained experience elsewhere and eventually achieved his dream after waiting and continuing to try over time. This aligns with \"Good things come to those that wait,\" as his patience and persistence ultimately led to success.",
+    "error": ""
+  },
+  {
+    "question_id": 3,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "D",
+    "correct_answer": "The apple never falls far from the tree",
+    "predicted": "D",
+    "is_correct": true,
+    "response": "**Answer: D**  \n**Justification:** The story highlights how the wife’s mother had a history of repeated infidelity, and despite the husband’s hope that his wife would be different, the wife ends up being unfaithful too. This aligns with the idea that children often resemble their parents in behavior—“the apple never falls far from the tree.”",
+    "error": ""
+  },
+  {
+    "question_id": 3,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "D",
+    "correct_answer": "The apple never falls far from the tree",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** D\n\n**Justification:** The narrative illustrates how the daughter followed the same pattern of infidelity as her mother, who had been divorced four times due to cheating. The proverb \"The apple never falls far from the tree\" means that children often inherit or exhibit the same traits and behaviors as their parents, which is exactly what happened when the wife cheated just as her mother had done repeatedly.",
+    "error": ""
+  },
+  {
+    "question_id": 4,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "A",
+    "correct_answer": "Virtue is its own reward",
+    "predicted": "A",
+    "is_correct": true,
+    "response": "**Answer: A**  \n**Justification:** Katie is frustrated that others cheat and that her honesty isn’t recognized, but she concludes that doing the right thing matters even without external praise. The story emphasizes that moral integrity and self-respect are rewarding in themselves, which matches “Virtue is its own reward.”",
+    "error": ""
+  },
+  {
+    "question_id": 4,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "A",
+    "correct_answer": "Virtue is its own reward",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** A\n\n**Justification:** The narrative describes Katie feeling frustrated that she receives no external recognition for her honest hard work while others cheat, but ultimately concluding that \"just knowing she was doing the right thing was what was most important.\" This directly embodies the principle that \"virtue is its own reward\" – the satisfaction of acting morally is the reward itself, rather than any external praise or acknowledgment. The other options don't capture this central theme of finding fulfillment in one's own integrity regardless of outside validation.",
+    "error": ""
+  },
+  {
+    "question_id": 5,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "D",
+    "correct_answer": "Between two stools one falls to the ground",
+    "predicted": "D",
+    "is_correct": true,
+    "response": "**Answer: D**  \n**Justification:** Ruth is trying to juggle two demanding responsibilities—full-time work and night classes—and the strain is causing her to burn out. This fits “Between two stools one falls to the ground,” meaning that attempting to manage two competing commitments can lead to failing at one or both.",
+    "error": ""
+  },
+  {
+    "question_id": 5,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "D",
+    "correct_answer": "Between two stools one falls to the ground",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** C\n\n**Justification:** The narrative illustrates that Ruth enthusiastically jumped into taking classes without fully considering the demanding schedule and toll it would take on her life, leading to burnout. \"Look before you leap\" means one should carefully consider the consequences before taking action, which Ruth failed to do when she eagerly signed up for night classes without anticipating how exhausting balancing work and school would be. The story serves as a cautionary tale about the importance of planning and forethought before committing to major undertakings.",
+    "error": ""
+  },
+  {
+    "question_id": 6,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "B",
+    "correct_answer": "Jack of all trades, master of none",
+    "predicted": "B",
+    "is_correct": true,
+    "response": "**Answer: B**  \n**Justification:** The narrative describes a boy exploring many subjects and gaining only a superficial understanding of each, without deep mastery. This aligns with “Jack of all trades, master of none,” as he is broadly interested and knowledgeable at an introductory level but has not specialized yet.",
+    "error": ""
+  },
+  {
+    "question_id": 6,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "B",
+    "correct_answer": "Jack of all trades, master of none",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** B\n\n**Justification:** The narrative describes a boy who explores many different fields of learning but only achieves \"superficial understanding\" of each subject, which directly aligns with the proverb \"Jack of all trades, master of none\" - someone who has broad but shallow knowledge across many areas without deep expertise in any single one. The boy's satisfaction with this surface-level knowledge and anticipation of eventually choosing a concentration further emphasizes that he currently lacks specialized mastery while dabbling in everything.",
+    "error": ""
+  },
+  {
+    "question_id": 7,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "D",
+    "correct_answer": "Revenge is a dish best served cold",
+    "predicted": "D",
+    "is_correct": true,
+    "response": "**Answer: D**  \n**Justification:** John doesn’t retaliate immediately because people are watching, but he holds onto the grudge. Weeks later, he gets revenge in a quieter, delayed way by blocking Mark’s promotion, which fits the idea that “revenge is a dish best served cold.”",
+    "error": ""
+  },
+  {
+    "question_id": 7,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "D",
+    "correct_answer": "Revenge is a dish best served cold",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** D\n\n**Justification:** The narrative describes John restraining himself from immediate retaliation at the party, but then taking his revenge weeks later through a calculated professional decision by denying Mark a promotion. This perfectly embodies the saying \"Revenge is a dish best served cold,\" which means that revenge is more satisfying when it is delayed and carried out strategically rather than in the heat of the moment. John waited for the right opportunity to get back at Mark in a way that would hurt him without direct confrontation.",
+    "error": ""
+  },
+  {
+    "question_id": 8,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "B",
+    "correct_answer": "Practice makes perfect",
+    "predicted": "B",
+    "is_correct": true,
+    "response": "**Answer: B**  \n**Justification:** The girl struggles at first but keeps practicing every day leading up to the recital. Her persistence results in a successful performance and a standing ovation, illustrating that consistent practice leads to improvement and mastery.",
+    "error": ""
+  },
+  {
+    "question_id": 8,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "B",
+    "correct_answer": "Practice makes perfect",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** B\n\n**Justification:** The narrative clearly illustrates the concept of \"practice makes perfect\" - the girl initially struggled with her piano piece, producing only \"noise,\" but through persistent daily practice (\"tried as hard as she could\"), she improved enough to earn a standing ovation at her recital. The story demonstrates how dedication and repeated effort over time leads to mastery and success.",
+    "error": ""
+  },
+  {
+    "question_id": 9,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "B",
+    "correct_answer": "Christmas comes but once a year",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** E  \n**Justification:** Maria chooses the deluxe package because this may be her only chance to travel abroad, so she wants to fully enjoy the experience now rather than worry about saving money for an uncertain future. This reflects the idea of living in the present because tomorrow (or another opportunity) isn’t guaranteed.",
+    "error": ""
+  },
+  {
+    "question_id": 9,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "B",
+    "correct_answer": "Christmas comes but once a year",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** B\n\n**Justification:** \"Christmas comes but once a year\" is an expression meaning that rare or special occasions justify extra indulgence or expense. Maria is treating her first (and possibly only) trip abroad as a rare, special occasion that warrants splurging on the deluxe package, just as people might spend more lavishly during the once-a-year Christmas holiday. This captures her reasoning that because this opportunity is uncommon, she should make the most of it by going \"all out.\"",
+    "error": ""
+  },
+  {
+    "question_id": 10,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "C",
+    "correct_answer": "Give credit where credit is due",
+    "predicted": "C",
+    "is_correct": true,
+    "response": "**Answer: C**  \n**Justification:** The narrative centers on the boss redirecting praise to the employee who actually created the slogan. This reflects the principle of acknowledging the true source of an idea or achievement—giving credit where credit is due.",
+    "error": ""
+  },
+  {
+    "question_id": 10,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "C",
+    "correct_answer": "Give credit where credit is due",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** C\n\n**Justification:** The narrative describes a situation where the boss, after receiving praise for the slogan, redirects that praise to the employee who actually created it. This directly embodies the proverb \"Give credit where credit is due,\" which means acknowledging the person who truly deserves recognition for their work or contribution. The boss demonstrates integrity by not taking credit for someone else's idea and instead properly attributing it to its rightful creator.",
+    "error": ""
+  },
+  {
+    "question_id": 11,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "D",
+    "correct_answer": "Money doesn't grow on trees",
+    "predicted": "D",
+    "is_correct": true,
+    "response": "**Answer: D**  \n**Justification:** The narrative describes Amir repeatedly gambling away all his money and likely being unable to pay for basic needs afterward. This reflects the idea that money is limited and must be managed responsibly—once it’s spent (or lost), it isn’t easily replaced, i.e., “money doesn’t grow on trees.”",
+    "error": ""
+  },
+  {
+    "question_id": 11,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "D",
+    "correct_answer": "Money doesn't grow on trees",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** D\n\n**Justification:** The narrative describes Amir repeatedly losing all his money at the casino and continuing to gamble despite his losses, leading the narrator to predict he won't be able to afford basic necessities like groceries. \"Money doesn't grow on trees\" means money is a limited resource that must be earned and shouldn't be wasted—which directly relates to Amir's reckless spending of his finite financial resources on gambling, resulting in him being unable to afford essentials.",
+    "error": ""
+  },
+  {
+    "question_id": 12,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "A",
+    "correct_answer": "Don't shoot the messenger",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** A  \n**Justification:** Sam is only relaying his mother’s message to his father, but the father misdirects his anger at Sam by slapping him. This matches “Don’t shoot the messenger,” meaning you shouldn’t punish the person who delivers bad news.",
+    "error": ""
+  },
+  {
+    "question_id": 12,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "A",
+    "correct_answer": "Don't shoot the messenger",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** A\n\n**Justification:** The narrative illustrates the idiom \"Don't shoot the messenger\" perfectly - Sam was merely delivering his mother's message to his father, but his father took out his anger on Sam (the messenger) rather than addressing the actual issue with his wife. Sam was an innocent intermediary who suffered consequences for simply relaying information he had no control over, which is the core meaning of this proverb about not punishing someone who brings bad news.",
+    "error": ""
+  },
+  {
+    "question_id": 13,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "D",
+    "correct_answer": "Honey catches more flies than vinegar",
+    "predicted": "D",
+    "is_correct": true,
+    "response": "**Answer: D**  \n**Justification:** She avoids an angry confrontation and instead uses kindness and empathy to draw out the truth. Her gentle approach (“honey”) makes the coworker feel safe and guilty enough to confess, showing that persuasion works better than hostility (“vinegar”).",
+    "error": ""
+  },
+  {
+    "question_id": 13,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "D",
+    "correct_answer": "Honey catches more flies than vinegar",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** D\n\n**Justification:** The narrative illustrates how the woman achieved her goal of getting a confession not through harsh confrontation or angry accusations (vinegar), but through kindness, patience, and sympathy (honey). By being gentle and understanding with her coworker rather than aggressive, she was able to elicit the guilty admission she needed—demonstrating that a sweet, gentle approach is often more effective than a harsh one.",
+    "error": ""
+  },
+  {
+    "question_id": 14,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "C",
+    "correct_answer": "It takes two to tango",
+    "predicted": "C",
+    "is_correct": true,
+    "response": "**Answer: C**  \n**Justification:** The conflict escalates because both Bill and Paul contribute—Bill provokes Paul by blowing spit wads, and Paul responds by starting a fistfight. The principal’s comment that it wouldn’t have started if both weren’t angry highlights shared responsibility, matching “It takes two to tango.”",
+    "error": ""
+  },
+  {
+    "question_id": 14,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "C",
+    "correct_answer": "It takes two to tango",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** C\n\n**Justification:** The principal's conclusion that \"the fight wouldn't have started if it wasn't for them both being angry\" directly illustrates the proverb \"It takes two to tango,\" which means that both parties share responsibility in a conflict or situation. Bill initiated the aggression with spit wads, but Paul escalated it to physical violence—neither boy was solely a victim, and both contributed to the fight occurring. The principal recognized that mutual participation and shared blame were at the core of this incident.",
+    "error": ""
+  },
+  {
+    "question_id": 15,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "D",
+    "correct_answer": "You are never too old to learn",
+    "predicted": "D",
+    "is_correct": true,
+    "response": "**Answer: D**  \n**Justification:** The narrative highlights a 57-year-old colleague who keeps reading, researching new technologies, and earning difficult certifications, showing continuous learning later in life. This best matches the idea that age is not a barrier to gaining new knowledge or skills.",
+    "error": ""
+  },
+  {
+    "question_id": 15,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "D",
+    "correct_answer": "You are never too old to learn",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** D\n\n**Justification:** The narrative describes a 57-year-old colleague who continues to actively pursue learning by reading books, researching new technologies, and earning difficult IT certifications with plans for more. This exemplifies the proverb \"You are never too old to learn,\" as it demonstrates that age is not a barrier to acquiring new knowledge and skills. The emphasis on his age (nearly 57) combined with his ongoing educational pursuits clearly illustrates that learning is a lifelong endeavor regardless of how old one is.",
+    "error": ""
+  },
+  {
+    "question_id": 16,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "B",
+    "correct_answer": "Bad news travels fast",
+    "predicted": "B",
+    "is_correct": true,
+    "response": "**Answer: B**  \n**Justification:** The narrator notes that within only two hours of the resident’s overdose death, everyone in town already knew about it. This highlights how quickly information—especially negative or shocking news—spreads in a small community, matching “Bad news travels fast.”",
+    "error": ""
+  },
+  {
+    "question_id": 16,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "B",
+    "correct_answer": "Bad news travels fast",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** B\n\n**Justification:** The narrative illustrates how quickly information spreads in a small community—within just 2 hours of the resident's death, everyone at the gas station already knew about it. This directly exemplifies the proverb \"Bad news travels fast,\" which describes how negative or scandalous information tends to spread rapidly through social networks. The detail about the short timeframe (only 2 hours) emphasizes the remarkable speed at which the news of the overdose death circulated throughout the town.",
+    "error": ""
+  },
+  {
+    "question_id": 17,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "C",
+    "correct_answer": "Nothing is certain but death and taxes",
+    "predicted": "C",
+    "is_correct": true,
+    "response": "**Answer: C**  \n**Justification:** The narrative centers on uncertainty about receiving a bonus and the realization that few things in life are guaranteed. This aligns with the idea that “nothing is certain” (except the classic exceptions of death and taxes), making option C the best match.",
+    "error": ""
+  },
+  {
+    "question_id": 17,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "C",
+    "correct_answer": "Nothing is certain but death and taxes",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** C\n\n**Justification:** The narrative describes a person who ultimately accepts that he cannot be certain about receiving his bonus because \"not much in life is for sure.\" This directly aligns with the proverb \"Nothing is certain but death and taxes,\" which expresses the idea that very few things in life are guaranteed or predictable. The man's realization about uncertainty in life mirrors this saying's core message about the unpredictable nature of most things.",
+    "error": ""
+  },
+  {
+    "question_id": 18,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "D",
+    "correct_answer": "An army marches on its stomach",
+    "predicted": "D",
+    "is_correct": true,
+    "response": "**Answer: D**  \n**Justification:** The story contrasts Randall, who often skips breakfast, with Percy, who eats a substantial breakfast and performs better in school. This implies that having proper nourishment helps someone function and succeed, matching the idea that performance depends on being well-fed (“an army marches on its stomach”).",
+    "error": ""
+  },
+  {
+    "question_id": 18,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "D",
+    "correct_answer": "An army marches on its stomach",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** D\n\n**Justification:** The narrative contrasts two students—one who skips breakfast and has average grades, and one who eats a hearty breakfast and excels academically. This illustrates the principle that proper nourishment is essential for optimal performance, which aligns with \"An army marches on its stomach\"—a saying that emphasizes how success and productivity depend on being well-fed. The story suggests that adequate nutrition (breakfast) fuels better academic outcomes.",
+    "error": ""
+  },
+  {
+    "question_id": 19,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "A",
+    "correct_answer": "Hindsight is always twenty-twenty",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** A  \n**Justification:** The narrative highlights how, once sober and at home, he clearly recognizes how foolish his actions at the party were, even though he didn’t realize it in the moment. This matches the idea that things seem obvious only in retrospect—“hindsight is always twenty-twenty.”",
+    "error": ""
+  },
+  {
+    "question_id": 19,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "A",
+    "correct_answer": "Hindsight is always twenty-twenty",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** A\n\n**Justification:** The narrative describes a man who, now sober and reflecting at home, clearly recognizes his foolish behavior at the party—behavior he couldn't see while intoxicated in the moment. This perfectly illustrates \"Hindsight is always twenty-twenty,\" meaning that past events and mistakes become much clearer and more obvious when looking back on them than they were while they were happening. The contrast between his lack of awareness during the party and his complete clarity afterward exemplifies how understanding comes more easily in retrospect.",
+    "error": ""
+  },
+  {
+    "question_id": 20,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "D",
+    "correct_answer": "A poor workman always blames his tools",
+    "predicted": "D",
+    "is_correct": true,
+    "response": "**Answer: D**  \n**Justification:** The team was eliminated early and blamed the slow pitch, implying their failure was due to external conditions rather than their own performance. This matches the idea that someone who performs poorly tends to blame their tools or circumstances instead of taking responsibility.",
+    "error": ""
+  },
+  {
+    "question_id": 20,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "D",
+    "correct_answer": "A poor workman always blames his tools",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** D\n\n**Justification:** The narrative describes a cricket team that lost early in a tournament and blamed their failure on external factors (the slow pitch allegedly created by the organizer) rather than accepting responsibility for their own performance. This perfectly aligns with the proverb \"A poor workman always blames his tools,\" which refers to people who attribute their failures to their equipment or circumstances rather than acknowledging their own lack of skill or effort.",
+    "error": ""
+  },
+  {
+    "question_id": 21,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "A",
+    "correct_answer": "You are never too old to learn",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** A  \n**Justification:** Maggie believes she’s too old to pursue art at 65, but once she tries, she succeeds and even becomes well-known. The story highlights that age doesn’t prevent someone from learning new skills or achieving long-held goals.",
+    "error": ""
+  },
+  {
+    "question_id": 21,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "A",
+    "correct_answer": "You are never too old to learn",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** A\n\n**Justification:** The narrative clearly illustrates that Maggie, despite being 65 years old and doubting her ability to pursue art, successfully learned a new skill and even opened her own exhibition. This directly embodies the proverb \"You are never too old to learn,\" as it demonstrates that age should not be a barrier to acquiring new abilities or pursuing dreams. The story's emphasis on her initial belief that it was \"nearly impossible\" at her age, followed by her remarkable success, reinforces this message about lifelong learning potential.",
+    "error": ""
+  },
+  {
+    "question_id": 22,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "C",
+    "correct_answer": "Finders keepers, losers weepers",
+    "predicted": "C",
+    "is_correct": true,
+    "response": "**Answer: C**  \n**Justification:** The second person refuses to return the wallet because they believe that finding it gives them the right to keep it, which directly matches the idea of “finders keepers, losers weepers.” The narrative centers on the conflict between rightful ownership and the finder’s claim to possession.",
+    "error": ""
+  },
+  {
+    "question_id": 22,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "C",
+    "correct_answer": "Finders keepers, losers weepers",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** C\n\n**Justification:** The narrative describes a situation where one person loses a wallet and another person finds it but refuses to return it, claiming possession based on having found it. \"Finders keepers, losers weepers\" is a saying that captures exactly this attitude—the finder believes they have the right to keep what they found, while the original owner is left with nothing but their loss. This proverb directly reflects the mindset of the person who refuses to return the wallet simply because he was the one who discovered it.",
+    "error": ""
+  },
+  {
+    "question_id": 23,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "B",
+    "correct_answer": "It takes a thief to catch a thief",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** B  \n**Justification:** The spy seeks advice from experienced criminals because they know the practical methods to evade customs. This reflects the idea that someone familiar with wrongdoing is best suited to understand or exploit it—“it takes a thief to catch a thief.”",
+    "error": ""
+  },
+  {
+    "question_id": 23,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "B",
+    "correct_answer": "It takes a thief to catch a thief",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** E\n\n**Justification:** The narrative depicts a spy who consults with convicted criminals to learn their smuggling techniques in order to accomplish his mission. This demonstrates the principle that achieving a goal (smuggling the code book successfully) justifies using morally questionable methods (learning from drug traffickers' illegal techniques). The spy is willing to adopt the tactics of criminals because the successful outcome of his mission is more important than the ethical implications of how he achieves it.",
+    "error": ""
+  },
+  {
+    "question_id": 24,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "E",
+    "correct_answer": "A cat may look at a king",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** E  \n**Justification:** The homeless man, usually unnoticed and keeping a low profile, deliberately stares down the approaching gang instead of yielding like everyone else. This reflects the idea that even someone of low status has the right to look directly at (and confront) someone powerful or intimidating—“a cat may look at a king.”",
+    "error": ""
+  },
+  {
+    "question_id": 24,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "E",
+    "correct_answer": "A cat may look at a king",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** E\n\n**Justification:** The proverb \"A cat may look at a king\" means that even a person of low status has the right to look at or confront someone of higher status or power. In this narrative, the homeless man—someone at the bottom of society's hierarchy who normally keeps a low profile—deliberately stares directly at the powerful gang members, asserting his right to face them as an equal despite his lowly position. Having nothing left to lose (knowing he won't survive another winter), he refuses to show deference to those who expect everyone to cower before them.",
+    "error": ""
+  },
+  {
+    "question_id": 25,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "B",
+    "correct_answer": "What can't be cured must be endured",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** B  \n**Justification:** The narrative focuses on John’s inability to change the painful reality of his mother’s death and his struggle to accept it. His friends help him realize he must live with the loss despite how distressing it is, matching the idea that “what can’t be cured must be endured.”",
+    "error": ""
+  },
+  {
+    "question_id": 25,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "B",
+    "correct_answer": "What can't be cured must be endured",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** B\n\n**Justification:** The narrative describes John struggling with the trauma of losing his mother, and his friends helping him realize that \"it is a bitter reality and you have to live with it does not matter what.\" This directly aligns with the proverb \"What can't be cured must be endured,\" which means that when something painful cannot be changed or fixed (like the death of a loved one), one must accept it and learn to live with it. The story emphasizes acceptance of an unchangeable situation rather than growth from adversity, making the present count, or personal agency in shaping outcomes.",
+    "error": ""
+  },
+  {
+    "question_id": 26,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "A",
+    "correct_answer": "Money doesn't grow on trees",
+    "predicted": "A",
+    "is_correct": true,
+    "response": "**Answer: A**  \n**Justification:** The narrative describes someone who used to ask for pocket money without appreciating the effort behind earning it, then later realizes how difficult earning money is. This aligns with “Money doesn't grow on trees,” meaning money is not easily obtained and requires work.",
+    "error": ""
+  },
+  {
+    "question_id": 26,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "A",
+    "correct_answer": "Money doesn't grow on trees",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** A\n\n**Justification:** The narrative describes someone who used to demand pocket money from their parents without understanding its value, but after graduating and entering the workforce, they realized how difficult it is to earn money. \"Money doesn't grow on trees\" is a proverb meaning that money is not easily obtained and requires hard work to earn—which directly captures the lesson the narrator learned through their experience of transitioning from being a dependent child to a working adult.",
+    "error": ""
+  },
+  {
+    "question_id": 27,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "E",
+    "correct_answer": "The cobbler always wears the worst shoes",
+    "predicted": "E",
+    "is_correct": true,
+    "response": "**Answer: E**  \n**Justification:** Raul does meticulous, high-quality work trimming Mr. Parsons’ hedges, but neglects his own yard, which is messy and overgrown. This reflects the idea that professionals often fail to apply their skills to their own lives—like a cobbler who makes great shoes for others but wears worn-out ones himself.",
+    "error": ""
+  },
+  {
+    "question_id": 27,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "E",
+    "correct_answer": "The cobbler always wears the worst shoes",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** E\n\n**Justification:** The narrative illustrates how Raul, a skilled landscaper who creates beautiful topiary sculptures for his clients, neglects his own yard which is overgrown with weeds and littered with dog waste. This perfectly embodies the proverb \"The cobbler always wears the worst shoes,\" which means that skilled professionals often fail to apply their expertise to their own lives or situations, being too busy or tired from serving others to take care of themselves.",
+    "error": ""
+  },
+  {
+    "question_id": 28,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "A",
+    "correct_answer": "Failing to plan is planning to fail",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** A  \n**Justification:** The narrative emphasizes that Eisenhower’s success came from careful preparation—gathering intelligence and building logistics—rather than acting on impulse. This directly matches the idea that without planning, failure is likely (“Failing to plan is planning to fail”).",
+    "error": ""
+  },
+  {
+    "question_id": 28,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "A",
+    "correct_answer": "Failing to plan is planning to fail",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** A\n\n**Justification:** The narrative emphasizes that Eisenhower's success in the D-Day invasion was not impulsive but resulted from careful planning, thorough information gathering, and meticulous logistical preparation. This directly aligns with the proverb \"Failing to plan is planning to fail,\" which underscores that success requires deliberate preparation rather than hasty or unplanned action. The contrast between acting \"on a whim\" versus strategic brilliance highlights the critical importance of planning.",
+    "error": ""
+  },
+  {
+    "question_id": 29,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "C",
+    "correct_answer": "A nod's as good as a wink to a blind horse",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** C  \n**Justification:** Marie’s wink is a nonverbal signal, and Anna immediately understands what Marie means without any words. This matches the idea that a small gesture (like a wink) can communicate just as effectively as spoken language when the other person “gets it.”",
+    "error": ""
+  },
+  {
+    "question_id": 29,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "C",
+    "correct_answer": "A nod's as good as a wink to a blind horse",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** C\n\n**Justification:** The proverb \"A nod's as good as a wink to a blind horse\" means that a subtle hint or gesture is enough for someone who is perceptive to understand the message. In the narrative, Marie only winked at Anna without saying anything, yet Anna understood exactly what Marie was implying about Josh's compliment and potential romantic interest. This demonstrates that between people who understand each other well, non-verbal communication can be just as effective as words.",
+    "error": ""
+  },
+  {
+    "question_id": 30,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "A",
+    "correct_answer": "Little things please little minds",
+    "predicted": "A",
+    "is_correct": true,
+    "response": "**Answer: A**  \n**Justification:** The narrative describes Clare focusing obsessively on minor details and failing to complete or appreciate the overall project, showing a “small-minded” fixation on little things rather than the big picture. This best matches the idea that being overly pleased with small matters reflects a limited perspective.",
+    "error": ""
+  },
+  {
+    "question_id": 30,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "A",
+    "correct_answer": "Little things please little minds",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** A\n\n**Justification:** The narrative describes Clare as someone who becomes fixated on trivial details while missing the larger, more important picture - she gets satisfaction from small issues but fails to complete or appreciate the whole project. The proverb \"Little things please little minds\" captures this perfectly, as it describes people who are preoccupied with minor, insignificant matters rather than focusing on what truly matters. Clare's obsession with tiny issues at the expense of the big picture exemplifies this narrow-minded focus on the trivial.",
+    "error": ""
+  },
+  {
+    "question_id": 31,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "B",
+    "correct_answer": "What can't be cured must be endured",
+    "predicted": "B",
+    "is_correct": true,
+    "response": "**Answer: B**  \n**Justification:** The narrative emphasizes Mark facing an incurable, devastating diagnosis and responding with calm acceptance while enduring difficult treatment. This aligns best with the idea that when something cannot be fully cured or changed, one must bear it with resilience and composure.",
+    "error": ""
+  },
+  {
+    "question_id": 31,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "B",
+    "correct_answer": "What can't be cured must be endured",
+    "predicted": "C",
+    "is_correct": false,
+    "response": "**Answer:** B\n\n**Justification:** The narrative describes Mark accepting a devastating diagnosis with calm maturity and proceeding with treatment as a \"last attempt,\" indicating he is enduring an incurable situation rather than fighting against his emotional response or denying reality. \"What can't be cured must be endured\" captures this essence of accepting and bearing what cannot be changed while still taking whatever action remains possible. The narrative emphasizes his composed acceptance of the situation rather than transformation through struggle (C) or actively creating his own circumstances (D).",
+    "error": ""
+  },
+  {
+    "question_id": 32,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "D",
+    "correct_answer": "He who pays the piper calls the tune",
+    "predicted": "D",
+    "is_correct": true,
+    "response": "**Answer: D**  \n**Justification:** Dad is paying for the wedding music, so he insists on choosing what gets played, and Marie must accept his choice unless she can fund her own. This matches the idea that whoever provides the money gets to make the decisions—“he who pays the piper calls the tune.”",
+    "error": ""
+  },
+  {
+    "question_id": 32,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "D",
+    "correct_answer": "He who pays the piper calls the tune",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** D\n\n**Justification:** The narrative illustrates that the father, because he was paying for the wedding music (\"footing the bill\"), had the authority to decide what type of music would be played. Marie had to accept her father's choice of a gospel singer because she couldn't afford to pay for the band herself. This perfectly exemplifies the proverb \"He who pays the piper calls the tune,\" meaning whoever provides the money has the power to make the decisions.",
+    "error": ""
+  },
+  {
+    "question_id": 33,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "D",
+    "correct_answer": "It's better to light a candle than to curse the darkness",
+    "predicted": "D",
+    "is_correct": true,
+    "response": "**Answer: D**  \n**Justification:** Steph’s coworkers “cursed the darkness” by complaining, while Steph took constructive action by applying for new jobs to improve her situation. The narrative contrasts passive negativity with proactive problem-solving, matching the idea that it’s better to do something helpful than merely complain.",
+    "error": ""
+  },
+  {
+    "question_id": 33,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "D",
+    "correct_answer": "It's better to light a candle than to curse the darkness",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** D\n\n**Justification:** The narrative contrasts Steph's proactive approach (secretly applying for new jobs) with her coworkers' passive behavior (merely complaining about the company). This mirrors the proverb \"It's better to light a candle than to curse the darkness,\" which means taking positive action to change a bad situation is more effective than simply complaining about it. While her coworkers \"curse the darkness\" by venting their frustrations, Steph \"lights a candle\" by actively working toward a solution.",
+    "error": ""
+  },
+  {
+    "question_id": 34,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "A",
+    "correct_answer": "Practice what you preach",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** A  \n**Justification:** Gary insists his children eat vegetables but doesn’t follow his own advice, and his poor diet harms his health. The narrative highlights the hypocrisy of giving good guidance while not living by it yourself—i.e., “practice what you preach.”",
+    "error": ""
+  },
+  {
+    "question_id": 34,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "A",
+    "correct_answer": "Practice what you preach",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** A\n\n**Justification:** The narrative illustrates Gary instructing his children to eat vegetables while failing to follow his own advice, ultimately suffering health consequences as a result. \"Practice what you preach\" means you should follow the same rules or advice that you give to others, which directly captures Gary's hypocrisy in demanding healthy eating from his children while neglecting his own diet. The story explicitly shows that if Gary had followed his own guidance, he would have been healthy.",
+    "error": ""
+  },
+  {
+    "question_id": 35,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "B",
+    "correct_answer": "Seeing is believing",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** B  \n**Justification:** Lindsey didn’t accept that COVID was real until she directly witnessed a severely ill patient in the ICU. That firsthand experience changed her belief and behavior, showing that direct observation convinced her when words and advice did not.",
+    "error": ""
+  },
+  {
+    "question_id": 35,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "B",
+    "correct_answer": "Seeing is believing",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** B\n\n**Justification:** The narrative demonstrates that Lindsey refused to believe coronavirus was real until she personally witnessed a COVID patient dying in the ICU. Only after seeing the reality with her own eyes did she change her beliefs and behavior, perfectly illustrating the proverb \"seeing is believing\" - the idea that people often need direct, firsthand experience or visual evidence before they will accept something as true.",
+    "error": ""
+  },
+  {
+    "question_id": 36,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "B",
+    "correct_answer": "Little things please little minds",
+    "predicted": "B",
+    "is_correct": true,
+    "response": "**Answer: B**  \n**Justification:** Bee Sue is described as “lazy when it came to thinking and planning,” and she judges her job as “great” mainly because she gets free leftovers—showing satisfaction with a small, immediate perk rather than bigger goals. This aligns with “Little things please little minds,” emphasizing limited ambition and short-term thinking.",
+    "error": ""
+  },
+  {
+    "question_id": 36,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "B",
+    "correct_answer": "Little things please little minds",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** B\n\n**Justification:** The narrative describes Bee Sue as someone who doesn't think deeply or plan ahead, and she's satisfied with a modest perk (free leftovers) from a low-level job. This aligns with \"Little things please little minds,\" which suggests that people who lack intellectual depth or ambition are easily satisfied by trivial rewards. Her mother's assessment of her as \"lazy when it came to thinking\" directly connects to the \"little minds\" portion of the proverb.",
+    "error": ""
+  },
+  {
+    "question_id": 37,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "A",
+    "correct_answer": "God helps those who help themselves",
+    "predicted": "A",
+    "is_correct": true,
+    "response": "**Answer: A**  \n**Justification:** The story shows that while Anthony prays for safety, he also takes practical steps to protect himself by buckling his seatbelt and turning off his phone. His accident-free retirement suggests that responsible personal action, alongside faith, leads to good outcomes—matching “God helps those who help themselves.”",
+    "error": ""
+  },
+  {
+    "question_id": 37,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "A",
+    "correct_answer": "God helps those who help themselves",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** A\n\n**Justification:** The narrative illustrates that while Anthony maintained his faith through daily prayers for safety, he also took practical precautions by turning off his phone and buckling his seatbelt. His accident-free record until retirement suggests that combining spiritual faith with responsible personal action leads to positive outcomes—embodying the proverb \"God helps those who help themselves,\" which emphasizes that divine assistance comes to those who also make their own efforts.",
+    "error": ""
+  },
+  {
+    "question_id": 38,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "A",
+    "correct_answer": "A house divided against itself cannot stand",
+    "predicted": "A",
+    "is_correct": true,
+    "response": "**Answer: A**  \n**Justification:** The story shows that the sisters’ constant fighting is splitting the entire household, even forcing the parents to take sides. The mother believes that without unity, love, and mutual care, the family will fall apart—capturing the idea that a divided house cannot stand.",
+    "error": ""
+  },
+  {
+    "question_id": 38,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "A",
+    "correct_answer": "A house divided against itself cannot stand",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** A\n\n**Justification:** The narrative describes a family torn apart by the sisters' constant feuding, with even the parents taking sides, and the mother warning that without love and care for each other, \"there is nothing to hold the family together.\" This directly aligns with \"A house divided against itself cannot stand,\" which means that internal conflict and division will lead to the collapse or destruction of a group or family unit. The mother's message emphasizes that family unity is essential for survival, mirroring the proverb's warning about the dangers of internal discord.",
+    "error": ""
+  },
+  {
+    "question_id": 39,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "A",
+    "correct_answer": "Look before you leap",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** A  \n**Justification:** Sue accepted a job offer that sounded amazing without asking questions or investigating, and later discovered the hidden downsides. The story’s point is that acting too quickly on something that “seems too good to be true” can lead to regret—so you should be cautious before committing.",
+    "error": ""
+  },
+  {
+    "question_id": 39,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "A",
+    "correct_answer": "Look before you leap",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** A\n\n**Justification:** The narrative illustrates the consequences of making hasty decisions without proper investigation. Sue accepted the job offer without asking questions or doing due diligence, only to discover significant problems afterward. \"Look before you leap\" perfectly captures this lesson—one should carefully examine a situation before committing to it, rather than rushing in based on attractive surface appearances.",
+    "error": ""
+  },
+  {
+    "question_id": 40,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "C",
+    "correct_answer": "An Englishman's home is his castle",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** C  \n**Justification:** The narrative emphasizes how Marla grows attached to her British home despite it being smaller than she was used to, mirroring the idea that one’s home is deeply valued and personally significant. Her eventual strong attachment “as her husband did” aligns with the proverb about the importance and pride people place in their home.",
+    "error": ""
+  },
+  {
+    "question_id": 40,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "C",
+    "correct_answer": "An Englishman's home is his castle",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** C\n\n**Justification:** The narrative describes Marla becoming deeply attached to her home in Britain despite it being smaller than what she was accustomed to, mirroring the proverb \"An Englishman's home is his castle\" which captures the British cultural value of taking pride in and feeling strongly attached to one's home regardless of its size. The story emphasizes how she grew to feel as connected to her house as her British husband did, highlighting this quintessentially English sentiment about home ownership and domestic pride.",
+    "error": ""
+  },
+  {
+    "question_id": 41,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "E",
+    "correct_answer": "A man who is his own lawyer has a fool for his client",
+    "predicted": "E",
+    "is_correct": true,
+    "response": "**Answer: E**  \n**Justification:** Bill tried to represent himself publicly during a crisis, but his emotional, defensive behavior made the situation worse. Once a skilled PR professional took over, the company’s message became clear and effective and credibility improved—showing that representing yourself in a high-stakes situation is often a mistake.",
+    "error": ""
+  },
+  {
+    "question_id": 41,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "E",
+    "correct_answer": "A man who is his own lawyer has a fool for his client",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** E\n\n**Justification:** The narrative illustrates how Bill's attempt to handle the crisis himself, despite being emotionally compromised and lacking the necessary skills, made the situation worse. Only when he stepped aside and let a professional (the PR person) take over did things improve. This directly parallels the proverb \"A man who is his own lawyer has a fool for a client,\" which warns against representing yourself in matters where you lack objectivity or expertise, even when the matter concerns you personally.",
+    "error": ""
+  },
+  {
+    "question_id": 42,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "E",
+    "correct_answer": "A man who is his own lawyer has a fool for his client",
+    "predicted": "E",
+    "is_correct": true,
+    "response": "**Answer: E**  \n**Justification:** The company tried to handle a legal matter without proper legal expertise to save money, and that decision backfired when they violated the law and were fined. This matches the idea that representing yourself (or going without a lawyer) often leads to poor outcomes because you lack the necessary knowledge and objectivity.",
+    "error": ""
+  },
+  {
+    "question_id": 42,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "E",
+    "correct_answer": "A man who is his own lawyer has a fool for his client",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** E\n\n**Justification:** The narrative illustrates how the company's attempt to handle legal matters themselves (by not hiring a lawyer) resulted in costly consequences—they violated legislation and paid a hefty fine. This directly aligns with the proverb \"A man who is his own lawyer has a fool for his client,\" which warns that representing oneself in legal matters without professional expertise leads to poor outcomes. The company's \"greed\" in trying to save money by avoiding legal counsel ultimately cost them far more.",
+    "error": ""
+  },
+  {
+    "question_id": 43,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "A",
+    "correct_answer": "Only fools and horses work",
+    "predicted": "A",
+    "is_correct": true,
+    "response": "**Answer: A**  \n**Justification:** The librarian argues that smarter people arrange life so they get paid with little or no effort, while “dumb” people must work hard—capturing the cynical idea that only fools (and “horses”) do the labor. The narrative contrasts idle, rewarded status with strenuous work as a mark of lower intelligence, matching option A best.",
+    "error": ""
+  },
+  {
+    "question_id": 43,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "A",
+    "correct_answer": "Only fools and horses work",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** A\n\n**Justification:** The narrative illustrates an ironic contrast between a hardworking homeless person doing micro tasks and an idle librarian who believes his lack of work is a \"reward\" for being intelligent, while dismissing the worker as \"dumb\" for working hard. This directly reflects the saying \"Only fools and horses work,\" which sarcastically suggests that in an unjust system, only the foolish or those forced to (like horses) actually labor, while the clever find ways to avoid real work while still getting paid. The librarian explicitly equates hard work with stupidity and idleness with intelligence/reward.",
+    "error": ""
+  },
+  {
+    "question_id": 44,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "A",
+    "correct_answer": "The wages of sin is death",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** A  \n**Justification:** The narrative centers on a man admitting his murder, accepting moral responsibility, and then being executed as punishment. This fits the idea that grave wrongdoing leads to death as the ultimate consequence (“the wages of sin is death”). The other options focus on endurance, forgiveness, money, or inevitability in general, which are not the main point here.",
+    "error": ""
+  },
+  {
+    "question_id": 44,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "A",
+    "correct_answer": "The wages of sin is death",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** A\n\n**Justification:** The narrative depicts a man accepting his execution as the rightful consequence for committing murder, explicitly stating \"I earned my punishment.\" The phrase \"the wages of sin is death\" directly captures this theme—that the ultimate penalty for his sin (killing Victoria) is his own death, which he acknowledges as just payment (\"paid his debt with his life\"). The other options address different moral concepts like endurance, forgiveness, greed, or inevitability, none of which reflect the core message of deserved fatal punishment for wrongdoing.",
+    "error": ""
+  },
+  {
+    "question_id": 45,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "B",
+    "correct_answer": "That which does not kill us makes us stronger",
+    "predicted": "B",
+    "is_correct": true,
+    "response": "**Answer: B**  \n**Justification:** The narrative emphasizes enduring intense hardship and danger, with some failing and others succeeding by pushing through pain and fatigue. The survivors who reach the summit are portrayed as strengthened and triumphant precisely because they overcame adversity that could have defeated them.",
+    "error": ""
+  },
+  {
+    "question_id": 45,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "B",
+    "correct_answer": "That which does not kill us makes us stronger",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** B\n\n**Justification:** The narrative describes athletes who endured extreme hardships—rainstorms, body cramps, dehydration, and fatigue—and those who persevered through these potentially life-threatening challenges emerged triumphant at the summit. The phrase \"Although they could have died, they accepted the risk and made it\" directly aligns with the concept that surviving and pushing through near-fatal adversity ultimately strengthens and rewards the individual, perfectly capturing the essence of \"that which does not kill us makes us stronger.\"",
+    "error": ""
+  },
+  {
+    "question_id": 46,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "B",
+    "correct_answer": "You can't hold with the hare and run with the hounds",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** B  \n**Justification:** Sue tries to support both Mark and Frank during their dispute, but whichever side she agrees with makes the other angry. The story illustrates that you can’t please or side with two opposing parties at the same time—attempting to do so only creates conflict.",
+    "error": ""
+  },
+  {
+    "question_id": 46,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "B",
+    "correct_answer": "You can't hold with the hare and run with the hounds",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** B\n\n**Justification:** The narrative illustrates Sue's impossible situation where trying to please both Mark and Frank simultaneously was futile—agreeing with one automatically upset the other. \"You can't hold with the hare and run with the hounds\" means you cannot support two opposing sides at the same time, which perfectly captures Sue's dilemma of being unable to satisfy both parties in their conflict. Her eventual conclusion that \"nothing would make them both happy\" directly reflects this proverb's meaning about the impossibility of pleasing everyone when they have opposing interests.",
+    "error": ""
+  },
+  {
+    "question_id": 47,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "C",
+    "correct_answer": "A house divided against itself cannot stand",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** C  \n**Justification:** The book club’s inability to agree on a single choice causes it to fracture into separate groups, showing how internal division prevents the group from functioning as one unit. This matches the idea that an organization split by disagreement becomes unstable and cannot “stand” together.",
+    "error": ""
+  },
+  {
+    "question_id": 47,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "C",
+    "correct_answer": "A house divided against itself cannot stand",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** C\n\n**Justification:** The narrative describes a unified book club that, due to internal disagreement over which novel to read, ultimately fractures into three separate groups. This directly illustrates the proverb \"A house divided against itself cannot stand\" - when members of a group cannot find common ground and unity, the group itself breaks apart and ceases to function as a whole. The book club's inability to reach consensus led to its dissolution into smaller factions.",
+    "error": ""
+  },
+  {
+    "question_id": 48,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "A",
+    "correct_answer": "Never judge a book by its cover",
+    "predicted": "A",
+    "is_correct": true,
+    "response": "**Answer: A**  \n**Justification:** Vera assumed wealthy men would look and act a certain way, so she only searched in upscale places and ignored people who didn’t “look rich.” She later discovers a multimillionaire at a homeless shelter and realizes she missed him because she judged by appearances, showing the lesson: never judge a book by its cover.",
+    "error": ""
+  },
+  {
+    "question_id": 48,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "A",
+    "correct_answer": "Never judge a book by its cover",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** A\n\n**Justification:** The narrative illustrates that Vera spent her entire life judging potential \"sugar daddies\" by superficial indicators of wealth—expensive watches, fancy ties, and upscale restaurants—while completely missing a genuinely wealthy man because he appeared in a homeless shelter helping others. Al's humble appearance and charitable actions concealed his true wealth, demonstrating that outward appearances can be deeply misleading about a person's actual worth or status. Vera's mistake was assuming wealthy people would only be found in obvious wealthy settings, rather than recognizing that true character and wealth aren't always visible on the surface.",
+    "error": ""
+  },
+  {
+    "question_id": 49,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "A",
+    "correct_answer": "God helps those who help themselves",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** A  \n**Justification:** The narrative shows that her loneliness is self-inflicted: she wants friends but undermines her own chances through anxiety and self-sabotage. This best matches the idea that improvement depends on taking constructive action oneself—“God helps those who help themselves”—rather than being stopped by external circumstances.",
+    "error": ""
+  },
+  {
+    "question_id": 49,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "A",
+    "correct_answer": "God helps those who help themselves",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** A\n\n**Justification:** The narrative describes a woman who undermines her own chances at friendship through self-doubt and worry, essentially failing to help herself succeed socially. \"God helps those who help themselves\" suggests that positive outcomes require personal effort and initiative—the woman's failure to take constructive action (by overcoming her insecurities) results in her remaining alone. Her loneliness stems not from external circumstances but from her own self-sabotaging behavior, illustrating that she cannot expect positive outcomes (friendship) without actively working to achieve them.",
+    "error": ""
+  },
+  {
+    "question_id": 50,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "D",
+    "correct_answer": "There's honour among thieves",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** D  \n**Justification:** The mob boss shows ruthless violence toward enemies but loyalty and emotional attachment to his own comrades. This reflects the idea that even criminals can have a code of loyalty and respect within their group—“honour among thieves.”",
+    "error": ""
+  },
+  {
+    "question_id": 50,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "D",
+    "correct_answer": "There's honour among thieves",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** D\n\n**Justification:** The narrative illustrates that even among criminals, there exists a code of loyalty and emotional bonds within their own group. The mob boss shows no remorse for killing enemies but demonstrates genuine care and emotional attachment when one of his own \"comrades\" is harmed, exemplifying the concept that thieves (or criminals) maintain a sense of honor and loyalty among themselves despite their immoral actions toward others.",
+    "error": ""
+  },
+  {
+    "question_id": 51,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "C",
+    "correct_answer": "Money doesn't grow on trees",
+    "predicted": "C",
+    "is_correct": true,
+    "response": "**Answer: C**  \n**Justification:** The man realizes that buying multiple expensive gifts would strain his budget, so he decides to save his money for more practical needs. This reflects the idea that money is limited and must be spent carefully—i.e., it “doesn’t grow on trees.”",
+    "error": ""
+  },
+  {
+    "question_id": 51,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "C",
+    "correct_answer": "Money doesn't grow on trees",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** C\n\n**Justification:** The narrative depicts a man who wants to buy multiple expensive gifts for his son but, after checking prices and imagining the financial pain of paying, decides he must save his money for more practical purposes. \"Money doesn't grow on trees\" is a proverb meaning money is a limited resource that must be earned and spent wisely, which directly reflects the man's realization that he cannot afford to spend freely on extra gifts and must be financially prudent.",
+    "error": ""
+  },
+  {
+    "question_id": 52,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "A",
+    "correct_answer": "It takes a thief to catch a thief",
+    "predicted": "A",
+    "is_correct": true,
+    "response": "**Answer: A**  \n**Justification:** The man has a criminal background (fraud) and, by chance, encounters a burglary in progress; he’s able to apprehend the burglar and turn him in. The story suggests that someone familiar with criminal behavior is well-positioned to stop another criminal—capturing the idea that “it takes a thief to catch a thief.”",
+    "error": ""
+  },
+  {
+    "question_id": 52,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "A",
+    "correct_answer": "It takes a thief to catch a thief",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** A\n\n**Justification:** The narrative demonstrates \"it takes a thief to catch a thief\" because the man who catches the burglar is himself a former criminal (released from prison for cheque card fraud). His background as someone who has operated outside the law gave him the ability or inclination to successfully apprehend another criminal, whereas the police had failed to catch the burglar for months. The story illustrates how someone with a criminal past can be uniquely suited to understand and stop criminal behavior.",
+    "error": ""
+  },
+  {
+    "question_id": 53,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "B",
+    "correct_answer": "Distance lends enchantment to the view",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** B  \n**Justification:** Sheri repeatedly looks back on college as “the best time of her life,” suggesting that time and distance have made those memories seem especially good. This matches “Distance lends enchantment to the view,” meaning things often seem better when viewed from afar or after they’re gone.",
+    "error": ""
+  },
+  {
+    "question_id": 53,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "B",
+    "correct_answer": "Distance lends enchantment to the view",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** B\n\n**Justification:** The narrative shows Sheri consistently viewing her college years as \"the best time of her life,\" even years after graduation. This reflects the proverb \"Distance lends enchantment to the view,\" which means that things from the past or far away often seem more appealing or idealized than they actually were. The temporal distance from college has made those years seem increasingly special and romanticized in Sheri's memory.",
+    "error": ""
+  },
+  {
+    "question_id": 54,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "D",
+    "correct_answer": "A cat may look at a king",
+    "predicted": "D",
+    "is_correct": true,
+    "response": "**Answer: D**  \n**Justification:** The operator, despite being low in rank, speaks casually and unapologetically to the CEO, treating him like any other person rather than showing deference. This reflects the idea that even someone of humble status has the right to look at—and address—a “king” without intimidation.",
+    "error": ""
+  },
+  {
+    "question_id": 54,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "D",
+    "correct_answer": "A cat may look at a king",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** D\n\n**Justification:** The proverb \"A cat may look at a king\" means that even a person of low status has certain rights and freedoms that they can exercise in the presence of someone of high status. In this narrative, the lowly equipment operator treats the powerful CEO as an equal, casually dismissing the impressive entourage and asserting his right to take his break, demonstrating that even ordinary workers can stand their ground before authority figures.",
+    "error": ""
+  },
+  {
+    "question_id": 55,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "C",
+    "correct_answer": "The wages of sin is death",
+    "predicted": "D",
+    "is_correct": false,
+    "response": "**Answer: D**  \n**Justification:** The narrative implies that the dealer’s reckless, immoral lifestyle eventually led to consequences—his arrest—suggesting that wrongdoers can’t escape trouble forever. “No rest for the wicked” best matches the idea that a life of wrongdoing ultimately catches up with someone.",
+    "error": ""
+  },
+  {
+    "question_id": 55,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "C",
+    "correct_answer": "The wages of sin is death",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** C\n\n**Justification:** The narrative describes how a drug dealer's lifestyle of \"fast living\" finally resulted in consequences (a major arrest), illustrating that immoral or sinful behavior eventually leads to punishment or downfall. \"The wages of sin is death\" captures this concept of inevitable negative consequences following wrongdoing—the dealer's criminal lifestyle (\"sin\") led to his arrest (the \"wages\" or payment for that behavior). The phrase \"caught up with\" emphasizes that the consequences were an unavoidable result of his actions.",
+    "error": ""
+  },
+  {
+    "question_id": 56,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "D",
+    "correct_answer": "Jack of all trades, master of none",
+    "predicted": "D",
+    "is_correct": true,
+    "response": "**Answer: D**  \n**Justification:** The narrator enjoys doing many different crafts and has some ability in each, but explicitly doesn’t want to become highly skilled in any single one. That fits the idea of being a “jack of all trades, master of none”—having broad, moderate skills rather than deep expertise.",
+    "error": ""
+  },
+  {
+    "question_id": 56,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "D",
+    "correct_answer": "Jack of all trades, master of none",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** D\n\n**Justification:** The narrative describes someone who engages in multiple crafts (sewing, crocheting, painting, drawing) but doesn't excel at any single one and explicitly states they \"don't want to get particularly good at any one thing.\" This perfectly embodies the saying \"Jack of all trades, master of none,\" which describes a person who has dabbled in many skills but hasn't achieved mastery in any particular area. The speaker's self-awareness about having basic abilities in many crafts without expertise in any directly aligns with this proverb.",
+    "error": ""
+  },
+  {
+    "question_id": 57,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "C",
+    "correct_answer": "No rest for the wicked",
+    "predicted": "C",
+    "is_correct": true,
+    "response": "**Answer: C**  \n**Justification:** The narrator is a murderer urgently burying a body before sunrise, implying he cannot rest because his wrongdoing forces him to keep working despite exhaustion. This fits “No rest for the wicked,” which means immoral actions often lead to relentless pressure or consequences that prevent peace.",
+    "error": ""
+  },
+  {
+    "question_id": 57,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "C",
+    "correct_answer": "No rest for the wicked",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** C\n\n**Justification:** The narrative depicts a murderer who cannot rest despite his exhaustion and physical struggle because he must finish burying the body before sunrise. \"No rest for the wicked\" perfectly captures this situation—the man has committed a wicked act (murder) and now cannot afford to rest or take a break from his grim task, as the consequences of his crime demand continued effort. The proverb suggests that those who do wrong must keep working to cover their tracks or deal with the aftermath of their misdeeds.",
+    "error": ""
+  },
+  {
+    "question_id": 58,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "E",
+    "correct_answer": "Look before you leap",
+    "predicted": "E",
+    "is_correct": true,
+    "response": "**Answer: E**  \n**Justification:** Frank rushed into opening a restaurant without researching whether the location and menu would succeed, and he quickly failed. Mark’s advice emphasizes analyzing conditions and testing first before committing, which matches “Look before you leap.”",
+    "error": ""
+  },
+  {
+    "question_id": 58,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "E",
+    "correct_answer": "Look before you leap",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** E\n\n**Justification:** The narrative illustrates how Frank rushed into opening a restaurant without doing proper research or planning—he chose a location based on convenience (closest to his house) and a menu based on personal preference rather than market demand. Mark's advice that Frank should have analyzed the area and test marketed his menu before opening highlights the importance of careful consideration and planning before taking action. \"Look before you leap\" perfectly captures this lesson about thinking through decisions and assessing risks before committing to a course of action.",
+    "error": ""
+  },
+  {
+    "question_id": 59,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "C",
+    "correct_answer": "If the mountain won't come to Mohammed, then Mohammed must go to the mountain",
+    "predicted": "B",
+    "is_correct": false,
+    "response": "**Answer: B**  \n**Justification:** The narrative is about a worker who tries to expose injustice and spark change but fails—his book doesn’t sell and the industry remains the same, leaving him alone with the consequences. This reflects the idea that when efforts succeed, people rally around them, but when they fail, there’s no support or recognition and the person is left isolated.",
+    "error": ""
+  },
+  {
+    "question_id": 59,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "C",
+    "correct_answer": "If the mountain won't come to Mohammed, then Mohammed must go to the mountain",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** C\n\n**Justification:** The narrative illustrates that the micro worker attempted to change the system through his exposé (expecting the \"mountain\" of requesters to come to him by changing their practices), but when that failed, he had no choice but to adapt to the unchanged reality and return to the exploitative work himself. The proverb \"If the mountain won't come to Mohammed, then Mohammed must go to the mountain\" captures this meaning—when you cannot change circumstances to suit your desires, you must accept and adapt to them instead. The worker's idealistic attempt to reform the industry failed, forcing him to pragmatically continue participating in the very system he criticized.",
+    "error": ""
+  },
+  {
+    "question_id": 60,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "C",
+    "correct_answer": "A man who is his own lawyer has a fool for his client",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** C  \n**Justification:** The narrative shows the thief choosing to represent himself in court to save money, but his lack of skill leads him to be outmaneuvered by the prosecutor and effectively convict himself. This matches the proverb that someone acting as their own lawyer is likely to make foolish mistakes and harm their own case.",
+    "error": ""
+  },
+  {
+    "question_id": 60,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "C",
+    "correct_answer": "A man who is his own lawyer has a fool for his client",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** C\n\n**Justification:** The narrative describes a thief who chose to represent himself in court to save money on legal fees, but this decision backfired when he was outwitted by the prosecutor and inadvertently confessed to his crimes. This perfectly illustrates the proverb \"A man who is his own lawyer has a fool for his client,\" which warns that self-representation in legal matters is unwise because one lacks the expertise and objectivity that a professional lawyer would provide. The thief's poor decision to act as his own counsel, despite having no legal skills, led directly to his downfall.",
+    "error": ""
+  },
+  {
+    "question_id": 61,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "A",
+    "correct_answer": "Bad news travels fast",
+    "predicted": "A",
+    "is_correct": true,
+    "response": "**Answer: A**  \n**Justification:** The story shows how Andy’s trouble (the teacher’s note) spreads rapidly through a chain of people until “half the town” knows, while his positive achievement (an A on the test) doesn’t get shared. This illustrates the idea that negative information tends to travel faster and farther than good news.",
+    "error": ""
+  },
+  {
+    "question_id": 61,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "A",
+    "correct_answer": "Bad news travels fast",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** A\n\n**Justification:** The narrative demonstrates how negative information (Andy's trouble and the teacher's note) spread rapidly through multiple people—from Samantha to June to Helen to Andy's mother and \"half the town\"—while his positive achievement (the A on his test) went completely unnoticed and unshared. This perfectly illustrates the proverb \"bad news travels fast,\" showing how people are more inclined to spread negative news than positive news.",
+    "error": ""
+  },
+  {
+    "question_id": 62,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "A",
+    "correct_answer": "A cat may look at a king",
+    "predicted": "A",
+    "is_correct": true,
+    "response": "**Answer: A**  \n**Justification:** The narrative is about Bill realizing he doesn’t need to feel intimidated by someone higher in rank and can behave naturally around a superior. This aligns with “A cat may look at a king,” meaning ordinary people are allowed to interact with important people without fear or excessive self-restriction.",
+    "error": ""
+  },
+  {
+    "question_id": 62,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "A",
+    "correct_answer": "A cat may look at a king",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** A\n\n**Justification:** \"A cat may look at a king\" means that even someone of lower status has the right to behave naturally and freely around those of higher rank. This perfectly captures Bill's realization that despite being in an entry-level position meeting with a superior, he could still be himself rather than acting deferentially—recognizing that social hierarchy doesn't require him to suppress his authentic behavior.",
+    "error": ""
+  },
+  {
+    "question_id": 63,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "A",
+    "correct_answer": "Honey catches more flies than vinegar",
+    "predicted": "A",
+    "is_correct": true,
+    "response": "**Answer: A**  \n**Justification:** Roberto changes from his usual harsh style to a kinder, gentler approach because he believes it will produce better results with Manuel. This matches the idea that kindness and softness can be more effective than harshness—“honey catches more flies than vinegar.”",
+    "error": ""
+  },
+  {
+    "question_id": 63,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "A",
+    "correct_answer": "Honey catches more flies than vinegar",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** A\n\n**Justification:** The narrative illustrates Roberto deliberately choosing a gentler, kinder approach with Manuel because he believed it would yield better results than his usual harsh methods. This directly aligns with the proverb \"Honey catches more flies than vinegar,\" which means that a sweet, pleasant approach is more effective at achieving desired outcomes than a harsh or bitter one. Roberto recognized that kindness (honey) would be more effective with the emotionally fragile Manuel than harshness (vinegar) would be.",
+    "error": ""
+  },
+  {
+    "question_id": 64,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "C",
+    "correct_answer": "Strike while the iron is hot",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** E  \n**Justification:** Joe’s hesitation caused him to miss the chance to influence the boss’s decisions, so the changes reflected only Melissa’s input. The story shows that delaying or waiting too long can lead to losing an opportunity and ending up with an outcome you wouldn’t choose—“he who hesitates is lost.”",
+    "error": ""
+  },
+  {
+    "question_id": 64,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "C",
+    "correct_answer": "Strike while the iron is hot",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** E\n\n**Justification:** The narrative illustrates how Joe's hesitation and caution caused him to miss the opportunity to influence workplace changes, while Melissa seized the moment and had her ideas implemented. \"He who hesitates is lost\" perfectly captures this meaning—by waiting and being overly cautious about whether the boss's request was genuine, Joe lost the chance to shape the changes, and now must live with decisions he wouldn't have chosen. The proverb warns that delay or indecision can result in missed opportunities.",
+    "error": ""
+  },
+  {
+    "question_id": 65,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "A",
+    "correct_answer": "Seek and you shall find",
+    "predicted": "A",
+    "is_correct": true,
+    "response": "**Answer: A**  \n**Justification:** The story shows that once he stopped reacting emotionally and actually searched calmly, he quickly found his keys. The underlying point is that making a sincere effort to look for something leads to success—“seek and you shall find.”",
+    "error": ""
+  },
+  {
+    "question_id": 65,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "A",
+    "correct_answer": "Seek and you shall find",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** A\n\n**Justification:** The narrative illustrates that when the man stopped his emotional outburst and actually took the simple, direct action of looking for his keys, he found them almost immediately. \"Seek and you shall find\" captures this meaning perfectly—the solution came when he actively and calmly searched rather than reacting with anger. The other options deal with reciprocity, adaptability, or fairness, none of which relate to the core lesson that calm, purposeful action leads to results.",
+    "error": ""
+  },
+  {
+    "question_id": 66,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "E",
+    "correct_answer": "It takes two to tango",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** E  \n**Justification:** The story shows that the ongoing rivalry happens because *both* Bob and Allan keep choosing to pursue the same girl, even though they have other options. Since neither is willing to change course, the situation persists through mutual participation—capturing the idea that conflict or a dynamic requires two people to keep it going.",
+    "error": ""
+  },
+  {
+    "question_id": 66,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "E",
+    "correct_answer": "It takes two to tango",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** E\n\n**Justification:** \"It takes two to tango\" means that both parties are equally responsible for a situation or that a conflict requires the participation of two people. In this narrative, both Bob and Allan are equally responsible for perpetuating their rivalry—neither one is willing to change their behavior and pursue other girls, so the competition continues because both actively choose to engage in it. The proverb captures how their mutual stubbornness creates and sustains the problematic dynamic.",
+    "error": ""
+  },
+  {
+    "question_id": 67,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "D",
+    "correct_answer": "An army marches on its stomach",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** D  \n**Justification:** The story shows Vernon learning that feeding soldiers is crucial to their effectiveness and morale, even if the role seems “lowly” at first. This directly reflects the idea that military success depends on reliable food and sustenance—“an army marches on its stomach.”",
+    "error": ""
+  },
+  {
+    "question_id": 67,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "D",
+    "correct_answer": "An army marches on its stomach",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** D\n\n**Justification:** The narrative describes Vernon discovering that his role as a cook was actually \"the most important job in the military\" because he provided sustenance to the soldiers. This directly aligns with the proverb \"An army marches on its stomach,\" which means that soldiers cannot fight effectively without being properly fed, emphasizing the critical importance of food and logistics in military operations. Vernon's realization that feeding the troops was essential to their ability to function perfectly embodies this saying.",
+    "error": ""
+  },
+  {
+    "question_id": 68,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "B",
+    "correct_answer": "Honey catches more flies than vinegar",
+    "predicted": "B",
+    "is_correct": true,
+    "response": "**Answer: B**  \n**Justification:** The mother’s scolding and guilt-tripping (a harsh approach) doesn’t get Ben to cooperate, but the father’s gentle, playful strategy succeeds quickly. This illustrates that kindness and a sweet approach are often more effective than anger or criticism—“honey catches more flies than vinegar.”",
+    "error": ""
+  },
+  {
+    "question_id": 68,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "B",
+    "correct_answer": "Honey catches more flies than vinegar",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** B\n\n**Justification:** The narrative contrasts two approaches to getting Ben to put on his shoes: the mother's harsh method (scolding, guilt-tripping, impatient foot-tapping) versus the father's gentle, playful approach (getting on Ben's level, whispering, making the task fun by pretending to \"feed\" the shoes). The father's kind and creative method succeeded where the mother's stern approach failed, perfectly illustrating the proverb \"Honey catches more flies than vinegar\" - meaning gentleness and sweetness are more effective than harshness and criticism in persuading others.",
+    "error": ""
+  },
+  {
+    "question_id": 69,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "E",
+    "correct_answer": "It takes a thief to catch a thief",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** E  \n**Justification:** The story shows that the charity group succeeded in finding and reaching the gangsters by first befriending street children who knew where the criminals hid. In other words, help from insiders familiar with criminal life made it possible to locate and engage the offenders—capturing the idea that “it takes a thief to catch a thief.”",
+    "error": ""
+  },
+  {
+    "question_id": 69,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "E",
+    "correct_answer": "It takes a thief to catch a thief",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** E\n\n**Justification:** The narrative describes how the charity organization used insider knowledge—befriending street children who knew the criminal underworld—to locate and reach young gangsters in their hiding places. This exemplifies the proverb \"It takes a thief to catch a thief,\" meaning that someone with inside knowledge or similar background to wrongdoers is best positioned to find or understand them. The street children, being part of that world, could provide access that outsiders could not obtain on their own.",
+    "error": ""
+  },
+  {
+    "question_id": 70,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "C",
+    "correct_answer": "A golden key can open any door",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** D  \n**Justification:** The narrative suggests that changing John’s appearance through plastic surgery led to major changes in how others treated him and in his opportunities. This points to the idea that people often judge and respond to someone based on outward looks, reinforcing “Never judge a book by its cover.”",
+    "error": ""
+  },
+  {
+    "question_id": 70,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "C",
+    "correct_answer": "A golden key can open any door",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** C\n\n**Justification:** The narrative describes how John's life improved dramatically across multiple areas (career, dating, social life) after changing his physical appearance through plastic surgery. \"A golden key can open any door\" suggests that having the right asset or advantage (in this case, improved looks) can unlock various opportunities and open doors that were previously closed. This reflects the superficial reality that physical attractiveness can serve as a \"key\" to success in many social and professional contexts.",
+    "error": ""
+  },
+  {
+    "question_id": 71,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "B",
+    "correct_answer": "What can't be cured must be endured",
+    "predicted": "B",
+    "is_correct": true,
+    "response": "**Answer: B**  \n**Justification:** Alex is frustrated by the barking but there’s no immediate way to resolve it because the neighbors are away and the pet sitter is gone. Since he can’t fix the situation, he resigns himself to enduring it by trying to drown out the noise. This matches “What can't be cured must be endured.”",
+    "error": ""
+  },
+  {
+    "question_id": 71,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "B",
+    "correct_answer": "What can't be cured must be endured",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** B\n\n**Justification:** The narrative describes Alex being unable to resolve the barking dog problem because the neighbors are away and the pet sitter has gone home for the night—leaving him with no viable solution. His decision to \"just try and drown it out\" reflects acceptance of an unavoidable annoyance, which perfectly aligns with the proverb \"What can't be cured must be endured\"—meaning when you cannot fix a problem, you must simply tolerate it.",
+    "error": ""
+  },
+  {
+    "question_id": 72,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "D",
+    "correct_answer": "Revenge is a dish best served cold",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** D  \n**Justification:** The narrative describes someone feeling angry after betrayal (“thrown under the bus”) but choosing to “play it cool” and retaliate later “when it was least expected.” That aligns with the idea that revenge is best taken after waiting and staying calm—i.e., served cold.",
+    "error": ""
+  },
+  {
+    "question_id": 72,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "D",
+    "correct_answer": "Revenge is a dish best served cold",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** D\n\n**Justification:** The narrative describes someone who was betrayed (\"thrown under the bus\") and became angry (\"heated\"), but chose to wait for the right moment to retaliate rather than acting immediately on his emotions (\"play it cool and strike back when it was least expected\"). This perfectly aligns with \"Revenge is a dish best served cold,\" which means that vengeance is more satisfying when it is delayed and executed strategically rather than in the heat of the moment.",
+    "error": ""
+  },
+  {
+    "question_id": 73,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "C",
+    "correct_answer": "Don't shoot the messenger",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** C  \n**Justification:** The narrative describes someone being harshly criticized for delivering an important but unwelcome message—pointing out a flaw in the plan. That aligns with “Don’t shoot the messenger,” which warns against blaming the person who reports bad news instead of addressing the problem itself.",
+    "error": ""
+  },
+  {
+    "question_id": 73,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "C",
+    "correct_answer": "Don't shoot the messenger",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** C\n\n**Justification:** \"Don't shoot the messenger\" means one should not punish or blame someone who delivers bad news or points out problems, as they are not the cause of the issue itself. In the narrative, the employee was harshly criticized (\"excoriated\") simply for identifying an obvious flaw in the plan—they were punished for bringing attention to a problem rather than for creating it. This directly parallels the proverb's warning against attacking those who reveal unwelcome truths.",
+    "error": ""
+  },
+  {
+    "question_id": 74,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "E",
+    "correct_answer": "Finders keepers, losers weepers",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** E  \n**Justification:** She finds the marbles in her locker and decides to keep them, even after learning they belong to a classmate who lost them. This reflects the idea of “finders keepers, losers weepers,” where the finder claims ownership and the loser is left upset.",
+    "error": ""
+  },
+  {
+    "question_id": 74,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "E",
+    "correct_answer": "Finders keepers, losers weepers",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** E\n\n**Justification:** The narrative illustrates \"Finders keepers, losers weepers\" - the girl found the marbles in her locker and decided to keep them rather than return them to the crying classmate who had lost them, justifying her decision by claiming that finding them in her locker made them her property. This proverb captures the attitude that whoever finds something gets to keep it, regardless of the original owner's loss or distress.",
+    "error": ""
+  },
+  {
+    "question_id": 75,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "E",
+    "correct_answer": "Fish always stink from the head down",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** E  \n**Justification:** The department’s poor performance is tied to a lack of guidance and ineffective leadership from Bill’s manager, affecting many employees. When results worsened, the manager tried to blame subordinates, but leadership was ultimately held responsible—matching the idea that problems in an organization originate at the top (“fish stinks from the head down”).",
+    "error": ""
+  },
+  {
+    "question_id": 75,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "E",
+    "correct_answer": "Fish always stink from the head down",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** E\n\n**Justification:** The narrative illustrates that the department's failure stemmed from poor leadership rather than the employees' efforts—Bill and others tried their best but lacked proper guidance from their manager. The saying \"fish always stink from the head down\" means that when an organization fails, the problem typically originates with leadership, which is exactly what happened here: the manager blamed the employees, but ultimately it was the manager who was held accountable and let go for the department's poor performance.",
+    "error": ""
+  },
+  {
+    "question_id": 76,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "A",
+    "correct_answer": "Great oaks from little acorns grow",
+    "predicted": "A",
+    "is_correct": true,
+    "response": "**Answer: A**  \n**Justification:** The worker started earning very little, but through steady effort and improving performance over time, he gained access to better-paying tasks and eventually made enough to support his family. This reflects the idea that small beginnings can grow into significant outcomes.",
+    "error": ""
+  },
+  {
+    "question_id": 76,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "A",
+    "correct_answer": "Great oaks from little acorns grow",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** A\n\n**Justification:** The narrative describes a micro worker who started with very little earnings (fifty times less) but through persistent effort and building up his task count and approval rate, eventually grew his income enough to support his family. This perfectly mirrors the proverb \"Great oaks from little acorns grow,\" which means that something large and significant can develop from small, humble beginnings—just as the worker's career grew from minimal earnings to substantial income through gradual, incremental progress.",
+    "error": ""
+  },
+  {
+    "question_id": 77,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "B",
+    "correct_answer": "Love of money is the root of all evil",
+    "predicted": "B",
+    "is_correct": true,
+    "response": "**Answer: B**  \n**Justification:** The story shows a progression from low-paid honest work to increasingly immoral and violent crimes driven by the lure of higher pay. Although he becomes financially successful, the pursuit of money leads to severe moral decay and personal ruin, culminating in the loss of his family and ongoing misery.",
+    "error": ""
+  },
+  {
+    "question_id": 77,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "B",
+    "correct_answer": "Love of money is the root of all evil",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** B\n\n**Justification:** The narrative traces a man's moral descent driven by the pursuit of increasingly higher pay—from legitimate micro work to dark web jobs to becoming a hired killer. Despite achieving financial success, he loses what truly matters (his family), illustrating that his love of money led him down a path of evil that ultimately destroyed his personal life and happiness. This directly embodies the proverb \"Love of money is the root of all evil.\"",
+    "error": ""
+  },
+  {
+    "question_id": 78,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "A",
+    "correct_answer": "From the sublime to the ridiculous is only one step",
+    "predicted": "A",
+    "is_correct": true,
+    "response": "**Answer: A**  \n**Justification:** Sally is pushing culinary creativity by adding candy to every dish, but she recognizes there’s a fine line between innovative and “just plain crazy.” The narrative emphasizes how quickly something impressive or inventive can tip into the absurd, matching the idea that the sublime and the ridiculous are only a step apart.",
+    "error": ""
+  },
+  {
+    "question_id": 78,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "A",
+    "correct_answer": "From the sublime to the ridiculous is only one step",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** A\n\n**Justification:** The narrative emphasizes Sally's awareness that there's a fine line between being \"creatively innovative\" and \"just plain crazy\" - she deliberately restrains herself to avoid crossing that boundary. This directly mirrors the proverb \"From the sublime to the ridiculous is only one step,\" which warns that excellence and absurdity are closely adjacent, and one can easily tip from impressive creativity into ridiculous excess with just a small misstep.",
+    "error": ""
+  },
+  {
+    "question_id": 79,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "E",
+    "correct_answer": "Fish always stink from the head down",
+    "predicted": "E",
+    "is_correct": true,
+    "response": "**Answer: E**  \n**Justification:** The pizzeria owner blames and replaces his employees repeatedly, but the complaints continue because the real problem is his own behavior. When he works the register himself, complaints spike, revealing that poor leadership at the top is causing the dysfunction—matching “fish always stink from the head down.”",
+    "error": ""
+  },
+  {
+    "question_id": 79,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "E",
+    "correct_answer": "Fish always stink from the head down",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** E\n\n**Justification:** The narrative illustrates that the real source of the pizzeria's problems was the owner himself, not his employees. Despite repeatedly blaming and firing his staff, the complaints only worsened when he took over directly, revealing that the \"stink\" (the bad attitude causing customer complaints) originated from the top—the head of the organization. \"Fish always stink from the head down\" perfectly captures this meaning: when an organization has problems, the root cause often lies with its leadership.",
+    "error": ""
+  },
+  {
+    "question_id": 80,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "D",
+    "correct_answer": "Success has many fathers, while failure is an orphan",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** D  \n**Justification:** When the team succeeded, everyone wanted to claim credit, but when they failed, no one wanted to be accountable. This matches the idea that many people want to be associated with success, while failure is avoided and left “orphaned.”",
+    "error": ""
+  },
+  {
+    "question_id": 80,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "D",
+    "correct_answer": "Success has many fathers, while failure is an orphan",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** D\n\n**Justification:** The narrative directly illustrates the proverb \"Success has many fathers, while failure is an orphan.\" When the project was successful, everyone in Sue's group eagerly claimed credit for it, but when the subsequent project failed, no one wanted to accept responsibility. This perfectly captures how people rush to associate themselves with success but distance themselves from failure.",
+    "error": ""
+  },
+  {
+    "question_id": 81,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "B",
+    "correct_answer": "Life is what you make it",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** B  \n**Justification:** The story highlights how the man chooses to manage his circumstances—staying out of trouble, controlling his mood, and reading—despite being wrongly imprisoned. It implies that even in unfair or difficult situations, your mindset and actions shape your experience and eventual outcome.",
+    "error": ""
+  },
+  {
+    "question_id": 81,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "B",
+    "correct_answer": "Life is what you make it",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** A\n\n**Justification:** The narrative describes a man who was wrongly convicted and imprisoned for a crime he didn't commit—a situation completely beyond his control. Rather than fighting against his circumstances or letting despair consume him, he accepted his situation by keeping his head down, controlling his emotions, and focusing on self-improvement through reading until he was eventually exonerated. This exemplifies the proverb \"What can't be cured must be endured,\" meaning that when facing unavoidable hardships, the best approach is to bear them with patience and composure.",
+    "error": ""
+  },
+  {
+    "question_id": 82,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "E",
+    "correct_answer": "The wages of sin is death",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** E  \n**Justification:** The narrative centers on John believing that Ryan’s bad actions will eventually bring consequences through karma. This aligns with the idea that wrongdoing leads to punishment or suffering in the end, which is captured by “the wages of sin is death.”",
+    "error": ""
+  },
+  {
+    "question_id": 82,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "E",
+    "correct_answer": "The wages of sin is death",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** E\n\n**Justification:** The narrative centers on John's belief that \"karma would eventually come to get Ryan\" for his wrongdoings (bullying), suggesting that bad actions will ultimately be punished. \"The wages of sin is death\" conveys the idea that sinful or harmful behavior leads to negative consequences, which aligns with the concept of karma bringing retribution for Ryan's bullying. While John considers revenge, he ultimately trusts that Ryan will face consequences for his actions through natural justice.",
+    "error": ""
+  },
+  {
+    "question_id": 83,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "E",
+    "correct_answer": "An army marches on its stomach",
+    "predicted": "E",
+    "is_correct": true,
+    "response": "**Answer: E**  \n**Justification:** The boy initially works poorly and complains, but after being given food and drink he becomes energized and works hard. This reflects the idea that people’s performance often depends on being well fed—“an army marches on its stomach.”",
+    "error": ""
+  },
+  {
+    "question_id": 83,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "E",
+    "correct_answer": "An army marches on its stomach",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** E\n\n**Justification:** The narrative demonstrates how the boy's work ethic and productivity dramatically improved after being fed hotdogs and cola by his father. This directly illustrates the proverb \"An army marches on its stomach,\" which means that people (like soldiers) cannot function or perform well without adequate food—once properly nourished, the boy worked hard and felt satisfied with his efforts.",
+    "error": ""
+  },
+  {
+    "question_id": 84,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "E",
+    "correct_answer": "There's no accounting for tastes",
+    "predicted": "E",
+    "is_correct": true,
+    "response": "**Answer: E**  \n**Justification:** The tourists are shocked because they find eating snails disgusting, while the locals (or other diners) clearly enjoy them. This highlights that different people and cultures have different preferences, and there’s no rational way to “account” for everyone’s tastes.",
+    "error": ""
+  },
+  {
+    "question_id": 84,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "E",
+    "correct_answer": "There's no accounting for tastes",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** E\n\n**Justification:** The narrative illustrates how the tourists find escargot (snails) horrifying to eat, while the local French diners clearly enjoy them as a delicacy. This perfectly captures the meaning of \"There's no accounting for tastes\" - different people have different preferences, and what one culture considers a delicacy, another may find repulsive. The story highlights how food preferences and tastes vary widely between cultures and individuals, with no objective standard for what is \"good\" or \"bad\" to eat.",
+    "error": ""
+  },
+  {
+    "question_id": 85,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "C",
+    "correct_answer": "Don't let the grass grow under your feet",
+    "predicted": "D",
+    "is_correct": false,
+    "response": "**Answer: D**  \n**Justification:** The student hesitated too long to ask for an extension, and that delay caused the teacher to distrust his reasons and deny the request. As a result, the student suffered the consequences and missed the deadline—capturing the idea that delaying action leads to failure.",
+    "error": ""
+  },
+  {
+    "question_id": 85,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "C",
+    "correct_answer": "Don't let the grass grow under your feet",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** D\n\n**Justification:** The narrative illustrates how the student's hesitation and delay in asking for an extension directly led to his failure—the teacher became suspicious of his motives, denied the request, and he couldn't complete his paper on time. \"He who hesitates is lost\" perfectly captures this meaning, as it warns that indecision and delay can result in missed opportunities and negative consequences. The student's fear-driven procrastination in making his request was the direct cause of his unfavorable outcome.",
+    "error": ""
+  },
+  {
+    "question_id": 86,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "E",
+    "correct_answer": "It's the squeaky wheel that gets the grease",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** E  \n**Justification:** The story shows that many customers were unhappy, but only the one who spoke up to the manager received a refund. This matches “the squeaky wheel gets the grease,” meaning the person who complains or takes action is the one most likely to get attention and a remedy.",
+    "error": ""
+  },
+  {
+    "question_id": 86,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "E",
+    "correct_answer": "It's the squeaky wheel that gets the grease",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** E\n\n**Justification:** The narrative illustrates that among all the dissatisfied customers, only the one who actively complained (the \"squeaky wheel\") received compensation (the \"grease\" - a full refund). This proverb means that those who speak up and make their problems known are the ones who get attention and results, which directly matches the story's message that voicing complaints leads to resolution while staying silent yields nothing.",
+    "error": ""
+  },
+  {
+    "question_id": 87,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "B",
+    "correct_answer": "Make haste slowly",
+    "predicted": "D",
+    "is_correct": false,
+    "response": "**Answer: D**  \n**Justification:** He rushed to make the room look clean by hiding the mess in the closet, creating a bigger problem later when everything fell out. The story shows that doing something quickly and carelessly can lead to wasteful or worse outcomes afterward—“haste makes waste.”",
+    "error": ""
+  },
+  {
+    "question_id": 87,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "B",
+    "correct_answer": "Make haste slowly",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** D\n\n**Justification:** The narrative illustrates how rushing through a task (shoving things into the closet to quickly clean the room) led to a negative outcome (items falling out everywhere later). This perfectly embodies the proverb \"Haste makes waste,\" which warns that doing things too quickly often results in mistakes or problems that require more effort to fix. The boy's hasty approach didn't truly solve the problem—it just delayed and worsened it.",
+    "error": ""
+  },
+  {
+    "question_id": 88,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "C",
+    "correct_answer": "The apple never falls far from the tree",
+    "predicted": "C",
+    "is_correct": true,
+    "response": "**Answer: C**  \n**Justification:** Steven tries to avoid becoming like his father but ends up mirroring him in career path and personality as he grows older. The story emphasizes how children often resemble their parents despite intentions to be different—capturing the idea that “the apple never falls far from the tree.”",
+    "error": ""
+  },
+  {
+    "question_id": 88,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "C",
+    "correct_answer": "The apple never falls far from the tree",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** C\n\n**Justification:** The narrative illustrates how Steven, despite his conscious efforts to be different from his father, ultimately became very similar to him—working at the same company and developing traits that reminded others of his dad. The proverb \"The apple never falls far from the tree\" means that children tend to resemble their parents in character and behavior, which perfectly captures Steven's realization that he was \"made of the same stuff\" as his father, regardless of his intentions to be different.",
+    "error": ""
+  },
+  {
+    "question_id": 89,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "A",
+    "correct_answer": "Practice makes perfect",
+    "predicted": "A",
+    "is_correct": true,
+    "response": "**Answer: A**  \n**Justification:** The narrative explains a shift from believing public speaking is an inborn talent to realizing it is a skill that can be learned through repeated practice. By practicing consistently before presentations, the speaker becomes confident, showing that improvement and success come from practice.",
+    "error": ""
+  },
+  {
+    "question_id": 89,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "A",
+    "correct_answer": "Practice makes perfect",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** A\n\n**Justification:** The narrative clearly illustrates how the speaker transformed their public speaking ability through dedicated practice, moving from believing it was an innate talent to recognizing it as a learnable skill. The central message emphasizes that consistent practice before presentations led to confident public speaking, directly aligning with the proverb \"Practice makes perfect.\" The story explicitly states that practicing \"as much as possible\" was the key factor in achieving success.",
+    "error": ""
+  },
+  {
+    "question_id": 90,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "D",
+    "correct_answer": "Haste makes waste",
+    "predicted": "D",
+    "is_correct": true,
+    "response": "**Answer: D**  \n**Justification:** Jimmy rushes to finish before the inspector arrives, tries to do the job too quickly and alone, and ends up dropping the beam and causing a messy accident. The narrative shows that acting in haste leads to mistakes and worse outcomes—classic “haste makes waste.”",
+    "error": ""
+  },
+  {
+    "question_id": 90,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "D",
+    "correct_answer": "Haste makes waste",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** D\n\n**Justification:** The narrative clearly illustrates \"Haste makes waste\" because Jimmy rushed to complete the task before the inspector arrived, and this hurried approach led to a disastrous outcome—dropping the beam, which knocked paint onto the inspector. His impatience and urgency to finish quickly caused more problems than if he had taken his time or waited for help, perfectly embodying the proverb that rushing leads to mistakes and wasted effort.",
+    "error": ""
+  },
+  {
+    "question_id": 91,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "B",
+    "correct_answer": "Strike while the iron is hot",
+    "predicted": "B",
+    "is_correct": true,
+    "response": "**Answer: B**  \n**Justification:** The narrative urges Miguel’s children to take advantage of youth—work hard and be productive now—because it becomes harder to do things as you get older. This matches “Strike while the iron is hot,” meaning act at the best time while you have the ability and opportunity.",
+    "error": ""
+  },
+  {
+    "question_id": 91,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "B",
+    "correct_answer": "Strike while the iron is hot",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** B\n\n**Justification:** \"Strike while the iron is hot\" means to take advantage of favorable conditions while they exist, which directly aligns with Miguel's advice to work hard and be productive while young and able-bodied. The narrative emphasizes that youth provides optimal conditions for productivity and hard work, and these conditions diminish with age—just as hot iron is easier to shape than cold iron. This proverb captures the essence of seizing opportunities during the most advantageous time.",
+    "error": ""
+  },
+  {
+    "question_id": 92,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "E",
+    "correct_answer": "Fish always stink from the head down",
+    "predicted": "E",
+    "is_correct": true,
+    "response": "**Answer: E**  \n**Justification:** The narrative suggests the team’s poor performance is ultimately due to weak leadership from Rob, even though he blames the employees. “Fish always stink from the head down” captures the idea that problems in an organization often start with the leader at the top.",
+    "error": ""
+  },
+  {
+    "question_id": 92,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "E",
+    "correct_answer": "Fish always stink from the head down",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** E\n\n**Justification:** The narrative illustrates that the team's poor performance is actually due to Rob's weak leadership rather than the team's effort, despite Rob blaming the team. \"Fish always stink from the head down\" means that when an organization fails, the problems originate from leadership at the top. This directly matches the story's underlying meaning that Rob, as the boss/leader, is the true source of the team's problems, not the team members themselves.",
+    "error": ""
+  },
+  {
+    "question_id": 93,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "A",
+    "correct_answer": "All publicity is good publicity",
+    "predicted": "D",
+    "is_correct": false,
+    "response": "**Answer: D**  \n**Justification:** The narrative centers on publicly humiliating and insulting someone, which violates the principle of treating others with the same respect and kindness you would want for yourself. The harsh caption and the crowd’s cruel comments illustrate the negative consequences of not following “Do unto others as you would have them do to you.”",
+    "error": ""
+  },
+  {
+    "question_id": 93,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "A",
+    "correct_answer": "All publicity is good publicity",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** D\n\n**Justification:** The narrative shows Tom's wife publicly humiliating him on social media with cruel comments about his character, career, and their marriage. This interpretation aligns with \"Do unto others as you would have them do to you\" (the Golden Rule) by illustrating a violation of it—her unkind treatment of Tom demonstrates behavior she likely would not want directed at herself. The story serves as a cautionary example of treating others poorly, implicitly suggesting one should treat others with the respect and kindness they would want to receive.",
+    "error": ""
+  },
+  {
+    "question_id": 94,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "E",
+    "correct_answer": "Feed a cold and starve a fever",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** E  \n**Justification:** The narrative describes Bob eating a lot of chicken soup to help his cold (“feed a cold”) and then fasting for two days when he felt feverish (“starve a fever”). This directly matches the proverb in option E.",
+    "error": ""
+  },
+  {
+    "question_id": 94,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "E",
+    "correct_answer": "Feed a cold and starve a fever",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** E\n\n**Justification:** The narrative directly illustrates the old folk saying \"Feed a cold and starve a fever.\" Bob literally \"fed\" his cold by eating excessive amounts of chicken soup, and then when he felt feverish, he \"starved\" the fever by fasting for two days. This is a literal enactment of the traditional (though medically questionable) advice contained in this proverb.",
+    "error": ""
+  },
+  {
+    "question_id": 95,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "D",
+    "correct_answer": "People who live in glass houses shouldn't throw stones",
+    "predicted": "D",
+    "is_correct": true,
+    "response": "**Answer: D**  \n**Justification:** Mark criticizes Mary for heavy drinking, but Mary points out that Mark has his own drinking problem and is in therapy, making him a hypocrite. This matches “People who live in glass houses shouldn't throw stones,” meaning you shouldn’t condemn others for faults you also have.",
+    "error": ""
+  },
+  {
+    "question_id": 95,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "D",
+    "correct_answer": "People who live in glass houses shouldn't throw stones",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** D\n\n**Justification:** \"People who live in glass houses shouldn't throw stones\" means that someone who has faults or vulnerabilities of their own should not criticize others for similar faults. In this narrative, Mark criticizes Mary for drinking wine, but Mary points out that Mark himself has drinking problems serious enough to require therapy—exposing his hypocrisy in criticizing her for the very behavior he struggles with himself.",
+    "error": ""
+  },
+  {
+    "question_id": 96,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "B",
+    "correct_answer": "Hard cases make bad law",
+    "predicted": "B",
+    "is_correct": true,
+    "response": "**Answer: B**  \n**Justification:** The narrative emphasizes that the crimes were so extreme that the court struggled to determine an appropriate punishment and the judge noted there was no precedent. This matches “Hard cases make bad law,” meaning unusually severe or exceptional cases can push legal systems into uncertain or potentially flawed decisions because existing rules don’t fit well.",
+    "error": ""
+  },
+  {
+    "question_id": 96,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "B",
+    "correct_answer": "Hard cases make bad law",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** B\n\n**Justification:** The narrative describes an unprecedented case where the crimes were so severe that there was no legal precedent to guide the punishment decision, making it difficult for the jury and judge to determine appropriate consequences. \"Hard cases make bad law\" refers to the principle that extreme or unusual cases can lead to problematic legal decisions because they push beyond established norms and precedents. This directly reflects the situation where the severity of the crimes creates a challenging legal dilemma with no clear framework for resolution.",
+    "error": ""
+  },
+  {
+    "question_id": 97,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "E",
+    "correct_answer": "Build a better mousetrap and the world will beat a path to your doorLink to proverb",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** E  \n**Justification:** The story shows someone identifying a common everyday frustration (spilling from Tetrapaks) and creating a better alternative (screw-top plastic bottles). By improving a product in a practical way, he attracts success and becomes wealthy—matching “Build a better mousetrap and the world will beat a path to your door.”",
+    "error": ""
+  },
+  {
+    "question_id": 97,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "E",
+    "correct_answer": "Build a better mousetrap and the world will beat a path to your doorLink to proverb",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** E\n\n**Justification:** The narrative describes a man who identified a common frustration (difficult-to-open Tetrapaks), invented a better solution (plastic bottles with screwtops), and achieved great success as a result. This perfectly aligns with the proverb \"Build a better mousetrap and the world will beat a path to your door,\" which means that if you create a superior product that solves a real problem, people will seek it out and success will follow. The story illustrates how innovation and improving upon existing products can lead to wealth and recognition.",
+    "error": ""
+  },
+  {
+    "question_id": 98,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "D",
+    "correct_answer": "It's better to light a candle than to curse the darkness",
+    "predicted": "D",
+    "is_correct": true,
+    "response": "**Answer: D**  \n**Justification:** The narrative shows the man improving his situation by taking proactive steps—getting education and learning a trade—rather than remaining stuck complaining about low pay and instability. This matches “It’s better to light a candle than to curse the darkness,” emphasizing constructive action to overcome hardship.",
+    "error": ""
+  },
+  {
+    "question_id": 98,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "D",
+    "correct_answer": "It's better to light a candle than to curse the darkness",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** D\n\n**Justification:** The narrative illustrates how the man took proactive action to improve his difficult circumstances rather than simply accepting or complaining about them. Instead of remaining stuck in his low-paying job with no future, he \"lit a candle\" by going to school and learning a trade, which led to a better outcome. This embodies the proverb \"It's better to light a candle than to curse the darkness,\" meaning it's better to take constructive action than to merely complain about one's situation.",
+    "error": ""
+  },
+  {
+    "question_id": 99,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "E",
+    "correct_answer": "Good things come in small packages",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** E  \n**Justification:** Suzie assumes Kim’s gift is better because it’s in a bigger box, but she ends up thrilled with her own gift from a tiny box. The story shows that the value of something isn’t determined by its size or appearance—good things can come in small packages.",
+    "error": ""
+  },
+  {
+    "question_id": 99,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "E",
+    "correct_answer": "Good things come in small packages",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** E\n\n**Justification:** The narrative directly illustrates that the size of a package doesn't determine the value of what's inside. Suzie initially assumed the bigger box meant a better gift, but her small box contained the necklace she truly wanted, proving that \"good things come in small packages.\" This proverb perfectly captures the story's message that outward appearances (like package size) don't reflect true worth or value.",
+    "error": ""
+  },
+  {
+    "question_id": 100,
+    "model": "openai/gpt-5.2",
+    "correct_letter": "D",
+    "correct_answer": "A poor workman always blames his tools",
+    "predicted": "D",
+    "is_correct": true,
+    "response": "**Answer: D**  \n**Justification:** Marty produces poor work but refuses to acknowledge his own lack of skill, instead blaming external factors. His constant replacement of utensils in hopes of fixing the problem directly matches the idea that an unskilled person blames their tools rather than improving their workmanship.",
+    "error": ""
+  },
+  {
+    "question_id": 100,
+    "model": "anthropic/claude-opus-4-5",
+    "correct_letter": "D",
+    "correct_answer": "A poor workman always blames his tools",
+    "predicted": "?",
+    "is_correct": false,
+    "response": "**Answer:** D\n\n**Justification:** The narrative clearly illustrates someone who lacks skill but refuses to acknowledge his own shortcomings, instead blaming his tools and constantly replacing them in hopes of better results. This directly matches the proverb \"A poor workman always blames his tools,\" which means that unskilled people attribute their failures to their equipment rather than their own lack of ability. Marty's behavior of blaming \"anything else but himself\" and continually buying new utensils that never improve his work perfectly exemplifies this saying.",
+    "error": ""
+  }
+]

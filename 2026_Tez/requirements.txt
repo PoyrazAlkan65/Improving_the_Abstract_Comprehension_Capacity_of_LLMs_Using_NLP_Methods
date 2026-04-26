@@ -1,0 +1,7 @@
+openai==2.30.0
+python-dotenv==1.2.2
+psycopg2-binary==2.9.11
+spacy==3.8.14
+gensim==4.4.0
+numpy==2.4.4
+scipy==1.17.1

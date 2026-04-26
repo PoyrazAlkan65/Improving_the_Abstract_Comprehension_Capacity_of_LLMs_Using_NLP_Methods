@@ -1,0 +1,160 @@
+{{!-- Sayfa başlığı --}}
+<div class="app-content-header">
+  <div class="container-fluid">
+    <div class="row">
+      <div class="col-sm-6">
+        <h3 class="mb-0">Sorgu #{{row.id}}</h3>
+      </div>
+      <div class="col-sm-6">
+        <ol class="breadcrumb float-sm-end">
+          <li class="breadcrumb-item"><a href="/">Dashboard</a></li>
+          <li class="breadcrumb-item"><a href="/responses">Sorgular</a></li>
+          <li class="breadcrumb-item active">#{{row.id}}</li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="app-content">
+  <div class="container-fluid">
+
+    <div class="mb-3">
+      <a href="/responses" class="btn btn-sm btn-outline-secondary">
+        <i class="bi bi-arrow-left me-1"></i>Listeye Dön
+      </a>
+    </div>
+
+    <div class="row">
+
+      {{!-- Sol kolon: Soru + Seçenekler --}}
+      <div class="col-lg-6">
+
+        {{!-- Soru bilgisi --}}
+        <div class="card mb-3">
+          <div class="card-header d-flex justify-content-between align-items-center">
+            <h5 class="card-title mb-0">
+              <i class="bi bi-journal-text me-2"></i>Soru Q{{row.question_id}}
+            </h5>
+            <span class="badge bg-{{promptColor row.prompt_type}} fs-6">{{row.prompt_type}}</span>
+          </div>
+          <div class="card-body">
+            <p class="mb-0 lh-base" style="font-size:.92rem;">{{inputVariant}}</p>
+          </div>
+        </div>
+
+        {{!-- Seçenekler --}}
+        <div class="card mb-3">
+          <div class="card-header">
+            <h5 class="card-title mb-0"><i class="bi bi-list-ol me-2"></i>Seçenekler</h5>
+          </div>
+          <div class="card-body">
+            {{#each choices}}
+              {{#if isCorrect}}
+                {{#if isPredicted}}
+                  <div class="choice-row correct predicted">
+                    <strong>{{letter}})</strong> {{text}}
+                    <span class="float-end">
+                      <span class="badge bg-success">✓ Doğru cevap</span>
+                      <span class="badge bg-primary ms-1">← Model seçti</span>
+                    </span>
+                  </div>
+                {{else}}
+                  <div class="choice-row correct">
+                    <strong>{{letter}})</strong> {{text}}
+                    <span class="float-end"><span class="badge bg-success">✓ Doğru cevap</span></span>
+                  </div>
+                {{/if}}
+              {{else}}
+                {{#if isPredicted}}
+                  <div class="choice-row wrong-predicted">
+                    <strong>{{letter}})</strong> {{text}}
+                    <span class="float-end"><span class="badge bg-danger">← Model seçti (yanlış)</span></span>
+                  </div>
+                {{else}}
+                  <div class="choice-row">
+                    <strong>{{letter}})</strong> {{text}}
+                  </div>
+                {{/if}}
+              {{/if}}
+            {{/each}}
+          </div>
+        </div>
+
+      </div>
+
+      {{!-- Sağ kolon: Model yanıtı --}}
+      <div class="col-lg-6">
+
+        {{!-- Özet kart --}}
+        <div class="card mb-3">
+          <div class="card-header">
+            <h5 class="card-title mb-0"><i class="bi bi-robot me-2"></i>Model Bilgisi</h5>
+          </div>
+          <div class="card-body">
+            <table class="table table-sm mb-0">
+              <tr>
+                <td class="text-muted" style="width:140px;">Model</td>
+                <td><code>{{row.model}}</code></td>
+              </tr>
+              <tr>
+                <td class="text-muted">Prompt Türü</td>
+                <td><span class="badge bg-{{promptColor row.prompt_type}}">{{row.prompt_type}}</span></td>
+              </tr>
+              <tr>
+                <td class="text-muted">Model Tahmini</td>
+                <td><strong class="fs-5">{{row.predicted}}</strong></td>
+              </tr>
+              <tr>
+                <td class="text-muted">Doğru Cevap</td>
+                <td><strong class="fs-5">{{row.correct_letter}}</strong> <small class="text-muted">— {{row.correct_answer}}</small></td>
+              </tr>
+              <tr>
+                <td class="text-muted">Sonuç</td>
+                <td>
+                  {{#if row.is_correct}}
+                    <span class="badge bg-success fs-6">✓ Doğru</span>
+                  {{else}}
+                    <span class="badge bg-danger fs-6">✗ Yanlış</span>
+                  {{/if}}
+                </td>
+              </tr>
+              <tr>
+                <td class="text-muted">Tarih</td>
+                <td class="small">{{formatDate row.created_at}}</td>
+              </tr>
+            </table>
+          </div>
+        </div>
+
+        {{!-- Model yanıtı --}}
+        <div class="card mb-3">
+          <div class="card-header">
+            <h5 class="card-title mb-0"><i class="bi bi-chat-quote me-2"></i>Model Yanıtı</h5>
+          </div>
+          <div class="card-body p-0">
+            {{#if row.response}}
+              <pre class="response-box m-0">{{row.response}}</pre>
+            {{else}}
+              <p class="text-muted p-3 mb-0">Yanıt yok.</p>
+            {{/if}}
+          </div>
+        </div>
+
+        {{!-- Hata --}}
+        {{#if row.error}}
+        <div class="card border-danger mb-3">
+          <div class="card-header bg-danger text-white">
+            <h5 class="card-title mb-0"><i class="bi bi-exclamation-triangle me-2"></i>Hata</h5>
+          </div>
+          <div class="card-body">
+            <pre class="mb-0 small text-danger">{{row.error}}</pre>
+          </div>
+        </div>
+        {{/if}}
+
+      </div>
+    </div>
+
+  </div>
+</div>

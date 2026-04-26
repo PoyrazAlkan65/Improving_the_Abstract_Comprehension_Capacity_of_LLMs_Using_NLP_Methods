@@ -1,0 +1,1207 @@
+{
+  "source": "BIG-bench / abstract_narrative_understanding / 4_distractors",
+  "total_questions": 100,
+  "seed": 42,
+  "questions": [
+    {
+      "id": 1,
+      "input": "A man died in a car accident on the beltway. It was a quick death that occurred on impact. After the police cleared the scene of the accident, they found the next of kin contacts in the man's wallet and promptly called them even though they dreaded the process.",
+      "choices": [
+        "Live for today for tomorrow never comes",
+        "Don't shoot the messenger",
+        "Dead men tell no tales",
+        "Bad news travels fast",
+        "Don't meet troubles half-way"
+      ],
+      "correct_answer": "Bad news travels fast"
+    },
+    {
+      "id": 2,
+      "input": "Bob wanted a job as a computer programmer for Apple. He went to school, studied hard, and graduated with honors. He applied to Apple many times but was never offered a job. He went to work for Google and gained some experience. After two years he applied to Apple again and was hired",
+      "choices": [
+        "Good things come to those that wait",
+        "A barking dog never bites",
+        "Great oaks from little acorns grow",
+        "A man who is his own lawyer has a fool for his client",
+        "Look before you leap"
+      ],
+      "correct_answer": "Good things come to those that wait"
+    },
+    {
+      "id": 3,
+      "input": "He married his wife at the young age of 18. He was in love, and even though, the girl's mom had been divorced four times, each caused by her infidelity, he thought his bride to be a reliable partner. After five years of marriage, he came home early from a business trip. He found his lovely wife in bed with another man.",
+      "choices": [
+        "The wages of sin is death",
+        "It takes a thief to catch a thief",
+        "Once bitten, twice shy",
+        "The apple never falls far from the tree",
+        "It takes two to tango"
+      ],
+      "correct_answer": "The apple never falls far from the tree"
+    },
+    {
+      "id": 4,
+      "input": "Katie saw so many people around her cheating on the test. It annoyed her so much, because she studied so hard, and was so proud that she was being a good, and honest person, and getting her good grades on her own merits. It started to bother her that she got no recognition for it, but she realized that just knowing she was doing the right thing was what was most important.",
+      "choices": [
+        "Virtue is its own reward",
+        "Cheaters never win and winners never cheat",
+        "Give credit where credit is due",
+        "To err is human; to forgive divine",
+        "There's honour among thieves"
+      ],
+      "correct_answer": "Virtue is its own reward"
+    },
+    {
+      "id": 5,
+      "input": "Ruth couldn't wait to start taking classes again at her community college. Though she soon realized it may not be as easy as she once thought. She leaves work every day and heads to her night classes, and does not get home until midnight, only to get back up at five in the morning the next day. Ruth soon becomes easily burned out and does not know what to do.",
+      "choices": [
+        "He who hesitates is lost",
+        "Don't let the grass grow under your feet",
+        "Look before you leap",
+        "Between two stools one falls to the ground",
+        "Once bitten, twice shy"
+      ],
+      "correct_answer": "Between two stools one falls to the ground"
+    },
+    {
+      "id": 6,
+      "input": "The boy was interested in all kinds of fields of learning. He read introductory textbooks and looked at lecture videos on Youtube. The boy managed a superficial understanding of all that interested him and was satisfied because he had not yet entered university. The boy looked forward to picking a concentration.",
+      "choices": [
+        "Practice makes perfect",
+        "Jack of all trades, master of none",
+        "First impressions are the most lasting",
+        "You are never too old to learn",
+        "What can't be cured must be endured"
+      ],
+      "correct_answer": "Jack of all trades, master of none"
+    },
+    {
+      "id": 7,
+      "input": "John didn't hit Mark, too many of their friends were watching. Mark has said such evil things about him. John left the party and returned him, but did not forget what had happened. A few weeks later, when he could have put Mark up for promotion, he remembered what happened that night and skipped him over for another candidate.",
+      "choices": [
+        "Cheaters never win and winners never cheat",
+        "Dead men tell no tales",
+        "Live for today for tomorrow never comes",
+        "Revenge is a dish best served cold",
+        "That which does not kill us makes us stronger"
+      ],
+      "correct_answer": "Revenge is a dish best served cold"
+    },
+    {
+      "id": 8,
+      "input": "A little girl sat at the piano, frustrated by the noise that was produced by her fingers.  The performance was only a week away, and she still didn't know her recital piece.  As the days went on, she sat at the piano bench, and tried as hard as she could.  Finally, the performance day arrived.  As the show concluded, she received a standing ovation!",
+      "choices": [
+        "From the sublime to the ridiculous is only one step",
+        "Practice makes perfect",
+        "Jack of all trades, master of none",
+        "It's the squeaky wheel that gets the grease",
+        "What can't be cured must be endured"
+      ],
+      "correct_answer": "Practice makes perfect"
+    },
+    {
+      "id": 9,
+      "input": "Maria has never traveled out of the country in her life. While making reservations at a hotel in Paris, she selects the deluxe package.  Her friend thinks that the deluxe package is way too much to spend on hotel accommodations.  Maria tells her \"I never been out the country and not sure when i will again. I might as well go all out with the expensive package to be sure I enjoy it the most.\"",
+      "choices": [
+        "The best things in life are free",
+        "Christmas comes but once a year",
+        "Money doesn't grow on trees",
+        "Bad news travels fast",
+        "Live for today for tomorrow never comes"
+      ],
+      "correct_answer": "Christmas comes but once a year"
+    },
+    {
+      "id": 10,
+      "input": "He worked for an advertising agency and came up with a great slogan for a new toothpaste brand. His boss pitched the slogan to the toothpaste company executives and they loved it. They praised the boss for the idea, and the boss told them that her employee was the one deserved the praise.",
+      "choices": [
+        "Build a better mousetrap and the world will beat a path to your doorLink to proverb",
+        "He who laughs last laughs longest",
+        "Give credit where credit is due",
+        "It's the squeaky wheel that gets the grease",
+        "Success has many fathers, while failure is an orphan"
+      ],
+      "correct_answer": "Give credit where credit is due"
+    },
+    {
+      "id": 11,
+      "input": "My friend Amir told me that he went to the casino again last week, he lost everything he had and came back with an empty pocket. This weekend he told me that he's going to go to the casino again. I'm willing to bet that he wouldn't be able to afford groceries by next week.",
+      "choices": [
+        "Christmas comes but once a year",
+        "Live for today for tomorrow never comes",
+        "The cobbler always wears the worst shoes",
+        "Money doesn't grow on trees",
+        "Laughter is the best medicine"
+      ],
+      "correct_answer": "Money doesn't grow on trees"
+    },
+    {
+      "id": 12,
+      "input": "Sam was caught between his parents when they were quarreling. His mother told him to tell his father that she won't be cooking that night and she will be going to her friend's place. When Sam went to tell this to his father, his dad took out his frustration on Sam instead by slapping him.",
+      "choices": [
+        "Don't shoot the messenger",
+        "The apple never falls far from the tree",
+        "Honey catches more flies than vinegar",
+        "It takes two to tango",
+        "A barking dog never bites"
+      ],
+      "correct_answer": "Don't shoot the messenger"
+    },
+    {
+      "id": 13,
+      "input": "She suspected that her coworker had been stealing from her for a long time but she had no proof and she did not want to angrily accuse him without being able to show evidence. Instead, she invited him for coffee and spent an hour listening to his problems and sympathising with him. He felt so guilty that he admitted to having stolen from her drawer.",
+      "choices": [
+        "You can't hold with the hare and run with the hounds",
+        "Flattery will get you nowhere",
+        "A stitch in time saves nine",
+        "Honey catches more flies than vinegar",
+        "It's the squeaky wheel that gets the grease"
+      ],
+      "correct_answer": "Honey catches more flies than vinegar"
+    },
+    {
+      "id": 14,
+      "input": "Bill was sitting in class and started blowing spit wads at Paul because he was jealous that Paul got the hula-hop at recess. After the third spit ball Paul got up, walked over to Bills desk and started a fistfight. The two boys were taken to the principals office where both boys claimed to be the victim. The principal shook her head and told both children that the fight wouldn't have started if it wasn't for them both being angry over something.",
+      "choices": [
+        "He who laughs last laughs longest",
+        "You can't hold with the hare and run with the hounds",
+        "It takes two to tango",
+        "A barking dog never bites",
+        "It's the squeaky wheel that gets the grease"
+      ],
+      "correct_answer": "It takes two to tango"
+    },
+    {
+      "id": 15,
+      "input": "One of my colleague at work who is nearly 57 years and he reads 2 books a month, always research about new technologies. Recently, he also passed one of the most difficult IT certification and he is planning to do more certification in near future.",
+      "choices": [
+        "Don't let the grass grow under your feet",
+        "Jack of all trades, master of none",
+        "Great oaks from little acorns grow",
+        "You are never too old to learn",
+        "A prophet is not recognized in his own land"
+      ],
+      "correct_answer": "You are never too old to learn"
+    },
+    {
+      "id": 16,
+      "input": "I live in a small town. A well known resident died of an overdose. I went to get gas and everyone already knew about it, had only been 2 hours",
+      "choices": [
+        "A prophet is not recognized in his own land",
+        "Bad news travels fast",
+        "That which does not kill us makes us stronger",
+        "Feed a cold and starve a fever",
+        "Laughter is the best medicine"
+      ],
+      "correct_answer": "Bad news travels fast"
+    },
+    {
+      "id": 17,
+      "input": "A person is not sure if he will be getting a bonus for his work. He is thinking about it all day considering how he did on the project and how he did through out the year of the working for company. He realizes he should not be certain about the bonus because not much in life is for sure.",
+      "choices": [
+        "The best things in life are free",
+        "Money doesn't grow on trees",
+        "Nothing is certain but death and taxes",
+        "Live for today for tomorrow never comes",
+        "Christmas comes but once a year"
+      ],
+      "correct_answer": "Nothing is certain but death and taxes"
+    },
+    {
+      "id": 18,
+      "input": "Randall and Percy are both in 5th grade at Ace Academy. Randall's mom works early mornings and rarely has time to cook him breakfast, so he usually skips it. Randall grades are average. Percy's parents are able to give him a hot breakfast every morning, including eggs and sausage. Percy is a straight A student.",
+      "choices": [
+        "An apple a day keeps the doctor away",
+        "Life is what you make it",
+        "That which does not kill us makes us stronger",
+        "An army marches on its stomach",
+        "Seeing is believing"
+      ],
+      "correct_answer": "An army marches on its stomach"
+    },
+    {
+      "id": 19,
+      "input": "He was perfectly well aware that he had behaved like an idiot at the party. He had got very drunk and had argued with so many people, before throwing a punch at one of them. It seemed so obvious to him now that he was sober and back at home but he honestly had not realised at the time.",
+      "choices": [
+        "Hindsight is always twenty-twenty",
+        "From the sublime to the ridiculous is only one step",
+        "Nothing new under the sun",
+        "A nod's as good as a wink to a blind horse",
+        "Look before you leap"
+      ],
+      "correct_answer": "Hindsight is always twenty-twenty"
+    },
+    {
+      "id": 20,
+      "input": "Our school cricket team was out early from the cricket tournament and they claimed that organizer deliberately made cricket pitch very slow which caused their early exit from tournament.",
+      "choices": [
+        "Success has many fathers, while failure is an orphan",
+        "A stitch in time saves nine",
+        "It's the squeaky wheel that gets the grease",
+        "A poor workman always blames his tools",
+        "Failing to plan is planning to fail"
+      ],
+      "correct_answer": "A poor workman always blames his tools"
+    },
+    {
+      "id": 21,
+      "input": "Maggie had always wanted to become an artist, but at the ripe age of 65 she thought it might be nearly impossible. Her friends talked her into signing up for art classes, and before she knew it she was opening up her own art exhibition. Her art work soon became the talk of the town.",
+      "choices": [
+        "You are never too old to learn",
+        "Great oaks from little acorns grow",
+        "Little things please little minds",
+        "Jack of all trades, master of none",
+        "Life is what you make it"
+      ],
+      "correct_answer": "You are never too old to learn"
+    },
+    {
+      "id": 22,
+      "input": "A person has lost his wallet with 5 dollars in it. He can not find it anywhere in the store. He sees another person with the wallet. He goes up to him to tell him that it is his and that he needs to give it back. The other person refuses to return it as he found it.",
+      "choices": [
+        "Once bitten, twice shy",
+        "It takes a thief to catch a thief",
+        "Finders keepers, losers weepers",
+        "Possession is nine points of the law",
+        "For want of a nail the shoe was lost; for want of a shoe the horse was lost; and for want of a horse the man was lost"
+      ],
+      "correct_answer": "Finders keepers, losers weepers"
+    },
+    {
+      "id": 23,
+      "input": "A spy needed to smuggle a code book into a foreign country without being caught by the country's custom agents. He interviewed four convicted drug traffickers to find out the techniques they had successfully used to smuggle into the country packages of drugs that were the same size as the code book.",
+      "choices": [
+        "Cheaters never win and winners never cheat",
+        "It takes a thief to catch a thief",
+        "There's honour among thieves",
+        "Dead men tell no tales",
+        "The end justifies the means"
+      ],
+      "correct_answer": "It takes a thief to catch a thief"
+    },
+    {
+      "id": 24,
+      "input": "As the Big Circle gang swaggered down the street near the mall, the shoppers parted like the Red Sea.  Except the Shoppers Drug Mart man stayed on his street bench.  He had been homeless and sitting on that bench for two years, keeping a low profile.  Most shoppers didn't even know he was homeless.  But he knew he will not survive the cold of the next winter.  So he stared directly at the approaching gang.",
+      "choices": [
+        "A soft answer turneth away wrath",
+        "A barking dog never bites",
+        "Never judge a book by its cover",
+        "Silence is golden",
+        "A cat may look at a king"
+      ],
+      "correct_answer": "A cat may look at a king"
+    },
+    {
+      "id": 25,
+      "input": "John lost her mother in his late teens. He was so much in love with her. They had a strong bonding and shared everything. He was distressed. He was struggling to get over the trauma but he remained into it. His friends made him talk about it and made him realize that it is a bitter reality and you have to live with it does not matter what.",
+      "choices": [
+        "Distance lends enchantment to the view",
+        "What can't be cured must be endured",
+        "Life is what you make it",
+        "That which does not kill us makes us stronger",
+        "Live for today for tomorrow never comes"
+      ],
+      "correct_answer": "What can't be cured must be endured"
+    },
+    {
+      "id": 26,
+      "input": "I used to complain at home for pocket money and sometimes my parents were angry at me. After graduation school I realised how hard it was to earn.",
+      "choices": [
+        "Money doesn't grow on trees",
+        "It's better to light a candle than to curse the darkness",
+        "An apple a day keeps the doctor away",
+        "Laughter is the best medicine",
+        "It's the squeaky wheel that gets the grease"
+      ],
+      "correct_answer": "Money doesn't grow on trees"
+    },
+    {
+      "id": 27,
+      "input": "Raul carefully sculpted Mr. Parsons' hedges. He wiped his brow and continued clipping. Hours later, he stood back and marveled at the bushes he had trimmed into lions, giraffes and fish. He took Mr. Parsons' payment and went home. He parked his car in his driveway and stepped out onto the messy, overgrown lawn. Sharp weeds caught his ankles and dog poop littered the yard. Raul was too tired to clean it up and promised he would tomorrow.",
+      "choices": [
+        "Haste makes waste",
+        "Cut your coat to suit your cloth",
+        "Cleanliness is next to godliness",
+        "Make haste slowly",
+        "The cobbler always wears the worst shoes"
+      ],
+      "correct_answer": "The cobbler always wears the worst shoes"
+    },
+    {
+      "id": 28,
+      "input": "Eisenhower did not invade Europe during World War II in a whim. His brilliance in gathering information and setting up logistics led to success.",
+      "choices": [
+        "Failing to plan is planning to fail",
+        "Strike while the iron is hot",
+        "No rest for the wicked",
+        "A stitch in time saves nine",
+        "Build a better mousetrap and the world will beat a path to your doorLink to proverb"
+      ],
+      "correct_answer": "Failing to plan is planning to fail"
+    },
+    {
+      "id": 29,
+      "input": "Anna and Marie were having a conversation when Anna's crush walked up to her. Josh told Anna that he liked her outfit today. Marie leans over to Anna and winks at her. Even though there were no words spoken, Anna knew exactly what Marie was getting at.",
+      "choices": [
+        "Silence is golden",
+        "First impressions are the most lasting",
+        "A nod's as good as a wink to a blind horse",
+        "A barking dog never bites",
+        "Flattery will get you nowhere"
+      ],
+      "correct_answer": "A nod's as good as a wink to a blind horse"
+    },
+    {
+      "id": 30,
+      "input": "Clare was obsessed with details.  She would spend an afternoon stuck on a tiny issue and often never got the whole project done on time.  She just could not think big picture.  However, she gloried when she got all the little issues ironed out, but never saw past them to be able to appreciate the finished project.",
+      "choices": [
+        "Little things please little minds",
+        "God helps those who help themselves",
+        "Don't meet troubles half-way",
+        "Hindsight is always twenty-twenty",
+        "From the sublime to the ridiculous is only one step"
+      ],
+      "correct_answer": "Little things please little minds"
+    },
+    {
+      "id": 31,
+      "input": "Mark was diagnosed with stage 4 of lung cancer. He was devastated. However, he showed maturity in being calm and starting the chemotherapy process as a last attempt.",
+      "choices": [
+        "It's better to light a candle than to curse the darkness",
+        "What can't be cured must be endured",
+        "That which does not kill us makes us stronger",
+        "Life is what you make it",
+        "Laughter is the best medicine"
+      ],
+      "correct_answer": "What can't be cured must be endured"
+    },
+    {
+      "id": 32,
+      "input": "Dad was shelling out wads of cash for the wedding.  He was a strongly religious man and did not approve of anything but gospel music.  Marie, his daughter, wanted to hire a local rock band to play at the reception.  Dad said no.  Marie objected but Dad said if she wanted anyone other than a gospel singer, then she would have to pay for it herself.  Marie didn't have the money and had to use the singer Dad wanted since he was footing the bill for the music.",
+      "choices": [
+        "A poor workman always blames his tools",
+        "What's sauce for the goose is sauce for the gander",
+        "There's no accounting for tastes",
+        "He who pays the piper calls the tune",
+        "Time is money"
+      ],
+      "correct_answer": "He who pays the piper calls the tune"
+    },
+    {
+      "id": 33,
+      "input": "Steph's coworkers loved to complain about how horrible the company was, but she applied for new jobs in secret during her work hours.",
+      "choices": [
+        "People who live in glass houses shouldn't throw stones",
+        "Cut your coat to suit your cloth",
+        "What can't be cured must be endured",
+        "It's better to light a candle than to curse the darkness",
+        "Distance lends enchantment to the view"
+      ],
+      "correct_answer": "It's better to light a candle than to curse the darkness"
+    },
+    {
+      "id": 34,
+      "input": "Gary would tell his children to eat their vegetables.  He was strict about what they ate.  Nevermind that Gary himself wouldn't eat right.  He was unhealthy and overweight.  He soon became sickly because of his diet.  If he had joined in with his children eating their veggies he would have been in perfect health.",
+      "choices": [
+        "Practice what you preach",
+        "Laughter is the best medicine",
+        "Cleanliness is next to godliness",
+        "An apple a day keeps the doctor away",
+        "An army marches on its stomach"
+      ],
+      "correct_answer": "Practice what you preach"
+    },
+    {
+      "id": 35,
+      "input": "Lindsey absolutely refused to believe that coronavirus was real or to wear a mask. Eventually, her sister, a certified nursing aide, got permission to bring Lindsey to the ICU to see a COVID patient slowly suffocating to death. Lindsey was shocked and agreed to always wear a mask in public from then on.",
+      "choices": [
+        "What can't be cured must be endured",
+        "Seeing is believing",
+        "If the mountain won't come to Mohammed, then Mohammed must go to the mountain",
+        "God helps those who help themselves",
+        "Life is what you make it"
+      ],
+      "correct_answer": "Seeing is believing"
+    },
+    {
+      "id": 36,
+      "input": "Bee Sue's Mom always said she was lazy when it came to thinking and planning.  When Bee Sue graduated from high school, she thought her new job bussing tables at the cafe was great because she got free leftovers.",
+      "choices": [
+        "Only fools and horses work",
+        "Little things please little minds",
+        "Finders keepers, losers weepers",
+        "You are never too old to learn",
+        "Life is what you make it"
+      ],
+      "correct_answer": "Little things please little minds"
+    },
+    {
+      "id": 37,
+      "input": "Anthony had a long commute to work every day on a busy freeway. Although he said a little prayer for a safe drive every day, he always made sure to turn off his phone and buckle his seatbelt. When he retired, he had never had an accident.",
+      "choices": [
+        "God helps those who help themselves",
+        "A prophet is not recognized in his own land",
+        "Hindsight is always twenty-twenty",
+        "That which does not kill us makes us stronger",
+        "Cleanliness is next to godliness"
+      ],
+      "correct_answer": "God helps those who help themselves"
+    },
+    {
+      "id": 38,
+      "input": "The two sisters constantly argued. Their fueds had caused so many problems in the family, that it had boiled down to the parents taking sides. The mother's heart was broken with their disagreements. She tried to explain that in the end of things that they will only have family. She felt that everyone in the house should love eachother and take care of eachother or else there is nothing to hold the family together.",
+      "choices": [
+        "A house divided against itself cannot stand",
+        "Great oaks from little acorns grow",
+        "You can't hold with the hare and run with the hounds",
+        "That which does not kill us makes us stronger",
+        "An Englishman's home is his castle"
+      ],
+      "correct_answer": "A house divided against itself cannot stand"
+    },
+    {
+      "id": 39,
+      "input": "Sue was looking for a new job. She got offered a job that seemed too good to be true. The pay was fantastic, and they told her she'd have a flexible schedule. She accepted the job without even asking any questions. Unfortunately, after taking the job, she found out that she had no job security, she was selling a product that nobody wanted, the pay was based on commission, and she had very little hope for real success.",
+      "choices": [
+        "Look before you leap",
+        "It takes a thief to catch a thief",
+        "A prophet is not recognized in his own land",
+        "Never judge a book by its cover",
+        "Seek and you shall find"
+      ],
+      "correct_answer": "Look before you leap"
+    },
+    {
+      "id": 40,
+      "input": "Marla moved to Britain after she married.  She loved her garden and her house.  At first she was amazed at how the houses there were so much smaller than waht she was used to.  Her theory was that the large gardens made up for the small houses.  Regardless, she soon felt as attached to her house as her husband did.",
+      "choices": [
+        "Seek and you shall find",
+        "Great oaks from little acorns grow",
+        "An Englishman's home is his castle",
+        "You can't hold with the hare and run with the hounds",
+        "Life is what you make it"
+      ],
+      "correct_answer": "An Englishman's home is his castle"
+    },
+    {
+      "id": 41,
+      "input": "After the product recall, Bill's company lost a lot of credibility. As CEO, Bill took it upon himself to speak to the press-but that made things worse. He was too emotional, too defensive, and his tearful statements made people recoil. Finally, the company's PR person insisted on taking over the spokesman role and the difference was huge. He was rational, factual and calm-all the things Bill wasn't-and the company's reputation immediately improved. All it took was for Bill to stop trying to speak for himself.",
+      "choices": [
+        "People who live in glass houses shouldn't throw stones",
+        "Silence is golden",
+        "Honey catches more flies than vinegar",
+        "A house divided against itself cannot stand",
+        "A man who is his own lawyer has a fool for his client"
+      ],
+      "correct_answer": "A man who is his own lawyer has a fool for his client"
+    },
+    {
+      "id": 42,
+      "input": "The company tried to save money by avoiding hiring a lawyer to interpret the new legislation. They paid a hefty fine for their greed when then unknowingly violated it a month later.",
+      "choices": [
+        "There's honour among thieves",
+        "Absolute power corrupts absolutely",
+        "Revenge is a dish best served cold",
+        "Hard cases make bad law",
+        "A man who is his own lawyer has a fool for his client"
+      ],
+      "correct_answer": "A man who is his own lawyer has a fool for his client"
+    },
+    {
+      "id": 43,
+      "input": "The homeless crowdsourced micro worker was in the public library using the free Wi-Fi to do his micro work tasks.  He asked the idle librarian who was just sitting doing nothing at his desk, \"Don't you feel guilty getting paid when you don't need to do work?\"  The librarian replied, \"I managed to get a master degree in librarianship due to my high IQ. This job is my reward. You must be dumb since you are working hard.\"",
+      "choices": [
+        "Only fools and horses work",
+        "A golden key can open any door",
+        "No rest for the wicked",
+        "Virtue is its own reward",
+        "Little things please little minds"
+      ],
+      "correct_answer": "Only fools and horses work"
+    },
+    {
+      "id": 44,
+      "input": "Inmate 76853 lay on the execution gurney ready to utter his last words before lethal drugs ended his life.  He looked through the mirror into the witness room and said to his family and his victim's family: \"I killed Victoria.  It was wrong.  I can't take it back.  I earned my punishment, and I accept it.\"  Inmate 76853 turned his head back to stare at the stark ceiling and paid his debt with his life.",
+      "choices": [
+        "The wages of sin is death",
+        "What can't be cured must be endured",
+        "To err is human; to forgive divine",
+        "Love of money is the root of all evil",
+        "Nothing is certain but death and taxes"
+      ],
+      "correct_answer": "The wages of sin is death"
+    },
+    {
+      "id": 45,
+      "input": "The athletes trekked for 15 days up the mountain, facing everything from rainstorms to body cramps. Some of them had to turn back due to severe dehydration and fatigue. The hikers who made it to the top were elated. They pushed through their physical and mental complaints and were able to make it to the top. Although they could have died, they accepted the risk and made it.",
+      "choices": [
+        "Practice makes perfect",
+        "That which does not kill us makes us stronger",
+        "Seek and you shall find",
+        "God helps those who help themselves",
+        "Success has many fathers, while failure is an orphan"
+      ],
+      "correct_answer": "That which does not kill us makes us stronger"
+    },
+    {
+      "id": 46,
+      "input": "One day at school Mark and Frank started fighting over who was the more attractive between the two of them. As the argument escalated Sue got between them to try and smoothing things over. However, every time Sue agreed with Mark it made Frank mad and every time she agreed with Frank it made Mark mad. Finally Sue told them there was nothing that would make them both happy and she walked off.",
+      "choices": [
+        "Flattery will get you nowhere",
+        "You can't hold with the hare and run with the hounds",
+        "Silence is golden",
+        "Honey catches more flies than vinegar",
+        "Beat swords into ploughshares"
+      ],
+      "correct_answer": "You can't hold with the hare and run with the hounds"
+    },
+    {
+      "id": 47,
+      "input": "Everyone in the local book club met once a month to discuss what novel they should read next.  On this occasion, there were three novels suggested and nobody could seem to agree on which would be the best for the group to read.  Unable to come to an agreement, the book club decided to split into three separate groups.",
+      "choices": [
+        "There's no accounting for tastes",
+        "Beat swords into ploughshares",
+        "A house divided against itself cannot stand",
+        "You can't hold with the hare and run with the hounds",
+        "A barking dog never bites"
+      ],
+      "correct_answer": "A house divided against itself cannot stand"
+    },
+    {
+      "id": 48,
+      "input": "Vera was a living man trap, out to snag a sugar daddy. She checked out pocket watches and tie selections. She trolled restaurants with fancy dishes. It never occurred to her to visit skid row, or check out the bars. She grew old and still no sugar daddy. Then she happened to be at a homeless shelter, her last stop, as she was hungry. A nice man got her a plate and helped her sit. She frowned and grabbed the plate. The woman she sat by told her \"that's Al, he's worth several million, but he likes to give back to the community.\" Too late, Vera realized her mistake.",
+      "choices": [
+        "Never judge a book by its cover",
+        "It takes a thief to catch a thief",
+        "Look before you leap",
+        "Seek and you shall find",
+        "A golden key can open any door"
+      ],
+      "correct_answer": "Never judge a book by its cover"
+    },
+    {
+      "id": 49,
+      "input": "She had trouble trying to make friends recently. Every time she came close to making one, she started getting worried about whether or not the potential friends actually liked her or if they were just being nice to her. Thus, she remained alone, not because of the circumstances, but because she always sabotaged her fate.",
+      "choices": [
+        "God helps those who help themselves",
+        "The end justifies the means",
+        "That which does not kill us makes us stronger",
+        "Virtue is its own reward",
+        "Love of money is the root of all evil"
+      ],
+      "correct_answer": "God helps those who help themselves"
+    },
+    {
+      "id": 50,
+      "input": "The mob boss had no problem killing his enemies, but became emotional when one of his own comrades was shot.",
+      "choices": [
+        "Love of money is the root of all evil",
+        "The wages of sin is death",
+        "The end justifies the means",
+        "There's honour among thieves",
+        "It takes a thief to catch a thief"
+      ],
+      "correct_answer": "There's honour among thieves"
+    },
+    {
+      "id": 51,
+      "input": "The man wanted to buy his son more than one expensive gift for his birthday. The man was shopping in the store. He checked the prices of some items on shelves, and imagining himself paying at check out hurt. He thought the he had to save his funds for something more practical than a second gift.",
+      "choices": [
+        "Time is money",
+        "Laughter is the best medicine",
+        "Money doesn't grow on trees",
+        "Christmas comes but once a year",
+        "It's better to light a candle than to curse the darkness"
+      ],
+      "correct_answer": "Money doesn't grow on trees"
+    },
+    {
+      "id": 52,
+      "input": "The cat burglar had been terrorising the local businesses for months and the police had no leads. The burly man had just been released from prison for cheque card fraud and was hopefully trying for a job. When he went to the local corner store to enquire as to whether they had work he was shocked to find a burglary in progress. He apprehended the burglar and handed him to the police and was gratified to be offered a job by the store owner.",
+      "choices": [
+        "It takes a thief to catch a thief",
+        "For want of a nail the shoe was lost; for want of a shoe the horse was lost; and for want of a horse the man was lost",
+        "The end justifies the means",
+        "There's honour among thieves",
+        "Finders keepers, losers weepers"
+      ],
+      "correct_answer": "It takes a thief to catch a thief"
+    },
+    {
+      "id": 53,
+      "input": "Susie and Sheri were college roommates.  After they graduated, they went separate ways.  They met once each year to catch up on each other's lives.  Sheri told Susie every year that college had been the best time of her life.",
+      "choices": [
+        "A barking dog never bites",
+        "Distance lends enchantment to the view",
+        "Great oaks from little acorns grow",
+        "You can't hold with the hare and run with the hounds",
+        "Christmas comes but once a year"
+      ],
+      "correct_answer": "Distance lends enchantment to the view"
+    },
+    {
+      "id": 54,
+      "input": "The company CEO was touring the new plant, surrounded by an entourage of managers and VPs. They went to show him a new, advanced piece of equipment, but it was turned off. Its operator was sitting with his feet on a desk, eating a donut. The operator looked at the CEO and said \"Hey, I'm on my break. I'll start up again in five minutes.\"",
+      "choices": [
+        "Silence is golden",
+        "From the sublime to the ridiculous is only one step",
+        "A nod's as good as a wink to a blind horse",
+        "A cat may look at a king",
+        "A prophet is not recognized in his own land"
+      ],
+      "correct_answer": "A cat may look at a king"
+    },
+    {
+      "id": 55,
+      "input": "Years of fast living caught up with the notorious drug dealer after a major arrest on Wednesday evening, reporters said.",
+      "choices": [
+        "Love of money is the root of all evil",
+        "It takes a thief to catch a thief",
+        "The wages of sin is death",
+        "No rest for the wicked",
+        "There's honour among thieves"
+      ],
+      "correct_answer": "The wages of sin is death"
+    },
+    {
+      "id": 56,
+      "input": "My sister said I was a crafting addict.  I don't know how to do any craft well, but I can sew a bit, crochet a bit, paint a bit, and draw a bit.  I like to spend time doing all these crafts, but don't want to get particularly good at any one thing.",
+      "choices": [
+        "Practice makes perfect",
+        "You are never too old to learn",
+        "Little things please little minds",
+        "Jack of all trades, master of none",
+        "Life is what you make it"
+      ],
+      "correct_answer": "Jack of all trades, master of none"
+    },
+    {
+      "id": 57,
+      "input": "The murder had been brutal and the victim heavy set. Digging the grave seemed to be taking him forever and he was starting to struggle with the physical exertion. He knew, however, that he had to keep working hard as the corpse needed to be fully covered by the time the sun rose.",
+      "choices": [
+        "Make haste slowly",
+        "Only fools and horses work",
+        "No rest for the wicked",
+        "An army marches on its stomach",
+        "Strike while the iron is hot"
+      ],
+      "correct_answer": "No rest for the wicked"
+    },
+    {
+      "id": 58,
+      "input": "Mark had a very popular restaurant that made him a lot of money. Frank, his friend really wanted to do what Mark was doing so he bought the closest building to his house and opened up Franks Place. The restaurant served all of Franks favorite foods but not for very long as Frank quickly went out of business. When he told Mark of his misfortune Mark told him he should have done an analysis of the area to see if it could support a restaurant and test marketed his menu before he even opened.",
+      "choices": [
+        "Life is what you make it",
+        "Do unto others as you would have them do to you",
+        "Build a better mousetrap and the world will beat a path to your doorLink to proverb",
+        "A cat may look at a king",
+        "Look before you leap"
+      ],
+      "correct_answer": "Look before you leap"
+    },
+    {
+      "id": 59,
+      "input": "The crowdsourced micro worker had written the e-book \"One Is A Crowd\" that told the dirty lies behind the crowdsourced micro work industry.  He was sure this would cause the crowdsourced micro work requesters to realize they were wrong and start paying at least a subsistence wage.  But his book did not sell and nothing changed.  He sighed and opened his laptop to resume working on one cent micro work tasks.",
+      "choices": [
+        "Don't let the grass grow under your feet",
+        "Success has many fathers, while failure is an orphan",
+        "If the mountain won't come to Mohammed, then Mohammed must go to the mountain",
+        "Money doesn't grow on trees",
+        "Seek and you shall find"
+      ],
+      "correct_answer": "If the mountain won't come to Mohammed, then Mohammed must go to the mountain"
+    },
+    {
+      "id": 60,
+      "input": "The thief was not good at coming up with a plan to escape or avoid legal troubles. When he was caught one day, he decided to represent himself to save the cost of lawyer. In the end he got trapped by the prosecutor's questions and unknowingly confessed to his crimes.",
+      "choices": [
+        "The end justifies the means",
+        "It takes a thief to catch a thief",
+        "A man who is his own lawyer has a fool for his client",
+        "Dead men tell no tales",
+        "There's honour among thieves"
+      ],
+      "correct_answer": "A man who is his own lawyer has a fool for his client"
+    },
+    {
+      "id": 61,
+      "input": "Andy was in trouble and got a teachers note to take home, despite getting an A on his test that day. Samantha overheard Andy's trouble and told her friend June. June told Helen, a fellow choir member who was friend's with Andy's mother and Helen decided to inform her friend of Andy's bad behavior. Andy was surprised when he got home that his mother, and half the town, knew about the note but no one knew about his great test score.",
+      "choices": [
+        "Bad news travels fast",
+        "Don't shoot the messenger",
+        "It's the squeaky wheel that gets the grease",
+        "The apple never falls far from the tree",
+        "A prophet is not recognized in his own land"
+      ],
+      "correct_answer": "Bad news travels fast"
+    },
+    {
+      "id": 62,
+      "input": "Bill was in an entry level position at his job. He was looking to advance, and was very excited when Joe, one of his superiors, asked him to have lunch. He kept thinking about how he should act, and he finally realized that he didn't have to restrict how he was acting. Even though it was a superior, he could still just be himself.",
+      "choices": [
+        "A cat may look at a king",
+        "Never judge a book by its cover",
+        "Practice what you preach",
+        "Silence is golden",
+        "An Englishman's home is his castle"
+      ],
+      "correct_answer": "A cat may look at a king"
+    },
+    {
+      "id": 63,
+      "input": "Roberto was a tennis coach and Manuel was his star pupil.  Roberto knew Manuel had great potential but seemed emotionally fragile.  Although Roberto was usually harsh with his students, he took the time to treat Manuel with kindness because he believed he would get the best results using a softer approach.",
+      "choices": [
+        "Honey catches more flies than vinegar",
+        "Once bitten, twice shy",
+        "Don't shoot the messenger",
+        "You can't hold with the hare and run with the hounds",
+        "A soft answer turneth away wrath"
+      ],
+      "correct_answer": "Honey catches more flies than vinegar"
+    },
+    {
+      "id": 64,
+      "input": "Melissa and Joe work together in an office, and they recently got a new boss. The boss asked for their suggestions about what needed to change. Melissa eagerly shared her ideas, while Joe hesitated, wanting to wait to see if the boss's interest was a trap. Since Melissa was the only one to share ideas, the boss implemented several, and those changes were not what Joe would have suggested.",
+      "choices": [
+        "A cat may look at a king",
+        "Don't put new wine into old bottles",
+        "Strike while the iron is hot",
+        "A nod's as good as a wink to a blind horse",
+        "He who hesitates is lost"
+      ],
+      "correct_answer": "Strike while the iron is hot"
+    },
+    {
+      "id": 65,
+      "input": "He threw a spectacular tantrum when he lost his car keys and shouted at everyone in his vicinity, causing people to move out of his way in alarm when they saw him coming. Eventually, a brave co-worker suggested to him that he calm down and simply looked for them. To his surprise, when he followed this advice he found them within ninety seconds.",
+      "choices": [
+        "Seek and you shall find",
+        "If the mountain won't come to Mohammed, then Mohammed must go to the mountain",
+        "Finders keepers, losers weepers",
+        "Do unto others as you would have them do to you",
+        "What's sauce for the goose is sauce for the gander"
+      ],
+      "correct_answer": "Seek and you shall find"
+    },
+    {
+      "id": 66,
+      "input": "Bob and Allan were often competing for the same girlfriend. Although there were many other girls they could have dated, they always went after the same girl to date. Their friends encouraged them both to widen their circle, but they both refused to do so.",
+      "choices": [
+        "Beat swords into ploughshares",
+        "The apple never falls far from the tree",
+        "You can't hold with the hare and run with the hounds",
+        "Flattery will get you nowhere",
+        "It takes two to tango"
+      ],
+      "correct_answer": "It takes two to tango"
+    },
+    {
+      "id": 67,
+      "input": "Vernon thought when he was drafted he would be in the infantry, marching through mud and swamps.  However, he was assigned as, what he thought, was a lowly cook.  He would travel ahead of the troops and set up his kitchen to have a good meal ready for the hungry troops.  He soon realized he had the most important job in the military - providing substance to the soldiers.",
+      "choices": [
+        "Strike while the iron is hot",
+        "One hand washes the other",
+        "Seek and you shall find",
+        "An army marches on its stomach",
+        "He who pays the piper calls the tune"
+      ],
+      "correct_answer": "An army marches on its stomach"
+    },
+    {
+      "id": 68,
+      "input": "The Brown family was going to be late for the wedding. Little Ben didn't want to put on his shoes. His mother scolded him and tried to make him feel guilty. She told him to hurry up and stood there tapping her foot. Then his father gave it a try. He got down on Ben's level and whispered in his ear. Ben's father asked if he needed help feeding his shoes. He made chewing noises as he put the shoes on Ben's feet and tied the laced. Soon the family was out the door.",
+      "choices": [
+        "Make haste slowly",
+        "Honey catches more flies than vinegar",
+        "The cobbler always wears the worst shoes",
+        "Practice what you preach",
+        "An apple a day keeps the doctor away"
+      ],
+      "correct_answer": "Honey catches more flies than vinegar"
+    },
+    {
+      "id": 69,
+      "input": "When we began our charlity organization at Mathare slums, which was aiming at finding the young people who had gone into crimes and rehabilitate them we started by making friendship with those street children at the slums. Finally we were able to track and talk to the young gangsters for we were able to locate where they used to hide by the help of the one we friended.",
+      "choices": [
+        "Love of money is the root of all evil",
+        "There's honour among thieves",
+        "A prophet is not recognized in his own land",
+        "Dead men tell no tales",
+        "It takes a thief to catch a thief"
+      ],
+      "correct_answer": "It takes a thief to catch a thief"
+    },
+    {
+      "id": 70,
+      "input": "After his plastic surgery, John's life changed dramatically. His career, dating, and social life were unrecognizable now.",
+      "choices": [
+        "Good things come in small packages",
+        "Seeing is believing",
+        "A golden key can open any door",
+        "Never judge a book by its cover",
+        "Life is what you make it"
+      ],
+      "correct_answer": "A golden key can open any door"
+    },
+    {
+      "id": 71,
+      "input": "Alex tossed and turned all night as the neighbor's dog barked. He wanted to go over and tell them to keep it down, but they have been out of town all weekend. The only person that can stop the dog is the pet sitter, who went home for the night. Alex thinks to himself how he will just have to try and drown it out.",
+      "choices": [
+        "A cat may look at a king",
+        "What can't be cured must be endured",
+        "A soft answer turneth away wrath",
+        "Silence is golden",
+        "Do unto others as you would have them do to you"
+      ],
+      "correct_answer": "What can't be cured must be endured"
+    },
+    {
+      "id": 72,
+      "input": "He was heated after being thrown under the bus by colleagues. He decided to play it cool and strike back when it was least expected.",
+      "choices": [
+        "He who laughs last laughs longest",
+        "Don't shoot the messenger",
+        "Strike while the iron is hot",
+        "Revenge is a dish best served cold",
+        "Beat swords into ploughshares"
+      ],
+      "correct_answer": "Revenge is a dish best served cold"
+    },
+    {
+      "id": 73,
+      "input": "The employee was excoriated for pointing out the obvious flaw in the team's plan",
+      "choices": [
+        "Failing to plan is planning to fail",
+        "A nod's as good as a wink to a blind horse",
+        "Don't shoot the messenger",
+        "He who pays the piper calls the tune",
+        "A poor workman always blames his tools"
+      ],
+      "correct_answer": "Don't shoot the messenger"
+    },
+    {
+      "id": 74,
+      "input": "She found the marbles in a little cloth bag at the bottom of her locker and wondered where they had come from. At break time she heard a classmate of hers crying and came forward to hear why. The classmate said that they had lost the marble collection that they had been growing for a year. She did not say anything, because she felt that as they had been in her locker they were her property.",
+      "choices": [
+        "Possession is nine points of the law",
+        "Once bitten, twice shy",
+        "You are never too old to learn",
+        "It's the squeaky wheel that gets the grease",
+        "Finders keepers, losers weepers"
+      ],
+      "correct_answer": "Finders keepers, losers weepers"
+    },
+    {
+      "id": 75,
+      "input": "Bill's department at the company was not doing well. Bill always tried his best, but he could never get the guidance he needed from his manager. Many other people in the department felt the same way. When the numbers for the department started slipping, his manager started telling Bill and the others that they were going to face the consequences for the bad numbers. But instead, it was Bill's manager who was let go.",
+      "choices": [
+        "Honey catches more flies than vinegar",
+        "It's the squeaky wheel that gets the grease",
+        "Don't shoot the messenger",
+        "A poor workman always blames his tools",
+        "Fish always stink from the head down"
+      ],
+      "correct_answer": "Fish always stink from the head down"
+    },
+    {
+      "id": 76,
+      "input": "When the crowdsourced micro worker saw his pay for the past month, he was deliriously happy.  His had finally earned enough to pay all the bills and feed his family.  He had earned fifty times less when he first started crowdsourced micro work.  But as his completed task count and approval rate increased, he was allowed to work on more and more higher-paying tasks.",
+      "choices": [
+        "Great oaks from little acorns grow",
+        "One hand washes the other",
+        "Seek and you shall find",
+        "Don't let the grass grow under your feet",
+        "April showers bring forth May flowers"
+      ],
+      "correct_answer": "Great oaks from little acorns grow"
+    },
+    {
+      "id": 77,
+      "input": "He started out as a struggling crowdsourced micro worker.  Soon he found some dubious package delivery jobs on the dark web that paid a lot more.  Within a year he started taking on drug-related gang hits and soon became a well-paid experienced assasin.  But still he was very sad.  His wife and children had disowned him due to his chosen career.",
+      "choices": [
+        "A prophet is not recognized in his own land",
+        "Love of money is the root of all evil",
+        "Dead men tell no tales",
+        "Absolute power corrupts absolutely",
+        "There's honour among thieves"
+      ],
+      "correct_answer": "Love of money is the root of all evil"
+    },
+    {
+      "id": 78,
+      "input": "Sally was trying to be an innovative chef. She wanted to serve something crazy at her party that everyone would remember. She decided to find a way to incorporate candy into every dish. She melted cinnamon red hots to make a sauce for her chicken. And she used black licorice in another dish. She was careful, though, not to go too far. She knew it would be possible to go from creatively innovative to just plain crazy.",
+      "choices": [
+        "From the sublime to the ridiculous is only one step",
+        "Seeing is believing",
+        "Little things please little minds",
+        "Life is what you make it",
+        "There's no accounting for tastes"
+      ],
+      "correct_answer": "From the sublime to the ridiculous is only one step"
+    },
+    {
+      "id": 79,
+      "input": "Every single day the local pizzeria had a new complaint lodged, and a new customer lost. The owner, presumed it was because of his employees. They were rude he thought, so, he fired them all. Yet, even after a whole new staff was rehired, complaints kept rolling in. So he tried it again, and again, and the same thing kept happening. Convinced that his employees were just the worst, he decided he would work the register. Well, that day had the most complaints of any day in history, as no one could stand his terrible attitude.",
+      "choices": [
+        "Absolute power corrupts absolutely",
+        "Do unto others as you would have them do to you",
+        "A cat may look at a king",
+        "Honey catches more flies than vinegar",
+        "Fish always stink from the head down"
+      ],
+      "correct_answer": "Fish always stink from the head down"
+    },
+    {
+      "id": 80,
+      "input": "Sue's group at work did a great job on their project last month. And when their boss  called them in to tell them how proud he was about the project, they all tried to take all of the credit. Unfortunately, they didn't do quite as well on their project this month. And when their boss wanted to know who was in charge, nobody wanted to take responsibility for that.",
+      "choices": [
+        "It's the squeaky wheel that gets the grease",
+        "Give credit where credit is due",
+        "One hand washes the other",
+        "Success has many fathers, while failure is an orphan",
+        "Great oaks from little acorns grow"
+      ],
+      "correct_answer": "Success has many fathers, while failure is an orphan"
+    },
+    {
+      "id": 81,
+      "input": "The man was arrested for killing his neighbor. He was innocent but was convicted and sent to prison. In the prison, the man kept his head down and stayed out of trouble. He spent a lot of effort controlling his mood and reading. The man got out of prison after being exonerated and collected a large settlement.",
+      "choices": [
+        "What can't be cured must be endured",
+        "Life is what you make it",
+        "The best things in life are free",
+        "Laughter is the best medicine",
+        "Seeing is believing"
+      ],
+      "correct_answer": "Life is what you make it"
+    },
+    {
+      "id": 82,
+      "input": "Ryan had always bullied John and he had enough of it. John wanted to get revenge on Ryan so badly for all of the bad things he has done. However, he knew that karma would eventually come to get Ryan for all of his wrong doings.",
+      "choices": [
+        "Love of money is the root of all evil",
+        "Virtue is its own reward",
+        "To err is human; to forgive divine",
+        "The apple never falls far from the tree",
+        "The wages of sin is death"
+      ],
+      "correct_answer": "The wages of sin is death"
+    },
+    {
+      "id": 83,
+      "input": "He had grumbled and complained when his dad told him that he expected help in the garden that day. The first hour that he was out there, he dawdled and did as little as he could get away with. He cheered up when his dad came out with hotdogs and cola, however. That afternoon, being well fed, he worked very hard and felt satisfied with his work.",
+      "choices": [
+        "Strike while the iron is hot",
+        "Only fools and horses work",
+        "April showers bring forth May flowers",
+        "Seek and you shall find",
+        "An army marches on its stomach"
+      ],
+      "correct_answer": "An army marches on its stomach"
+    },
+    {
+      "id": 84,
+      "input": "A group of people goes to Paris for a tour. They go to a local place to eat. Looking at the menu, they see several different things. They look at another table. They see several people eating snails. The tourists are shocked to see this as they think that the snails look horrible to eat.",
+      "choices": [
+        "Never judge a book by its cover",
+        "What can't be cured must be endured",
+        "Life is what you make it",
+        "A cat may look at a king",
+        "There's no accounting for tastes"
+      ],
+      "correct_answer": "There's no accounting for tastes"
+    },
+    {
+      "id": 85,
+      "input": "The student wanted to ask for an extension to his term paper but was afraid to make the request. The student needed the extension because he had been procrastinating. After taking too long to ask for an extension, the teacher thought the student made up reasons for needing an extension at the last minute. The student did not get an extension and did not finish the paper on time.",
+      "choices": [
+        "Don't meet troubles half-way",
+        "Money doesn't grow on trees",
+        "Don't let the grass grow under your feet",
+        "He who hesitates is lost",
+        "Time is money"
+      ],
+      "correct_answer": "Don't let the grass grow under your feet"
+    },
+    {
+      "id": 86,
+      "input": "Several people have reported being unhappy with the service and quality of food at a certain restaurant. All of them left feeling like they'd been ripped off. Only one complained directly to the manager, and this one got a full refund.",
+      "choices": [
+        "A stitch in time saves nine",
+        "Honey catches more flies than vinegar",
+        "Give credit where credit is due",
+        "Once bitten, twice shy",
+        "It's the squeaky wheel that gets the grease"
+      ],
+      "correct_answer": "It's the squeaky wheel that gets the grease"
+    },
+    {
+      "id": 87,
+      "input": "In his rush to clean his room, he simply shoved a lot of his stuff into the closet. His room looked a lot cleaner now, but the next time he opened the closet things came falling out all over the floor.",
+      "choices": [
+        "Cleanliness is next to godliness",
+        "Make haste slowly",
+        "The customer is always right",
+        "Haste makes waste",
+        "Never judge a book by its cover"
+      ],
+      "correct_answer": "Make haste slowly"
+    },
+    {
+      "id": 88,
+      "input": "Steven loved his father, but there was a lot about his dad's personality that he didn't like. He vowed he wouldn't be like his dad when he got older. Despite this, Steven followed in his dad's footsteps by joining the family company and working there throughout his entire career. The older he got, the more people said Steven reminded them of his dad. Eventually Steven realized the comparison was unavoidable; he was made of the same stuff his dad was, no matter what.",
+      "choices": [
+        "A poor workman always blames his tools",
+        "Life is what you make it",
+        "The apple never falls far from the tree",
+        "A prophet is not recognized in his own land",
+        "There's no accounting for tastes"
+      ],
+      "correct_answer": "The apple never falls far from the tree"
+    },
+    {
+      "id": 89,
+      "input": "I always believed that only some people are born with ability to speak in front of large crowd and with confidence but that changed when someone advised me that it can be learnt and main thing in this is to practice as much as possible before talking to large crowd or before any presentation. I started following the guideline of practicing before my presentation and in no way time I was able to talk in front of large crowd with confidence and belief change that it can be achieved with practice.",
+      "choices": [
+        "Practice makes perfect",
+        "Jack of all trades, master of none",
+        "God helps those who help themselves",
+        "First impressions are the most lasting",
+        "A prophet is not recognized in his own land"
+      ],
+      "correct_answer": "Practice makes perfect"
+    },
+    {
+      "id": 90,
+      "input": "Jimmy needed to get the beam raised and nailed in place before the inspector got to the back of the house where he was. So, he grabbed the beam and attempted to set it by himself. However the beam was too heavy and Jimmy dropped it, causing the beam to flip and knock a can of paint off a ladder and onto the inspector just as he walked up to Jimmy.",
+      "choices": [
+        "A barking dog never bites",
+        "For want of a nail the shoe was lost; for want of a shoe the horse was lost; and for want of a horse the man was lost",
+        "The end justifies the means",
+        "Haste makes waste",
+        "A poor workman always blames his tools"
+      ],
+      "correct_answer": "Haste makes waste"
+    },
+    {
+      "id": 91,
+      "input": "Miguel always advice his children to work more and enjoy life while they are young and able.The older we get the harder to do stuff and things getting done fast. So, while we are young we have to make use of our time and be productive so that we will have better future and enjoy more.",
+      "choices": [
+        "Christmas comes but once a year",
+        "Strike while the iron is hot",
+        "The best things in life are free",
+        "You are never too old to learn",
+        "That which does not kill us makes us stronger"
+      ],
+      "correct_answer": "Strike while the iron is hot"
+    },
+    {
+      "id": 92,
+      "input": "Alex's boss Rob yelled at the team in the meeting. Rob told the team that it was their fault that they had been doing so poorly all year. There sales had been down because of the lack of team effort. However, Alex knew that it was really because Rob was not a strong boss or leader.",
+      "choices": [
+        "A poor workman always blames his tools",
+        "A house divided against itself cannot stand",
+        "People who live in glass houses shouldn't throw stones",
+        "A barking dog never bites",
+        "Fish always stink from the head down"
+      ],
+      "correct_answer": "Fish always stink from the head down"
+    },
+    {
+      "id": 93,
+      "input": "Tom's wife posted an unflattering picture of Tom on Facebook. She added a caption that stated Tom was a terrible husband and a bad actor and she was glad he was out of work. She stated she was sorry she had married him. Many people commented on the post and stated they thought Tom had died a long time ago.",
+      "choices": [
+        "All publicity is good publicity",
+        "Live for today for tomorrow never comes",
+        "Only fools and horses work",
+        "Do unto others as you would have them do to you",
+        "It's better to light a candle than to curse the darkness"
+      ],
+      "correct_answer": "All publicity is good publicity"
+    },
+    {
+      "id": 94,
+      "input": "Bob had a bad cold and was trying to take care of himself at home.  He tried eating chicken soup until he was almost sick because he thought the nutrients would reduce his cold symptoms.  Then, because he felt feverish, he fasted for for two days.",
+      "choices": [
+        "Laughter is the best medicine",
+        "An apple a day keeps the doctor away",
+        "It's better to light a candle than to curse the darkness",
+        "A stitch in time saves nine",
+        "Feed a cold and starve a fever"
+      ],
+      "correct_answer": "Feed a cold and starve a fever"
+    },
+    {
+      "id": 95,
+      "input": "Mark criticized his friend Mary for drinking a whole bottle of wine. Mary countered Mark by pointing out that he is seeing a therapist for his drinking problems.",
+      "choices": [
+        "You can't hold with the hare and run with the hounds",
+        "A barking dog never bites",
+        "Do unto others as you would have them do to you",
+        "People who live in glass houses shouldn't throw stones",
+        "Honey catches more flies than vinegar"
+      ],
+      "correct_answer": "People who live in glass houses shouldn't throw stones"
+    },
+    {
+      "id": 96,
+      "input": "The authorities in Oregon finally caught the serial killer that had been terrorizing the state for years.  At the trial, the jury had a difficult time deciding on the punishment because the crimes were so heinous.  The judge said there was no precedence for the severity of the killer's crimes.",
+      "choices": [
+        "Virtue is its own reward",
+        "Hard cases make bad law",
+        "It takes a thief to catch a thief",
+        "The wages of sin is death",
+        "There's honour among thieves"
+      ],
+      "correct_answer": "Hard cases make bad law"
+    },
+    {
+      "id": 97,
+      "input": "He had hated Tetrapaks for milk and juice all of his life. Why couldn't he manage to open them without spilling liquid all over himself? Could anyone? One day he had a brilliant idea. Why not market milk in plastic bottles which had a screwtop and which had far less potential for spillage? He pitched the idea to a company. Ten years later, he was a multi millionaire.",
+      "choices": [
+        "For want of a nail the shoe was lost; for want of a shoe the horse was lost; and for want of a horse the man was lost",
+        "A poor workman always blames his tools",
+        "It's the squeaky wheel that gets the grease",
+        "Success has many fathers, while failure is an orphan",
+        "Build a better mousetrap and the world will beat a path to your doorLink to proverb"
+      ],
+      "correct_answer": "Build a better mousetrap and the world will beat a path to your doorLink to proverb"
+    },
+    {
+      "id": 98,
+      "input": "The man worked as a day laborer in a factory. It was hard work with low pay.  There was no retirement plan. The man went to school and learned a trade.  He graduated with a certificate, some skill and a fair bit of knowledge. Soon he had a good job, and was able to save for his own future.",
+      "choices": [
+        "What can't be cured must be endured",
+        "Live for today for tomorrow never comes",
+        "Money doesn't grow on trees",
+        "It's better to light a candle than to curse the darkness",
+        "April showers bring forth May flowers"
+      ],
+      "correct_answer": "It's better to light a candle than to curse the darkness"
+    },
+    {
+      "id": 99,
+      "input": "Suzie and Kim both had birthdays, and their parents were going to give them their presents together. Kim's present was in a giant box, and Suzie's was in a tiny box. Suzie was so upset, because she just knew that Kim's present had to be better, since it was in such a big box. But when Suzie opened her little box, she saw it was the necklace that she had showed her mom at the store, that she wanted so very badly. She was so excited for her present.",
+      "choices": [
+        "Money doesn't grow on trees",
+        "Christmas comes but once a year",
+        "The best things in life are free",
+        "Life is what you make it",
+        "Good things come in small packages"
+      ],
+      "correct_answer": "Good things come in small packages"
+    },
+    {
+      "id": 100,
+      "input": "Marty liked to piddle around in the workshop.  He wasn't talented but didn't realize it.  He would make a laughable creation and then blame its flaws on anything else but himself.  He kept discarding old and then buying new utensils that he thought would solve his problem, but they never improved the quality of his work.",
+      "choices": [
+        "What can't be cured must be endured",
+        "Haste makes waste",
+        "A stitch in time saves nine",
+        "A poor workman always blames his tools",
+        "Fish always stink from the head down"
+      ],
+      "correct_answer": "A poor workman always blames his tools"
+    }
+  ]
+}

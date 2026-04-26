@@ -1,0 +1,29 @@
+require('dotenv').config();
+const express = require('express');
+const { engine } = require('express-handlebars');
+const path = require('path');
+
+const app = express();
+
+app.engine('hbs', engine({
+  extname: '.hbs',
+  defaultLayout: 'main',
+  layoutsDir: path.join(__dirname, 'views/layouts'),
+  helpers: {
+    eq:          (a, b)  => a === b,
+    truncate:    (str, len) => str && str.length > len ? str.slice(0, len) + '…' : (str || ''),
+    formatDate:  (d)     => d ? new Date(d).toLocaleString('tr-TR') : '-',
+    promptColor: (pt)    => ({ original: 'secondary', ner: 'info', nerw2v: 'primary' }[pt] || 'secondary'),
+    modelShort:  (m)     => m ? (m.split('/')[1] || m) : m,
+  },
+}));
+
+app.set('view engine', 'hbs');
+app.set('views', path.join(__dirname, 'views'));
+app.use(express.urlencoded({ extended: false }));
+
+app.use('/',          require('./routes/dashboard'));
+app.use('/responses', require('./routes/responses'));
+
+const PORT = process.env.PORT || 3000;
+app.listen(PORT, () => console.log(`Panel: http://localhost:${PORT}`));
