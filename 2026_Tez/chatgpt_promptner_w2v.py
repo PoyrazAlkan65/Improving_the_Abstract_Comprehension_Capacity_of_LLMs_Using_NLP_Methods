@@ -130,12 +130,12 @@ from openai import OpenAI
 
 def generate_response(prompt):
     client = OpenAI(
-        api_key="vck_4WZhQ26bAB7VFdFlsOuRpKowzPR432WWJFN69WxasLIfEcLRI10GCqW7",  # ortam değişkeni
-        base_url="https://ai-gateway.vercel.sh/v1"
+        api_key=os.getenv("VERCEL_AI_API_KEY"),
+        base_url=os.getenv("VERCEL_AI_BASE_URL", "https://ai-gateway.vercel.sh/v1")
     )
 
     response = client.chat.completions.create(
-        model="openai/gpt-5.2",
+        model=os.getenv("VERCEL_AI_MODEL", "openai/gpt-5.2"),
         messages=[
             {
                 "role": "user",
@@ -149,7 +149,7 @@ def generate_response(prompt):
 import openai
 
 # OpenAI API Anahtarını tanımlayın
-openai.api_key = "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"
+openai.api_key = os.getenv("OPENAI_API_KEY")
 def generate_response(prompt):
 
 
