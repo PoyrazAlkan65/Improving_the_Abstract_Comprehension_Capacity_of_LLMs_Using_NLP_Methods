@@ -1,0 +1,3547 @@
+[
+    {
+        "alias": "aesop_section_1_5",
+        "generated_moral": "Gratitude and kindness are never forgotten.",
+        "original_moral": "Gratitude is the sign of noble souls."
+    },
+    {
+        "alias": "aesop_section_1_6",
+        "generated_moral": "Appearances can be deceiving; transformation brings unexpected potential.",
+        "original_moral": "Appearances are deceptive."
+    },
+    {
+        "alias": "aesop_section_1_8",
+        "generated_moral": "There's a time for work and a time for play.",
+        "original_moral": "There's a time for work and a time for play."
+    },
+    {
+        "alias": "aesop_section_1_15",
+        "generated_moral": "In quarreling about the shadow, we often lose the substance.",
+        "original_moral": "In quarreling about the shadow we often lose the substance."
+    },
+    {
+        "alias": "aesop_section_1_18",
+        "generated_moral": "Do not complain about minor inconveniences when others endure far greater hardships.",
+        "original_moral": "Men often bear little grievances with less courage than they do large misfortunes."
+    },
+    {
+        "alias": "aesop_section_1_21",
+        "generated_moral": "Envy and discontent can lead to one's downfall.",
+        "original_moral": "To be satisfied with one's lot is better than to desire something which one is not fitted to receive."
+    },
+    {
+        "alias": "aesop_section_1_22",
+        "generated_moral": "Be content with your place and do not envy the privileges of others.",
+        "original_moral": "Clumsy jesting is no joke."
+    },
+    {
+        "alias": "aesop_section_1_23",
+        "generated_moral": "Help others in their time of need, or you may find yourself burdened with their troubles.",
+        "original_moral": "An ounce of prevention is worth a pound of cure."
+    },
+    {
+        "alias": "aesop_section_1_27",
+        "generated_moral": "Fine clothes may disguise, but silly words will disclose a fool.",
+        "original_moral": "Fine clothes may disguise, but silly words will disclose a fool."
+    },
+    {
+        "alias": "aesop_section_1_30",
+        "generated_moral": "Wit can outsmart brute strength.",
+        "original_moral": "Wit has always an answer ready."
+    },
+    {
+        "alias": "aesop_section_1_32",
+        "generated_moral": "Vices are their own punishment.",
+        "original_moral": "Vices are their own punishment."
+    },
+    {
+        "alias": "aesop_section_1_33",
+        "generated_moral": "Do not be ashamed of what you cannot control.",
+        "original_moral": "It's good to be able to laugh at yourself."
+    },
+    {
+        "alias": "aesop_section_1_35",
+        "generated_moral": "It is better to endure a small annoyance than to harm oneself in anger.",
+        "original_moral": "You will only injure yourself if you take notice of despicable enemies."
+    },
+    {
+        "alias": "aesop_section_1_36",
+        "generated_moral": "He who is neither one thing nor the other has no friends.",
+        "original_moral": "He that is neither one thing nor the other has no friends."
+    },
+    {
+        "alias": "aesop_section_1_39",
+        "generated_moral": "True friendship is revealed in times of adversity.",
+        "original_moral": "Misfortune tests the sincerity of friends."
+    },
+    {
+        "alias": "aesop_section_1_41",
+        "generated_moral": "It is easy to propose impossible remedies.",
+        "original_moral": "It is easy to propose impossible remedies."
+    },
+    {
+        "alias": "aesop_section_1_42",
+        "generated_moral": "Each part of the whole has its role to play.",
+        "original_moral": "Each member in his proper sphere must work for the common good"
+    },
+    {
+        "alias": "aesop_section_1_44",
+        "generated_moral": "Necessity knows no law.",
+        "original_moral": "Necessity knows no law."
+    },
+    {
+        "alias": "aesop_section_1_49",
+        "generated_moral": "A wise enemy is to be feared more than a strong one.",
+        "original_moral": "Be on guard against men who can strike from a distance."
+    },
+    {
+        "alias": "aesop_section_1_51",
+        "generated_moral": "Do not attempt too much at once.",
+        "original_moral": "Do not attempt too much at once."
+    },
+    {
+        "alias": "aesop_section_1_52",
+        "generated_moral": "What is fun for some can be harmful to others.",
+        "original_moral": "One man's pleasure may be another's pain."
+    },
+    {
+        "alias": "aesop_section_1_54",
+        "generated_moral": "Whatever you do, do it boldly.",
+        "original_moral": "Whatever you do, do with all your might."
+    },
+    {
+        "alias": "aesop_section_1_58",
+        "generated_moral": "Men often applaud an imitation and hiss the real thing.",
+        "original_moral": "Men often applaud an imitation and hiss the real thing."
+    },
+    {
+        "alias": "aesop_section_1_66",
+        "generated_moral": "Nature cannot be changed.",
+        "original_moral": "Nature reveals itself."
+    },
+    {
+        "alias": "aesop_section_1_67",
+        "generated_moral": "Nature cannot be changed.",
+        "original_moral": "Nature reveals itself."
+    },
+    {
+        "alias": "aesop_section_1_70",
+        "generated_moral": "Once bitten, twice shy.",
+        "original_moral": "He who is once deceived is doubly cautious."
+    },
+    {
+        "alias": "aesop_section_1_75",
+        "generated_moral": "What is valuable to one may be worthless to another.",
+        "original_moral": "Precious things are for those that can prize them."
+    },
+    {
+        "alias": "aesop_section_1_80",
+        "generated_moral": "Little by little does the trick.",
+        "original_moral": "Little by little does the trick."
+    },
+    {
+        "alias": "aesop_section_1_84",
+        "generated_moral": "Nature will always reveal itself.",
+        "original_moral": "Men often revert to their natural instincts."
+    },
+    {
+        "alias": "aesop_section_1_86",
+        "generated_moral": "Do not count your chickens before they are hatched.",
+        "original_moral": "Those who enter by the back stairs may expect to be shown out at the window."
+    },
+    {
+        "alias": "aesop_section_1_90",
+        "generated_moral": "People often begrudge others what they cannot enjoy themselves.",
+        "original_moral": "People often grudge others what they cannot enjoy themselves."
+    },
+    {
+        "alias": "aesop_section_1_92",
+        "generated_moral": "Beware of losing what you have by grasping for more.",
+        "original_moral": "He who covets what belongs to another, deservedly loses his own."
+    },
+    {
+        "alias": "aesop_section_1_101",
+        "generated_moral": "Harm set, harm get.",
+        "original_moral": "How often do we supply our enemies with the means of our own destruction."
+    },
+    {
+        "alias": "aesop_section_2_5",
+        "generated_moral": "Threats are empty until backed by action.",
+        "original_moral": "If words suffice not, blows must follow."
+    },
+    {
+        "alias": "aesop_section_2_7",
+        "generated_moral": "Kindness to the ungrateful will bring harm to the giver.",
+        "original_moral": "The greatest kindness will not bind the ungrateful."
+    },
+    {
+        "alias": "aesop_section_2_8",
+        "generated_moral": "You are judged by the company you keep.",
+        "original_moral": "Birds of a feather flock together."
+    },
+    {
+        "alias": "aesop_section_2_15",
+        "generated_moral": "A small gain is better than a large promise.",
+        "original_moral": "A little thing in hand is worth more than a great thing in prospect."
+    },
+    {
+        "alias": "aesop_section_2_16",
+        "generated_moral": "Do not rely on charm when hard work is needed.",
+        "original_moral": "To do the right thing at the right season is a great art."
+    },
+    {
+        "alias": "aesop_section_2_25",
+        "generated_moral": "United we stand, divided we fall.",
+        "original_moral": "Union is strength."
+    },
+    {
+        "alias": "perry_18",
+        "generated_moral": "Expect no help from those who are naturally harmful.",
+        "original_moral": "It is foolish to expect help from someone who is naturally unkind."
+    },
+    {
+        "alias": "aesop_section_2_28",
+        "generated_moral": "Better one safe way than a hundred on which you cannot reckon.",
+        "original_moral": "Better one safe way than a hundred on which you cannot reckon."
+    },
+    {
+        "alias": "aesop_section_2_29",
+        "generated_moral": "Cunning often recoils on the schemer.",
+        "original_moral": "Cunning often outwits itself."
+    },
+    {
+        "alias": "aesop_section_2_30",
+        "generated_moral": "One bad turn deserves another.",
+        "original_moral": "Do unto others what you would have them do unto you."
+    },
+    {
+        "alias": "perry_123",
+        "generated_moral": "Do not let flattery cloud your judgment.",
+        "original_moral": "Flatters are not to be trusted."
+    },
+    {
+        "alias": "aesop_section_2_32",
+        "generated_moral": "Beware of flatterers who seek to deceive you.",
+        "original_moral": "Do not trust flatterers."
+    },
+    {
+        "alias": "aesop_section_2_34",
+        "generated_moral": "Look before you leap.",
+        "original_moral": "Look before you leap."
+    },
+    {
+        "alias": "aesop_section_2_38",
+        "generated_moral": "It is better to endure a lesser evil than to risk a greater one.",
+        "original_moral": "Consider carefully before changing your situation."
+    },
+    {
+        "alias": "aesop_section_2_48",
+        "generated_moral": "Actions speak louder than words.",
+        "original_moral": "There is as much malice in a wink as in a word."
+    },
+    {
+        "alias": "aesop_section_2_52",
+        "generated_moral": "Be careful what you wish for, as it may bring more harm than good.",
+        "original_moral": "Better no rule than cruel rule."
+    },
+    {
+        "alias": "aesop_section_2_59",
+        "generated_moral": "Beware of those who show favor to strangers over their own.",
+        "original_moral": "Old friends should not be sacrificed for new ones."
+    },
+    {
+        "alias": "aesop_section_2_62",
+        "generated_moral": "Greed often overreaches itself.",
+        "original_moral": "Greed often overreaches itself."
+    },
+    {
+        "alias": "aesop_section_2_64",
+        "generated_moral": "Motivation drives effort.",
+        "original_moral": "Necessity is our strongest weapon."
+    },
+    {
+        "alias": "aesop_section_2_67",
+        "generated_moral": "There is always someone worse off than yourself.",
+        "original_moral": "There is always someone worse off than yourself."
+    },
+    {
+        "alias": "aesop_section_2_71",
+        "generated_moral": "He who has many friends has no friends.",
+        "original_moral": "He that has many friends, has no friends."
+    },
+    {
+        "alias": "aesop_section_2_73",
+        "generated_moral": "Pride can lead to one's downfall.",
+        "original_moral": "We often despise what is most useful to us."
+    },
+    {
+        "alias": "aesop_section_2_74",
+        "generated_moral": "No one can escape their fate by hiding.",
+        "original_moral": "Nothing escapes the master's eye"
+    },
+    {
+        "alias": "aesop_section_2_76",
+        "generated_moral": "Avoid a remedy that is worse than the disease.",
+        "original_moral": "Avoid a remedy that is worse than the disease."
+    },
+    {
+        "alias": "aesop_section_2_77",
+        "generated_moral": "Those who mock others may find themselves in a worse fate.",
+        "original_moral": "He laughs best that laughs last."
+    },
+    {
+        "alias": "aesop_section_2_80",
+        "generated_moral": "Strife grows greater with conflict, but diminishes with peace.",
+        "original_moral": "Strife feeds on conflict."
+    },
+    {
+        "alias": "aesop_section_2_81",
+        "generated_moral": "Self-help is the best help.",
+        "original_moral": "Self-help is the best help."
+    },
+    {
+        "alias": "aesop_section_2_88",
+        "generated_moral": "If you allow others to use you for their own purposes, you may lose your freedom.",
+        "original_moral": "If you allow men to use you for your own purposes, they will use you for theirs."
+    },
+    {
+        "alias": "aesop_section_2_91",
+        "generated_moral": "Do not seek what you are not prepared to face.",
+        "original_moral": "The hero is brave in deeds as well as words."
+    },
+    {
+        "alias": "aesop_section_2_92",
+        "generated_moral": "Too much of a good thing can lead to dissatisfaction.",
+        "original_moral": "Abstain and enjoy."
+    },
+    {
+        "alias": "aesop_section_3_3",
+        "generated_moral": "Attempting to imitate others can lead to losing one's own unique talents.",
+        "original_moral": "The desire for imaginary benefits often involves the loss of present blessings."
+    },
+    {
+        "alias": "aesop_section_3_4",
+        "generated_moral": "Do not trust the promises of those who have nothing to lose.",
+        "original_moral": "Sorrow not over what is lost forever"
+    },
+    {
+        "alias": "aesop_section_3_8",
+        "generated_moral": "Necessity is the mother of invention.",
+        "original_moral": "Youth's first duty is reverence to parents."
+    },
+    {
+        "alias": "aesop_section_3_9",
+        "generated_moral": "Self-help is the best help.",
+        "original_moral": "Self-help is the best help."
+    },
+    {
+        "alias": "aesop_section_3_13",
+        "generated_moral": "Those who can easily escape their commitments are not to be trusted.",
+        "original_moral": "Try before you trust."
+    },
+    {
+        "alias": "aesop_section_3_24",
+        "generated_moral": "Learn from the misfortunes of others.",
+        "original_moral": "Happy is the man who learns from the misfortunes of others."
+    },
+    {
+        "alias": "aesop_section_3_26",
+        "generated_moral": "Even the mighty have their own concerns.",
+        "original_moral": "Small liberties can be large offenses."
+    },
+    {
+        "alias": "aesop_section_3_28",
+        "generated_moral": "Might makes right.",
+        "original_moral": "You may share the labours of the great, but you will not share the spoil."
+    },
+    {
+        "alias": "aesop_section_3_32",
+        "generated_moral": "Honesty is the best policy, even in embarrassing situations.",
+        "original_moral": "Wit always has an answer ready."
+    },
+    {
+        "alias": "aesop_section_3_35",
+        "generated_moral": "If you are disliked by those who see you briefly, you will be despised by those who know you well.",
+        "original_moral": "Straws show how the wind blows."
+    },
+    {
+        "alias": "aesop_section_3_36",
+        "generated_moral": "Yielding to conflicting desires can lead to ruin.",
+        "original_moral": "Yield to all and you will soon have nothing to yield."
+    },
+    {
+        "alias": "aesop_section_3_37",
+        "generated_moral": "Avoid those who are inconsistent in their actions.",
+        "original_moral": "The man who talks for both sides is not to be trusted by either."
+    },
+    {
+        "alias": "aesop_section_3_39",
+        "generated_moral": "The story is told by the victor.",
+        "original_moral": "One story is good, till another is told."
+    },
+    {
+        "alias": "aesop_section_3_45",
+        "generated_moral": "The trappings of leadership can become a hindrance in times of danger.",
+        "original_moral": "Greatness has its penalties."
+    },
+    {
+        "alias": "aesop_section_3_50",
+        "generated_moral": "Do not count your chickens before they are hatched.",
+        "original_moral": "Do not count your chickens before they are hatched."
+    },
+    {
+        "alias": "aesop_section_3_52",
+        "generated_moral": "If you try to please all, you please none.",
+        "original_moral": "Try to please all and you end by pleasing none."
+    },
+    {
+        "alias": "aesop_section_3_62",
+        "generated_moral": "Much ado about nothing.",
+        "original_moral": "Don't make a big fuss over nothing."
+    },
+    {
+        "alias": "aesop_section_3_65",
+        "generated_moral": "Do not trust everything you hear.",
+        "original_moral": "Enemies' promises are made to be broken."
+    },
+    {
+        "alias": "aesop_section_3_66",
+        "generated_moral": "Do not boast of abilities you do not possess.",
+        "original_moral": "Be sure of your pedigree before you boast of it."
+    },
+    {
+        "alias": "aesop_section_3_69",
+        "generated_moral": "Threats are empty without the means to enforce them.",
+        "original_moral": "Enemies promises were made to be broken."
+    },
+    {
+        "alias": "aesop_section_3_70",
+        "generated_moral": "Yielding to challenges can lead to survival.",
+        "original_moral": "Stoop to conquer."
+    },
+    {
+        "alias": "aesop_section_3_81",
+        "generated_moral": "Misplaced confidence can lead to unexpected danger.",
+        "original_moral": "Trouble comes from the direction we least expect it."
+    },
+    {
+        "alias": "aesop_section_3_89",
+        "generated_moral": "Be content with your lot.",
+        "original_moral": "Be content with your lot; one cannot be first in everything."
+    },
+    {
+        "alias": "aesop_section_3_91",
+        "generated_moral": "Consider the hidden value in things before discarding them.",
+        "original_moral": "Self-interest alone moves some men."
+    },
+    {
+        "alias": "aesop_section_3_97",
+        "generated_moral": "Physician, heal thyself.",
+        "original_moral": "Those who would mend others, should first mend themselves."
+    },
+    {
+        "alias": "aesop_section_3_98",
+        "generated_moral": "Change of habit cannot alter nature.",
+        "original_moral": "Change of habit cannot alter nature."
+    },
+    {
+        "alias": "aesop_section_4_3",
+        "generated_moral": "Some actions are inescapable due to one's nature.",
+        "original_moral": "Vicious people cannot resist hurting others even when it is not in their own interests"
+    },
+    {
+        "alias": "aesop_section_4_4",
+        "generated_moral": "Even those who seem trustworthy may betray you.",
+        "original_moral": "Regardless of our wishes, or even our intent, it is to our Nature alone that we will be faithful."
+    },
+    {
+        "alias": "aesop_section_4_9",
+        "generated_moral": "One good turn deserves another.",
+        "original_moral": "One good turn deserves another."
+    },
+    {
+        "alias": "aesop_section_4_10",
+        "generated_moral": "It is useless to attack the unyielding.",
+        "original_moral": "It is useless attacking the insensible."
+    },
+    {
+        "alias": "aesop_section_4_13",
+        "generated_moral": "Do not trust appearances; they can be deceiving.",
+        "original_moral": "Understand what you are doing before you do it."
+    },
+    {
+        "alias": "aesop_section_4_16",
+        "generated_moral": "Liars are not believed even when they speak the truth.",
+        "original_moral": "There is no believing a liar, even when he speaks the truth."
+    },
+    {
+        "alias": "aesop_section_4_18",
+        "generated_moral": "Boastful pretenders are soon exposed.",
+        "original_moral": "A liar deceives no one but himself."
+    },
+    {
+        "alias": "aesop_section_4_23",
+        "generated_moral": "Quality is more valuable than speed.",
+        "original_moral": "Fine work gets preserved and treasured."
+    },
+    {
+        "alias": "aesop_section_4_29",
+        "generated_moral": "Do not trust a promise from those who are unreliable.",
+        "original_moral": "Two blacks do not make a white."
+    },
+    {
+        "alias": "aesop_section_4_31",
+        "generated_moral": "Heed warnings in time to avoid future misfortune.",
+        "original_moral": "Destroy the seed of evil, or it will grow up to your ruin."
+    },
+    {
+        "alias": "aesop_section_4_36",
+        "generated_moral": "Beware of sudden kindness from those with hidden motives.",
+        "original_moral": "A bribe in hand betrays mischief at heart."
+    },
+    {
+        "alias": "aesop_section_4_40",
+        "generated_moral": "Every man for himself.",
+        "original_moral": "Every man for himself."
+    },
+    {
+        "alias": "aesop_section_4_42",
+        "generated_moral": "Never trust a friend who suggests a dangerous path.",
+        "original_moral": "Never put yourself in your enemy's clutches."
+    },
+    {
+        "alias": "aesop_section_4_43",
+        "generated_moral": "Be content with your natural abilities and limitations.",
+        "original_moral": "If men had all they wished, they would be often ruined."
+    },
+    {
+        "alias": "aesop_section_4_46",
+        "generated_moral": "Do not blame fortune for the consequences of your own actions.",
+        "original_moral": "Everyone is more or less master of his own fate."
+    },
+    {
+        "alias": "aesop_section_4_47",
+        "generated_moral": "The loiterer often blames delay on his more active friend.",
+        "original_moral": "The loiterer often blames delay on his more active friend."
+    },
+    {
+        "alias": "aesop_section_4_49",
+        "generated_moral": "Pride comes before a fall.",
+        "original_moral": "Obscurity often brings safety."
+    },
+    {
+        "alias": "aesop_section_4_52",
+        "generated_moral": "He who incites others to violence is equally guilty.",
+        "original_moral": "He who incites to strife is worse than he who takes part in it."
+    },
+    {
+        "alias": "aesop_section_4_60",
+        "generated_moral": "The strong should not associate with the weak, for the weak may suffer harm.",
+        "original_moral": "Equals make the best friends."
+    },
+    {
+        "alias": "aesop_section_4_61",
+        "generated_moral": "Avoid the company of those who are stronger than you.",
+        "original_moral": "The strong and the weak cannot keep company."
+    },
+    {
+        "alias": "aesop_section_4_63",
+        "generated_moral": "He who shares the prize must also share the blame.",
+        "original_moral": "He who shares the danger ought to share the prize."
+    },
+    {
+        "alias": "aesop_section_4_65",
+        "generated_moral": "Appearances can be deceiving.",
+        "original_moral": "It is not only fine feathers that make fine birds."
+    },
+    {
+        "alias": "aesop_section_4_67",
+        "generated_moral": "Quality is more important than quantity.",
+        "original_moral": "Quality is better than quantity."
+    },
+    {
+        "alias": "aesop_section_4_72",
+        "generated_moral": "Kindness and skill are needed to avoid causing unnecessary harm.",
+        "original_moral": "The least outlay is not always the greatest gain."
+    },
+    {
+        "alias": "aesop_section_4_79",
+        "generated_moral": "Beware of false friends and their deceitful intentions.",
+        "original_moral": "An invitation prompted by selfishness is not to be accepted."
+    },
+    {
+        "alias": "aesop_section_4_80",
+        "generated_moral": "Position can give false courage.",
+        "original_moral": "Do not say anything at any time that you would not say at all times."
+    },
+    {
+        "alias": "aesop_section_4_87",
+        "generated_moral": "Do not criticize others for actions you would do yourself.",
+        "original_moral": "Men often condemn others for what they see no wrong in doing themselves."
+    },
+    {
+        "alias": "aesop_section_4_88",
+        "generated_moral": "Deception often leads to one's own downfall.",
+        "original_moral": "Seek to harm and harm shall find you."
+    },
+    {
+        "alias": "aesop_section_4_89",
+        "generated_moral": "Appearances can be deceiving.",
+        "original_moral": "Appearances are deceptive."
+    },
+    {
+        "alias": "aesop_section_4_94",
+        "generated_moral": "Kindness to the ungrateful is wasted.",
+        "original_moral": "No gratitude from the wicked."
+    },
+    {
+        "alias": "aesop_section_4_96",
+        "generated_moral": "Indulgence of wrongdoing in youth leads to ruin in adulthood.",
+        "original_moral": "We are made by our teachings in youth."
+    },
+    {
+        "alias": "aesop_section_4_97",
+        "generated_moral": "Nature cannot be changed by force.",
+        "original_moral": "Some things you cannot change."
+    },
+    {
+        "alias": "gibbs_0_119",
+        "generated_moral": "Do not be deceived by false promises.",
+        "original_moral": "Do not trust the wicked."
+    },
+    {
+        "alias": "gibbs_5_247",
+        "generated_moral": "Everyone has their own fears, no matter how strong they appear.",
+        "original_moral": "There is always someone else worse off than you."
+    },
+    {
+        "alias": "gibbs_6_216",
+        "generated_moral": "It is better to walk away from a quarrel than to engage in a pointless fight.",
+        "original_moral": "There is strength in restraint."
+    },
+    {
+        "alias": "gibbs_7_197",
+        "generated_moral": "Do not insult others for qualities you yourself possess.",
+        "original_moral": "A discerning speaker can deftly turn the insults of his enemies into compliments."
+    },
+    {
+        "alias": "gibbs_8_23",
+        "generated_moral": "True leadership requires more than just strength and size.",
+        "original_moral": "Great achievements are often blocked by some small thing which prevents their realization."
+    },
+    {
+        "alias": "gibbs_12_451",
+        "generated_moral": "When in danger, sacrifice a part to save the whole.",
+        "original_moral": "Sometimes a small sacrifice results in a greater good."
+    },
+    {
+        "alias": "gibbs_13_453",
+        "generated_moral": "Necessity is the mother of invention.",
+        "original_moral": "Necessity is the mother of invention."
+    },
+    {
+        "alias": "gibbs_15_34",
+        "generated_moral": "Those who nurture treachery will find it turned against them.",
+        "original_moral": "When people harbor a criminal they become his first victims without even realizing it."
+    },
+    {
+        "alias": "gibbs_17_537",
+        "generated_moral": "Relaxation is necessary to maintain strength and effectiveness.",
+        "original_moral": "Resting the mind is essential for clear thinking."
+    },
+    {
+        "alias": "gibbs_19_173",
+        "generated_moral": "Do not reward bad behavior, or it will be repeated.",
+        "original_moral": "It is unwise to reward when one should punish."
+    },
+    {
+        "alias": "gibbs_22_158",
+        "generated_moral": "Reckless actions driven by greed lead to one's downfall.",
+        "original_moral": "Success leads many astray to their ruin."
+    },
+    {
+        "alias": "gibbs_26_557",
+        "generated_moral": "Do not provoke those who can bring about your downfall.",
+        "original_moral": "People are asking for trouble if they make fun of someone who is better than they are."
+    },
+    {
+        "alias": "gibbs_27_317",
+        "generated_moral": "Do not be swayed by the interpretations of others; seek practical solutions.",
+        "original_moral": "Experience often provides clearer insight than empty predictions."
+    },
+    {
+        "alias": "gibbs_33_492",
+        "generated_moral": "Guide the young with wisdom to prevent future harm.",
+        "original_moral": "A mild disposition can put a stop to vicious behaviour."
+    },
+    {
+        "alias": "gibbs_34_501",
+        "generated_moral": "Nature thrives on its own, but human endeavors require constant care.",
+        "original_moral": "A mother's nurturing is stronger than a stepmother's attentions."
+    },
+    {
+        "alias": "gibbs_37_1",
+        "generated_moral": "There is a time for stories and a time for serious matters.",
+        "original_moral": "Foolish people disregard important business in favour of frivolities."
+    },
+    {
+        "alias": "gibbs_38_179",
+        "generated_moral": "The dishonest often accuse others of their own misdeeds.",
+        "original_moral": "The dishonest, if they act honestly, get no credit."
+    },
+    {
+        "alias": "gibbs_40_293",
+        "generated_moral": "Self-reliance is the key to getting things done.",
+        "original_moral": "Self-help is the best help."
+    },
+    {
+        "alias": "gibbs_49_81",
+        "generated_moral": "People often show ingratitude to those who provide them with benefits.",
+        "original_moral": "Gratitude should be shown through kindness, not harm."
+    },
+    {
+        "alias": "gibbs_50_138",
+        "generated_moral": "While seeking to harm others, we may bring harm upon ourselves.",
+        "original_moral": "When people plot against their neighbours, they fall victim to the same sort of plot themselves."
+    },
+    {
+        "alias": "gibbs_55_360",
+        "generated_moral": "Changing your location does not change your nature.",
+        "original_moral": "Changing your location does not change your state of mind."
+    },
+    {
+        "alias": "gibbs_57_204",
+        "generated_moral": "Enduring qualities are more valuable than fleeting beauty.",
+        "original_moral": "Enviable conditions often have a downside."
+    },
+    {
+        "alias": "gibbs_58_207",
+        "generated_moral": "Pride comes before a fall.",
+        "original_moral": "Do no overestimate your worth when your fate rests in the hands of the high and the mighty."
+    },
+    {
+        "alias": "gibbs_59_6",
+        "generated_moral": "Even in death, one's burdens may persist.",
+        "original_moral": "Burdens can continue in unexpected ways."
+    },
+    {
+        "alias": "gibbs_61_383",
+        "generated_moral": "Pride often leads to one's downfall.",
+        "original_moral": "People get themselves into trouble because of their boasting."
+    },
+    {
+        "alias": "gibbs_62_69",
+        "generated_moral": "Kindness given is kindness returned.",
+        "original_moral": "Return favors and favors will be bestowed on you."
+    },
+    {
+        "alias": "gibbs_63_515",
+        "generated_moral": "Appearances can be deceiving; true nature lies within.",
+        "original_moral": "Nature and instincts can persist despite changes in form or appearance."
+    },
+    {
+        "alias": "gibbs_64_125",
+        "generated_moral": "Hard work and preparation lead to security and self-reliance.",
+        "original_moral": "There's a time for work and a time for play."
+    },
+    {
+        "alias": "gibbs_65_126",
+        "generated_moral": "Prepare for the future by working hard today.",
+        "original_moral": "Prepare for the future."
+    },
+    {
+        "alias": "gibbs_66_198",
+        "generated_moral": "Pride without substance is easily humbled.",
+        "original_moral": "Work honestly and you won't be scorned."
+    },
+    {
+        "alias": "gibbs_68_71",
+        "generated_moral": "One good turn deserves another.",
+        "original_moral": "One good turn deserves another."
+    },
+    {
+        "alias": "gibbs_70_513",
+        "generated_moral": "Greed will transform you, but not for the better.",
+        "original_moral": "When someone with a wicked nature changes his appearance, his behaviour remains the same."
+    },
+    {
+        "alias": "gibbs_72_205",
+        "generated_moral": "Public acclaim is worthless without usefulness.",
+        "original_moral": "True value comes from usefulness."
+    },
+    {
+        "alias": "gibbs_77_203",
+        "generated_moral": "Pride often precedes a fall.",
+        "original_moral": "Brag and nature may bring you down."
+    },
+    {
+        "alias": "gibbs_78_97",
+        "generated_moral": "Those who refuse to listen to reason may fall victim to flattery and deceit.",
+        "original_moral": "He who does not conform to courtesy, mostly pays the penalty of his conceited behaviour."
+    },
+    {
+        "alias": "gibbs_80_472",
+        "generated_moral": "The outcome of our actions lies in our own hands.",
+        "original_moral": "Do not mock the gods."
+    },
+    {
+        "alias": "gibbs_84_172",
+        "generated_moral": "A small act of assertiveness can prevent future troubles.",
+        "original_moral": "If people who have previously committed a crime are swiftly punished, then others will become afraid on their account."
+    },
+    {
+        "alias": "gibbs_87_361",
+        "generated_moral": "Nature cannot be changed by force.",
+        "original_moral": "Some things you cannot change."
+    },
+    {
+        "alias": "gibbs_89_201",
+        "generated_moral": "Beauty is in the eye of the beholder.",
+        "original_moral": "Everyone thinks themselves the best."
+    },
+    {
+        "alias": "gibbs_90_278",
+        "generated_moral": "Do not let pride blind you to your true place.",
+        "original_moral": "Do not take credit for the accomplishments of others."
+    },
+    {
+        "alias": "gibbs_91_583",
+        "generated_moral": "Violence begets violence, and anger leads to ruin.",
+        "original_moral": "Those who refuse to share and respond with rudeness may face dire consequences for their actions."
+    },
+    {
+        "alias": "gibbs_95_24",
+        "generated_moral": "Those who seek power must possess wisdom and caution.",
+        "original_moral": "The true leader proves himself by his qualities."
+    },
+    {
+        "alias": "gibbs_96_154",
+        "generated_moral": "Even the mighty must consider the consequences of their actions.",
+        "original_moral": "Even a high and mighty person should beware of his inferiors; their ingenuity can find a way to take revenge."
+    },
+    {
+        "alias": "gibbs_97_236",
+        "generated_moral": "Better one safe way than a hundred on which you cannot reckon.",
+        "original_moral": "A single reliable skill is worth more than a bag of useless tricks"
+    },
+    {
+        "alias": "gibbs_107_36",
+        "generated_moral": "Nature will always reveal itself in the end.",
+        "original_moral": "A wicked nature does not produce a good character."
+    },
+    {
+        "alias": "gibbs_109_327",
+        "generated_moral": "Pride and presumption can lead to isolation.",
+        "original_moral": "Be true to your roots."
+    },
+    {
+        "alias": "gibbs_110_403",
+        "generated_moral": "What is valuable to one may be worthless to another.",
+        "original_moral": "True value is wasted on those who cannot appreciate it."
+    },
+    {
+        "alias": "gibbs_111_41",
+        "generated_moral": "Beware of giving your enemy the means to harm you.",
+        "original_moral": "You should think twice before offering anything to your enemies."
+    },
+    {
+        "alias": "gibbs_113_320",
+        "generated_moral": "Seek favor through persistence, even in the face of adversity.",
+        "original_moral": "People are often eager to treat their enemies well in the hopes of gaining something by it."
+    },
+    {
+        "alias": "gibbs_115_480",
+        "generated_moral": "The gods help those who help themselves.",
+        "original_moral": "Self-effort is essential."
+    },
+    {
+        "alias": "gibbs_116_141",
+        "generated_moral": "Evil conduct leads to one's own downfall.",
+        "original_moral": "Be frank and open in your dealings."
+    },
+    {
+        "alias": "gibbs_117_82",
+        "generated_moral": "Do not overlook the value of simple blessings.",
+        "original_moral": "Some men underrate their best blessings."
+    },
+    {
+        "alias": "gibbs_118_94",
+        "generated_moral": "True wealth is found in the company of genuine friends, not in material possessions.",
+        "original_moral": "True friends are hard to find."
+    },
+    {
+        "alias": "gibbs_119_324",
+        "generated_moral": "Lies and deceit will lead to one's downfall.",
+        "original_moral": "Those who pretend to be what they are not, sooner or later, find themselves in deep water."
+    },
+    {
+        "alias": "gibbs_121_166",
+        "generated_moral": "The gods repay those who honor them.",
+        "original_moral": "Honor your craft with integrity."
+    },
+    {
+        "alias": "gibbs_122_482",
+        "generated_moral": "Do not rely on others for help with trivial matters.",
+        "original_moral": "We should not call upon the gods in trivial affairs but only in dire necessity."
+    },
+    {
+        "alias": "gibbs_124_209",
+        "generated_moral": "Deeds speak louder than words.",
+        "original_moral": "Talking is a waste of time when you can simply provide a demonstration."
+    },
+    {
+        "alias": "gibbs_125_591",
+        "generated_moral": "Do not mistake the applause meant for another as your own.",
+        "original_moral": "Do not let fame get to your head."
+    },
+    {
+        "alias": "gibbs_127_536",
+        "generated_moral": "Seize opportunity while it is within your grasp.",
+        "original_moral": "Seize opportunities when they arise."
+    },
+    {
+        "alias": "gibbs_128_100",
+        "generated_moral": "Beware of false advice from those who seek to harm you.",
+        "original_moral": "An invitation prompted by selfishness is not to be accepted."
+    },
+    {
+        "alias": "gibbs_130_434",
+        "generated_moral": "Greed often overreaches itself.",
+        "original_moral": "People often grasp for more than they need and thus lose the little they have."
+    },
+    {
+        "alias": "gibbs_131_46",
+        "generated_moral": "Do not expect gratitude from the ungrateful.",
+        "original_moral": "Expect no reward for serving the wicked."
+    },
+    {
+        "alias": "gibbs_132_349",
+        "generated_moral": "Pride and envy can lead to one's downfall.",
+        "original_moral": "Do not attempt the impossible."
+    },
+    {
+        "alias": "gibbs_133_525",
+        "generated_moral": "Good things come slowly, while bad things are always near.",
+        "original_moral": "Good things happen less often."
+    },
+    {
+        "alias": "gibbs_134_581",
+        "generated_moral": "What is useless to you may be useless to others as well.",
+        "original_moral": "Expectations can lead to disappointment when reality does not match our desires."
+    },
+    {
+        "alias": "gibbs_136_582",
+        "generated_moral": "It is better to endure a slight inconvenience than to overreact and cause greater harm.",
+        "original_moral": "Intent matters more than the outcome."
+    },
+    {
+        "alias": "gibbs_137_584",
+        "generated_moral": "Those who try to please everyone may end up pleasing no one.",
+        "original_moral": "Those who seek to please everybody please nobody."
+    },
+    {
+        "alias": "gibbs_138_288",
+        "generated_moral": "It is useless to avoid danger once it has already happened.",
+        "original_moral": "Precautions are useless after the crisis."
+    },
+    {
+        "alias": "gibbs_139_364",
+        "generated_moral": "Adaptability and quick thinking can be a means of survival.",
+        "original_moral": "Do not always stick to the same course."
+    },
+    {
+        "alias": "gibbs_140_363",
+        "generated_moral": "Those who are unfaithful to both sides will find themselves trusted by none.",
+        "original_moral": "He that is neither one thing nor the other has no friends."
+    },
+    {
+        "alias": "gibbs_141_500",
+        "generated_moral": "Those who engage in reckless ventures may find themselves forever burdened by their losses.",
+        "original_moral": "Learn from past misfortunes."
+    },
+    {
+        "alias": "gibbs_145_450",
+        "generated_moral": "Resourcefulness can turn challenges into opportunities.",
+        "original_moral": "Hunger sharpens the wits."
+    },
+    {
+        "alias": "gibbs_148_62",
+        "generated_moral": "It is foolish to fight over something only to let another take it.",
+        "original_moral": "Sometimes one man toils while another profits."
+    },
+    {
+        "alias": "gibbs_151_79",
+        "generated_moral": "Do not misplace your anger on those who mean you well.",
+        "original_moral": "Don't take your friends for foes."
+    },
+    {
+        "alias": "gibbs_154_401",
+        "generated_moral": "One should not expect others to enjoy what they themselves find pleasing.",
+        "original_moral": "What is valued in one group may be dismissed by another."
+    },
+    {
+        "alias": "gibbs_155_178",
+        "generated_moral": "The true creator is revealed through their work.",
+        "original_moral": "Pretenders will be found out."
+    },
+    {
+        "alias": "gibbs_156_509",
+        "generated_moral": "Harmful actions often bring about one's own downfall.",
+        "original_moral": "Evil wishes, like chickens, come home to roost."
+    },
+    {
+        "alias": "gibbs_158_351",
+        "generated_moral": "Nature cannot be changed by position or power.",
+        "original_moral": "No piece of luck can conceal a depraved nature."
+    },
+    {
+        "alias": "gibbs_159_115",
+        "generated_moral": "Opportunities are best seized where they arise.",
+        "original_moral": "Beware of empty promises made during good times."
+    },
+    {
+        "alias": "gibbs_160_332",
+        "generated_moral": "Be content with your own nature and abilities.",
+        "original_moral": "Disaster awaits the arrogant person who puts on airs: he will fail to get promoted and will lose his former position as well."
+    },
+    {
+        "alias": "gibbs_164_412",
+        "generated_moral": "True wealth lies in knowledge and wisdom, not in material possessions.",
+        "original_moral": "A learned man has always a fund of riches in himself."
+    },
+    {
+        "alias": "gibbs_167_231",
+        "generated_moral": "It is easy to be brave from a safe distance.",
+        "original_moral": "It is easy to attack those who have fallen from their position of power and glory."
+    },
+    {
+        "alias": "gibbs_170_44",
+        "generated_moral": "Loyalty to one's duty may conflict with loyalty to one's kin.",
+        "original_moral": "Self-preservation can sometimes take precedence over kinship"
+    },
+    {
+        "alias": "gibbs_171_45",
+        "generated_moral": "Betrayal is never rewarded.",
+        "original_moral": "Someone who lays a trap for others will fall victim to it himself."
+    },
+    {
+        "alias": "gibbs_172_137",
+        "generated_moral": "Those who show no mercy will find none.",
+        "original_moral": "People who lay traps for others should be careful not to fall into a trap themselves."
+    },
+    {
+        "alias": "gibbs_173_426",
+        "generated_moral": "Do not let fleeting pleasures lead to your downfall.",
+        "original_moral": "Men feel worst when they contribute to their own undoing."
+    },
+    {
+        "alias": "gibbs_176_87",
+        "generated_moral": "Beware of trusting those with hidden motives.",
+        "original_moral": "Households and cities are most likely to be deserted when there are harsh people in charge."
+    },
+    {
+        "alias": "gibbs_178_95",
+        "generated_moral": "Beware of false friends and their deceitful intentions.",
+        "original_moral": "Rushing into pleasant invitations can lead to dire consequences."
+    },
+    {
+        "alias": "gibbs_179_380",
+        "generated_moral": "We easily ignore what does not concern us.",
+        "original_moral": "Inattentive people quickly notice anything that they think will benefit them, while they are completely unaware of things which are not their immediate concern."
+    },
+    {
+        "alias": "gibbs_180_424",
+        "generated_moral": "Do not mock the misfortunes of others, for they may reveal your own shortcomings.",
+        "original_moral": "Do not laugh at the calamity that befalls your neighbour."
+    },
+    {
+        "alias": "gibbs_181_37",
+        "generated_moral": "Instinct can reveal the truth even when the senses cannot.",
+        "original_moral": "Evil tendencies are shown in early life."
+    },
+    {
+        "alias": "gibbs_183_388",
+        "generated_moral": "Respect the contributions of others, even as their abilities wane.",
+        "original_moral": "Rewards do not always accompany a lifetime of good work."
+    },
+    {
+        "alias": "gibbs_184_422",
+        "generated_moral": "It is hard to bear the insults of the weak when one has fallen from power.",
+        "original_moral": "Only cowards insult dying majesty."
+    },
+    {
+        "alias": "gibbs_185_449",
+        "generated_moral": "It is wise to prepare for trouble before it arises.",
+        "original_moral": "Preparedness for war is the best guarantee of peace."
+    },
+    {
+        "alias": "gibbs_186_61",
+        "generated_moral": "Those who unite against a common threat can avoid mutual destruction.",
+        "original_moral": "It is good to set aside our deadly disputes and conflicts, since they put everyone's lives in jeopardy."
+    },
+    {
+        "alias": "gibbs_187_376",
+        "generated_moral": "Those who live by violence will eventually fall by it.",
+        "original_moral": "What you have done to others will likewise be done to you, according to the same measure."
+    },
+    {
+        "alias": "gibbs_189_289",
+        "generated_moral": "Criticism is best given after the crisis is resolved.",
+        "original_moral": "Counsel without help is useless."
+    },
+    {
+        "alias": "gibbs_190_291",
+        "generated_moral": "Some people complain about others when they themselves are at fault.",
+        "original_moral": "Anything which is done at the wrong time is liable to be ridiculed."
+    },
+    {
+        "alias": "gibbs_191_540",
+        "generated_moral": "Deceit and dishonesty will not go unnoticed.",
+        "original_moral": "An honest man's word is as good as his oath."
+    },
+    {
+        "alias": "gibbs_192_200",
+        "generated_moral": "Pride often leads to downfall, while humility offers protection.",
+        "original_moral": "Better poverty without care, than riches with."
+    },
+    {
+        "alias": "gibbs_194_495",
+        "generated_moral": "True beauty lies in one's character, not in outward appearance.",
+        "original_moral": "Inner beauty is better than outer beauty."
+    },
+    {
+        "alias": "gibbs_195_224",
+        "generated_moral": "Some people overestimate their own importance.",
+        "original_moral": "Some men are of more consequence in their own eyes than in the eyes of their neighbors."
+    },
+    {
+        "alias": "gibbs_196_477",
+        "generated_moral": "Do not make promises you cannot keep.",
+        "original_moral": "Dishonesty can lead to dire consequences."
+    },
+    {
+        "alias": "gibbs_197_219",
+        "generated_moral": "Experience brings wisdom.",
+        "original_moral": "Some people just won't change."
+    },
+    {
+        "alias": "gibbs_198_242",
+        "generated_moral": "Do not give importance to those who seek to elevate themselves through your attention.",
+        "original_moral": "People who enter into contests with unworthy opponents lower their own reputation."
+    },
+    {
+        "alias": "gibbs_199_233",
+        "generated_moral": "When facing a greater threat, lesser annoyances lose their power.",
+        "original_moral": "When you are besieged by powerful people, you are subject to vicious attacks by anyone and everyone."
+    },
+    {
+        "alias": "gibbs_200_55",
+        "generated_moral": "Choose allies who are able to assist you.",
+        "original_moral": "When we form friendships with one another, we must choose allies who can come to our aid in moments of peril."
+    },
+    {
+        "alias": "gibbs_201_59",
+        "generated_moral": "United we stand, divided we fall.",
+        "original_moral": "Unity is strength, while division invites defeat."
+    },
+    {
+        "alias": "gibbs_203_106",
+        "generated_moral": "Beware of those who offer false praise with hidden motives.",
+        "original_moral": "Believing your enemies makes you fall victim to their tricks and gets you into trouble."
+    },
+    {
+        "alias": "gibbs_204_165",
+        "generated_moral": "Modesty and respect earn more than greed and presumption.",
+        "original_moral": "Those who take by force are met with resistance, while those who approach with humility may find unexpected generosity."
+    },
+    {
+        "alias": "gibbs_208_566",
+        "generated_moral": "It is better to endure criticism from afar than to suffer harm up close.",
+        "original_moral": "It is best to keep negative influences away."
+    },
+    {
+        "alias": "gibbs_213_598",
+        "generated_moral": "Those who learn from their mistakes grow wiser.",
+        "original_moral": "Experience teaches valuable lessons and encourages caution."
+    },
+    {
+        "alias": "gibbs_215_354",
+        "generated_moral": "Do not try to imitate others if it is not in your nature.",
+        "original_moral": "Jealousy can lead people to foolishly imitate their betters."
+    },
+    {
+        "alias": "gibbs_216_268",
+        "generated_moral": "Familiarity breeds contempt.",
+        "original_moral": "Familiarity mollifies even the most terrifying things."
+    },
+    {
+        "alias": "gibbs_217_510",
+        "generated_moral": "Greed can lead to losing what you already have.",
+        "original_moral": "People who grasp for more than they need are deprived of what they have."
+    },
+    {
+        "alias": "gibbs_219_98",
+        "generated_moral": "Beware of those who come with ill intentions disguised as friendship.",
+        "original_moral": "Beware of when the powerful and the deceitful collaborate."
+    },
+    {
+        "alias": "gibbs_220_118",
+        "generated_moral": "Promises made in desperation are often forgotten.",
+        "original_moral": "Be cautious with promises made under duress."
+    },
+    {
+        "alias": "gibbs_223_129",
+        "generated_moral": "When someone is determined to act unjustly, they will find any excuse to do so.",
+        "original_moral": "Tyrants need no excuse."
+    },
+    {
+        "alias": "gibbs_224_105",
+        "generated_moral": "Flattery and insults are powerless against those who remain steadfast.",
+        "original_moral": "Stay focused on your goals."
+    },
+    {
+        "alias": "gibbs_226_128",
+        "generated_moral": "Beware of those who sow discord for their own gain.",
+        "original_moral": "Gossips are to be seen and not heard."
+    },
+    {
+        "alias": "gibbs_227_435",
+        "generated_moral": "Sometimes the solution can be worse than the problem.",
+        "original_moral": "Relying too much on subordinates can lead to unintended consequences."
+    },
+    {
+        "alias": "gibbs_229_113",
+        "generated_moral": "Look before you leap.",
+        "original_moral": "Look before you leap."
+    },
+    {
+        "alias": "gibbs_230_156",
+        "generated_moral": "Treat others as you would like to be treated.",
+        "original_moral": "One bad turn deserves another."
+    },
+    {
+        "alias": "gibbs_231_187",
+        "generated_moral": "Facts are stronger than opinions.",
+        "original_moral": "When the evidence is fairly weighed, a colourfully painted lie is quickly refuted by the facts."
+    },
+    {
+        "alias": "gibbs_233_305",
+        "generated_moral": "Do not waste your efforts on the invulnerable.",
+        "original_moral": "It is useless attacking the insensible."
+    },
+    {
+        "alias": "gibbs_234_542",
+        "generated_moral": "People with conflicting interests cannot live together in harmony.",
+        "original_moral": "Opposites are utterly incompatible."
+    },
+    {
+        "alias": "gibbs_235_83",
+        "generated_moral": "Gratitude should be shown to those who have helped you, but wisdom lies in securing your future.",
+        "original_moral": "Favor those who do you kindness."
+    },
+    {
+        "alias": "gibbs_236_107",
+        "generated_moral": "Beware of flattery and deceitful intentions.",
+        "original_moral": "A discerning person is made wise by the misfortunes of his neighbours."
+    },
+    {
+        "alias": "gibbs_237_272",
+        "generated_moral": "Do not underestimate the value of small things.",
+        "original_moral": "Do not go chasing after things that are useless and unprofitable."
+    },
+    {
+        "alias": "gibbs_238_73",
+        "generated_moral": "One good turn deserves another.",
+        "original_moral": "Those who do you a favour you must repay kind."
+    },
+    {
+        "alias": "gibbs_239_16",
+        "generated_moral": "Flattery will not protect you from the deceitful.",
+        "original_moral": "The penalty for speaking and for keeping silent is one and the same."
+    },
+    {
+        "alias": "gibbs_241_408",
+        "generated_moral": "Better a simple life in peace than a rich life in fear.",
+        "original_moral": "It is better to live in self-sufficient poverty than to be tormented by the worries of wealth."
+    },
+    {
+        "alias": "gibbs_242_592",
+        "generated_moral": "People often prefer illusion over reality.",
+        "original_moral": "Men will stand behind a judgment made in error until the actual fact of the matter later compels them to regret their choice."
+    },
+    {
+        "alias": "gibbs_243_519",
+        "generated_moral": "Excess leads to corruption.",
+        "original_moral": "It is natural to be a knave; men must rise above."
+    },
+    {
+        "alias": "gibbs_244_588",
+        "generated_moral": "Deception may bring temporary success, but truth will ultimately prevail.",
+        "original_moral": "Beware of swindlers, as they often exploit the gullibility of others."
+    },
+    {
+        "alias": "gibbs_246_599",
+        "generated_moral": "Foolishness leads to one's own downfall.",
+        "original_moral": "Avoid mischief and taking excessive risks."
+    },
+    {
+        "alias": "gibbs_247_14",
+        "generated_moral": "Might makes right for those who wield power unjustly.",
+        "original_moral": "An alliance made with the high and mighty can never be trusted."
+    },
+    {
+        "alias": "gibbs_249_547",
+        "generated_moral": "Greed and fear can paralyze decision-making.",
+        "original_moral": "Wealth is of little value if one is too afraid to use or enjoy it."
+    },
+    {
+        "alias": "gibbs_250_251",
+        "generated_moral": "Threats are empty to those who refuse to be intimidated.",
+        "original_moral": "True courage involves overcoming fears, even when faced with intimidation."
+    },
+    {
+        "alias": "gibbs_251_333",
+        "generated_moral": "Be content with your natural place and abilities.",
+        "original_moral": "Contentment with our lot is an element of happiness."
+    },
+    {
+        "alias": "gibbs_254_296",
+        "generated_moral": "Beware of those who speak with deceitful intentions.",
+        "original_moral": "Don't be seduced by deceptive words, they will cause nothing but trouble."
+    },
+    {
+        "alias": "gibbs_256_193",
+        "generated_moral": "Fine feathers don't make fine birds.",
+        "original_moral": "The useful is of much more importance and value, than the ornamental."
+    },
+    {
+        "alias": "gibbs_258_302",
+        "generated_moral": "Be cautious and discerning in your actions, for appearances can be deceiving.",
+        "original_moral": "You should not treat bad people the same way that you treat good people."
+    },
+    {
+        "alias": "gibbs_259_340",
+        "generated_moral": "Do not blindly imitate others without understanding their circumstances.",
+        "original_moral": "You must not act unnaturally, trying to achieve some impossible thing."
+    },
+    {
+        "alias": "gibbs_260_102",
+        "generated_moral": "Beware of false assurances from those with hidden motives.",
+        "original_moral": "If you try to deceive someone who has his wits about him, you will waste your time and be made fun of as well."
+    },
+    {
+        "alias": "gibbs_262_168",
+        "generated_moral": "In trying to escape one danger, we may fall into another.",
+        "original_moral": "Those who commit grave wrongs cannot escape justice."
+    },
+    {
+        "alias": "gibbs_264_89",
+        "generated_moral": "Do not give away what you cannot afford to lose.",
+        "original_moral": "Vanity can lead to self-destruction."
+    },
+    {
+        "alias": "gibbs_265_326",
+        "generated_moral": "Pride and pretension lead to downfall.",
+        "original_moral": "Live your lives in the clothes that suit you."
+    },
+    {
+        "alias": "gibbs_266_475",
+        "generated_moral": "The truth will reveal itself, even to those who try to hide it.",
+        "original_moral": "Thieves may find themselves entangled in their own deceit."
+    },
+    {
+        "alias": "gibbs_267_507",
+        "generated_moral": "Do not envy the gifts of others, for each has their own unique talents.",
+        "original_moral": "Be content with your lot; one cannot be first in everything."
+    },
+    {
+        "alias": "gibbs_268_328",
+        "generated_moral": "Pride comes before a fall.",
+        "original_moral": "Do not boast to have something you do not."
+    },
+    {
+        "alias": "gibbs_269_194",
+        "generated_moral": "Do not boast of burdens that bind you.",
+        "original_moral": "Many children are a great blessing; but a few good ones are a greater."
+    },
+    {
+        "alias": "gibbs_272_319",
+        "generated_moral": "Envy will not grant you the talents of others.",
+        "original_moral": "Those who assume a character which does not belong to them, only make themselves ridiculous."
+    },
+    {
+        "alias": "gibbs_273_111",
+        "generated_moral": "Cunning and collaboration can overcome even the strongest defenses.",
+        "original_moral": "Beware of when the powerful and the deceitful collaborate."
+    },
+    {
+        "alias": "gibbs_274_112",
+        "generated_moral": "Beware of those who offer help with selfish intentions.",
+        "original_moral": "Tricksters can outsmart the strong."
+    },
+    {
+        "alias": "gibbs_275_465",
+        "generated_moral": "Pride and despair can lead to ruin, but fortune may favor those who endure.",
+        "original_moral": "Bad things naturally happen to bad people, while good things lie in wait for people who are honest and reasonable."
+    },
+    {
+        "alias": "gibbs_279_548",
+        "generated_moral": "You cannot please everyone at the same time.",
+        "original_moral": "You can't please everybody."
+    },
+    {
+        "alias": "gibbs_282_484",
+        "generated_moral": "Be careful what you wish for, as you may not truly desire it.",
+        "original_moral": "Be careful what you wish for."
+    },
+    {
+        "alias": "gibbs_284_286",
+        "generated_moral": "Greed can lead to losing what you already have.",
+        "original_moral": "Those who are not content with what they have may end up losing it while pursuing greater desires."
+    },
+    {
+        "alias": "gibbs_286_90",
+        "generated_moral": "Kindness without discernment can lead to one's own ruin.",
+        "original_moral": "Good will is worth nothing unless it is accompanied by good acts."
+    },
+    {
+        "alias": "gibbs_287_459",
+        "generated_moral": "In seeking to escape one danger, do not rush into another.",
+        "original_moral": "In avoiding a lesser danger, one may inadvertently fall into a greater peril."
+    },
+    {
+        "alias": "gibbs_288_80",
+        "generated_moral": "Do not harm those who help you.",
+        "original_moral": "Do not harm your benefactors."
+    },
+    {
+        "alias": "gibbs_289_457",
+        "generated_moral": "Beware of dangers from unexpected directions.",
+        "original_moral": "Watch on all sides."
+    },
+    {
+        "alias": "gibbs_291_559",
+        "generated_moral": "Do not believe everything you hear, for some tales are too good to be true.",
+        "original_moral": "When it serves their purposes, people commonly do not hesitate to swear to the most incredible fabrications."
+    },
+    {
+        "alias": "gibbs_293_85",
+        "generated_moral": "True kindness expects no reward.",
+        "original_moral": "Someone who assists both the truly good and those who are undeserving is not seen as a philanthropist, but is instead regarded as a madman."
+    },
+    {
+        "alias": "gibbs_296_585",
+        "generated_moral": "Too much optimism can blind one to reality.",
+        "original_moral": "A death-bed flattery is the worst of treacheries."
+    },
+    {
+        "alias": "gibbs_298_589",
+        "generated_moral": "Deceit will eventually be exposed.",
+        "original_moral": "Few things are done except for profit."
+    },
+    {
+        "alias": "gibbs_299_586",
+        "generated_moral": "Timely advice is the most valuable.",
+        "original_moral": "Do not play the wise man after the fact."
+    },
+    {
+        "alias": "gibbs_300_400",
+        "generated_moral": "What is valuable to one may be worthless to another.",
+        "original_moral": "Different people are interested in different things."
+    },
+    {
+        "alias": "gibbs_301_228",
+        "generated_moral": "Do not pursue what you cannot handle.",
+        "original_moral": "It is a foolish man who wants to rival his superiors."
+    },
+    {
+        "alias": "gibbs_302_373",
+        "generated_moral": "Deceitful intentions are easily uncovered.",
+        "original_moral": "Do not believe those who have ill intentions."
+    },
+    {
+        "alias": "gibbs_303_442",
+        "generated_moral": "Do not attempt the impossible at the cost of your own well-being.",
+        "original_moral": "Do not try to do impossible things."
+    },
+    {
+        "alias": "gibbs_304_381",
+        "generated_moral": "False sympathy is often a mask for self-interest.",
+        "original_moral": "False sympathy often masks selfish intentions."
+    },
+    {
+        "alias": "gibbs_305_338",
+        "generated_moral": "Do not try to be something you are not.",
+        "original_moral": "Do not try to gain favor by acting in a way that is contrary to your own nature and character."
+    },
+    {
+        "alias": "gibbs_307_292",
+        "generated_moral": "When desperation sets in, even the most loyal may be sacrificed.",
+        "original_moral": "You should especially avoid someone who does not even spare his own people."
+    },
+    {
+        "alias": "gibbs_309_30",
+        "generated_moral": "Beware of false friends who offer freedom at the cost of loyalty.",
+        "original_moral": "Trust is not to be given lightly."
+    },
+    {
+        "alias": "gibbs_310_116",
+        "generated_moral": "Give an inch, and they'll take a mile.",
+        "original_moral": "There is danger lurking in the words of a wicked person."
+    },
+    {
+        "alias": "gibbs_311_263",
+        "generated_moral": "Do not grasp at more than you need.",
+        "original_moral": "Do not grasp at more than you need."
+    },
+    {
+        "alias": "gibbs_312_149",
+        "generated_moral": "Cunning and wisdom can outsmart deceit.",
+        "original_moral": "Those who try to deceive may expect to be paid in their own coin."
+    },
+    {
+        "alias": "gibbs_313_498",
+        "generated_moral": "True kindness and care are more valuable than mere biological ties.",
+        "original_moral": "Men are averse to fixed rules, but are won by kind services."
+    },
+    {
+        "alias": "gibbs_314_174",
+        "generated_moral": "Falsehood and injustice will eventually meet their own punishment.",
+        "original_moral": "Wicked liars generally get their just consequences."
+    },
+    {
+        "alias": "gibbs_315_175",
+        "generated_moral": "False testimony can lead to unjust outcomes.",
+        "original_moral": "Often justice is the captive of criminal deceit."
+    },
+    {
+        "alias": "gibbs_316_430",
+        "generated_moral": "Do not assume all things are as they appear.",
+        "original_moral": "They who act without sufficient thought, will often fall into unsuspected danger"
+    },
+    {
+        "alias": "gibbs_317_196",
+        "generated_moral": "Quality is more important than speed.",
+        "original_moral": "Enterprise is not to be judged in terms of its speed but its outcome."
+    },
+    {
+        "alias": "gibbs_318_405",
+        "generated_moral": "Greed can lead to one's downfall.",
+        "original_moral": "Greed can lead to ruin."
+    },
+    {
+        "alias": "gibbs_319_117",
+        "generated_moral": "Never trust the promises of those in dire straits.",
+        "original_moral": "Take what you can get when you can get it."
+    },
+    {
+        "alias": "gibbs_322_232",
+        "generated_moral": "Do not mistake the source of your strength.",
+        "original_moral": "Do not take pride in the good qualities that actually belong to someone else."
+    },
+    {
+        "alias": "gibbs_324_77",
+        "generated_moral": "No good deed goes unpunished.",
+        "original_moral": "Benefits are refused by those who don't understand them."
+    },
+    {
+        "alias": "gibbs_326_374",
+        "generated_moral": "Do not pretend to be a friend while acting as an enemy.",
+        "original_moral": "No one can be a friend if you know not whether to trust or distrust him."
+    },
+    {
+        "alias": "gibbs_328_88",
+        "generated_moral": "Beware of those who offer gifts with hidden intentions.",
+        "original_moral": "People who offer to give someone many gifts are no doubt trying to deceive."
+    },
+    {
+        "alias": "gibbs_329_68",
+        "generated_moral": "Do not blame others for the consequences of your own actions.",
+        "original_moral": "Do not blame others for the circumstances of their upbringing."
+    },
+    {
+        "alias": "gibbs_330_32",
+        "generated_moral": "Do not trust the advice of your enemies.",
+        "original_moral": "Do not give up friends for foes."
+    },
+    {
+        "alias": "gibbs_332_160",
+        "generated_moral": "Misery loves company.",
+        "original_moral": "There is satisfaction, however wretched, in taking one's enemy along if one has to die."
+    },
+    {
+        "alias": "gibbs_333_390",
+        "generated_moral": "People often overlook the harm caused by those they are familiar with.",
+        "original_moral": "Some can do wrong more easily than others can see it."
+    },
+    {
+        "alias": "gibbs_335_145",
+        "generated_moral": "Those who betray others for their own gain will find themselves betrayed in turn.",
+        "original_moral": "Traitors may expect treachery."
+    },
+    {
+        "alias": "gibbs_336_322",
+        "generated_moral": "Appearances can be deceiving.",
+        "original_moral": "Clothes may disguise a fool, but his words will give him away."
+    },
+    {
+        "alias": "gibbs_338_147",
+        "generated_moral": "Those who plot the downfall of others often meet their own demise.",
+        "original_moral": "People who lay traps for others bring about their own destruction."
+    },
+    {
+        "alias": "gibbs_339_410",
+        "generated_moral": "Envy not the privileges of others, for they may come with hidden burdens.",
+        "original_moral": "Be content with your station."
+    },
+    {
+        "alias": "gibbs_340_418",
+        "generated_moral": "Pride comes before a fall.",
+        "original_moral": "Be cautious of pride, as nobody knows what the future may bring."
+    },
+    {
+        "alias": "gibbs_341_114",
+        "generated_moral": "Promises are empty without action.",
+        "original_moral": "People are quick to promise but reluctant to give."
+    },
+    {
+        "alias": "gibbs_343_217",
+        "generated_moral": "Even the most unlikely can be useful with the right guidance.",
+        "original_moral": "The loud-mouthed boaster does not impress nor frighten those who know him."
+    },
+    {
+        "alias": "gibbs_344_404",
+        "generated_moral": "Possession without understanding is of little value.",
+        "original_moral": "Talent is wasted when it's in the hands of the unappreciative."
+    },
+    {
+        "alias": "gibbs_345_64",
+        "generated_moral": "Do not envy others without understanding their burdens.",
+        "original_moral": "Instead of looking at how things start, we should look instead at how they turn out in the end."
+    },
+    {
+        "alias": "gibbs_346_10",
+        "generated_moral": "Be careful what you wish for, as things could always be worse.",
+        "original_moral": "People often appreciate what they had only after experiencing something worse."
+    },
+    {
+        "alias": "gibbs_348_5",
+        "generated_moral": "Freedom comes with its own risks and responsibilities.",
+        "original_moral": "The insubordinate are free from both obligation and protection."
+    },
+    {
+        "alias": "gibbs_349_11",
+        "generated_moral": "When there is no change in your burden, the identity of your master is irrelevant.",
+        "original_moral": "In a change of government, the poor change nothing beyond the name of their master."
+    },
+    {
+        "alias": "gibbs_350_307",
+        "generated_moral": "A person is known by the company they keep.",
+        "original_moral": "A man is known by the company he keeps."
+    },
+    {
+        "alias": "gibbs_353_414",
+        "generated_moral": "Avoid what is tainted by misfortune.",
+        "original_moral": "Easy life and seeming good fortune of others conceal a threat to their welfare."
+    },
+    {
+        "alias": "gibbs_356_568",
+        "generated_moral": "Do not ask for the impossible.",
+        "original_moral": "One cannot circumvent his destiny."
+    },
+    {
+        "alias": "gibbs_357_235",
+        "generated_moral": "Do not let pride lead you into danger.",
+        "original_moral": "False confidence often leads into danger."
+    },
+    {
+        "alias": "gibbs_359_486",
+        "generated_moral": "Stubbornness leads to one's own downfall.",
+        "original_moral": "You can't always stop a fool."
+    },
+    {
+        "alias": "gibbs_361_325",
+        "generated_moral": "Pretending to be someone you are not can leave you with nothing.",
+        "original_moral": "Greed for more can lead to losing what you already have."
+    },
+    {
+        "alias": "gibbs_363_406",
+        "generated_moral": "A life without purpose or reward is a life unfulfilled.",
+        "original_moral": "A life of greed and hoarding wealth leads to misery."
+    },
+    {
+        "alias": "gibbs_364_279",
+        "generated_moral": "Do not let your imagination inflate your expectations.",
+        "original_moral": "Our mere anticipations of life outrun its realities."
+    },
+    {
+        "alias": "gibbs_367_558",
+        "generated_moral": "Some habits are harder to break than they seem.",
+        "original_moral": "It's hard to give up bad habits."
+    },
+    {
+        "alias": "gibbs_368_22",
+        "generated_moral": "Beauty without strength is insufficient for leadership.",
+        "original_moral": "Beauty alone does not qualify one for leadership."
+    },
+    {
+        "alias": "gibbs_369_51",
+        "generated_moral": "Do not seek alliances with those who cannot help you.",
+        "original_moral": "Count the cost before you commit yourselves."
+    },
+    {
+        "alias": "gibbs_370_454",
+        "generated_moral": "Pride comes before a fall.",
+        "original_moral": "Pride goes before destruction."
+    },
+    {
+        "alias": "gibbs_371_155",
+        "generated_moral": "The treacherous are often caught in their own trap.",
+        "original_moral": "God is the ultimate judge."
+    },
+    {
+        "alias": "gibbs_372_142",
+        "generated_moral": "Do not mock the misfortune of others, for fate may soon catch up with you.",
+        "original_moral": "It is a foolish thing to give advice to others while not looking out for oneself."
+    },
+    {
+        "alias": "gibbs_375_57",
+        "generated_moral": "Do not be deceived by empty promises.",
+        "original_moral": "Some people will do anything to get what they want."
+    },
+    {
+        "alias": "gibbs_378_348",
+        "generated_moral": "Be content with who you are.",
+        "original_moral": "He who competes with his superiors destroys himself before he can equal them."
+    },
+    {
+        "alias": "gibbs_380_159",
+        "generated_moral": "Hatred can blind us to our own peril.",
+        "original_moral": "Some people are so consumed by hatred that they would rather suffer themselves than see their enemies succeed."
+    },
+    {
+        "alias": "gibbs_382_357",
+        "generated_moral": "Those who engage in wrongdoing may find themselves trapped by their own actions.",
+        "original_moral": "People with a history of wrongdoing are often not trusted."
+    },
+    {
+        "alias": "gibbs_383_416",
+        "generated_moral": "Fortune can change swiftly, and past glory does not guarantee future ease.",
+        "original_moral": "Do not boast too much at the height of your powers; people often spend their old age worn out with toil and trouble."
+    },
+    {
+        "alias": "gibbs_385_595",
+        "generated_moral": "Do not mock others for circumstances beyond their control.",
+        "original_moral": "The only thing that can really bring shame on a man is a punishment that he has justly deserved."
+    },
+    {
+        "alias": "gibbs_386_285",
+        "generated_moral": "Greed can lead to losing everything.",
+        "original_moral": "Do not try to grasp too much at once."
+    },
+    {
+        "alias": "gibbs_387_336",
+        "generated_moral": "No one can escape their fate by hiding from it.",
+        "original_moral": "The master has better insight than anyone else when it comes to his own business."
+    },
+    {
+        "alias": "gibbs_388_437",
+        "generated_moral": "Harm set, harm get.",
+        "original_moral": "Bad neighbours are the first to suffer from the harm they would do to others."
+    },
+    {
+        "alias": "gibbs_390_438",
+        "generated_moral": "Do not invite danger into your own home.",
+        "original_moral": "Do not take on more than you can handle."
+    },
+    {
+        "alias": "gibbs_391_124",
+        "generated_moral": "Depend on those who are reliable and ask for nothing in return.",
+        "original_moral": "Charity begins at home, but this does not prevent the further exercise of it."
+    },
+    {
+        "alias": "gibbs_392_379",
+        "generated_moral": "Take responsibility for your own actions.",
+        "original_moral": "Those who complain about their duties often forget their own role in creating the situation."
+    },
+    {
+        "alias": "gibbs_394_74",
+        "generated_moral": "Trust, once broken, is not easily mended.",
+        "original_moral": "He who harms someone should henceforth be treated with suspicion."
+    },
+    {
+        "alias": "gibbs_395_75",
+        "generated_moral": "Some wounds are too deep to mend.",
+        "original_moral": "Injuries may be forgiven, but not forgotten."
+    },
+    {
+        "alias": "gibbs_397_358",
+        "generated_moral": "Prejudices are hard to overcome, even with good deeds.",
+        "original_moral": "When wicked people do not get the reward and thanks they expect, they immediately put a stop to their good works."
+    },
+    {
+        "alias": "gibbs_399_494",
+        "generated_moral": "Hard work and diligence bring their own rewards.",
+        "original_moral": "Man's greatest treasure consists in work."
+    },
+    {
+        "alias": "gibbs_400_466",
+        "generated_moral": "Excessive caution can lead to the very misfortune one seeks to avoid.",
+        "original_moral": "We had better bear our troubles bravely than try to escape them."
+    },
+    {
+        "alias": "gibbs_405_240",
+        "generated_moral": "The small and nimble can often escape danger that ensnares the large and unwary.",
+        "original_moral": "To be small is a way to stay safe and avoid problems, whereas you rarely see a man with a big reputation who is able to keep out of danger."
+    },
+    {
+        "alias": "gibbs_410_337",
+        "generated_moral": "Do not attempt what you do not understand.",
+        "original_moral": "Imitation is no substitute for knowledge."
+    },
+    {
+        "alias": "gibbs_412_419",
+        "generated_moral": "Do not count your chickens before they hatch.",
+        "original_moral": "We have to endure reversals of fortune, since we know that life is a matter of luck."
+    },
+    {
+        "alias": "gibbs_413_420",
+        "generated_moral": "Fortune can come when least expected.",
+        "original_moral": "Luck often bestows the things that skill cannot obtain."
+    },
+    {
+        "alias": "gibbs_414_546",
+        "generated_moral": "One person's gain may be another's loss.",
+        "original_moral": "Some never understand the actions of others."
+    },
+    {
+        "alias": "gibbs_415_226",
+        "generated_moral": "Gratitude and kindness can bring protection and favor.",
+        "original_moral": "A reward for one might be destruction for another."
+    },
+    {
+        "alias": "gibbs_416_120",
+        "generated_moral": "Do not tolerate even the smallest of evils.",
+        "original_moral": "No mercy should be shown to someone who is wicked, regardless of whether his wickedness is great or small."
+    },
+    {
+        "alias": "gibbs_417_427",
+        "generated_moral": "Greed can lead to one's downfall.",
+        "original_moral": "Pleasure bought with pains, hurts."
+    },
+    {
+        "alias": "gibbs_418_223",
+        "generated_moral": "Empty threats are powerless against true authority.",
+        "original_moral": "Ignore complainers who have no influence."
+    },
+    {
+        "alias": "gibbs_419_84",
+        "generated_moral": "Help those in need, and they may repay you in the future.",
+        "original_moral": "We should do favours for someone who can do us a good deed in return."
+    },
+    {
+        "alias": "gibbs_421_413",
+        "generated_moral": "Wealth can lead to corruption and should be approached with caution.",
+        "original_moral": "Coffers of cash put a stop to honest traffic in praise."
+    },
+    {
+        "alias": "gibbs_422_417",
+        "generated_moral": "Accept the changes that life brings.",
+        "original_moral": "Accept the changes in life."
+    },
+    {
+        "alias": "gibbs_424_550",
+        "generated_moral": "Appearances can be deceiving.",
+        "original_moral": "Outside show is a poor substitute for inner worth."
+    },
+    {
+        "alias": "gibbs_426_237",
+        "generated_moral": "Slow and steady wins the race.",
+        "original_moral": "Slow and steady wins the race."
+    },
+    {
+        "alias": "gibbs_429_552",
+        "generated_moral": "Evil companions bring more harm than good.",
+        "original_moral": "A wicked person deservedly comes to a bad end by keeping company with other wicked people."
+    },
+    {
+        "alias": "gibbs_430_255",
+        "generated_moral": "It is easy to despise what you cannot have.",
+        "original_moral": "It's easy to despise what you cannot have."
+    },
+    {
+        "alias": "gibbs_432_596",
+        "generated_moral": "Beware of those who disguise their deceit as skill.",
+        "original_moral": "Overly curious people often pay a very high price for recklessly indulging their curiosity."
+    },
+    {
+        "alias": "gibbs_433_444",
+        "generated_moral": "Look before you leap.",
+        "original_moral": "People who act impulsively can end up in regrettable situations."
+    },
+    {
+        "alias": "gibbs_434_365",
+        "generated_moral": "Inconsistency breeds mistrust.",
+        "original_moral": "Ambiguity in character can lead to mistrust."
+    },
+    {
+        "alias": "gibbs_437_195",
+        "generated_moral": "Quality is more important than quantity.",
+        "original_moral": "Quality is more valuable than quantity."
+    },
+    {
+        "alias": "gibbs_440_222",
+        "generated_moral": "Do not mock others for their misfortunes, for circumstances can change for anyone.",
+        "original_moral": "Chance sometimes rules."
+    },
+    {
+        "alias": "gibbs_441_18",
+        "generated_moral": "Cunning can see through deception.",
+        "original_moral": "Take warning from the misfortunes of others."
+    },
+    {
+        "alias": "gibbs_443_188",
+        "generated_moral": "Boasting is pointless when the truth cannot be challenged.",
+        "original_moral": "Deceivers often exploit the inability of others to challenge their falsehoods."
+    },
+    {
+        "alias": "gibbs_444_264",
+        "generated_moral": "Do not let illusions lead you to ruin.",
+        "original_moral": "Greedy men chase after profit with such an intensity that they destroy themselves without achieving anything."
+    },
+    {
+        "alias": "gibbs_445_148",
+        "generated_moral": "Beware of flattery and deceit.",
+        "original_moral": "Stay vigilant and think before you speak."
+    },
+    {
+        "alias": "gibbs_447_146",
+        "generated_moral": "Betrayal and treachery will ultimately lead to one's own downfall.",
+        "original_moral": "Take pleasure when thieves destroy themselves."
+    },
+    {
+        "alias": "gibbs_448_398",
+        "generated_moral": "Do not trust advice from those who stand to gain from it.",
+        "original_moral": "Distrust advice from someone who stands to gain."
+    },
+    {
+        "alias": "gibbs_452_269",
+        "generated_moral": "Familiarity breeds confidence.",
+        "original_moral": "Familiarity makes it easy to confront even frightening situations."
+    },
+    {
+        "alias": "gibbs_453_17",
+        "generated_moral": "Flattery and cunning can outwit malice.",
+        "original_moral": "Someone who plots against others falls into his own trap."
+    },
+    {
+        "alias": "gibbs_454_593",
+        "generated_moral": "Empty efforts yield no reward.",
+        "original_moral": "Beware of those who appear busy but achieve little of value."
+    },
+    {
+        "alias": "gibbs_455_270",
+        "generated_moral": "Do not let fear of the unknown overpower your judgment.",
+        "original_moral": "Imaginary fears are the worst."
+    },
+    {
+        "alias": "gibbs_456_490",
+        "generated_moral": "It is wise to heed the advice of those who see danger ahead.",
+        "original_moral": "People who stubbornly cling to unwise choices lose everything before they know it."
+    },
+    {
+        "alias": "gibbs_457_139",
+        "generated_moral": "Harm set, harm get.",
+        "original_moral": "People who do harm to others destroy themselves in the bargain."
+    },
+    {
+        "alias": "gibbs_459_12",
+        "generated_moral": "The misfortunes of the powerful can have dire consequences for the weak.",
+        "original_moral": "Poor folk suffer when the high and mighty are at war with one another."
+    },
+    {
+        "alias": "gibbs_461_54",
+        "generated_moral": "Do not rely on those who cannot truly help.",
+        "original_moral": "When you need someone to lend a hand, mere words are no help at all."
+    },
+    {
+        "alias": "gibbs_462_445",
+        "generated_moral": "Look before you leap.",
+        "original_moral": "Look before you leap."
+    },
+    {
+        "alias": "gibbs_463_522",
+        "generated_moral": "Every gift comes with its own burdens.",
+        "original_moral": "Easy gains often come with hidden costs and hardships."
+    },
+    {
+        "alias": "gibbs_467_157",
+        "generated_moral": "Harm set, harm get.",
+        "original_moral": "The things that a person does to others will happen to him in turn."
+    },
+    {
+        "alias": "gibbs_468_512",
+        "generated_moral": "True dignity lies in strength, not in outward appearances.",
+        "original_moral": "Bear that those who are inferior to you in merit should be like you in outside appearances."
+    },
+    {
+        "alias": "gibbs_471_49",
+        "generated_moral": "Choose your friends wisely, for their strengths may not be your own.",
+        "original_moral": "Beware of enterprizes where the risks are not equal."
+    },
+    {
+        "alias": "gibbs_472_53",
+        "generated_moral": "Choose your allies wisely.",
+        "original_moral": "Do not expect to be defended by someone who cannot offer any protection."
+    },
+    {
+        "alias": "gibbs_475_456",
+        "generated_moral": "Do not seek safety in one danger to avoid another.",
+        "original_moral": "Sometimes, the greatest threats come from those you trust."
+    },
+    {
+        "alias": "gibbs_476_257",
+        "generated_moral": "Do not give away what you cannot afford to lose.",
+        "original_moral": "People who involuntarily have their property taken from them often pretend that they made a gift of it voluntarily."
+    },
+    {
+        "alias": "gibbs_477_511",
+        "generated_moral": "Be content with your own strengths and limitations.",
+        "original_moral": "It is often the case that people are greedy for things which they think will bring them honour, but which only result in their death and destruction."
+    },
+    {
+        "alias": "gibbs_479_177",
+        "generated_moral": "He who plots harm for others often falls into his own trap.",
+        "original_moral": "Those who scheme against others may ultimately fall victim to their own plots."
+    },
+    {
+        "alias": "gibbs_480_131",
+        "generated_moral": "A bird in the hand is worth two in the bush.",
+        "original_moral": "Do not neglect small advantages in hopes of better ones."
+    },
+    {
+        "alias": "gibbs_481_433",
+        "generated_moral": "Greed can lead to loss instead of gain.",
+        "original_moral": "People who grasp at more than they need lose the little that they held in their hands."
+    },
+    {
+        "alias": "gibbs_482_441",
+        "generated_moral": "Beware of nurturing what may bring you harm.",
+        "original_moral": "We should never put our trust in a wicked man, even if he seems to be completely innocuous."
+    },
+    {
+        "alias": "gibbs_483_562",
+        "generated_moral": "Do not overestimate your own worth.",
+        "original_moral": "Vanity can blind one to their true worth in the eyes of others."
+    },
+    {
+        "alias": "gibbs_484_520",
+        "generated_moral": "Intelligence is not measured by stature.",
+        "original_moral": "Physical stature does not guarantee wisdom or intelligence."
+    },
+    {
+        "alias": "gibbs_485_474",
+        "generated_moral": "Honesty is the best policy.",
+        "original_moral": "Honesty is the best policy."
+    },
+    {
+        "alias": "gibbs_486_476",
+        "generated_moral": "Do not make promises you do not intend to keep.",
+        "original_moral": "The promises of the greedy are often empty and insincere."
+    },
+    {
+        "alias": "gibbs_489_561",
+        "generated_moral": "Do not sacrifice long-term gains for short-term needs.",
+        "original_moral": "When you lie, you often have to expand the lie."
+    },
+    {
+        "alias": "gibbs_490_471",
+        "generated_moral": "Moderation in all things is wise.",
+        "original_moral": "When people suffer misfortune because of their own foolishness, they often blame the gods."
+    },
+    {
+        "alias": "gibbs_491_208",
+        "generated_moral": "Pride often precedes a fall.",
+        "original_moral": "Life's disasters can often bring boastful and presumptuous people back down to earth."
+    },
+    {
+        "alias": "gibbs_492_280",
+        "generated_moral": "Great expectations can lead to small results.",
+        "original_moral": "Don't promise big things if you can't deliver."
+    },
+    {
+        "alias": "gibbs_494_170",
+        "generated_moral": "Deceit will not go unpunished, for justice is swift to those who provoke it.",
+        "original_moral": "There is no fixed day on which wicked people are punished."
+    },
+    {
+        "alias": "gibbs_497_399",
+        "generated_moral": "Do not pretend to be generous when you have nothing to lose.",
+        "original_moral": "Nobody believes people who are inherently wicked, even if they pretend to be good-natured."
+    },
+    {
+        "alias": "gibbs_499_372",
+        "generated_moral": "Pride comes before a fall.",
+        "original_moral": "Each man makes his reputation in the field which is his specialty."
+    },
+    {
+        "alias": "gibbs_501_574",
+        "generated_moral": "Embrace what you cannot change and find harmony in it.",
+        "original_moral": "Acceptance can lead to unexpected harmony."
+    },
+    {
+        "alias": "gibbs_502_366",
+        "generated_moral": "Treat others as you would like to be treated, for roles may reverse.",
+        "original_moral": "People who have been judged in the past can later on be in a position to judge their former teachers."
+    },
+    {
+        "alias": "gibbs_503_8",
+        "generated_moral": "Better to endure hardship than to seek freedom unwisely.",
+        "original_moral": "It is not the place, nor the condition, but the mind alone that is responsible for our happiness."
+    },
+    {
+        "alias": "gibbs_505_110",
+        "generated_moral": "Beware of trusting the deceitful, for they may repay kindness with treachery.",
+        "original_moral": "Do not ever trust your enemy. Always protect yourself from him, even if he comes to you humble and supplicating."
+    },
+    {
+        "alias": "gibbs_506_356",
+        "generated_moral": "Do not let distractions lead you away from your true purpose.",
+        "original_moral": "Do not let anything turn you from your purpose."
+    },
+    {
+        "alias": "gibbs_507_301",
+        "generated_moral": "Caution and discernment are the best safeguards against deception.",
+        "original_moral": "A hypocrite can usually be found out."
+    },
+    {
+        "alias": "gibbs_508_334",
+        "generated_moral": "Do not overreach beyond your natural limits.",
+        "original_moral": "Every man should be content to mind his own business."
+    },
+    {
+        "alias": "gibbs_511_33",
+        "generated_moral": "Beware of helping those who may harm you.",
+        "original_moral": "Hypocritical speeches are easily seen through."
+    },
+    {
+        "alias": "gibbs_512_122",
+        "generated_moral": "What is useful to one may be harmful to another.",
+        "original_moral": "The safeguards of virtue are hateful to those with evil intentions."
+    },
+    {
+        "alias": "gibbs_513_431",
+        "generated_moral": "Do not be deceived by appearances.",
+        "original_moral": "Caution is far superior to reckless haste and hurry."
+    },
+    {
+        "alias": "gibbs_515_428",
+        "generated_moral": "Greed can lead to one's downfall.",
+        "original_moral": "People are willing to risk their lives for the sake of some petty profit."
+    },
+    {
+        "alias": "gibbs_515_428_2",
+        "generated_moral": "Innocence does not always protect one from harm.",
+        "original_moral": "When your adversary is also your judge, don't bother arguing."
+    },
+    {
+        "alias": "gibbs_516_108",
+        "generated_moral": "Flattery can bring rewards, but honesty may come with a price.",
+        "original_moral": "Those who thrive on deception often retaliate against those who speak the truth."
+    },
+    {
+        "alias": "gibbs_518_70",
+        "generated_moral": "Kindness is never wasted.",
+        "original_moral": "No act of kindness, no matter how small, is ever wasted"
+    },
+    {
+        "alias": "gibbs_519_229",
+        "generated_moral": "It is one thing to make a promise, and another to keep it.",
+        "original_moral": "Be careful what you wish for; your wish may be granted."
+    },
+    {
+        "alias": "gibbs_520_169",
+        "generated_moral": "The wrongdoer cannot complain about being wronged.",
+        "original_moral": "Things you acquire through evil means can be taken from you by evil means."
+    },
+    {
+        "alias": "gibbs_523_347",
+        "generated_moral": "Do not strive to be what you are not.",
+        "original_moral": "You will hurt yourself and accomplish nothing if you try to imitate someone who is far better than you are."
+    },
+    {
+        "alias": "gibbs_524_514",
+        "generated_moral": "The greatest gifts are not always the most obvious.",
+        "original_moral": "The greatest gifts are often overlooked in favor of envying others."
+    },
+    {
+        "alias": "gibbs_525_432",
+        "generated_moral": "Removing the source of your troubles may lead to greater hardships.",
+        "original_moral": "People often make plans that turn out to be to their own disadvantage."
+    },
+    {
+        "alias": "gibbs_526_318",
+        "generated_moral": "Do not rely on those who cannot foresee their own misfortunes.",
+        "original_moral": "Someone who cannot manage his own affairs is not qualified to give advice to his neighbours."
+    },
+    {
+        "alias": "gibbs_528_554",
+        "generated_moral": "Choose your companions wisely, for not everyone has your best interests at heart.",
+        "original_moral": "Marrying someone unworthy can lead to a tarnished reputation."
+    },
+    {
+        "alias": "gibbs_529_407",
+        "generated_moral": "Wealth unused might as well not exist.",
+        "original_moral": "The true value of money is not in its possession but in its use."
+    },
+    {
+        "alias": "gibbs_530_260",
+        "generated_moral": "Boasting of false abilities reveals true weaknesses.",
+        "original_moral": "Boast of one thing and you will be found lacking in that and a few other things as well."
+    },
+    {
+        "alias": "gibbs_531_261",
+        "generated_moral": "Pride can lead to greater misfortune.",
+        "original_moral": "A sinful mind can even change a person's nature, causing it to be impaired."
+    },
+    {
+        "alias": "gibbs_533_448",
+        "generated_moral": "Do not discard something valuable because of a minor flaw.",
+        "original_moral": "Those who avoid hardship may miss out on valuable rewards."
+    },
+    {
+        "alias": "gibbs_534_497",
+        "generated_moral": "Excessive affection can be as harmful as neglect.",
+        "original_moral": "The best intentions will not always ensure success."
+    },
+    {
+        "alias": "gibbs_535_496",
+        "generated_moral": "Indulgence in small wrongs leads to greater evils.",
+        "original_moral": "Tear out vice by the roots and the branches will wither away."
+    },
+    {
+        "alias": "gibbs_537_63",
+        "generated_moral": "When enemies fight, others may seize the opportunity.",
+        "original_moral": "In conflicts between powerful parties, bystanders may suffer unintended consequences."
+    },
+    {
+        "alias": "gibbs_538_298",
+        "generated_moral": "Cleverness and experience can see through deception.",
+        "original_moral": "Appearances can be deceiving."
+    },
+    {
+        "alias": "gibbs_540_167",
+        "generated_moral": "Falsehoods will eventually catch up with the deceiver.",
+        "original_moral": "If often happens that even honest people do not hesitate to persecute someone who has slandered them."
+    },
+    {
+        "alias": "gibbs_541_411",
+        "generated_moral": "Riches invite trouble, while simplicity brings peace.",
+        "original_moral": "There is little risk in being poor, while being rich can get you into trouble."
+    },
+    {
+        "alias": "gibbs_542_252",
+        "generated_moral": "Self-deception leads to public humiliation.",
+        "original_moral": "There's no reading of ourselves but with other mans eyes."
+    },
+    {
+        "alias": "gibbs_543_505",
+        "generated_moral": "The past can cast long shadows on the present.",
+        "original_moral": "When people feel grief for their misfortunes, they avoid the place where that grief overtook them."
+    },
+    {
+        "alias": "gibbs_544_183",
+        "generated_moral": "Gentle persuasion is more effective than force.",
+        "original_moral": "Persuasion is better than Force."
+    },
+    {
+        "alias": "gibbs_547_572",
+        "generated_moral": "The memory of a good deed lingers long after the deed itself is done.",
+        "original_moral": "The memory of a good deed lives."
+    },
+    {
+        "alias": "gibbs_548_576",
+        "generated_moral": "Lust can lead to shameful actions and deceit.",
+        "original_moral": "People often disguise their selfish desires as practical needs to justify their actions."
+    },
+    {
+        "alias": "gibbs_549_362",
+        "generated_moral": "Those who try to deceive both sides may end up trusted by neither.",
+        "original_moral": "Half-truths in some cases, are foul, and dishonest; in others, laudable; and in some again, not only honest, but necessary."
+    },
+    {
+        "alias": "gibbs_551_76",
+        "generated_moral": "Kindness is remembered, and mercy is repaid.",
+        "original_moral": "People who have been treated with contempt repay the deed in kind."
+    },
+    {
+        "alias": "gibbs_553_134",
+        "generated_moral": "Do not take to heart the actions of those who quarrel even among themselves.",
+        "original_moral": "A wise person readily tolerates the insolence of strangers when he sees those same strangers mistreating one another."
+    },
+    {
+        "alias": "gibbs_554_577",
+        "generated_moral": "Grief can be fleeting, and loyalty may waver in the face of new desires.",
+        "original_moral": "Temptation can lead even the most virtuous individuals to compromise their integrity and values."
+    },
+    {
+        "alias": "gibbs_556_42",
+        "generated_moral": "The greatest harm often comes from within.",
+        "original_moral": "The bad things that strangers do to you are never as terrible as the things done to you by the members of your own family."
+    },
+    {
+        "alias": "gibbs_557_284",
+        "generated_moral": "Do not expect others to perform beyond their nature.",
+        "original_moral": "Some people will agree to do things under compulsion that they are not willing to do as a favour."
+    },
+    {
+        "alias": "gibbs_558_38",
+        "generated_moral": "Beware of trusting those with a history of wrongdoing.",
+        "original_moral": "One should never trust those with a history of deceit."
+    },
+    {
+        "alias": "gibbs_560_538",
+        "generated_moral": "One should not reject a solution simply because it is associated with the origin of the problem.",
+        "original_moral": "No one gladly revisits a place where they got hurt."
+    },
+    {
+        "alias": "gibbs_566_391",
+        "generated_moral": "Envy blinds us to our own faults and the true nature of others.",
+        "original_moral": "The unjust man is envious of anyone else's good fortune."
+    },
+    {
+        "alias": "gibbs_567_460",
+        "generated_moral": "Greed can lead to one's downfall.",
+        "original_moral": "Desire things you don't understand and you accept the consequences."
+    },
+    {
+        "alias": "gibbs_568_359",
+        "generated_moral": "You cannot escape your own nature.",
+        "original_moral": "A change of place does not make you a saint."
+    },
+    {
+        "alias": "gibbs_569_192",
+        "generated_moral": "Enduring qualities are more valuable than fleeting beauty.",
+        "original_moral": "Fair weather friends are not worth much."
+    },
+    {
+        "alias": "gibbs_572_523",
+        "generated_moral": "Ill-gotten gains will bring about their own punishment.",
+        "original_moral": "Sometimes, someone that you yourself have supported often proves to be your worst enemy."
+    },
+    {
+        "alias": "gibbs_573_543",
+        "generated_moral": "People can become accustomed to unpleasant things over time.",
+        "original_moral": "Not all advice is wise."
+    },
+    {
+        "alias": "gibbs_574_544",
+        "generated_moral": "Habit dulls the senses.",
+        "original_moral": "Familiarity can alleviate seemingly intractable problems."
+    },
+    {
+        "alias": "gibbs_575_258",
+        "generated_moral": "If you don't like the consequences, avoid the cause.",
+        "original_moral": "Do not blame others."
+    },
+    {
+        "alias": "gibbs_576_92",
+        "generated_moral": "True bravery is shown in action, not in words.",
+        "original_moral": "Courage in words means nothing if you flee in danger."
+    },
+    {
+        "alias": "gibbs_577_227",
+        "generated_moral": "Do not threaten others with what you cannot deliver.",
+        "original_moral": "That is how life is: we must put up with less serious losses in order to avoid worse ones."
+    },
+    {
+        "alias": "gibbs_580_528",
+        "generated_moral": "Modesty cannot coexist with unchecked desire.",
+        "original_moral": "Modesty and carnal love cannot survive together."
+    },
+    {
+        "alias": "gibbs_582_78",
+        "generated_moral": "Do not expect gratitude from those who do not understand your sacrifices.",
+        "original_moral": "Appetite blinds men to their surroundings"
+    },
+    {
+        "alias": "gibbs_585_35",
+        "generated_moral": "Those who teach others to do wrong may find themselves the victims of their own lessons.",
+        "original_moral": "False men cannot be trusted."
+    },
+    {
+        "alias": "gibbs_587_161",
+        "generated_moral": "Better to endure hardship than to destroy oneself in seeking revenge.",
+        "original_moral": "Some may choose mutual destruction over continued suffering."
+    },
+    {
+        "alias": "gibbs_588_135",
+        "generated_moral": "Even the best gifts are tainted when they come from a deceitful source.",
+        "original_moral": "Even the favours of wicked people are frightening."
+    },
+    {
+        "alias": "gibbs_589_316",
+        "generated_moral": "It's easier to foresee the fate of others than to foresee one's own.",
+        "original_moral": "Those who neglect their own affairs while meddling in others' lives often reveal their own shortcomings."
+    },
+    {
+        "alias": "gibbs_590_262",
+        "generated_moral": "What is most admired is not always most useful.",
+        "original_moral": "What is most truly valuable is often underrated."
+    },
+    {
+        "alias": "gibbs_595_508",
+        "generated_moral": "Contentment with one's own home is a blessing.",
+        "original_moral": "People often prefer to live simply at home than to live lavishly at someone else's house."
+    },
+    {
+        "alias": "gibbs_598_378",
+        "generated_moral": "Self-interest should not be mistaken for altruism.",
+        "original_moral": "Those who act in their own self-interest while pretending to help others will not earn gratitude."
+    },
+    {
+        "alias": "gibbs_599_315",
+        "generated_moral": "Those who deceive others will eventually be caught in their own lies.",
+        "original_moral": "People often make extravagant promises which they are completely unable to carry out."
+    },
+    {
+        "alias": "gibbs_fixed_28",
+        "generated_moral": "Be careful what you wish for, as things can always get worse.",
+        "original_moral": "Bad situations rarely get better."
+    },
+    {
+        "alias": "gibbs_fixed_127",
+        "generated_moral": "Prepare for the unexpected, for not all plans go as intended.",
+        "original_moral": "Those who work hard to gather resources may find their efforts undone by the greed of others."
+    },
+    {
+        "alias": "gibbs_fixed_163",
+        "generated_moral": "Do not begrudge others what you cannot enjoy yourself.",
+        "original_moral": "Some begrudge others what they cannot enjoy themselves."
+    },
+    {
+        "alias": "gibbs_fixed_266",
+        "generated_moral": "Boasting of one's strength is futile when it is not matched by action.",
+        "original_moral": "Do not overestimate yourself."
+    },
+    {
+        "alias": "gibbs_fixed_313",
+        "generated_moral": "Deception often leads to one's own downfall.",
+        "original_moral": "Be yourself and don't pretend to be someone you're not."
+    },
+    {
+        "alias": "gibbs_fixed_282",
+        "generated_moral": "Do not rely on the empty threats of others.",
+        "original_moral": "Do not believe everything you hear."
+    },
+    {
+        "alias": "gibbs_noted_60",
+        "generated_moral": "Unity is strength, division is weakness.",
+        "original_moral": "Unity is mankind's greatest good, while dissension is a weak and slavish thing"
+    },
+    {
+        "alias": "gibbs_noted_152",
+        "generated_moral": "Those who deceive others may end up deceiving themselves.",
+        "original_moral": "You can fool someone only so many times."
+    },
+    {
+        "alias": "gibbs_noted_394",
+        "generated_moral": "Honesty is not always rewarded, but it remains a virtue.",
+        "original_moral": "Telling the truth can sometimes be dangerous"
+    },
+    {
+        "alias": "gibbs_noted_7",
+        "generated_moral": "Endure hardship with patience, for rash actions may lead to greater troubles.",
+        "original_moral": "You should not add one problem to another."
+    },
+    {
+        "alias": "gibbs_noted_518",
+        "generated_moral": "Nothing is perfect in the eyes of a faultfinder.",
+        "original_moral": "Try to make something, and do not let envy pass judgment on it. Nothing is entirely satisfactory to the dishonest."
+    },
+    {
+        "alias": "gibbs_noted_464",
+        "generated_moral": "Heaven helps those who help themselves.",
+        "original_moral": "People adjust their beliefs based on what is profitable for them."
+    },
+    {
+        "alias": "gibbs_noted_565",
+        "generated_moral": "Things that are meant to be left behind should not be allowed to lead.",
+        "original_moral": "Unresolved issues can resurface when least expected."
+    },
+    {
+        "alias": "gibbs_noted_468",
+        "generated_moral": "Fortune favors the bold and the patient.",
+        "original_moral": "Fortune can occasionally bestow favours that exceed a person's hopes and expectations."
+    },
+    {
+        "alias": "gibbs_noted_483",
+        "generated_moral": "Do not attribute your fortune to false causes.",
+        "original_moral": "Only a man who is out of his mind and hated by the gods delights in ugly things as if they were beautiful."
+    },
+    {
+        "alias": "gibbs_noted_590",
+        "generated_moral": "Appearances can be deceiving; true worth is revealed through actions.",
+        "original_moral": "It is difficult to truly know a person."
+    },
+    {
+        "alias": "gibbs_noted_274",
+        "generated_moral": "Do not make hasty decisions based on unreliable signs.",
+        "original_moral": "Don't draw a conclusion based on a single observation."
+    },
+    {
+        "alias": "gibbs_noted_215",
+        "generated_moral": "Those who avoid work may face a harsher fate.",
+        "original_moral": "He laughs best that laughs last."
+    },
+    {
+        "alias": "gibbs_noted_375",
+        "generated_moral": "Actions speak louder than words.",
+        "original_moral": "One is known by deeds, not by words."
+    },
+    {
+        "alias": "gibbs_noted_253",
+        "generated_moral": "Beauty is in the eye of the beholder.",
+        "original_moral": "Beauty is in the eyes of the beholder."
+    },
+    {
+        "alias": "gibbs_noted_212",
+        "generated_moral": "Bad deeds bring shame, not honor.",
+        "original_moral": "Notoriety is often mistaken for fame."
+    },
+    {
+        "alias": "gibbs_noted_225",
+        "generated_moral": "Those who complain the loudest often do the least work.",
+        "original_moral": "They complain most who suffer least."
+    },
+    {
+        "alias": "gibbs_noted_446",
+        "generated_moral": "It is better to face a known danger than an unknown one.",
+        "original_moral": "Do not be in a hurry to change one evil for another."
+    },
+    {
+        "alias": "gibbs_noted_489",
+        "generated_moral": "Beware of those who serve with hidden motives.",
+        "original_moral": "Overconfidence often leads people into danger."
+    },
+    {
+        "alias": "gibbs_noted_3",
+        "generated_moral": "Better to be free and hungry than a well-fed slave.",
+        "original_moral": "There is no wealth greater than liberty."
+    },
+    {
+        "alias": "gibbs_noted_220",
+        "generated_moral": "Do not involve yourself in the disputes of others without invitation.",
+        "original_moral": "Some would rather fight than not."
+    },
+    {
+        "alias": "gibbs_noted_312",
+        "generated_moral": "Do not let compassion blind you to your own interests.",
+        "original_moral": "Be yourself and don't pretend to be someone you're not."
+    },
+    {
+        "alias": "gibbs_noted_341",
+        "generated_moral": "Do not strive to imitate others beyond your own abilities.",
+        "original_moral": "Don't take on more than you can accomplish."
+    },
+    {
+        "alias": "gibbs_noted_276",
+        "generated_moral": "Do not blame others for misfortunes caused by external forces.",
+        "original_moral": "The wrong application can often turn things which are useful by nature into something worse, so that they seem to be useless."
+    },
+    {
+        "alias": "gibbs_noted_295",
+        "generated_moral": "Cunning and strategy can outwit even the cleverest adversaries.",
+        "original_moral": "Beware the sort of person who uses tricks."
+    },
+    {
+        "alias": "gibbs_noted_493",
+        "generated_moral": "Unity is strength.",
+        "original_moral": "Union gives strength."
+    },
+    {
+        "alias": "gibbs_noted_452",
+        "generated_moral": "Resourcefulness can be a powerful defense against danger.",
+        "original_moral": "Where force is not enough, cleverness must be used instead."
+    },
+    {
+        "alias": "gibbs_noted_164",
+        "generated_moral": "Selfishness leads to a lack of compassion and generosity.",
+        "original_moral": "A greedy man does not gladly give anything away, even when he has enough for himself."
+    },
+    {
+        "alias": "gibbs_noted_385",
+        "generated_moral": "Someone who wants to help his friend must give him what is essential and appropriate.",
+        "original_moral": "Someone who wants to help his friend must give him what is essential and appropriate."
+    },
+    {
+        "alias": "gibbs_noted_462",
+        "generated_moral": "Be careful what you wish for, as it may come true in unexpected ways.",
+        "original_moral": "Do not ask for more than you deserve."
+    },
+    {
+        "alias": "gibbs_noted_425",
+        "generated_moral": "Excess leads to ruin.",
+        "original_moral": "Indulgence in luxuries can lead to peril."
+    },
+    {
+        "alias": "gibbs_noted_311",
+        "generated_moral": "Beware of false friends who offer help with hidden motives.",
+        "original_moral": "A man should be put to the test before you put your trust in him."
+    },
+    {
+        "alias": "gibbs_noted_254",
+        "generated_moral": "Flattery can deceive those who choose to be deceived.",
+        "original_moral": "The things which bring us pleasure can often be hazardous as well."
+    },
+    {
+        "alias": "gibbs_noted_221",
+        "generated_moral": "Circumstances often embolden the weak.",
+        "original_moral": "No one should boast when his prowess is a matter of mere circumstance."
+    },
+    {
+        "alias": "gibbs_noted_541",
+        "generated_moral": "True satisfaction comes from pleasing those who are worthy of respect.",
+        "original_moral": "No curse weighs more heavily than a guilty conscience."
+    },
+    {
+        "alias": "perry_33",
+        "generated_moral": "Promises made in desperation are often forgotten when the crisis has passed.",
+        "original_moral": "People are often quick to make promises, but they do not really expect to have to fulfill them."
+    },
+    {
+        "alias": "perry_69",
+        "generated_moral": "Those who adapt to the times will emerge unscathed.",
+        "original_moral": "Those who adapt to the times will emerge unscathed."
+    },
+    {
+        "alias": "perry_84",
+        "generated_moral": "Different circumstances call for different reactions.",
+        "original_moral": "It is easy to be brave when there is no danger."
+    },
+    {
+        "alias": "perry_139",
+        "generated_moral": "Love can render one vulnerable to exploitation.",
+        "original_moral": "Love can blind even the wildest."
+    },
+    {
+        "alias": "perry_193",
+        "generated_moral": "You are judged by the company you keep.",
+        "original_moral": "You are judged by the company you keep."
+    },
+    {
+        "alias": "perry_279",
+        "generated_moral": "Your actions will reveal the truth, even if words do not.",
+        "original_moral": "Do not attempt to hide things which cannot be hid."
+    },
+    {
+        "alias": "perry_321",
+        "generated_moral": "Lead by example, not by words alone.",
+        "original_moral": "Example is more powerful than precept."
+    },
+    {
+        "alias": "perry_323",
+        "generated_moral": "Respect and reverence cannot be demanded in times of need if they were not given in times of plenty.",
+        "original_moral": "We must make friends in prosperity if we would have their help in adversity."
+    },
+    {
+        "alias": "perry_350",
+        "generated_moral": "No arguments will give courage to the coward.",
+        "original_moral": "A coward by nature will always be a coward."
+    },
+    {
+        "alias": "perry_357",
+        "generated_moral": "Pretending to be what you are not can lead to your downfall.",
+        "original_moral": "Do not be what you are not, nor pretend to be what you are not"
+    },
+    {
+        "alias": "perry_391",
+        "generated_moral": "Beware of the intentions behind false sympathy.",
+        "original_moral": "The word of a wicked man can never be trusted."
+    },
+    {
+        "alias": "perry_393",
+        "generated_moral": "Do not let envy lead you to forsake a safe and beneficial partnership.",
+        "original_moral": "It is better to serve in safety than to rule in peril."
+    },
+    {
+        "alias": "perry_394",
+        "generated_moral": "One good turn deserves another.",
+        "original_moral": "The man who treats others well is rewarded by gratitude."
+    },
+    {
+        "alias": "perry_396",
+        "generated_moral": "Do not judge value by appearance alone.",
+        "original_moral": "Pay attention to deeds, not words."
+    },
+    {
+        "alias": "perry_398",
+        "generated_moral": "True nature will reveal itself in times of peril.",
+        "original_moral": "Gentle words can often be helpful."
+    },
+    {
+        "alias": "perry_399",
+        "generated_moral": "The reward is not worth the risk if the cost is too high.",
+        "original_moral": "Trouble awaits you if you pursue ill-gotten gains."
+    },
+    {
+        "alias": "perry_418",
+        "generated_moral": "Cunning and deceit can outwit the unwary.",
+        "original_moral": "Every tale is not to be believed."
+    },
+    {
+        "alias": "perry_485",
+        "generated_moral": "Beware of false promises from those who seek power.",
+        "original_moral": "The person who turns to a dishonest scoundrel for help in times of trouble will be ruined, not rescued."
+    },
+    {
+        "alias": "perry_500",
+        "generated_moral": "Do not act on hearsay without seeking the truth.",
+        "original_moral": "It is dangerous to believe a story, and dangerous not to believe it."
+    },
+    {
+        "alias": "perry_511",
+        "generated_moral": "True wisdom lies in understanding the nature of others.",
+        "original_moral": "Often there is more good to be found in one man than in a crowd of people."
+    },
+    {
+        "alias": "perry_574",
+        "generated_moral": "Ignoring danger does not make it disappear.",
+        "original_moral": "If you don't speak out for others, there will be nobody left to speak out for you."
+    },
+    {
+        "alias": "perry_575",
+        "generated_moral": "Do not be deceived by appearances.",
+        "original_moral": "Tears don't always signify pity."
+    },
+    {
+        "alias": "perry_577",
+        "generated_moral": "Do not mock others without understanding their plight.",
+        "original_moral": "People with excellent qualities are often insulted by their inferiors."
+    },
+    {
+        "alias": "perry_578",
+        "generated_moral": "The tools of violence bring loss to many.",
+        "original_moral": "A bad man can come to ruin, but he is able to harm many other people first."
+    },
+    {
+        "alias": "phaedrus_0",
+        "generated_moral": "The tyrant will always find a pretext for his tyranny.",
+        "original_moral": "Any excuse will serve a tyrant."
+    },
+    {
+        "alias": "phaedrus_42",
+        "generated_moral": "Do not judge by appearances alone.",
+        "original_moral": "Don't judge character by appearance."
+    },
+    {
+        "alias": "phaedrus_45",
+        "generated_moral": "Better to starve free than be a fat slave.",
+        "original_moral": "There is nothing more valuable than liberty."
+    },
+    {
+        "alias": "phaedrus_61",
+        "generated_moral": "Revenge can lead to one's own downfall.",
+        "original_moral": "It is better to be injured with impunity, than to put ourselves in the power of another."
+    },
+    {
+        "alias": "phaedrus_63",
+        "generated_moral": "Pride often leads to downfall.",
+        "original_moral": "Humble commonalty easily finds safety in obscurity."
+    },
+    {
+        "alias": "phaedrus_67",
+        "generated_moral": "We are quick to judge others but slow to see our own faults.",
+        "original_moral": "We are not able to see our own faults: but as soon as others make a slip, we are ready to censure."
+    },
+    {
+        "alias": "phaedrus_74",
+        "generated_moral": "Those who send unworthy representatives must bear the consequences of their choices.",
+        "original_moral": "Choosing unworthy representatives can lead to humiliation and ongoing disrespect for the entire group."
+    },
+    {
+        "alias": "phaedrus_fixed_fixed_0",
+        "generated_moral": "Be content with what you have, lest you invite greater misfortune.",
+        "original_moral": "Better to endure a small hardship than risk a greater one."
+    },
+    {
+        "alias": "phaedrus_fixed_fixed_19",
+        "generated_moral": "In times of fortune, remain humble and cautious.",
+        "original_moral": "Life is a mixture of grief and joy."
+    },
+    {
+        "alias": "phaedrus_fixed_fixed_23",
+        "generated_moral": "Beware of gifts that come with hidden dangers.",
+        "original_moral": "Avoid the gain that exposes to hazard."
+    },
+    {
+        "alias": "phaedrus_fixed_fixed_28",
+        "generated_moral": "Be content with your own gifts and limitations.",
+        "original_moral": "We must not require what is unreasonable."
+    },
+    {
+        "alias": "phaedrus_fixed_fixed_30",
+        "generated_moral": "Falsehood has no legs to stand on.",
+        "original_moral": "The essence of authenticity cannot be replicated."
+    },
+    {
+        "alias": "phaedrus_fixed_fixed_32",
+        "generated_moral": "Fortune's gifts are fleeting, and endless desires bring endless woes.",
+        "original_moral": "The meaning is to be considered, not the mere words."
+    },
+    {
+        "alias": "phaedrus_fixed_fixed_46",
+        "generated_moral": "Fortune can change swiftly, and past glories do not guarantee future happiness.",
+        "original_moral": "Whatever happens, we must bear it with equanimity."
+    },
+    {
+        "alias": "la_fontaine_1",
+        "generated_moral": "Balance is essential in all things.",
+        "original_moral": "Don't go to extremes."
+    },
+    {
+        "alias": "australian_folklore_1",
+        "generated_moral": "Those who help others are often rewarded in unexpected ways.",
+        "original_moral": "Kindness is never wasted."
+    },
+    {
+        "alias": "perry_2",
+        "generated_moral": "Even the smallest creature can exact justice.",
+        "original_moral": "The weak may find a way to avenge a wrong."
+    },
+    {
+        "alias": "perry_7",
+        "generated_moral": "Beware of false friends who come in disguise.",
+        "original_moral": "Know your enemies."
+    },
+    {
+        "alias": "perry_12",
+        "generated_moral": "True beauty lies within.",
+        "original_moral": "A fine coat is not always an indication of an attractive mind."
+    },
+    {
+        "alias": "perry_18_2",
+        "generated_moral": "A small gain is better than a large promise.",
+        "original_moral": "A little thing in hand is worth more than a great thing in prospect."
+    },
+    {
+        "alias": "perry_24",
+        "generated_moral": "Greed leads to one's own entrapment.",
+        "original_moral": "Don't be greedy."
+    },
+    {
+        "alias": "perry_40",
+        "generated_moral": "Take care of the present and the future will take care of itself.",
+        "original_moral": "Take care of the little things and the big things will take care of themselves."
+    },
+    {
+        "alias": "perry_47",
+        "generated_moral": "Excess leads to discomfort and regret.",
+        "original_moral": "Avoid overindulgence"
+    },
+    {
+        "alias": "perry_61",
+        "generated_moral": "Give credit where credit is due.",
+        "original_moral": "Everyone is more or less master of his own fate."
+    },
+    {
+        "alias": "perry_104",
+        "generated_moral": "Pride can be humbled by greater power.",
+        "original_moral": "Wit outshines skill."
+    },
+    {
+        "alias": "perry_105",
+        "generated_moral": "Each stage of life is marked by its own distinct qualities.",
+        "original_moral": "Each stage of life has its own gifts."
+    },
+    {
+        "alias": "perry_126",
+        "generated_moral": "Do not place your hopes on false expectations.",
+        "original_moral": "Don't deceive yourself."
+    },
+    {
+        "alias": "perry_143",
+        "generated_moral": "Appearances can be deceiving, so trust your instincts.",
+        "original_moral": "When a man has both an interest and an inclination to betray us, there's no trusting him."
+    },
+    {
+        "alias": "perry_159",
+        "generated_moral": "Even in dire situations, wit can be a powerful ally.",
+        "original_moral": "In times of peril, the truth may be bitter, but it can also be a means of escape."
+    },
+    {
+        "alias": "perry_162",
+        "generated_moral": "Fate finds a way despite our efforts to avoid it.",
+        "original_moral": "Fear of the future can lead to actions that bring about the very fate we seek to avoid."
+    },
+    {
+        "alias": "perry_181",
+        "generated_moral": "Those who refuse to share the burden may end up bearing it alone.",
+        "original_moral": "We must help one another, for if a neighbor falls, their burden will fall on you."
+    },
+    {
+        "alias": "perry_183",
+        "generated_moral": "Freedom is more valuable than comfort.",
+        "original_moral": "The grass is always greener on the other side of the fence."
+    },
+    {
+        "alias": "perry_205",
+        "generated_moral": "Grief is often more genuine than it appears.",
+        "original_moral": "Professional mourners serve those who pay the most."
+    },
+    {
+        "alias": "perry_227",
+        "generated_moral": "Not all places of justice are free from injustice.",
+        "original_moral": "Justice is fickle."
+    },
+    {
+        "alias": "perry_244",
+        "generated_moral": "Newcomers should be humble and respectful of those who came before them.",
+        "original_moral": "Honor the customs of the household you enter."
+    },
+    {
+        "alias": "perry_255",
+        "generated_moral": "Pride comes before a fall.",
+        "original_moral": "No matter how you brag, you can be undone."
+    },
+    {
+        "alias": "perry_260",
+        "generated_moral": "Pride goes before a fall.",
+        "original_moral": "Do not let your fancy make you forget realities."
+    },
+    {
+        "alias": "perry_261",
+        "generated_moral": "Better to face a noble end than fall into the hands of a predator.",
+        "original_moral": "Better to face a known danger than to trust a deceitful promise of safety."
+    },
+    {
+        "alias": "perry_270",
+        "generated_moral": "Do not blame the instrument, but the one who wields it.",
+        "original_moral": "Look at the source when placing the blame."
+    },
+    {
+        "alias": "perry_271",
+        "generated_moral": "Joy and warmth are more cherished than fear and control.",
+        "original_moral": "It is better to be loved than feared."
+    },
+    {
+        "alias": "perry_287",
+        "generated_moral": "When faced with difficult choices, sometimes the best option is not available.",
+        "original_moral": "Foresake the hard when an easier way is available."
+    },
+    {
+        "alias": "perry_295",
+        "generated_moral": "Do not seek answers from those who cannot provide them.",
+        "original_moral": "Even gods may not know everything."
+    },
+    {
+        "alias": "perry_306",
+        "generated_moral": "Do not judge the actions of others when you are guilty of the same.",
+        "original_moral": "Act as you profess to believe."
+    },
+    {
+        "alias": "perry_308",
+        "generated_moral": "True respect is shown through actions, not empty gestures.",
+        "original_moral": "Respect is often better shown by refraining from disrespect."
+    },
+    {
+        "alias": "perry_313",
+        "generated_moral": "Justice may be delayed, but it is never forgotten.",
+        "original_moral": "Sometimes, Wicked people commit crime in haste but are not punished until much later."
+    },
+    {
+        "alias": "perry_314",
+        "generated_moral": "Do not multiply your burdens.",
+        "original_moral": "Watch the actions of your enemy."
+    },
+    {
+        "alias": "perry_320",
+        "generated_moral": "Neglect in times of peace leads to unpreparedness in times of need.",
+        "original_moral": "Care defines ability."
+    },
+    {
+        "alias": "perry_329",
+        "generated_moral": "A life of luxury may come with hidden dangers.",
+        "original_moral": "A humble life free from danger is more valuable than a life of luxury filled with peril."
+    },
+    {
+        "alias": "perry_334",
+        "generated_moral": "Even in times of peace, the wise remain cautious.",
+        "original_moral": "Nature reveals itself."
+    },
+    {
+        "alias": "perry_336",
+        "generated_moral": "Beware of flattery and deceit, for they can lead to one's downfall.",
+        "original_moral": "Never trust a known deceiver."
+    },
+    {
+        "alias": "perry_337",
+        "generated_moral": "Do not neglect old friends for the sake of new acquaintances.",
+        "original_moral": "Do not neglect the loyalty of old friends to please new acquaintances."
+    },
+    {
+        "alias": "perry_344",
+        "generated_moral": "Do not let pride blind you to your true nature.",
+        "original_moral": "Know yourself and your limits."
+    },
+    {
+        "alias": "perry_345",
+        "generated_moral": "Beware of false friends who offer gifts with hidden dangers.",
+        "original_moral": "Flatterers and deceivers are not to be trusted."
+    },
+    {
+        "alias": "perry_349",
+        "generated_moral": "Pride comes before a fall.",
+        "original_moral": "Do not boast lest you be taken down."
+    },
+    {
+        "alias": "perry_348",
+        "generated_moral": "Practice what you preach.",
+        "original_moral": "Trust but verify."
+    },
+    {
+        "alias": "perry_353",
+        "generated_moral": "The mighty are not always victorious; even the small can cause great trouble.",
+        "original_moral": "The great do not always prevail."
+    },
+    {
+        "alias": "perry_355",
+        "generated_moral": "Truth is often abandoned in a world full of deceit.",
+        "original_moral": "Falsehood is with all men."
+    },
+    {
+        "alias": "perry_356",
+        "generated_moral": "Do not undervalue those who protect you.",
+        "original_moral": "Consider all before you judge."
+    },
+    {
+        "alias": "perry_359",
+        "generated_moral": "Do not imitate others without understanding the consequences.",
+        "original_moral": "People that live by example need to look closely at the example they are following."
+    },
+    {
+        "alias": "perry_362",
+        "generated_moral": "Those who are unfit to lead should not seek to do so.",
+        "original_moral": "Know your place."
+    },
+    {
+        "alias": "perry_365",
+        "generated_moral": "Do not trust those who are inherently dangerous.",
+        "original_moral": "Be watchful or all will be lost."
+    },
+    {
+        "alias": "perry_383",
+        "generated_moral": "The path to true freedom is difficult at first but rewarding in the end.",
+        "original_moral": "It is better to endure short-term struggles for long-term benefits than the other way around."
+    },
+    {
+        "alias": "perry_384_2",
+        "generated_moral": "While others fight, a third party may take advantage.",
+        "original_moral": "When fools fight others run away with the prize."
+    },
+    {
+        "alias": "perry_425",
+        "generated_moral": "Desperate times call for desperate measures.",
+        "original_moral": "There is no easy choice during desperate times."
+    },
+    {
+        "alias": "perry_429",
+        "generated_moral": "Do not dwell on past mistakes; focus on moving forward.",
+        "original_moral": "Do not dwell on what has passed."
+    },
+    {
+        "alias": "perry_430",
+        "generated_moral": "Tears are an essential part of the human experience.",
+        "original_moral": "Sadness is a part of life."
+    },
+    {
+        "alias": "perry_437",
+        "generated_moral": "Heed wise counsel before it is too late.",
+        "original_moral": "Destroy the seed of evil, or it will grow up to your ruin."
+    },
+    {
+        "alias": "perry_438",
+        "generated_moral": "It is better to seek a remedy than to dwell on grievances.",
+        "original_moral": "Action is more valuable than arguments."
+    },
+    {
+        "alias": "perry_448",
+        "generated_moral": "One's true nature will always reveal itself.",
+        "original_moral": "Nature reveals itself."
+    },
+    {
+        "alias": "perry_449",
+        "generated_moral": "Do not let temporary circumstances dictate your long-term plans.",
+        "original_moral": "It's easy to put off today what can be done tomorrow."
+    },
+    {
+        "alias": "perry_450",
+        "generated_moral": "Equality cannot exist where power is unevenly distributed.",
+        "original_moral": "Be prepared to defend your position."
+    },
+    {
+        "alias": "perry_454",
+        "generated_moral": "Greed can lead to one's downfall.",
+        "original_moral": "Greed often overreaches itself."
+    },
+    {
+        "alias": "perry_461",
+        "generated_moral": "Do not covet what is not meant for you.",
+        "original_moral": "Be careful what you wish for."
+    },
+    {
+        "alias": "perry_541",
+        "generated_moral": "True merit is proven by overcoming worthy challenges.",
+        "original_moral": "Degrading your opponents only diminishes your own victory."
+    },
+    {
+        "alias": "perry_553",
+        "generated_moral": "The wise know when to yield and when to stand firm.",
+        "original_moral": "Pick your enemies."
+    },
+    {
+        "alias": "perry_557",
+        "generated_moral": "Beware of flattery from those who seek to deceive.",
+        "original_moral": "Flatters are not to be trusted."
+    },
+    {
+        "alias": "perry_581",
+        "generated_moral": "He who seeks to deceive will always be deceived.",
+        "original_moral": "Every tale is not to be believed."
+    },
+    {
+        "alias": "perry_584",
+        "generated_moral": "Pride in false superiority leads to humiliation.",
+        "original_moral": "Value is what others think of you, not what you think of yourself."
+    },
+    {
+        "alias": "perry_723",
+        "generated_moral": "Still waters run deep.",
+        "original_moral": "There is danger in the silent enemy."
+    },
+    {
+        "alias": "abstemius_00",
+        "generated_moral": "True happiness often lies beyond the confines of our comfort zone.",
+        "original_moral": "Our homeland should not be so great loved, humble as it is, with the result that we don't go to other places, when we might be happier elsewhere."
+    },
+    {
+        "alias": "abstemius_0",
+        "generated_moral": "Do not sacrifice long-term benefits for short-term comfort.",
+        "original_moral": "A small inconvenience is compensated for by a greater usefulness."
+    },
+    {
+        "alias": "abstemius_1",
+        "generated_moral": "Treat others as you would like to be treated.",
+        "original_moral": "It's wise to think before we speak."
+    },
+    {
+        "alias": "abstemius_2",
+        "generated_moral": "Do not overestimate your abilities; know your limits.",
+        "original_moral": "A wise person will not attempt anything without having the right means to achieve it."
+    },
+    {
+        "alias": "abstemius_4",
+        "generated_moral": "Innocence and naivety can lead to repeated misfortune.",
+        "original_moral": "Trusting as you wish to be trusted doesn't work between a rogue and an honest person. "
+    },
+    {
+        "alias": "abstemius_5",
+        "generated_moral": "Appearances can be deceiving; true worth lies in one's choices.",
+        "original_moral": "Pride and vanity leads to our downfall."
+    },
+    {
+        "alias": "abstemius_7",
+        "generated_moral": "Do not criticize others for actions you would do yourself if given the chance.",
+        "original_moral": "We should not to conclude that we are allowed to do to other people's things what is permitted to them in their own houses."
+    },
+    {
+        "alias": "abstemius_8",
+        "generated_moral": "Pride comes before a fall.",
+        "original_moral": "The life of the poor is often safer than the life of the rich."
+    },
+    {
+        "alias": "abstemius_9",
+        "generated_moral": "Understand the burdens others carry before passing judgment.",
+        "original_moral": "What we are forced to do by a greater power and necessity is not truly our own action."
+    },
+    {
+        "alias": "abstemius_10",
+        "generated_moral": "What is despised by others may prove to be a blessing in disguise.",
+        "original_moral": "Famous beauties are rarely lucky."
+    },
+    {
+        "alias": "abstemius_11",
+        "generated_moral": "True happiness comes from freedom and peace.",
+        "original_moral": "Do not fear death, as it is the final goodbye to all the troubles, pains, and dangers of life."
+    },
+    {
+        "alias": "abstemius_13",
+        "generated_moral": "Do not mourn the loss of what was never truly yours.",
+        "original_moral": "Beware those who value their gain more than their love."
+    },
+    {
+        "alias": "abstemius_14",
+        "generated_moral": "Do not boast of achievements that are not your own.",
+        "original_moral": "Arrogant fools have no true influence."
+    },
+    {
+        "alias": "abstemius_15",
+        "generated_moral": "Those who command respect often do so through the power of consequence.",
+        "original_moral": "In all disputes, those who keep their opponents afraid of revenge come out best."
+    },
+    {
+        "alias": "abstemius_extra_18",
+        "generated_moral": "Be content with what you have, for others may have less.",
+        "original_moral": "Men would bear their misfortunes more patiently if they considered the ones of others."
+    },
+    {
+        "alias": "abstemius_16",
+        "generated_moral": "Go directly to the source for help.",
+        "original_moral": "The shortest and surest way of doing things is best."
+    },
+    {
+        "alias": "abstemius_17",
+        "generated_moral": "In seeking to escape one danger, we may fall into a greater one.",
+        "original_moral": "When we are avoiding present dangers, we should not fall into even worse peril."
+    },
+    {
+        "alias": "abstemius_18",
+        "generated_moral": "Do not promise what you cannot deliver.",
+        "original_moral": "An alliance with the powerless is futile."
+    },
+    {
+        "alias": "abstemius_19",
+        "generated_moral": "Deception may bring temporary relief, but truth will eventually come to light.",
+        "original_moral": "There is a clever way of joking between seriousness and jest that brings both enjoyment and benefit."
+    },
+    {
+        "alias": "abstemius_20",
+        "generated_moral": "Power and position can cloud one's memory of true friendship.",
+        "original_moral": "Honors change behavior."
+    },
+    {
+        "alias": "abstemius_21",
+        "generated_moral": "Respect your elders, for you too will grow old.",
+        "original_moral": "Do not mock the feelings of old age, as no one can escape them if they go on living."
+    },
+    {
+        "alias": "abstemius_22",
+        "generated_moral": "Be careful what you wish for, as it may come at the wrong time.",
+        "original_moral": "All things are to be done in their own time."
+    },
+    {
+        "alias": "abstemius_23",
+        "generated_moral": "Actions speak louder than words.",
+        "original_moral": "Big talkers are not suited for trust, business, or conversation."
+    },
+    {
+        "alias": "abstemius_28",
+        "generated_moral": "Courage in the face of adversity can turn the tide.",
+        "original_moral": "Putting up with one insult invites another."
+    },
+    {
+        "alias": "abstemius_29",
+        "generated_moral": "People often blame others for their own mistakes.",
+        "original_moral": "Only untrustworthy people blame the consequences of their own actions on others."
+    },
+    {
+        "alias": "abstemius_30",
+        "generated_moral": "Be content with your own pace and avoid envy.",
+        "original_moral": "Embrace your own strengths."
+    },
+    {
+        "alias": "abstemius_31",
+        "generated_moral": "Do not destroy the source of your sustenance.",
+        "original_moral": "Consider the consequences of your actions."
+    },
+    {
+        "alias": "abstemius_32",
+        "generated_moral": "One cannot escape responsibility by delegating cruelty to others.",
+        "original_moral": "What a person does through another is truly their own action."
+    },
+    {
+        "alias": "abstemius_33",
+        "generated_moral": "Fear is often based on misunderstanding.",
+        "original_moral": "Many people fear danger where there is none, and feel safe where there is danger: put things in perspective."
+    },
+    {
+        "alias": "abstemius_34",
+        "generated_moral": "It is better to endure a single injury than to provoke many through rash actions.",
+        "original_moral": "It's better to ignore an insult from one troublemaker than to bring a whole crowd of trouble upon yourself."
+    },
+    {
+        "alias": "abstemius_35",
+        "generated_moral": "Do not let greed make you miss the opportunities at hand.",
+        "original_moral": "Do not trade what might come, which is uncertain, for present opportunities, which can never be regained."
+    },
+    {
+        "alias": "abstemius_36",
+        "generated_moral": "Newcomers often receive more attention than the tried and true.",
+        "original_moral": "Everything pleases at first, but nothing pleases for long."
+    },
+    {
+        "alias": "abstemius_37",
+        "generated_moral": "Endure hardships for the sake of greater rewards.",
+        "original_moral": "We should not be upset by the words of our teachers, since those words are usually the cause of many good things."
+    },
+    {
+        "alias": "abstemius_38",
+        "generated_moral": "Do not mock others' burdens, for you may bear a heavier one.",
+        "original_moral": "It's wise and kind to be considerate of one another, for no one knows their own end."
+    },
+    {
+        "alias": "abstemius_39",
+        "generated_moral": "Freedom is more valuable than comfort.",
+        "original_moral": "There is no wealth greater than liberty."
+    },
+    {
+        "alias": "abstemius_41",
+        "generated_moral": "Appearances can be deceiving.",
+        "original_moral": "True worth should be measured by character and deeds, not by outward appearances."
+    },
+    {
+        "alias": "abstemius_42",
+        "generated_moral": "Do not scorn what you may later need.",
+        "original_moral": "Nothing should be condemned, since there is nothing so worthless and humble that it cannot at some time or another prove to be useful."
+    },
+    {
+        "alias": "abstemius_43",
+        "generated_moral": "A noble death is better than a shameful life.",
+        "original_moral": "It is more honorable to die having achieved noble deeds than to live a life of vice."
+    },
+    {
+        "alias": "abstemius_44",
+        "generated_moral": "Do not count your chickens before they hatch.",
+        "original_moral": "Don't promise more than you can deliver."
+    },
+    {
+        "alias": "abstemius_45",
+        "generated_moral": "True virtue is not driven by profit or loss.",
+        "original_moral": "Many people renounce wicked activities only because they are prevented from conducting them any longer."
+    },
+    {
+        "alias": "abstemius_46",
+        "generated_moral": "Quarreling over the past can leave you with nothing in the present.",
+        "original_moral": "Do not fight with those who are perfectly capable of fighting back."
+    },
+    {
+        "alias": "abstemius_47",
+        "generated_moral": "Consider the consequences of your promises.",
+        "original_moral": "Unequal matches bring misery."
+    },
+    {
+        "alias": "abstemius_48",
+        "generated_moral": "What works for one may not work for another.",
+        "original_moral": "It's foolish to make decisions without understanding the nature of the matter at hand."
+    },
+    {
+        "alias": "abstemius_49",
+        "generated_moral": "Contentment is found in appreciating one's own lot.",
+        "original_moral": "Everyone should be satisfied with their own lot in life, given that disaster awaits us on every side."
+    },
+    {
+        "alias": "abstemius_50",
+        "generated_moral": "Do not mistake noise for true merit.",
+        "original_moral": "When public officials encourage foolishness, it's no surprise if fools try to become public officials."
+    },
+    {
+        "alias": "abstemius_51",
+        "generated_moral": "Pride comes before a fall.",
+        "original_moral": "He who claims any good for himself takes away from the source of all the good he enjoys."
+    },
+    {
+        "alias": "abstemius_52",
+        "generated_moral": "Even the most loyal help will eventually run out if constantly abused.",
+        "original_moral": "We should not expect that our crimes will always go unpunished."
+    },
+    {
+        "alias": "abstemius_53",
+        "generated_moral": "Too many leaders can create more problems than they solve.",
+        "original_moral": "It is better by far to be governed by one chief, than by many."
+    },
+    {
+        "alias": "abstemius_54",
+        "generated_moral": "Be careful what you wish for, as it may not be what you truly desire.",
+        "original_moral": "No one is so loving of a friend that they would not prefer their own good to that of another."
+    },
+    {
+        "alias": "abstemius_55",
+        "generated_moral": "There is a time and place for everything, and each role has its own duties.",
+        "original_moral": "Not all things are suitable for all people."
+    },
+    {
+        "alias": "abstemius_57",
+        "generated_moral": "Ignorance can lead to rejecting necessary help.",
+        "original_moral": "Even beneficial things all appear to be drastic and sure to hurt for those those who are unfamiliar with them and inexperienced."
+    },
+    {
+        "alias": "abstemius_58",
+        "generated_moral": "Beware of those who feign concern but harbor ill intentions.",
+        "original_moral": "Many pretend to be concerned about some people's demise, when however what they want is for it to come quickly."
+    },
+    {
+        "alias": "abstemius_61",
+        "generated_moral": "Be content with your lot, for every season has its burdens.",
+        "original_moral": "Every Season has its own work."
+    },
+    {
+        "alias": "abstemius_62",
+        "generated_moral": "Appearances can be deceiving.",
+        "original_moral": "People are to be judged by their actions, not by their appearance."
+    },
+    {
+        "alias": "abstemius_64",
+        "generated_moral": "Always be prepared to defend yourself against those who may deceive you with false intentions.",
+        "original_moral": "No one can be safe in peace unless they are always ready to face an enemy in case of war."
+    },
+    {
+        "alias": "abstemius_65",
+        "generated_moral": "Do not expect gratitude from the ungrateful.",
+        "original_moral": "Save a Thief from the Gallows, and he'll cut your Throat."
+    },
+    {
+        "alias": "abstemius_66",
+        "generated_moral": "Better a burden of one's own choosing than vulnerability to others.",
+        "original_moral": "Unwanted visits are a nuisance to a peaceful person's life."
+    },
+    {
+        "alias": "abstemius_68",
+        "generated_moral": "Beware of inviting trouble into your home.",
+        "original_moral": "Possession is nine-tenths of the law."
+    },
+    {
+        "alias": "abstemius_69",
+        "generated_moral": "Cunning and strategy can be more effective than speed alone.",
+        "original_moral": "Wisdom is far superior to strength."
+    },
+    {
+        "alias": "abstemius_70",
+        "generated_moral": "Desires may linger, but wisdom lies in knowing one's limitations.",
+        "original_moral": "Many people give up their vices not out of a love for virtue, but because they can no longer continue indulging in them."
+    },
+    {
+        "alias": "abstemius_71",
+        "generated_moral": "Better to be alone than in bad company.",
+        "original_moral": "Better to be alone than in bad company."
+    },
+    {
+        "alias": "abstemius_72",
+        "generated_moral": "Appearances can be deceiving.",
+        "original_moral": "People should not be judged by their appearances, but by their actions."
+    },
+    {
+        "alias": "abstemius_73",
+        "generated_moral": "People quickly lose interest in gossip.",
+        "original_moral": "There is no thing so worthy of wonderment which does not cease to be a miracle with the passage of time."
+    },
+    {
+        "alias": "abstemius_74",
+        "generated_moral": "Betrayal by those we trust is the most grievous of all.",
+        "original_moral": "An enemy in disguise is much more unforgivable than an open enemy."
+    },
+    {
+        "alias": "abstemius_75",
+        "generated_moral": "Pride comes before a fall.",
+        "original_moral": "We should not pick fights with people stronger than we are."
+    },
+    {
+        "alias": "abstemius_76",
+        "generated_moral": "Advice is wasted on those who refuse to listen.",
+        "original_moral": "Men who are wickedly inclined will not stop their vicious behavior, no matter who urges them to do so."
+    },
+    {
+        "alias": "abstemius_77",
+        "generated_moral": "Pride and cruelty lead to one's downfall.",
+        "original_moral": "It is very unwise, even for the greatest of men, to provoke the least, as they may find a way to enact revenge."
+    },
+    {
+        "alias": "abstemius_78",
+        "generated_moral": "Ambition without understanding one's limits can lead to downfall.",
+        "original_moral": "Be content with your lot."
+    },
+    {
+        "alias": "abstemius_79",
+        "generated_moral": "Do not complain about small grievances, for greater misfortunes may follow.",
+        "original_moral": "When people won't listen to reason through kind means, they must be made to understand through harsh ones."
+    },
+    {
+        "alias": "abstemius_80",
+        "generated_moral": "Empty vessels make the most noise.",
+        "original_moral": "Those who complain the most are often the weakest."
+    },
+    {
+        "alias": "abstemius_81",
+        "generated_moral": "True friends reveal themselves in times of need.",
+        "original_moral": "True friends are hard to come by."
+    },
+    {
+        "alias": "abstemius_82",
+        "generated_moral": "Beware of those who praise you for their own gain.",
+        "original_moral": "A false friend is the worst kind of enemy."
+    },
+    {
+        "alias": "abstemius_87_extra",
+        "generated_moral": "Be content with your own gifts and do not covet those of others.",
+        "original_moral": "Be content with your lot."
+    },
+    {
+        "alias": "abstemius_83",
+        "generated_moral": "True worth is not determined by outward appearances.",
+        "original_moral": "Appearances can be deceiving."
+    },
+    {
+        "alias": "abstemius_84",
+        "generated_moral": "Gifts open doors that might otherwise remain closed.",
+        "original_moral": "Money opens all doors."
+    },
+    {
+        "alias": "abstemius_85",
+        "generated_moral": "Excessive indulgence can lead to one's downfall.",
+        "original_moral": "Even the strongest can be brought low by unchecked desires."
+    },
+    {
+        "alias": "abstemius_86",
+        "generated_moral": "Words alone are not always enough to deter wrongdoing.",
+        "original_moral": "Those who won't learn from advice must be taught by experience."
+    },
+    {
+        "alias": "abstemius_87",
+        "generated_moral": "A bird in the hand is worth two in the bush.",
+        "original_moral": "A bird in the hand is worth two in the bush."
+    },
+    {
+        "alias": "abstemius_88",
+        "generated_moral": "True friendship is based on loyalty and trust.",
+        "original_moral": "Seek the friendship of those who do not withdraw from offering help even in a time of adversity."
+    },
+    {
+        "alias": "abstemius_89",
+        "generated_moral": "Rely on your own skills and labor for sustenance.",
+        "original_moral": "Educate your children in those arts which are capable of preserving them from want."
+    },
+    {
+        "alias": "abstemius_90",
+        "generated_moral": "Everyone has their own unique value and role to play.",
+        "original_moral": "No one is so contemptible that he cannot be of use to us in some way."
+    },
+    {
+        "alias": "abstemius_91",
+        "generated_moral": "Do not aid those who will harm you once their own troubles are resolved.",
+        "original_moral": "The conflicts of the wicked are the protection of the good."
+    },
+    {
+        "alias": "abstemius_94",
+        "generated_moral": "Prepare for the inevitable, for death comes to all.",
+        "original_moral": "We should live as if we always saw Death standing by."
+    },
+    {
+        "alias": "abstemius_95",
+        "generated_moral": "Wealth hoarded without purpose brings no joy in the end.",
+        "original_moral": "A life of greed and hoarding wealth leads to misery."
+    },
+    {
+        "alias": "abstemius_extra_53",
+        "generated_moral": "Pride comes before a fall.",
+        "original_moral": "Those who adapt to the times will emerge unscathed."
+    }
+]
