@@ -52,7 +52,7 @@
     <div class="row g-3 mb-3">
       <div class="col-xl-7">
         <div class="card h-100">
-          <div class="card-header">
+          <div class="card-header d-block">
             <h5 class="card-title mb-0"><i class="bi bi-bar-chart me-2"></i>Model × veri seti başarısı</h5>
             <div class="small text-muted">Original prompt, % doğru. Veri setleri soldan sağa zorlaşıyor.</div>
           </div>
@@ -61,7 +61,7 @@
       </div>
       <div class="col-xl-5">
         <div class="card h-100">
-          <div class="card-header">
+          <div class="card-header d-block">
             <h5 class="card-title mb-0"><i class="bi bi-grid-3x3 me-2"></i>Isı haritası</h5>
             <div class="small text-muted">Koyu = daha başarılı. Ortalamaya göre sıralı.</div>
           </div>
@@ -90,7 +90,7 @@
     <div class="row g-3 mb-3">
       <div class="col-xl-7">
         <div class="card h-100">
-          <div class="card-header">
+          <div class="card-header d-block">
             <h5 class="card-title mb-0"><i class="bi bi-arrow-down-up me-2"></i>NER / NER+W2V zenginleştirmenin etkisi</h5>
             <div class="small text-muted">Original'e göre fark (puan). Gri bant ±3 puan: aynı prompt'un iki çalıştırması arasındaki dalgalanma payı.</div>
           </div>
@@ -99,7 +99,7 @@
       </div>
       <div class="col-xl-5">
         <div class="card h-100">
-          <div class="card-header">
+          <div class="card-header d-block">
             <h5 class="card-title mb-0"><i class="bi bi-graph-down me-2"></i>Seçenek uzunluğu ↔ kayıp</h5>
             <div class="small text-muted">Seçenekler zenginleştirildiğinde: seçenekler uzadıkça NER+W2V kaybı büyüyor.</div>
           </div>
@@ -112,7 +112,7 @@
     <div class="row g-3 mb-3">
       <div class="col-xl-8">
         <div class="card h-100">
-          <div class="card-header">
+          <div class="card-header d-block">
             <h5 class="card-title mb-0"><i class="bi bi-layers me-2"></i>Prompt türüne göre başarı — her çalıştırma</h5>
             <div class="small text-muted">"soru" = soru/sorgu metni zenginleştirildi, "seçenek" = seçenekler zenginleştirildi.</div>
           </div>
@@ -121,7 +121,7 @@
       </div>
       <div class="col-xl-4">
         <div class="card h-100">
-          <div class="card-header">
+          <div class="card-header d-block">
             <h5 class="card-title mb-0"><i class="bi bi-slash-circle me-2"></i>Retler ("hiçbiri" cevapları)</h5>
             <div class="small text-muted">Neredeyse tamamı Grok; yanlış sayılır.</div>
           </div>
@@ -134,7 +134,7 @@
     <div class="row g-3 mb-4">
       <div class="col-xl-7">
         <div class="card h-100">
-          <div class="card-header"><h5 class="card-title mb-0"><i class="bi bi-table me-2"></i>Zenginleştirme tablosu (% doğru, 6 model)</h5></div>
+          <div class="card-header d-block"><h5 class="card-title mb-0"><i class="bi bi-table me-2"></i>Zenginleştirme tablosu (% doğru, 6 model)</h5></div>
           <div class="card-body p-0">
             <table class="table table-sm table-hover mb-0 text-center align-middle">
               <thead class="table-light">
@@ -159,7 +159,7 @@
       </div>
       <div class="col-xl-5">
         <div class="card h-100 border-primary-subtle">
-          <div class="card-header"><h5 class="card-title mb-0"><i class="bi bi-lightbulb me-2"></i>Temel bulgular</h5></div>
+          <div class="card-header d-block"><h5 class="card-title mb-0"><i class="bi bi-lightbulb me-2"></i>Temel bulgular</h5></div>
           <div class="card-body small">
             <ol class="mb-0 ps-3 findings">
               <li><strong>Zorluk sırası net:</strong> BIG-bench &lt; ARN &lt; MORABLES &lt; AnaloBench. Analoji ve uzun hikâye görevleri, tek bir anlam/atasözü seçmekten belirgin şekilde zor.</li>
