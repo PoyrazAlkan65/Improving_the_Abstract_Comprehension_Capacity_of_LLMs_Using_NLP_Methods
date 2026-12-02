@@ -15,6 +15,10 @@ app.engine('hbs', engine({
     formatDate:  (d)     => d ? new Date(d).toLocaleString('tr-TR') : '-',
     promptColor: (pt)    => ({ original: 'secondary', ner: 'info', nerw2v: 'primary' }[pt] || 'secondary'),
     modelShort:  (m)     => m ? (m.split('/')[1] || m) : m,
+    // ARN soruları question_id = 100000 + ARN id olarak saklanır
+    questionLabel: (id, ds) => ds === 'arn' ? `ARN-${String(id - 100000).padStart(4, '0')}` : `Q${id}`,
+    datasetShort:  (ds)     => ({ bigbench_abstract_narrative: 'BIG-bench', arn: 'ARN' }[ds] || ds),
+    datasetColor:  (ds)     => ({ bigbench_abstract_narrative: 'secondary', arn: 'warning' }[ds] || 'dark'),
   },
 }));
 

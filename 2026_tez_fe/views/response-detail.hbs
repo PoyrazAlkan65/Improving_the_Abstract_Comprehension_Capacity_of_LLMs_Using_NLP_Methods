@@ -20,7 +20,7 @@
   <div class="container-fluid">
 
     <div class="mb-3">
-      <a href="/responses" class="btn btn-sm btn-outline-secondary">
+      <a href="/responses?dataset={{row.dataset}}" class="btn btn-sm btn-outline-secondary">
         <i class="bi bi-arrow-left me-1"></i>Listeye Dön
       </a>
     </div>
@@ -34,14 +34,42 @@
         <div class="card mb-3">
           <div class="card-header d-flex justify-content-between align-items-center">
             <h5 class="card-title mb-0">
-              <i class="bi bi-journal-text me-2"></i>Soru Q{{row.question_id}}
+              <i class="bi bi-journal-text me-2"></i>Soru {{questionLabel row.question_id row.dataset}}
             </h5>
-            <span class="badge bg-{{promptColor row.prompt_type}} fs-6">{{row.prompt_type}}</span>
+            <span>
+              <span class="badge text-bg-{{datasetColor row.dataset}}">{{datasetShort row.dataset}}</span>
+              <span class="badge bg-{{promptColor row.prompt_type}} fs-6">{{row.prompt_type}}</span>
+            </span>
           </div>
           <div class="card-body">
             <p class="mb-0 lh-base" style="font-size:.92rem;">{{inputVariant}}</p>
           </div>
         </div>
+
+        {{!-- Veri setine özgü bilgiler (ARN: atasözü, benzetme düzeyi...) --}}
+        {{#if meta}}
+        <div class="card mb-3">
+          <div class="card-header">
+            <h5 class="card-title mb-0"><i class="bi bi-info-circle me-2"></i>Soru Bilgisi <small class="text-muted">(modele gösterilmez)</small></h5>
+          </div>
+          <div class="card-body">
+            <table class="table table-sm mb-0">
+              {{#if meta.proverb}}
+              <tr><td class="text-muted" style="width:170px;">Atasözü</td><td><em>{{meta.proverb}}</em></td></tr>
+              {{/if}}
+              {{#if meta.analogy_level}}
+              <tr><td class="text-muted">Benzetme düzeyi</td><td>{{meta.analogy_level}}</td></tr>
+              {{/if}}
+              {{#if meta.distractor_similarity}}
+              <tr><td class="text-muted">Çeldirici benzerliği</td><td>{{meta.distractor_similarity}}</td></tr>
+              {{/if}}
+              {{#if row.source_id}}
+              <tr><td class="text-muted">Kaynak id</td><td><code>{{row.source_id}}</code></td></tr>
+              {{/if}}
+            </table>
+          </div>
+        </div>
+        {{/if}}
 
         {{!-- Seçenekler --}}
         <div class="card mb-3">
@@ -118,6 +146,14 @@
                     <span class="badge bg-danger fs-6">✗ Yanlış</span>
                   {{/if}}
                 </td>
+              </tr>
+              <tr>
+                <td class="text-muted">Veri Seti</td>
+                <td class="small">{{datasetLabel}}</td>
+              </tr>
+              <tr>
+                <td class="text-muted">Çalıştırma</td>
+                <td><code>{{row.run_tag}}</code></td>
               </tr>
               <tr>
                 <td class="text-muted">Tarih</td>
