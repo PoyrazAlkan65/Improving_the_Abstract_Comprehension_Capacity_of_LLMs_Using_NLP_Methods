@@ -30,6 +30,12 @@ RATE_PER_SEC = 2.0            # en fazla saniyede 2 istek başlatılır
 MAX_WORKERS  = 24             # aynı anda açık istek (yavaş modeller beklerken hız korunur)
 PAUSE_STEPS  = (60, 300, 600) # erişim hatasında tüm isteklerin ortak duraklaması (sn)
 
+# Gateway sağlayıcı yönlendirmesi: Bedrock, Meta Llama'yı sunucunun bölgesinden
+# reddediyor ("not allowed from unsupported countries") → yalnızca DeepInfra.
+PROVIDER_OPTIONS = {
+    "meta/llama-4-scout": {"providerOptions": {"gateway": {"only": ["deepinfra"]}}},
+}
+
 # Önceki çalıştırmanın (BIG-bench, 2026-04) modelleri; gateway'de değişenler:
 #   anthropic/claude-opus-4-5 → anthropic/claude-opus-4.5 (aynı model, yeni ad)
 #   meta-llama/llama-4-scout  → meta/llama-4-scout        (aynı model, yeni ad)
@@ -135,7 +141,7 @@ def ask_rate_limited(model: str, prompt: str, limiter: RateLimiter, stop: thread
         limiter.acquire()
         if stop.is_set():
             break
-        result = ask_model(model, prompt)
+        result = ask_model(model, prompt, PROVIDER_OPTIONS.get(model))
         if result["success"]:
             return result
         err = result.get("error", "")

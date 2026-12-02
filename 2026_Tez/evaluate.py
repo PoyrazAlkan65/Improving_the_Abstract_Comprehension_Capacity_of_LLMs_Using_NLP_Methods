@@ -124,11 +124,12 @@ def parse_answer_letter(text: str) -> str:
 
 
 # ── Tek sorgu — hata yakalama ile ────────────────────────────────────────────
-def ask_model(model: str, prompt: str) -> dict:
+def ask_model(model: str, prompt: str, extra_body: dict = None) -> dict:
     try:
         response = client.chat.completions.create(
             model=model,
             messages=[{"role": "user", "content": prompt}],
+            extra_body=extra_body,
         )
         content = response.choices[0].message.content or ""
         return {"success": True, "content": content, "access_error": False}
