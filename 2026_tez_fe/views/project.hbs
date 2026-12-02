@@ -1,8 +1,9 @@
+{{!-- İlk Bakış: projenin anlaşılır tanıtımı (açılış ekranı) --}}
 <div class="app-content-header">
   <div class="container-fluid">
     <div class="row">
-      <div class="col-sm-8"><h3 class="mb-0">Proje</h3></div>
-      <div class="col-sm-4"><ol class="breadcrumb float-sm-end"><li class="breadcrumb-item"><a href="/">Dashboard</a></li><li class="breadcrumb-item active">Proje</li></ol></div>
+      <div class="col-sm-8"><h3 class="mb-0">İlk Bakış</h3></div>
+      <div class="col-sm-4"><ol class="breadcrumb float-sm-end"><li class="breadcrumb-item active">İlk Bakış</li></ol></div>
     </div>
   </div>
 </div>
@@ -10,32 +11,62 @@
 <div class="app-content">
   <div class="container-fluid">
 
-    {{!-- Bölüm A: Proje --}}
+    {{!-- Başlık + amaç --}}
     <div class="card mb-3 border-0 shadow-sm project-hero">
-      <div class="card-body">
+      <div class="card-body p-4">
         <div class="small text-uppercase text-muted fw-semibold mb-1">{{project.kind}}</div>
-        <h4 class="mb-1">{{project.titleTr}}</h4>
+        <h3 class="mb-1">{{project.titleTr}}</h3>
         <div class="text-muted fst-italic mb-3">{{project.titleEn}}</div>
-        <div class="row g-4">
-          <div class="col-lg-6">
-            <p class="mb-2"><strong>Amaç.</strong> Büyük dil modelleri anlatıları değerlendirirken yüzeysel kelime benzerliklerinden etkilenebilir. Bu çalışma; soyut anlatı anlama, uzak analojileri tespit etme, anlatının temel mesajını ve örtük/ahlaki dersini çıkarma yeteneklerinin geleneksel NLP yöntemleriyle (POS/NER etiketleme, kelime vektörleri) zenginleştirilmiş prompt'larla iyileştirilip iyileştirilemeyeceğini araştırır.</p>
-            <p class="mb-0"><strong>Araştırma sorusu.</strong> Geleneksel NLP yöntemleriyle yapılan prompt zenginleştirme, LLM'lerin yüzeysel kelime benzerliğini aşıp gerçek soyut anlatı ilişkilerini anlamasını iyileştirir mi?</p>
-          </div>
-          <div class="col-lg-6">
-            <div class="fw-semibold mb-1">Yöntem (bu panelde ölçülen)</div>
-            <ul class="small mb-0 ps-3">
-              <li>3 prompt türü: <span class="badge bg-secondary">original</span> ham metin · <span class="badge bg-info">ner</span> her kelimeye spaCy NER/POS etiketi (ör. <code>John[PERSON] waited[VERB]</code>) · <span class="badge bg-primary">nerw2v</span> NER/POS + isim/fiil/sıfatlar için GloVe (<code>glove-wiki-gigaword-100</code>) vektörlerinden kosinüs benzerliğine göre en yakın 3 kelime.</li>
-              <li>Zenginleştirmenin hedefi iki şekilde denendi: <strong>soru metni</strong> veya <strong>seçenekler</strong> (diğeri düz bırakılarak); her biri ayrı çalıştırma.</li>
-              <li>6 model (Vercel AI Gateway): Claude Opus 4.5, Gemini 2.5 Pro, GPT-5.2, Grok-4.7 (BIG-bench'te Grok-3), DeepSeek-R1, Llama 4 Scout.</li>
-              <li>Her veri setinden <strong>seed 42 ile seçilmiş 100 soru</strong>; aynı sorular tüm modellerde ve prompt türlerinde.</li>
-              <li>Toplam <strong>{{summary.totalResponses}} model cevabı</strong>; yeni çalıştırmalarda modele gönderilen prompt da saklanıyor.</li>
-            </ul>
-          </div>
-        </div>
+        <p class="mb-2 lead-sm"><strong>Amaç.</strong> Büyük dil modelleri anlatıları değerlendirirken yüzeysel kelime benzerliklerinden etkilenebilir. Bu çalışma; soyut anlatı anlama, uzak analojileri tespit etme, anlatının temel mesajını ve örtük/ahlaki dersini çıkarma yeteneklerinin geleneksel NLP yöntemleriyle (POS/NER etiketleme, kelime vektörleri) zenginleştirilmiş prompt'larla iyileştirilip iyileştirilemeyeceğini araştırır.</p>
+        <div class="question-box mt-3"><i class="bi bi-question-circle me-2"></i><strong>Araştırma sorusu:</strong> Geleneksel NLP yöntemleriyle yapılan prompt zenginleştirme, LLM'lerin yüzeysel kelime benzerliğini aşıp gerçek soyut anlatı ilişkilerini anlamasını iyileştirir mi?</div>
       </div>
     </div>
 
-    {{!-- Bölüm B: Kullanılan benchmark'lar --}}
+    {{!-- Sayı şeridi --}}
+    <div class="row g-3 mb-3 text-center">
+      <div class="col-6 col-lg-3"><div class="card h-100 stat"><div class="card-body"><div class="stat-n">{{summary.datasetCount}}</div><div class="text-muted small">veri seti (benchmark)</div></div></div></div>
+      <div class="col-6 col-lg-3"><div class="card h-100 stat"><div class="card-body"><div class="stat-n">6</div><div class="text-muted small">büyük dil modeli</div></div></div></div>
+      <div class="col-6 col-lg-3"><div class="card h-100 stat"><div class="card-body"><div class="stat-n">{{summary.questionCount}}</div><div class="text-muted small">soru (her veri setinden 100)</div></div></div></div>
+      <div class="col-6 col-lg-3"><div class="card h-100 stat"><div class="card-body"><div class="stat-n">{{summary.totalResponses}}</div><div class="text-muted small">model cevabı</div></div></div></div>
+    </div>
+
+    {{!-- Nasıl çalışıyor --}}
+    <h5 class="mb-2"><i class="bi bi-diagram-3 me-2"></i>Nasıl çalışıyor?</h5>
+    <div class="row g-3 mb-3">
+      <div class="col-md-6 col-xl-3"><div class="card h-100 step"><div class="card-body small">
+        <div class="step-n">1</div><div class="fw-semibold mb-1">Soru seçimi</div>
+        Her benchmark'tan <strong>seed 42</strong> ile rastgele <strong>100 soru</strong> seçilir; tüm modeller ve prompt türleri aynı soruları görür.
+      </div></div></div>
+      <div class="col-md-6 col-xl-3"><div class="card h-100 step"><div class="card-body small">
+        <div class="step-n">2</div><div class="fw-semibold mb-1">NLP ile zenginleştirme</div>
+        Metin spaCy ile <strong>NER/POS</strong> etiketlenir; isim/fiil/sıfatlara <strong>GloVe</strong> vektörlerinden kosinüs benzerliğine göre en yakın 3 kelime eklenir. Ya <strong>soru metni</strong> ya da <strong>seçenekler</strong> zenginleştirilir (ayrı çalıştırmalar).
+      </div></div></div>
+      <div class="col-md-6 col-xl-3"><div class="card h-100 step"><div class="card-body small">
+        <div class="step-n">3</div><div class="fw-semibold mb-1">6 modele soruluyor</div>
+        Claude Opus 4.5, Gemini 2.5 Pro, GPT-5.2, Grok-4.7 (BIG-bench'te Grok-3), DeepSeek-R1, Llama 4 Scout — Vercel AI Gateway üzerinden; cevap ve gönderilen prompt saklanır.
+      </div></div></div>
+      <div class="col-md-6 col-xl-3"><div class="card h-100 step"><div class="card-body small">
+        <div class="step-n">4</div><div class="fw-semibold mb-1">Karşılaştırma</div>
+        Her soru için <strong>original</strong>, <strong>ner</strong> ve <strong>nerw2v</strong> sonuçları karşılaştırılır: zenginleştirme doğruluğu artırıyor mu?
+      </div></div></div>
+    </div>
+
+    {{!-- Prompt türleri örneği --}}
+    <div class="card mb-4">
+      <div class="card-header d-block">
+        <h5 class="card-title mb-0"><i class="bi bi-braces me-2"></i>3 prompt türü — aynı cümle</h5>
+        <div class="small text-muted">ARN-0024 sorusunun ilk cümlesi; modele bu metin İngilizce gider.</div>
+      </div>
+      <div class="card-body p-0">
+        <table class="table mb-0 align-middle small">
+          <tr><td style="width:110px;"><span class="badge bg-secondary">original</span></td><td class="text-muted" style="width:220px;">Ham metin</td><td><code class="ex">John was waiting in line to buy tickets.</code></td></tr>
+          <tr><td><span class="badge bg-info">ner</span></td><td class="text-muted">Her kelimeye NER/POS etiketi</td><td><code class="ex">John[PERSON] was[AUX] waiting[VERB] in[ADP] line[NOUN] to[PART] buy[VERB] tickets[NOUN] .</code></td></tr>
+          <tr><td><span class="badge bg-primary">nerw2v</span></td><td class="text-muted">NER/POS + en yakın 3 kelime (GloVe)</td><td><code class="ex">John[PERSON] was[AUX] waiting[VERB~waiting,'ll,go] in[ADP] line[NOUN~lines,end,running] to[PART] buy[VERB~sell,purchase,bought] tickets[NOUN~tickets,fare,lottery] .</code></td></tr>
+        </table>
+      </div>
+    </div>
+
+    {{!-- Benchmark'lar --}}
     <h5 class="mb-2"><i class="bi bi-journal-bookmark me-2"></i>Kullanılan benchmark'lar</h5>
     <div class="row g-3 mb-4">
       {{#each benchmarks}}
@@ -56,9 +87,22 @@
       {{/each}}
     </div>
 
-    <div class="mb-4"><a href="/" class="btn btn-sm btn-primary"><i class="bi bi-graph-up me-1"></i>Gerçek sonuçlar: Genel Bakış</a></div>
+    {{!-- Ana sonuç --}}
+    <div class="card mb-4 result-box">
+      <div class="card-body">
+        <h5 class="mb-2"><i class="bi bi-clipboard-data me-2"></i>Kısaca sonuç</h5>
+        <ul class="mb-3">
+          <li>Genel başarı (original): {{#each datasets}}<strong>{{short}} %{{trNum origPct}}</strong>{{#unless @last}} · {{/unless}}{{/each}}.</li>
+          <li><strong>Soru metnini zenginleştirmek</strong> başarıyı değiştirmiyor (etki ±{{summary.questionMaxAbs}} puan içinde).</li>
+          <li><strong>Seçenekleri zenginleştirmek</strong> başarıyı düşürüyor ve seçenekler uzadıkça kayıp artıyor ({{#each summary.choiceDeltas}}{{dataset}} {{trSigned dNerw2v}}{{#unless @last}}, {{/unless}}{{/each}} puan, NER+W2V).</li>
+          <li>Ölçüm hassasiyeti ≈ ±3 puan; istatistiksel testler henüz yapılmadı.</li>
+        </ul>
+        <a href="/?dataset=overview" class="btn btn-primary btn-sm"><i class="bi bi-graph-up me-1"></i>Tüm grafikler ve tablolar: Dashboard</a>
+        <a href="/responses" class="btn btn-outline-primary btn-sm ms-1"><i class="bi bi-table me-1"></i>Soru soru cevaplar</a>
+      </div>
+    </div>
 
-    {{!-- Bölüm D: Önceki ön bulgu ve planlanan çalışmalar --}}
+    {{!-- Önceki ön bulgu + planlananlar --}}
     <div class="row g-3 mb-4">
       <div class="col-lg-6">
         <div class="card h-100 border-warning-subtle">

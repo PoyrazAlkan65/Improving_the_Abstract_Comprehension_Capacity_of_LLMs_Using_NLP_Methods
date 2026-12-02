@@ -4,23 +4,48 @@ const pool     = require('../db/pool');
 const datasets = require('../lib/datasets');
 const compare  = require('../lib/compare');
 
+const fmtSigned = v => ((v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v).toFixed(1)).replace('.', ',');
+
+/** İlk Bakış ve Genel Bakış'taki canlı özet sayıları. */
+function buildSummary(data) {
+  const qRuns = data.runs.filter(r => r.enrich === 'question');
+  const bb = data.runs.find(r => r.dataset === 'BIG-bench');
+  return {
+    datasetCount:   data.datasets.length,
+    questionCount:  (data.datasets.length * 100).toLocaleString('tr-TR'),
+    totalResponses: data.datasets.reduce((s, d) => s + d.responses, 0).toLocaleString('tr-TR'),
+    questionMaxAbs: Math.max(...qRuns.flatMap(r => [Math.abs(r.dNer), Math.abs(r.dNerw2v)])).toFixed(1).replace('.', ','),
+    choiceDeltas:   data.runs.filter(r => r.enrich === 'choices').sort((x, y) => x.optWords - y.optWords),
+    bigbenchDeltas: bb ? `${fmtSigned(bb.dNer)} / ${fmtSigned(bb.dNerw2v)}` : '–',
+  };
+}
+
+// Eski adres
+router.get('/proje', (req, res) => res.redirect(301, '/'));
+
 router.get('/', async (req, res) => {
   try {
     const list     = await datasets.listDatasets();
 
-    // Varsayılan açılış: Genel Bakış (veri setlerinin karşılaştırması)
-    if (!req.query.dataset || req.query.dataset === 'overview') {
+    // Açılış ekranı: İlk Bakış (projenin tanıtımı)
+    if (!req.query.dataset) {
       const data = await compare.overview();
       const project = require('../lib/project');
-      const fmt = v => ((v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v).toFixed(1)).replace('.', ',');
-      const qRuns = data.runs.filter(r => r.enrich === 'question');
-      const bb = data.runs.find(r => r.dataset === 'BIG-bench');
-      const summary = {
-        totalResponses: data.datasets.reduce((s, d) => s + d.responses, 0).toLocaleString('tr-TR'),
-        questionMaxAbs: Math.max(...qRuns.flatMap(r => [Math.abs(r.dNer), Math.abs(r.dNerw2v)])).toFixed(1).replace('.', ','),
-        choiceDeltas:   data.runs.filter(r => r.enrich === 'choices').sort((x, y) => x.optWords - y.optWords),
-        bigbenchDeltas: bb ? `${fmt(bb.dNer)} / ${fmt(bb.dNerw2v)}` : '–',
-      };
+      return res.render('project', {
+        currentPage: 'intro',
+        title: 'İlk Bakış',
+        datasets: data.datasets,
+        summary: buildSummary(data),
+        project:    project.PROJECT,
+        benchmarks: project.BENCHMARKS,
+        planned:    project.PLANNED,
+      });
+    }
+
+    // Dashboard → Genel Bakış (veri setlerinin karşılaştırması)
+    if (req.query.dataset === 'overview') {
+      const data = await compare.overview();
+      const summary = buildSummary(data);
       return res.render('overview', {
         currentPage: 'dashboard',
         title: 'Genel Bakış',
@@ -28,9 +53,6 @@ router.get('/', async (req, res) => {
         overviewActive: true,
         data,
         summary,
-        project:    project.PROJECT,
-        benchmarks: project.BENCHMARKS,
-        planned:    project.PLANNED,
         modelSlots: { 'claude-opus-4.5': 1, 'gemini-2.5-pro': 2, 'gpt-5.2': 3, grok: 4, 'deepseek-r1': 5, 'llama-4-scout': 6 },
       });
     }
@@ -155,30 +177,6 @@ router.get('/', async (req, res) => {
       modelChartJson:  JSON.stringify(modelChart),
       promptChartJson: JSON.stringify(promptChart),
       mxpChartJson:    JSON.stringify(mxpChart),
-    });
-  } catch (err) {
-    console.error(err);
-    res.status(500).send('<pre>DB Hatası: ' + err.message + '</pre>');
-  }
-});
-
-// ── Proje tanıtım sayfası ────────────────────────────────────────────────────
-router.get('/proje', async (req, res) => {
-  try {
-    const data = await compare.overview();
-    const project = require('../lib/project');
-    const fmt = v => ((v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v).toFixed(1)).replace('.', ',');
-    const bb = data.runs.find(r => r.dataset === 'BIG-bench');
-    res.render('project', {
-      currentPage: 'project',
-      title: 'Proje',
-      summary: {
-        totalResponses: data.datasets.reduce((s, d) => s + d.responses, 0).toLocaleString('tr-TR'),
-        bigbenchDeltas: bb ? `${fmt(bb.dNer)} / ${fmt(bb.dNerw2v)}` : '–',
-      },
-      project:    project.PROJECT,
-      benchmarks: project.BENCHMARKS,
-      planned:    project.PLANNED,
     });
   } catch (err) {
     console.error(err);

@@ -19,6 +19,12 @@
     .ds-card:hover { box-shadow: 0 .25rem .75rem rgba(0,0,0,.08); }
     .findings li { margin-bottom: .45rem; }
     td.tri { width: 92px; padding: 3px 4px !important; }
+    .stat-n { font-size: 2rem; font-weight: 600; line-height: 1.1; }
+    .step { position: relative; }
+    .step-n { width:28px; height:28px; border-radius:50%; background:#257de0; color:#fff; display:flex; align-items:center; justify-content:center; font-weight:600; margin-bottom:.5rem; }
+    .question-box { background:#fff; border-left:4px solid #257de0; padding:.6rem .9rem; border-radius:6px; }
+    code.ex { white-space: normal; word-break: break-word; color:#191919; }
+    .result-box { border-left:4px solid #00b894; }
     .project-hero { background: linear-gradient(135deg,#eef5fd 0%,#ffffff 60%); }
     .bench-card a { text-decoration:none; }
     .bench-card a:hover { text-decoration:underline; }
@@ -75,15 +81,15 @@
       <nav class="mt-2">
         <ul class="nav sidebar-menu flex-column" data-lte-toggle="treeview" role="menu" data-accordion="false">
           <li class="nav-item">
-            <a href="/" class="nav-link {{#if (eq currentPage 'dashboard')}}active{{/if}}">
-              <i class="nav-icon bi bi-speedometer2"></i>
-              <p>Dashboard</p>
+            <a href="/" class="nav-link {{#if (eq currentPage 'intro')}}active{{/if}}">
+              <i class="nav-icon bi bi-house-door"></i>
+              <p>İlk Bakış</p>
             </a>
           </li>
           <li class="nav-item">
-            <a href="/proje" class="nav-link {{#if (eq currentPage 'project')}}active{{/if}}">
-              <i class="nav-icon bi bi-journal-text"></i>
-              <p>Proje</p>
+            <a href="/?dataset=overview" class="nav-link {{#if (eq currentPage 'dashboard')}}active{{/if}}">
+              <i class="nav-icon bi bi-speedometer2"></i>
+              <p>Dashboard</p>
             </a>
           </li>
           <li class="nav-item">
