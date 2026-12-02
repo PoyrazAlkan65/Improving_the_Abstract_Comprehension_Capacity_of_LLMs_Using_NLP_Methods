@@ -57,10 +57,11 @@ def seed_questions(questions_file: str = "abstract_understanding_100.json") -> N
     print("Tüm sorular NER ve NER+W2V ile zenginleştirildi.")
 
 
-def seed_arn_questions(questions_file: str, run_tag: str) -> int:
+def seed_selected_questions(questions_file: str, run_tag: str) -> int:
     """
-    select_arn.py çıktısını questions tablosuna yükler (dataset='arn').
-    Yalnızca 2 seçenek olduğu için choice_c/d/e NULL kalır.
+    select_*.py çıktısını (arn_selected_100.json, morables_selected_100.json...)
+    questions tablosuna yükler; dataset dosyadaki "dataset" alanından gelir.
+    2–5 seçenek desteklenir; olmayan choice_* sütunları NULL kalır.
     Zaten yüklü sorular yeniden işlenmez. Eklenen soru sayısını döndürür.
     """
     import json
@@ -79,16 +80,18 @@ def seed_arn_questions(questions_file: str, run_tag: str) -> int:
 
         from augment import ner_enrich, nerw2v_enrich
         for i, q in enumerate(todo, 1):
+            choices = (list(q["choices"]) + [None] * 5)[:5]
             cur.execute("""
                 INSERT INTO questions
                     (question_id, input, input_ner, input_nerw2v,
-                     choice_a, choice_b, correct_letter, correct_answer,
+                     choice_a, choice_b, choice_c, choice_d, choice_e,
+                     correct_letter, correct_answer,
                      dataset, source_id, meta, run_tag, added_at)
-                VALUES (%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,NOW())
+                VALUES (%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,NOW())
                 ON CONFLICT (question_id) DO NOTHING
             """, (
                 q["id"], q["input"], ner_enrich(q["input"]), nerw2v_enrich(q["input"]),
-                q["choices"][0], q["choices"][1], q["correct_letter"], q["correct_answer"],
+                *choices, q["correct_letter"], q["correct_answer"],
                 dataset, q["source_id"], json.dumps(q["meta"], ensure_ascii=False), run_tag,
             ))
             if i % 10 == 0:
@@ -97,6 +100,9 @@ def seed_arn_questions(questions_file: str, run_tag: str) -> int:
 
     print(f"{dataset}: {len(todo)} soru NER ve NER+W2V ile zenginleştirilip eklendi.")
     return len(todo)
+
+
+seed_arn_questions = seed_selected_questions  # geriye dönük ad
 
 
 def enrich_choices(dataset: str) -> int:

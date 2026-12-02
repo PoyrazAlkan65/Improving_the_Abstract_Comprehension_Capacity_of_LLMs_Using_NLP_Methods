@@ -54,6 +54,12 @@
           </div>
           <div class="card-body">
             <table class="table table-sm mb-0">
+              {{#if meta.story_title}}
+              <tr><td class="text-muted" style="width:170px;">Hikâye başlığı</td><td><em>{{meta.story_title}}</em></td></tr>
+              {{/if}}
+              {{#if meta.collection}}
+              <tr><td class="text-muted">Derleme</td><td>{{meta.collection}}</td></tr>
+              {{/if}}
               {{#if meta.proverb}}
               <tr><td class="text-muted" style="width:170px;">Atasözü</td><td><em>{{meta.proverb}}</em></td></tr>
               {{/if}}
@@ -81,7 +87,7 @@
               {{#if isCorrect}}
                 {{#if isPredicted}}
                   <div class="choice-row correct predicted">
-                    <strong>{{letter}})</strong> {{text}}
+                    <strong>{{letter}})</strong> {{text}}{{#if cls}} <span class="badge text-bg-light border fw-normal">{{choiceClass cls}}</span>{{/if}}
                     <span class="float-end">
                       <span class="badge bg-success">✓ Doğru cevap</span>
                       <span class="badge bg-primary ms-1">← Model seçti</span>
@@ -89,19 +95,19 @@
                   </div>
                 {{else}}
                   <div class="choice-row correct">
-                    <strong>{{letter}})</strong> {{text}}
+                    <strong>{{letter}})</strong> {{text}}{{#if cls}} <span class="badge text-bg-light border fw-normal">{{choiceClass cls}}</span>{{/if}}
                     <span class="float-end"><span class="badge bg-success">✓ Doğru cevap</span></span>
                   </div>
                 {{/if}}
               {{else}}
                 {{#if isPredicted}}
                   <div class="choice-row wrong-predicted">
-                    <strong>{{letter}})</strong> {{text}}
+                    <strong>{{letter}})</strong> {{text}}{{#if cls}} <span class="badge text-bg-light border fw-normal">{{choiceClass cls}}</span>{{/if}}
                     <span class="float-end"><span class="badge bg-danger">← Model seçti (yanlış)</span></span>
                   </div>
                 {{else}}
                   <div class="choice-row">
-                    <strong>{{letter}})</strong> {{text}}
+                    <strong>{{letter}})</strong> {{text}}{{#if cls}} <span class="badge text-bg-light border fw-normal">{{choiceClass cls}}</span>{{/if}}
                   </div>
                 {{/if}}
               {{/if}}

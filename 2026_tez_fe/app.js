@@ -15,10 +15,20 @@ app.engine('hbs', engine({
     formatDate:  (d)     => d ? new Date(d).toLocaleString('tr-TR') : '-',
     promptColor: (pt)    => ({ original: 'secondary', ner: 'info', nerw2v: 'primary' }[pt] || 'secondary'),
     modelShort:  (m)     => m ? (m.split('/')[1] || m) : m,
-    // ARN soruları question_id = 100000 + ARN id olarak saklanır
-    questionLabel: (id, ds) => ds === 'arn' ? `ARN-${String(id - 100000).padStart(4, '0')}` : `Q${id}`,
-    datasetShort:  (ds)     => ({ bigbench_abstract_narrative: 'BIG-bench', arn: 'ARN' }[ds] || ds),
-    datasetColor:  (ds)     => ({ bigbench_abstract_narrative: 'secondary', arn: 'warning' }[ds] || 'dark'),
+    // ARN: question_id = 100000 + ARN id, MORABLES: 200000 + kayıt sırası
+    questionLabel: (id, ds) =>
+      ds === 'arn'      ? `ARN-${String(id - 100000).padStart(4, '0')}` :
+      ds === 'morables' ? `MOR-${String(id - 200000).padStart(4, '0')}` : `Q${id}`,
+    datasetShort:  (ds)     => ({ bigbench_abstract_narrative: 'BIG-bench', arn: 'ARN', morables: 'MORABLES' }[ds] || ds),
+    datasetColor:  (ds)     => ({ bigbench_abstract_narrative: 'secondary', arn: 'warning', morables: 'success' }[ds] || 'dark'),
+    // MORABLES seçenek türleri (çeldirici sınıfları)
+    choiceClass:   (c)      => ({
+      ground_truth:        'doğru ders',
+      similar_characters:  'benzer karakterler',
+      based_on_adjectives: 'sıfat tabanlı',
+      injected_adjectives: 'sıfat eklenmiş',
+      partial_story:       'kısmi hikâye',
+    }[c] || c),
     // run_tag → kısa sürüm etiketi (arn_v2_choices_2026-12-02 → v2)
     runShort:      (tag)    => { const m = /(?:^|_)(v\d+)/.exec(tag || ''); return m ? m[1] : (tag || '-'); },
   },

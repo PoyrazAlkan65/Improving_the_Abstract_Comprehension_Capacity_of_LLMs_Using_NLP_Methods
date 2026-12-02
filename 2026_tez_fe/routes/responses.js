@@ -120,6 +120,7 @@ router.get('/:id', async (req, res) => {
         text:        (enrichedChoices && enrichedChoices[i]) || row[`choice_${letter.toLowerCase()}`],
         isCorrect:   (row.correct_letter || '').trim() === letter,
         isPredicted: row.predicted === letter,
+        cls:         row.meta && row.meta.choice_classes ? row.meta.choice_classes[i] : null,
       }))
       .filter(c => c.text);
 
