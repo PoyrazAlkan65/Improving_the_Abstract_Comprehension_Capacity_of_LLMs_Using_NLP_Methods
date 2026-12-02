@@ -12,7 +12,7 @@ router.get('/', async (req, res) => {
     if (!req.query.dataset || req.query.dataset === 'overview') {
       const data = await compare.overview();
       const project = require('../lib/project');
-      const fmt = v => (v > 0 ? '+' : '') + v.toFixed(1).replace('.', ',');
+      const fmt = v => ((v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v).toFixed(1)).replace('.', ',');
       const qRuns = data.runs.filter(r => r.enrich === 'question');
       const bb = data.runs.find(r => r.dataset === 'BIG-bench');
       const summary = {

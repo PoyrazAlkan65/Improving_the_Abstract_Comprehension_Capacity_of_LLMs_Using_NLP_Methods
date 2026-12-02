@@ -12,6 +12,8 @@ app.engine('hbs', engine({
   partialsDir: path.join(__dirname, 'views/partials'),
   helpers: {
     inc:         (i)     => i + 1,
+    trNum:       (v)     => v == null ? '–' : String(v).replace('.', ','),
+    trSigned:    (v)     => v == null ? '–' : ((v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v).toFixed(1)).replace('.', ','),
     scoreClass:  (ok, n) => ok === n ? 'text-bg-success' : ok === 0 ? 'text-bg-danger' : 'text-bg-warning',
     json:        (v)     => JSON.stringify(v).replace(/</g, '\\u003c'),
     // Modellerin sabit renk sırası (renk modele bağlı, sıralamaya değil)

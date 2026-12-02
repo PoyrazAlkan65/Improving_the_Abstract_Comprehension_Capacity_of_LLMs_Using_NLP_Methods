@@ -210,9 +210,9 @@
           <div class="card-header d-block"><h5 class="card-title mb-0"><i class="bi bi-lightbulb me-2"></i>Temel bulgular</h5></div>
           <div class="card-body small">
             <ol class="mb-0 ps-3 findings">
-              <li><strong>Genel başarı (original):</strong> {{#each data.datasets}}{{short}} %{{origPct}}{{#unless @last}} · {{/unless}}{{/each}}.</li>
+              <li><strong>Genel başarı (original):</strong> {{#each data.datasets}}{{short}} %{{trNum origPct}}{{#unless @last}} · {{/unless}}{{/each}}.</li>
               <li><strong>Soru metnini zenginleştirmek:</strong> 4 veri setinde de etki ±{{summary.questionMaxAbs}} puan içinde → ölçülebilir iyileşme yok.</li>
-              <li><strong>Seçenekleri zenginleştirmek:</strong> NER+W2V her üç veri setinde düşüş ({{#each summary.choiceDeltas}}{{dataset}} {{signed dNerw2v}}{{#unless @last}}, {{/unless}}{{/each}} puan); kayıp seçenek uzunluğuyla artıyor.</li>
+              <li><strong>Seçenekleri zenginleştirmek:</strong> NER+W2V her üç veri setinde düşüş ({{#each summary.choiceDeltas}}{{dataset}} {{trSigned dNerw2v}}{{#unless @last}}, {{/unless}}{{/each}} puan); kayıp seçenek uzunluğuyla artıyor.</li>
               <li><strong>Ölçüm hassasiyeti ≈ ±3 puan</strong> (aynı prompt'un iki ayrı çalıştırması arasındaki fark); bunun altındaki farklar anlamlı sayılmamalı. İstatistiksel testler (McNemar, bootstrap GA) henüz yapılmadı.</li>
               <li><strong>Hipotez durumu</strong> (yalnızca ölçülenler): H1/H2/H3 bu deneylerde <strong>desteklenmedi</strong> (6 güncel model, 100 soru); H4 kısmen: etki anlatı/seçenek uzunluğuna bağlı ama yönü olumsuz.</li>
             </ol>
