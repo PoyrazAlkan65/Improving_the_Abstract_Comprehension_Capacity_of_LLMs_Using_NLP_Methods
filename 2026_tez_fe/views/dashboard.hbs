@@ -15,20 +15,7 @@
 <div class="app-content">
   <div class="container-fluid">
 
-    {{!-- Veri seti seçimi --}}
-    <ul class="nav nav-pills mb-3 gap-1">
-      {{#each datasets}}
-      <li class="nav-item">
-        <a class="nav-link {{#if active}}active{{/if}}" href="/?dataset={{key}}">
-          {{label}}
-          <span class="badge {{#if active}}text-bg-light{{else}}text-bg-secondary{{/if}} ms-1">{{questions}} soru</span>
-        </a>
-      </li>
-      {{/each}}
-      <li class="nav-item">
-        <a class="nav-link {{#if allActive}}active{{/if}}" href="/?dataset=all">Tümü</a>
-      </li>
-    </ul>
+    {{> dataset-nav}}
 
     {{!-- Çalıştırma seçimi (veri setinde birden fazla çalıştırma varsa) --}}
     {{#if showRuns}}
@@ -119,6 +106,15 @@
           </div>
         </div>
       </div>
+    </div>
+
+    {{!-- Model × prompt türü --}}
+    <div class="card mb-4">
+      <div class="card-header">
+        <h5 class="card-title mb-0"><i class="bi bi-layers me-2"></i>Model × prompt türü (%)</h5>
+        <div class="small text-muted">Her model için original / ner / nerw2v karşılaştırması.</div>
+      </div>
+      <div class="card-body"><div style="height:300px;"><canvas id="mxpChart"></canvas></div></div>
     </div>
 
     {{!-- Tablo: Model detayları --}}
@@ -217,20 +213,37 @@
 
 <script>
 document.addEventListener('DOMContentLoaded', function () {
-  const MODEL_COLORS  = ['#3b82f6','#10b981','#f59e0b','#ef4444','#8b5cf6','#ec4899'];
-  const PROMPT_COLORS = ['#64748b','#0ea5e9','#6366f1'];
+  // Doğrulanmış palet, sabit sırada (layout'taki --series-* değişkenleri)
+  const _c = getComputedStyle(document.body), _s = i => _c.getPropertyValue('--series-' + i).trim();
+  // Renk modele bağlı (sıralamaya değil): Opus, Gemini, GPT, Grok, DeepSeek, Llama
+  const SLOT = { claude: 1, gemini: 2, gpt: 3, grok: 4, deepseek: 5, llama: 6 };
+  const slotColor = name => _s(SLOT[Object.keys(SLOT).find(k => name.startsWith(k))] || 1);
+  const PROMPT_COLORS = [1,2,3].map(_s);
 
   const mData = {{{modelChartJson}}};
   new Chart(document.getElementById('modelChart'), {
     type: 'bar',
     data: {
       labels: mData.labels,
-      datasets: [{ label: 'Başarım (%)', data: mData.data, backgroundColor: MODEL_COLORS }],
+      datasets: [{ label: 'Başarım (%)', data: mData.data, backgroundColor: mData.labels.map(slotColor) }],
     },
     options: {
       indexAxis: 'y',
       scales: { x: { min: 0, max: 100, ticks: { callback: v => v + '%' } } },
       plugins: { legend: { display: false } },
+    },
+  });
+
+  const x = {{{mxpChartJson}}};
+  new Chart(document.getElementById('mxpChart'), {
+    type: 'bar',
+    data: { labels: x.labels, datasets: x.series.map((s, i) => ({
+      label: s.label, data: s.data, backgroundColor: PROMPT_COLORS[i],
+      borderRadius: 4, borderSkipped: 'start', borderColor: '#fff', borderWidth: 1, maxBarThickness: 22 })) },
+    options: {
+      maintainAspectRatio: false, interaction: { mode: 'index', intersect: false },
+      scales: { y: { min: 40, max: 100, ticks: { callback: v => v + '%' }, grid: { color: '#e9ecef' } }, x: { grid: { display: false } } },
+      plugins: { legend: { position: 'bottom', labels: { usePointStyle: true, boxWidth: 8 } } },
     },
   });
 

@@ -1,0 +1,294 @@
+{{!-- Genel Bakış: dört veri setinin karşılaştırması --}}
+<div class="app-content-header">
+  <div class="container-fluid">
+    <div class="row">
+      <div class="col-sm-8"><h3 class="mb-0">Dashboard <small class="text-muted fs-6">Genel Bakış · veri setlerinin karşılaştırması</small></h3></div>
+      <div class="col-sm-4">
+        <ol class="breadcrumb float-sm-end"><li class="breadcrumb-item active">Dashboard</li></ol>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="app-content">
+  <div class="container-fluid">
+
+    {{> dataset-nav}}
+
+    {{!-- Veri seti kartları --}}
+    <div class="row g-3 mb-3">
+      {{#each data.datasets}}
+      <div class="col-xl-3 col-md-6">
+        <a href="/?dataset={{key}}" class="text-decoration-none text-reset">
+          <div class="card h-100 ds-card" style="border-top:4px solid var(--series-{{inc @index}});">
+            <div class="card-body">
+              <div class="d-flex justify-content-between align-items-start">
+                <div>
+                  <div class="fw-semibold">{{short}}</div>
+                  <div class="small text-muted">{{task}}</div>
+                </div>
+                <span class="badge text-bg-light border">{{options}} seçenek</span>
+              </div>
+              <div class="d-flex align-items-baseline gap-2 mt-3">
+                <span class="display-6 fw-semibold">{{origPct}}<small class="fs-5">%</small></span>
+                <span class="small text-muted">genel başarı (original)</span>
+              </div>
+              <div class="progress mt-2" style="height:6px;" role="progressbar" aria-valuenow="{{origPct}}" aria-valuemin="0" aria-valuemax="100">
+                <div class="progress-bar" style="width:{{origPct}}%; background:var(--series-{{inc @index}});"></div>
+              </div>
+              <div class="small text-muted mt-2 d-flex justify-content-between">
+                <span><i class="bi bi-trophy me-1"></i>{{best.label}} <strong class="text-body">{{best.pct}}%</strong></span>
+                <span title="Modelin seçenek seçmeyi reddettiği cevaplar"><i class="bi bi-slash-circle me-1"></i>{{refusals}} ret</span>
+              </div>
+              <div class="small text-muted">{{responses}} cevap · soru {{qWords}}</div>
+            </div>
+          </div>
+        </a>
+      </div>
+      {{/each}}
+    </div>
+
+    {{!-- Model × veri seti --}}
+    <div class="row g-3 mb-3">
+      <div class="col-xl-7">
+        <div class="card h-100">
+          <div class="card-header">
+            <h5 class="card-title mb-0"><i class="bi bi-bar-chart me-2"></i>Model × veri seti başarısı</h5>
+            <div class="small text-muted">Original prompt, % doğru. Veri setleri soldan sağa zorlaşıyor.</div>
+          </div>
+          <div class="card-body"><div style="height:340px;"><canvas id="mxdChart" aria-label="Model ve veri setine göre başarı grafiği"></canvas></div></div>
+        </div>
+      </div>
+      <div class="col-xl-5">
+        <div class="card h-100">
+          <div class="card-header">
+            <h5 class="card-title mb-0"><i class="bi bi-grid-3x3 me-2"></i>Isı haritası</h5>
+            <div class="small text-muted">Koyu = daha başarılı. Ortalamaya göre sıralı.</div>
+          </div>
+          <div class="card-body p-0">
+            <table class="table table-sm mb-0 heat text-center align-middle">
+              <thead class="table-light">
+                <tr><th class="text-start">Model</th>{{#each data.datasets}}<th>{{short}}</th>{{/each}}<th>Ort.</th></tr>
+              </thead>
+              <tbody>
+                {{#each data.matrix}}
+                <tr>
+                  <td class="text-start small fw-semibold"><span class="swatch" style="background:var(--series-{{modelSlot key}});"></span>{{label}}</td>
+                  {{#each cells}}<td style="{{heatStyle pct}}" title="{{../label}} · {{dataset}}: {{pct}}%">{{pct}}</td>{{/each}}
+                  <td class="fw-semibold" style="{{heatStyle avg}}">{{avg}}</td>
+                </tr>
+                {{/each}}
+              </tbody>
+            </table>
+            <div class="small text-muted px-3 py-2">BIG-bench'te Grok-3, diğerlerinde Grok-4.7 kullanıldı.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    {{!-- Zenginleştirmenin etkisi --}}
+    <div class="row g-3 mb-3">
+      <div class="col-xl-7">
+        <div class="card h-100">
+          <div class="card-header">
+            <h5 class="card-title mb-0"><i class="bi bi-arrow-down-up me-2"></i>NER / NER+W2V zenginleştirmenin etkisi</h5>
+            <div class="small text-muted">Original'e göre fark (puan). Gri bant ±3 puan: aynı prompt'un iki çalıştırması arasındaki dalgalanma payı.</div>
+          </div>
+          <div class="card-body"><div style="height:340px;"><canvas id="deltaChart" aria-label="Zenginleştirme etkisi grafiği"></canvas></div></div>
+        </div>
+      </div>
+      <div class="col-xl-5">
+        <div class="card h-100">
+          <div class="card-header">
+            <h5 class="card-title mb-0"><i class="bi bi-graph-down me-2"></i>Seçenek uzunluğu ↔ kayıp</h5>
+            <div class="small text-muted">Seçenekler zenginleştirildiğinde: seçenekler uzadıkça NER+W2V kaybı büyüyor.</div>
+          </div>
+          <div class="card-body"><div style="height:340px;"><canvas id="lenChart" aria-label="Seçenek uzunluğu ile kayıp ilişkisi"></canvas></div></div>
+        </div>
+      </div>
+    </div>
+
+    {{!-- Prompt türü × çalıştırma + retler --}}
+    <div class="row g-3 mb-3">
+      <div class="col-xl-8">
+        <div class="card h-100">
+          <div class="card-header">
+            <h5 class="card-title mb-0"><i class="bi bi-layers me-2"></i>Prompt türüne göre başarı — her çalıştırma</h5>
+            <div class="small text-muted">"soru" = soru/sorgu metni zenginleştirildi, "seçenek" = seçenekler zenginleştirildi.</div>
+          </div>
+          <div class="card-body"><div style="height:320px;"><canvas id="runChart" aria-label="Prompt türü ve çalıştırmaya göre başarı"></canvas></div></div>
+        </div>
+      </div>
+      <div class="col-xl-4">
+        <div class="card h-100">
+          <div class="card-header">
+            <h5 class="card-title mb-0"><i class="bi bi-slash-circle me-2"></i>Retler ("hiçbiri" cevapları)</h5>
+            <div class="small text-muted">Neredeyse tamamı Grok; yanlış sayılır.</div>
+          </div>
+          <div class="card-body"><div style="height:320px;"><canvas id="refChart" aria-label="Ret sayıları"></canvas></div></div>
+        </div>
+      </div>
+    </div>
+
+    {{!-- Sayısal tablo + bulgular --}}
+    <div class="row g-3 mb-4">
+      <div class="col-xl-7">
+        <div class="card h-100">
+          <div class="card-header"><h5 class="card-title mb-0"><i class="bi bi-table me-2"></i>Zenginleştirme tablosu (% doğru, 6 model)</h5></div>
+          <div class="card-body p-0">
+            <table class="table table-sm table-hover mb-0 text-center align-middle">
+              <thead class="table-light">
+                <tr><th class="text-start">Veri seti</th><th>Zenginleştirilen</th><th>original</th><th>ner</th><th>nerw2v</th><th>Δ ner</th><th>Δ nerw2v</th><th>Ret</th></tr>
+              </thead>
+              <tbody>
+                {{#each data.runs}}
+                <tr>
+                  <td class="text-start"><a href="/?dataset={{datasetKeyOf dataset}}&run={{key}}">{{dataset}}</a></td>
+                  <td><span class="badge text-bg-light border">{{enrichLabel}}</span></td>
+                  <td>{{original}}</td><td>{{ner}}</td><td>{{nerw2v}}</td>
+                  <td class="{{deltaClass dNer}}">{{signed dNer}}</td>
+                  <td class="{{deltaClass dNerw2v}}">{{signed dNerw2v}}</td>
+                  <td class="text-muted">{{refusals}}</td>
+                </tr>
+                {{/each}}
+              </tbody>
+            </table>
+            <div class="small text-muted px-3 py-2">Kalın kırmızı: ±3 puanlık dalgalanma payının dışında kalan düşüş.</div>
+          </div>
+        </div>
+      </div>
+      <div class="col-xl-5">
+        <div class="card h-100 border-primary-subtle">
+          <div class="card-header"><h5 class="card-title mb-0"><i class="bi bi-lightbulb me-2"></i>Temel bulgular</h5></div>
+          <div class="card-body small">
+            <ol class="mb-0 ps-3 findings">
+              <li><strong>Zorluk sırası net:</strong> BIG-bench &lt; ARN &lt; MORABLES &lt; AnaloBench. Analoji ve uzun hikâye görevleri, tek bir anlam/atasözü seçmekten belirgin şekilde zor.</li>
+              <li><strong>Zenginleştirme başarıyı artırmıyor.</strong> Soru metni zenginleştirildiğinde fark her veri setinde ±0,3 puan içinde.</li>
+              <li><strong>Seçenekleri zenginleştirmek zarar veriyor</strong> ve kayıp seçenek uzunluğuyla büyüyor: MORABLES −1,5 → ARN −2,2 → AnaloBench −4,0 puan (NER+W2V). W2V komşularının gürültüsü uzun metinde birikiyor.</li>
+              <li><strong>Claude Opus 4.5 en dengeli model;</strong> her veri setinin lideri farklı (ARN'de Gemini, MORABLES'ta Grok, AnaloBench'te Opus).</li>
+              <li><strong>Yanılma örüntüsü:</strong> Modeller ilişkisel yapı yerine yüzeysel benzerliğe ve karakter özelliklerine kayıyor. ARN'de uzak benzetme + benzer çeldirici, MORABLES'ta "kısmi hikâye" ve "sıfat tabanlı" çeldiriciler en zoru.</li>
+              <li><strong>Ölçüm hassasiyeti ≈ ±3 puan.</strong> Bu payın altındaki farklar anlamlı sayılmamalı.</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  const D = {{{json data}}};
+  const css = getComputedStyle(document.body);
+  const S = i => css.getPropertyValue('--series-' + i).trim();
+  const MODEL_SLOT = {{{json modelSlots}}};
+  const PROMPT_COLORS = { original: S(1), ner: S(2), nerw2v: S(3) };
+  const TEXT2 = '#666666', GRID = '#e9ecef';
+
+  Chart.defaults.font.family = "'Source Sans 3', system-ui, sans-serif";
+  Chart.defaults.color = TEXT2;
+  Chart.defaults.plugins.legend.labels.usePointStyle = true;
+  Chart.defaults.plugins.legend.labels.boxWidth = 8;
+  Chart.defaults.plugins.tooltip.backgroundColor = '#191919';
+  const pctAxis = (min, max) => ({ min, max, grid: { color: GRID }, border: { display: false }, ticks: { callback: v => v + '%' } });
+  const bar = { borderRadius: 4, borderSkipped: 'start', borderColor: '#fff', borderWidth: 1, maxBarThickness: 22 };
+
+  // Model × veri seti
+  new Chart(document.getElementById('mxdChart'), {
+    type: 'bar',
+    data: {
+      labels: D.datasets.map(d => d.short),
+      datasets: D.matrix.slice().sort((a, b) => MODEL_SLOT[a.key] - MODEL_SLOT[b.key]).map(m => ({
+        label: m.label, data: m.cells.map(c => c.pct), backgroundColor: S(MODEL_SLOT[m.key]), ...bar,
+      })),
+    },
+    options: {
+      maintainAspectRatio: false, interaction: { mode: 'index', intersect: false },
+      scales: { y: pctAxis(50, 100), x: { grid: { display: false } } },
+      plugins: { legend: { position: 'bottom' }, tooltip: { callbacks: { label: c => ` ${c.dataset.label}: ${c.parsed.y}%` } } },
+    },
+  });
+
+  // Δ grafiği (±3 bandı eklentiyle)
+  const band = {
+    id: 'band',
+    beforeDatasetsDraw(chart) {
+      const { ctx, chartArea: a, scales: { x } } = chart;
+      ctx.save(); ctx.fillStyle = 'rgba(102,102,102,.10)';
+      ctx.fillRect(x.getPixelForValue(-3), a.top, x.getPixelForValue(3) - x.getPixelForValue(-3), a.bottom - a.top);
+      ctx.strokeStyle = '#999'; ctx.beginPath(); ctx.moveTo(x.getPixelForValue(0), a.top); ctx.lineTo(x.getPixelForValue(0), a.bottom); ctx.stroke();
+      ctx.restore();
+    },
+  };
+  new Chart(document.getElementById('deltaChart'), {
+    type: 'bar',
+    data: {
+      labels: D.runs.map(r => r.label),
+      datasets: [
+        { label: 'Δ ner',    data: D.runs.map(r => r.dNer),    backgroundColor: S(2), ...bar, borderSkipped: false },
+        { label: 'Δ nerw2v', data: D.runs.map(r => r.dNerw2v), backgroundColor: S(3), ...bar, borderSkipped: false },
+      ],
+    },
+    options: {
+      indexAxis: 'y', maintainAspectRatio: false, interaction: { mode: 'index', intersect: false },
+      scales: { x: { min: -6, max: 3, grid: { color: GRID }, border: { display: false }, ticks: { callback: v => (v > 0 ? '+' : '') + v } }, y: { grid: { display: false } } },
+      plugins: { legend: { position: 'bottom' }, tooltip: { callbacks: { label: c => ` ${c.dataset.label}: ${c.parsed.x > 0 ? '+' : ''}${c.parsed.x} puan` } } },
+    },
+    plugins: [band],
+  });
+
+  // Seçenek uzunluğu ↔ kayıp (yalnızca seçenek zenginleştirmeli çalıştırmalar)
+  const ch = D.runs.filter(r => r.enrich === 'choices').sort((a, b) => a.optWords - b.optWords);
+  const pts = k => ch.map(r => ({ x: r.optWords, y: r[k], name: r.dataset }));
+  new Chart(document.getElementById('lenChart'), {
+    type: 'line',
+    data: { datasets: [
+      { label: 'Δ ner',    data: pts('dNer'),    borderColor: S(2), backgroundColor: S(2), borderWidth: 2, pointRadius: 5, pointBorderColor: '#fff', pointBorderWidth: 2 },
+      { label: 'Δ nerw2v', data: pts('dNerw2v'), borderColor: S(3), backgroundColor: S(3), borderWidth: 2, pointRadius: 5, pointBorderColor: '#fff', pointBorderWidth: 2 },
+    ] },
+    options: {
+      maintainAspectRatio: false,
+      scales: {
+        x: { type: 'linear', min: 0, max: 200, title: { display: true, text: 'Ortalama seçenek uzunluğu (kelime)' }, grid: { color: GRID } },
+        y: { min: -6, max: 1, title: { display: true, text: 'Fark (puan)' }, grid: { color: GRID }, border: { display: false } },
+      },
+      plugins: { legend: { position: 'bottom' }, tooltip: { callbacks: { label: c => ` ${c.raw.name} · ${c.dataset.label}: ${c.parsed.y} puan (${c.parsed.x} kelime)` } } },
+    },
+    plugins: [{
+      id: 'names',
+      afterDatasetsDraw(chart) {
+        const { ctx } = chart, meta = chart.getDatasetMeta(1);
+        ctx.save(); ctx.fillStyle = '#191919'; ctx.font = '12px "Source Sans 3", sans-serif'; ctx.textAlign = 'center';
+        meta.data.forEach((p, i) => ctx.fillText(ch[i].dataset, p.x, p.y + 20));
+        ctx.restore();
+      },
+    }],
+  });
+
+  // Prompt türü × çalıştırma
+  new Chart(document.getElementById('runChart'), {
+    type: 'bar',
+    data: {
+      labels: D.runs.map(r => r.label),
+      datasets: ['original', 'ner', 'nerw2v'].map(p => ({ label: p, data: D.runs.map(r => r[p]), backgroundColor: PROMPT_COLORS[p], ...bar })),
+    },
+    options: {
+      maintainAspectRatio: false, interaction: { mode: 'index', intersect: false },
+      scales: { y: pctAxis(60, 95), x: { grid: { display: false } } },
+      plugins: { legend: { position: 'bottom' }, tooltip: { callbacks: { label: c => ` ${c.dataset.label}: ${c.parsed.y}%` } } },
+    },
+  });
+
+  // Retler
+  new Chart(document.getElementById('refChart'), {
+    type: 'bar',
+    data: { labels: D.runs.map(r => r.label), datasets: [{ label: 'Ret', data: D.runs.map(r => r.refusals), backgroundColor: S(1), ...bar }] },
+    options: {
+      indexAxis: 'y', maintainAspectRatio: false,
+      scales: { x: { grid: { color: GRID }, border: { display: false } }, y: { grid: { display: false } } },
+      plugins: { legend: { display: false }, tooltip: { callbacks: { label: c => ` ${c.parsed.x} ret (1800 cevaptan)` } } },
+    },
+  });
+});
+</script>

@@ -1,0 +1,18 @@
+    {{!-- Veri seti seçimi --}}
+    <ul class="nav nav-pills mb-3 gap-1">
+      <li class="nav-item">
+        <a class="nav-link {{#if overviewActive}}active{{/if}}" href="/"><i class="bi bi-grid-1x2 me-1"></i>Genel Bakış</a>
+      </li>
+      {{#each datasets}}
+      <li class="nav-item">
+        <a class="nav-link {{#if active}}active{{/if}}" href="/?dataset={{key}}">
+          {{label}}
+          <span class="badge {{#if active}}text-bg-light{{else}}text-bg-secondary{{/if}} ms-1">{{questions}} soru</span>
+        </a>
+      </li>
+      {{/each}}
+      <li class="nav-item">
+        <a class="nav-link {{#if allActive}}active{{/if}}" href="/?dataset=all">Tümü</a>
+      </li>
+    </ul>
+

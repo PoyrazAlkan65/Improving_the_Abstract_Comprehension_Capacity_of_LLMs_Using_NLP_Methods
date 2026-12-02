@@ -9,7 +9,23 @@ app.engine('hbs', engine({
   extname: '.hbs',
   defaultLayout: 'main',
   layoutsDir: path.join(__dirname, 'views/layouts'),
+  partialsDir: path.join(__dirname, 'views/partials'),
   helpers: {
+    inc:         (i)     => i + 1,
+    json:        (v)     => JSON.stringify(v).replace(/</g, '\\u003c'),
+    // Modellerin sabit renk sırası (renk modele bağlı, sıralamaya değil)
+    modelSlot:   (k)     => ({ 'claude-opus-4.5': 1, 'gemini-2.5-pro': 2, 'gpt-5.2': 3, grok: 4, 'deepseek-r1': 5, 'llama-4-scout': 6 }[k] || 1),
+    // Isı haritası: tek renk tonu (mavi), açıktan koyuya; 50% → en açık, 95% → en koyu
+    heatStyle:   (v)     => {
+      if (v == null) return '';
+      const t = Math.max(0, Math.min(1, (v - 50) / 45));
+      const mix = (a, b) => Math.round(a + (b - a) * t);
+      const [r, g, b] = [mix(234, 21), mix(243, 80), mix(253, 160)];
+      return `background:rgb(${r},${g},${b});color:${t > 0.55 ? '#fff' : '#191919'};`;
+    },
+    signed:      (v)     => v == null ? '–' : (v > 0 ? '+' : '') + v.toFixed(1),
+    deltaClass:  (v)     => v == null ? '' : v <= -3 ? 'text-danger fw-bold' : v < 0 ? 'text-danger' : 'text-success',
+    datasetKeyOf: (short) => ({ 'BIG-bench': 'bigbench_abstract_narrative', ARN: 'arn', MORABLES: 'morables', AnaloBench: 'analobench' }[short] || 'all'),
     eq:          (a, b)  => a === b,
     truncate:    (str, len) => str && str.length > len ? str.slice(0, len) + '…' : (str || ''),
     formatDate:  (d)     => d ? new Date(d).toLocaleString('tr-TR') : '-',

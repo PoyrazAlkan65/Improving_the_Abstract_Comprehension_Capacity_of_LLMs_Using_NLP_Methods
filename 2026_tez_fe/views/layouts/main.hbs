@@ -9,6 +9,15 @@
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/admin-lte@4.0.0-beta3/dist/css/adminlte.min.css" />
   <style>
+    :root {
+      --series-1: #257de0; --series-2: #f47230; --series-3: #00b894;
+      --series-4: #f2a600; --series-5: #ee7fac; --series-6: #008a17;
+    }
+    .swatch { display:inline-block; width:10px; height:10px; border-radius:3px; margin-right:6px; vertical-align:middle; }
+    table.heat td { font-variant-numeric: tabular-nums; border:2px solid #fff; }
+    .ds-card { transition: box-shadow .15s; }
+    .ds-card:hover { box-shadow: 0 .25rem .75rem rgba(0,0,0,.08); }
+    .findings li { margin-bottom: .45rem; }
     .choice-row { padding: 6px 10px; border-radius: 6px; margin-bottom: 4px; background: #f8f9fa; }
     .choice-row.correct   { background: #d1fae5; border-left: 4px solid #10b981; }
     .choice-row.predicted { background: #dbeafe; border-left: 4px solid #3b82f6; }
@@ -78,7 +87,7 @@
 
   <footer class="app-footer">
     <strong>Tez Değerlendirme Paneli</strong>
-    <span class="float-end text-muted small">6 Model · 100 Soru · 3 Prompt Türü</span>
+    <span class="float-end text-muted small">4 Veri Seti · 6 Model · 100 Soru/veri seti · 3 Prompt Türü</span>
   </footer>
 
 </div>

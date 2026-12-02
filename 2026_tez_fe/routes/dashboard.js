@@ -2,10 +2,25 @@ const express  = require('express');
 const router   = express.Router();
 const pool     = require('../db/pool');
 const datasets = require('../lib/datasets');
+const compare  = require('../lib/compare');
 
 router.get('/', async (req, res) => {
   try {
     const list     = await datasets.listDatasets();
+
+    // Varsayılan açılış: Genel Bakış (veri setlerinin karşılaştırması)
+    if (!req.query.dataset || req.query.dataset === 'overview') {
+      const data = await compare.overview();
+      return res.render('overview', {
+        currentPage: 'dashboard',
+        title: 'Genel Bakış',
+        datasets: list,
+        overviewActive: true,
+        data,
+        modelSlots: { 'claude-opus-4.5': 1, 'gemini-2.5-pro': 2, 'gpt-5.2': 3, grok: 4, 'deepseek-r1': 5, 'llama-4-scout': 6 },
+      });
+    }
+
     const selected = datasets.resolve(req.query.dataset, list);
     // Çalıştırma: varsayılan veri setinin en yeni çalıştırması (sonuçlar çalıştırmalar arası toplanmasın)
     const selRun   = datasets.resolveRun(req.query.run, selected, list);
@@ -15,7 +30,7 @@ router.get('/', async (req, res) => {
     const DS  = '($1::text IS NULL OR dataset = $1) AND ($2::text IS NULL OR run_tag = $2)';
     const DSm = '($1::text IS NULL OR mr.dataset = $1) AND ($2::text IS NULL OR mr.run_tag = $2)';
 
-    const [overviewR, byModelR, byPromptR, recentR] = await Promise.all([
+    const [overviewR, byModelR, byPromptR, recentR, mxpR] = await Promise.all([
       pool.query(`
         SELECT
           COUNT(*)                                                              AS total_responses,
@@ -56,6 +71,13 @@ router.get('/', async (req, res) => {
         ORDER BY mr.created_at DESC
         LIMIT 15
       `, [ds, run]),
+      pool.query(`
+        SELECT model, prompt_type,
+          ROUND(100.0 * SUM(CASE WHEN is_correct THEN 1 ELSE 0 END) / NULLIF(COUNT(*), 0), 1) AS pct
+        FROM model_responses
+        WHERE ${DS}
+        GROUP BY model, prompt_type
+      `, [ds, run]),
     ]);
 
     const ov = overviewR.rows[0];
@@ -75,6 +97,19 @@ router.get('/', async (req, res) => {
       labels: byModel.map(r => r.model.split('/')[1] || r.model),
       data:   byModel.map(r => parseFloat(r.pct) || 0),
     };
+    // Model × prompt türü (gruplu çubuk)
+    const mxpModels = byModel.map(r => r.model);
+    const mxpChart = {
+      labels: mxpModels.map(m => m.split('/')[1] || m),
+      series: ['original', 'ner', 'nerw2v'].map(p => ({
+        label: p,
+        data: mxpModels.map(m => {
+          const r = mxpR.rows.find(x => x.model === m && x.prompt_type === p);
+          return r ? parseFloat(r.pct) : null;
+        }),
+      })),
+    };
+
     const promptChart = {
       labels: byPrompt.map(r => r.prompt_type),
       data:   byPrompt.map(r => parseFloat(r.pct) || 0),
@@ -105,6 +140,7 @@ router.get('/', async (req, res) => {
       recent: recentR.rows,
       modelChartJson:  JSON.stringify(modelChart),
       promptChartJson: JSON.stringify(promptChart),
+      mxpChartJson:    JSON.stringify(mxpChart),
     });
   } catch (err) {
     console.error(err);
