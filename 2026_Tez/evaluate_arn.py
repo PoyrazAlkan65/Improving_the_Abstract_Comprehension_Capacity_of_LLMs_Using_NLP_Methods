@@ -10,7 +10,7 @@ Kullanım:
   python evaluate_arn.py                 # tam çalıştırma
   python evaluate_arn.py --limit 1       # ilk 1 soru (test)
   python evaluate_arn.py --models openai/gpt-5.2
-  python evaluate_arn.py --rate 2 --workers 24   # varsayılan: ≤2 istek/sn, 24 eşzamanlı
+  python evaluate_arn.py --rate 2 --workers 48   # varsayılan: ≤2 istek/sn, 48 eşzamanlı
 """
 import argparse
 import re
@@ -27,7 +27,7 @@ DATASET = "arn"
 RUN_TAG = "arn_v1_2026-12-02"
 
 RATE_PER_SEC = 2.0            # en fazla saniyede 2 istek başlatılır
-MAX_WORKERS  = 24             # aynı anda açık istek (yavaş modeller beklerken hız korunur)
+MAX_WORKERS  = 48             # aynı anda açık istek; ort. ~20 sn gecikmede 2/sn için ≥40 gerekir
 PAUSE_STEPS  = (60, 300, 600) # erişim hatasında tüm isteklerin ortak duraklaması (sn)
 
 # Gateway sağlayıcı yönlendirmesi: Bedrock, Meta Llama'yı sunucunun bölgesinden
