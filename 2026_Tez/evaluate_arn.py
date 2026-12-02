@@ -10,18 +10,25 @@ Kullanım:
   python evaluate_arn.py                 # tam çalıştırma
   python evaluate_arn.py --limit 1       # ilk 1 soru (test)
   python evaluate_arn.py --models openai/gpt-5.2
+  python evaluate_arn.py --rate 2 --workers 24   # varsayılan: ≤2 istek/sn, 24 eşzamanlı
 """
 import argparse
 import re
+import threading
 import time
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from string import Template
 
 from db import seed_arn_questions, save_response, is_done, accuracy_summary, PROMPT_TYPES
-from evaluate import ask_with_backoff, setup_logging, log, RATE_NORMAL
+from evaluate import ask_model, setup_logging, log
 
 QUESTIONS_FILE = "arn_selected_100.json"
 DATASET = "arn"
 RUN_TAG = "arn_v1_2026-12-02"
+
+RATE_PER_SEC = 2.0            # en fazla saniyede 2 istek başlatılır
+MAX_WORKERS  = 24             # aynı anda açık istek (yavaş modeller beklerken hız korunur)
+PAUSE_STEPS  = (60, 300, 600) # erişim hatasında tüm isteklerin ortak duraklaması (sn)
 
 # Önceki çalıştırmanın (BIG-bench, 2026-04) modelleri; gateway'de değişenler:
 #   anthropic/claude-opus-4-5 → anthropic/claude-opus-4.5 (aynı model, yeni ad)
@@ -93,7 +100,58 @@ def parse_answer_ab(text: str) -> str:
     return "?"
 
 
-def evaluate_arn(models: list, limit: int = None) -> None:
+class RateLimiter:
+    """
+    Thread-safe hız sınırlayıcı: istek BAŞLATMALARI arasında en az 1/rate saniye.
+    pause(sn) çağrısı tüm işçileri birlikte durdurur (429 / erişim hatası).
+    """
+    def __init__(self, rate_per_sec: float):
+        self.interval = 1.0 / rate_per_sec
+        self.lock = threading.Lock()
+        self.next_slot = time.monotonic()
+
+    def acquire(self) -> None:
+        with self.lock:
+            now = time.monotonic()
+            slot = max(now, self.next_slot)
+            self.next_slot = slot + self.interval
+        wait = slot - time.monotonic()
+        if wait > 0:
+            time.sleep(wait)
+
+    def pause(self, seconds: float) -> None:
+        with self.lock:
+            self.next_slot = max(self.next_slot, time.monotonic() + seconds)
+
+
+class BudgetExhausted(Exception):
+    pass
+
+
+def ask_rate_limited(model: str, prompt: str, limiter: RateLimiter, stop: threading.Event) -> dict:
+    """Erişim hatalarında (429/5xx/bağlantı) ortak duraklama ile yeniden dener; 402'de durur."""
+    attempt = 0
+    while not stop.is_set():
+        limiter.acquire()
+        if stop.is_set():
+            break
+        result = ask_model(model, prompt)
+        if result["success"]:
+            return result
+        err = result.get("error", "")
+        if "Error code: 402" in err or "quota_for_entity_exceeded" in err:
+            raise BudgetExhausted(err)
+        if not result["access_error"]:
+            return result                       # içerik/model hatası: kaydedilir
+        attempt += 1
+        wait = PAUSE_STEPS[min(attempt, len(PAUSE_STEPS)) - 1]
+        log.warning(f"Erişim hatası ({model}, deneme {attempt}): {err[:160]} → tüm istekler {wait}s duraklatılıyor")
+        limiter.pause(wait)
+    return {"success": False, "content": "", "error": "durduruldu", "access_error": True}
+
+
+def evaluate_arn(models: list, limit: int = None, rate: float = RATE_PER_SEC,
+                 workers: int = MAX_WORKERS) -> None:
     seed_arn_questions(QUESTIONS_FILE, RUN_TAG)
 
     from db import get_conn
@@ -106,56 +164,65 @@ def evaluate_arn(models: list, limit: int = None) -> None:
     if limit:
         questions = questions[:limit]
 
-    total = len(questions) * len(models) * len(PROMPT_TYPES)
-    done = 0
-    delay_state = {"delay": RATE_NORMAL, "fail_count": 0}
-    run_start = time.monotonic()
-    log.info(f"ARN değerlendirmesi: {len(questions)} soru × {len(PROMPT_TYPES)} prompt × {len(models)} model = {total} sorgu | run_tag={RUN_TAG}")
-
+    # Görev listesi: soru soru, prompt türü, model sırasıyla; DB'de olanlar atlanır
+    tasks, skipped = [], 0
     for qid, text, text_ner, text_nerw2v, choice_a, choice_b, correct_letter in questions:
         variants = {"original": text, "ner": text_ner, "nerw2v": text_nerw2v}
-
         for prompt_type in PROMPT_TYPES:
             prompt = build_prompt(variants[prompt_type], [choice_a, choice_b])
-
             for model in models:
-                done += 1
-                tag = f"[{done}/{total}] ARN-{qid - 100000:04d} | {prompt_type:<8} | {model}"
-
                 if is_done(qid, model, prompt_type):
-                    log.info(f"{tag} — atlandı (DB'de mevcut)")
+                    skipped += 1
                     continue
+                tasks.append((qid, prompt_type, model, prompt, correct_letter.strip()))
 
-                log.info(f"{tag} | gecikme={delay_state['delay']:.0f}s")
-                t0 = time.monotonic()
-                while True:
-                    result = ask_with_backoff(model, prompt, delay_state)
-                    if result["success"]:
-                        if delay_state["fail_count"] > 0:
-                            log.info("API erişimi yeniden sağlandı, normal hıza dönülüyor.")
-                            delay_state["delay"] = RATE_NORMAL
-                            delay_state["fail_count"] = 0
-                        break
-                    if result["access_error"]:
-                        log.info("Yeniden deneniyor...")
-                        continue
-                    log.warning(f"Model hatası (erişim değil): {result.get('error', '')}")
-                    break
+    total = len(tasks)
+    log.info(f"ARN değerlendirmesi: {len(questions)} soru × {len(PROMPT_TYPES)} prompt × {len(models)} model | "
+             f"DB'de mevcut {skipped}, yapılacak {total} | hız ≤{rate}/sn, eşzamanlı ≤{workers} | run_tag={RUN_TAG}")
+    if not total:
+        accuracy_summary(DATASET)
+        return
 
-                predicted = parse_answer_ab(result["content"]) if result["success"] else "?"
-                is_correct = predicted == correct_letter.strip()
-                elapsed = time.monotonic() - t0
-                elapsed_total = time.monotonic() - run_start
-                log.info(f"{tag} → tahmin={predicted} doğru={correct_letter} {'✓' if is_correct else '✗'} "
-                         f"| süre={elapsed:.1f}s | toplam={elapsed_total / 60:.1f}dk")
+    limiter = RateLimiter(rate)
+    stop = threading.Event()
+    counter = {"done": 0}
+    counter_lock = threading.Lock()
+    run_start = time.monotonic()
 
-                save_response(
-                    question_id=qid, model=model, prompt_type=prompt_type,
-                    predicted=predicted, is_correct=is_correct,
-                    response=result["content"], error=result.get("error", ""),
-                    dataset=DATASET, run_tag=RUN_TAG,
-                )
-                time.sleep(delay_state["delay"])
+    def run_task(task):
+        qid, prompt_type, model, prompt, correct_letter = task
+        t0 = time.monotonic()
+        result = ask_rate_limited(model, prompt, limiter, stop)
+        if stop.is_set() and not result["success"]:
+            return
+        predicted = parse_answer_ab(result["content"]) if result["success"] else "?"
+        is_correct = predicted == correct_letter
+        if not result["success"]:
+            log.warning(f"Model hatası (erişim değil) {model}: {result.get('error', '')[:200]}")
+        save_response(
+            question_id=qid, model=model, prompt_type=prompt_type,
+            predicted=predicted, is_correct=is_correct,
+            response=result["content"], error=result.get("error", ""),
+            dataset=DATASET, run_tag=RUN_TAG,
+        )
+        with counter_lock:
+            counter["done"] += 1
+            n = counter["done"]
+        el = time.monotonic() - run_start
+        log.info(f"[{n}/{total}] ARN-{qid - 100000:04d} | {prompt_type:<8} | {model} → tahmin={predicted} "
+                 f"doğru={correct_letter} {'✓' if is_correct else '✗'} | süre={time.monotonic() - t0:.1f}s | "
+                 f"toplam={el / 60:.1f}dk | hız={n / el * 60:.0f}/dk")
+
+    with ThreadPoolExecutor(max_workers=workers) as pool:
+        futures = [pool.submit(run_task, t) for t in tasks]
+        try:
+            for f in as_completed(futures):
+                f.result()
+        except BudgetExhausted as e:
+            stop.set()
+            log.error(f"Bütçe/kredi tükendi (402), çalıştırma durduruluyor: {e}")
+            for f in futures:
+                f.cancel()
 
     log.info("=" * 62)
     log.info("ARN SONUÇLARI")
@@ -167,7 +234,9 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--limit", type=int, default=None, help="İlk N soru (test için)")
     ap.add_argument("--models", nargs="+", default=MODELS)
+    ap.add_argument("--rate", type=float, default=RATE_PER_SEC, help="Saniyede en fazla istek")
+    ap.add_argument("--workers", type=int, default=MAX_WORKERS, help="Eşzamanlı istek sayısı")
     args = ap.parse_args()
 
     setup_logging("logs/evaluate_arn.log")
-    evaluate_arn(args.models, args.limit)
+    evaluate_arn(args.models, args.limit, args.rate, args.workers)
