@@ -11,12 +11,26 @@ router.get('/', async (req, res) => {
     // Varsayılan açılış: Genel Bakış (veri setlerinin karşılaştırması)
     if (!req.query.dataset || req.query.dataset === 'overview') {
       const data = await compare.overview();
+      const project = require('../lib/project');
+      const fmt = v => (v > 0 ? '+' : '') + v.toFixed(1).replace('.', ',');
+      const qRuns = data.runs.filter(r => r.enrich === 'question');
+      const bb = data.runs.find(r => r.dataset === 'BIG-bench');
+      const summary = {
+        totalResponses: data.datasets.reduce((s, d) => s + d.responses, 0).toLocaleString('tr-TR'),
+        questionMaxAbs: Math.max(...qRuns.flatMap(r => [Math.abs(r.dNer), Math.abs(r.dNerw2v)])).toFixed(1).replace('.', ','),
+        choiceDeltas:   data.runs.filter(r => r.enrich === 'choices').sort((x, y) => x.optWords - y.optWords),
+        bigbenchDeltas: bb ? `${fmt(bb.dNer)} / ${fmt(bb.dNerw2v)}` : '–',
+      };
       return res.render('overview', {
         currentPage: 'dashboard',
         title: 'Genel Bakış',
         datasets: list,
         overviewActive: true,
         data,
+        summary,
+        project:    project.PROJECT,
+        benchmarks: project.BENCHMARKS,
+        planned:    project.PLANNED,
         modelSlots: { 'claude-opus-4.5': 1, 'gemini-2.5-pro': 2, 'gpt-5.2': 3, grok: 4, 'deepseek-r1': 5, 'llama-4-scout': 6 },
       });
     }
