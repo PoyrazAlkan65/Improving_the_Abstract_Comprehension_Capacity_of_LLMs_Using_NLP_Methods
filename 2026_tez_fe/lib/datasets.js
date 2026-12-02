@@ -12,8 +12,8 @@ const RUN_LABELS = {
   'v1_bigbench_2026-04':       'v1 — soru metni zenginleştirildi',
   'arn_v1_2026-12-02':         'v1 — sorgu hikâyesi zenginleştirildi',
   'arn_v2_choices_2026-12-02': 'v2 — seçenekler zenginleştirildi',
-  'morables_v1q_2026-12-02':        'v1 — fabl zenginleştirildi',
-  'morables_v2_choices_2026-12-02': 'v2 — seçenekler zenginleştirildi',
+  'morables_v1_choices_2026-12-02':  'v1 — seçenekler zenginleştirildi',
+  'morables_v2_question_2026-12-02': 'v2 — fabl zenginleştirildi',
 };
 
 const DEFAULT_DATASET = 'bigbench_abstract_narrative';

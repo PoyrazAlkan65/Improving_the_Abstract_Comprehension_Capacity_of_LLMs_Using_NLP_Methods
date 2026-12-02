@@ -10,8 +10,8 @@ Prompt, BIG-bench Abstract Narrative şablonunun (evaluate.py) yapısını korur
 fabl + 5 ders seçeneği (A–E). Hikâye başlığı ve seçenek türleri modele gösterilmez.
 
 Zenginleştirme hedefi (--enrich):
-  choices  (varsayılan) → fabl düz, A–E ders seçenekleri NER / NER+W2V
-  question              → fabl NER / NER+W2V, seçenekler düz
+  question (varsayılan, v2) → fabl NER / NER+W2V, seçenekler düz
+  choices  (v1)             → fabl düz, A–E ders seçenekleri NER / NER+W2V
 
 Kullanım:
   python evaluate_morables.py              # tam çalıştırma
@@ -69,9 +69,10 @@ CONFIG = DatasetConfig(
     dataset="morables",
     questions_file="morables_selected_100.json",
     run_tags={
-        "question": "morables_v1q_2026-12-02",          # fabl zenginleştirildi
-        "choices":  "morables_v2_choices_2026-12-02",   # seçenekler zenginleştirildi
+        "choices":  "morables_v1_choices_2026-12-02",   # v1: seçenekler zenginleştirildi
+        "question": "morables_v2_question_2026-12-02",  # v2: fabl zenginleştirildi, seçenekler düz
     },
+    default_enrich="question",
     build_prompt=build_prompt,
     letters="ABCDE",
     label=lambda qid: f"MOR-{qid - 200000:04d}",
