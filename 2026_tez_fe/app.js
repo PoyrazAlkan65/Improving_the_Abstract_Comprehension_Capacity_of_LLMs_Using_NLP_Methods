@@ -19,6 +19,8 @@ app.engine('hbs', engine({
     questionLabel: (id, ds) => ds === 'arn' ? `ARN-${String(id - 100000).padStart(4, '0')}` : `Q${id}`,
     datasetShort:  (ds)     => ({ bigbench_abstract_narrative: 'BIG-bench', arn: 'ARN' }[ds] || ds),
     datasetColor:  (ds)     => ({ bigbench_abstract_narrative: 'secondary', arn: 'warning' }[ds] || 'dark'),
+    // run_tag → kısa sürüm etiketi (arn_v2_choices_2026-12-02 → v2)
+    runShort:      (tag)    => { const m = /(?:^|_)(v\d+)/.exec(tag || ''); return m ? m[1] : (tag || '-'); },
   },
 }));
 

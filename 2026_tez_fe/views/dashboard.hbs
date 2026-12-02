@@ -2,7 +2,7 @@
 <div class="app-content-header">
   <div class="container-fluid">
     <div class="row">
-      <div class="col-sm-6"><h3 class="mb-0">Dashboard <small class="text-muted fs-6">{{selectedLabel}}</small></h3></div>
+      <div class="col-sm-6"><h3 class="mb-0">Dashboard <small class="text-muted fs-6">{{selectedLabel}}{{#if selectedRunLabel}} · {{selectedRunLabel}}{{/if}}</small></h3></div>
       <div class="col-sm-6">
         <ol class="breadcrumb float-sm-end">
           <li class="breadcrumb-item active">Dashboard</li>
@@ -29,6 +29,23 @@
         <a class="nav-link {{#if allActive}}active{{/if}}" href="/?dataset=all">Tümü</a>
       </li>
     </ul>
+
+    {{!-- Çalıştırma seçimi (veri setinde birden fazla çalıştırma varsa) --}}
+    {{#if showRuns}}
+    <ul class="nav nav-pills nav-sm mb-3 gap-1 small">
+      <li class="nav-item"><span class="nav-link disabled px-1">Çalıştırma:</span></li>
+      {{#each runs}}
+      <li class="nav-item">
+        <a class="nav-link py-1 {{#if active}}active{{/if}}" href="/?dataset={{dataset}}&run={{key}}">
+          {{label}} <code class="{{#if active}}text-white{{/if}} ms-1">{{key}}</code>
+        </a>
+      </li>
+      {{/each}}
+      <li class="nav-item">
+        <a class="nav-link py-1 {{#if allRunsActive}}active{{/if}}" href="/?dataset={{selectedDataset}}&run=all">Tümü (birleşik)</a>
+      </li>
+    </ul>
+    {{/if}}
 
     {{!-- İstatistik Kartları --}}
     <div class="row">
@@ -161,7 +178,7 @@
     <div class="card mb-4">
       <div class="card-header d-flex justify-content-between align-items-center">
         <h5 class="card-title mb-0">Son İşlemler</h5>
-        <a href="/responses?dataset={{selectedDataset}}" class="btn btn-sm btn-outline-primary">Tümünü Gör</a>
+        <a href="/responses?dataset={{selectedDataset}}&run={{selectedRun}}" class="btn btn-sm btn-outline-primary">Tümünü Gör</a>
       </div>
       <div class="card-body p-0">
         <table class="table table-sm table-hover mb-0">

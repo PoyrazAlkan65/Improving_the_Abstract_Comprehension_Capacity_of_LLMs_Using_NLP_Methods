@@ -7,10 +7,13 @@ router.get('/', async (req, res) => {
   try {
     const list     = await datasets.listDatasets();
     const selected = datasets.resolve(req.query.dataset, list);
-    // $1 NULL → tüm veri setleri
+    // Çalıştırma: varsayılan veri setinin en yeni çalıştırması (sonuçlar çalıştırmalar arası toplanmasın)
+    const selRun   = datasets.resolveRun(req.query.run, selected, list);
+    // $1 NULL → tüm veri setleri, $2 NULL → tüm çalıştırmalar
     const ds  = selected === datasets.ALL ? null : selected;
-    const DS  = '($1::text IS NULL OR dataset = $1)';
-    const DSm = '($1::text IS NULL OR mr.dataset = $1)';
+    const run = selRun   === datasets.ALL ? null : selRun;
+    const DS  = '($1::text IS NULL OR dataset = $1) AND ($2::text IS NULL OR run_tag = $2)';
+    const DSm = '($1::text IS NULL OR mr.dataset = $1) AND ($2::text IS NULL OR mr.run_tag = $2)';
 
     const [overviewR, byModelR, byPromptR, recentR] = await Promise.all([
       pool.query(`
@@ -22,7 +25,7 @@ router.get('/', async (req, res) => {
           COUNT(DISTINCT model)                                                 AS model_count
         FROM model_responses
         WHERE ${DS}
-      `, [ds]),
+      `, [ds, run]),
       pool.query(`
         SELECT model,
           COUNT(*)                                                              AS total,
@@ -33,7 +36,7 @@ router.get('/', async (req, res) => {
         WHERE ${DS}
         GROUP BY model
         ORDER BY pct DESC NULLS LAST
-      `, [ds]),
+      `, [ds, run]),
       pool.query(`
         SELECT prompt_type,
           COUNT(*)                                                              AS total,
@@ -44,7 +47,7 @@ router.get('/', async (req, res) => {
         WHERE ${DS}
         GROUP BY prompt_type
         ORDER BY pct DESC NULLS LAST
-      `, [ds]),
+      `, [ds, run]),
       pool.query(`
         SELECT mr.id, mr.question_id, mr.model, mr.prompt_type, mr.dataset,
                mr.predicted, mr.is_correct, mr.created_at
@@ -52,14 +55,17 @@ router.get('/', async (req, res) => {
         WHERE ${DSm}
         ORDER BY mr.created_at DESC
         LIMIT 15
-      `, [ds]),
+      `, [ds, run]),
     ]);
 
     const ov = overviewR.rows[0];
     const totalDone    = parseInt(ov.total_responses) || 0;
     const correctCount = parseInt(ov.correct_count)   || 0;
     const scope        = ds ? list.filter(d => d.key === ds) : list;
-    const totalExpected = scope.reduce((s, d) => s + d.expected, 0);
+    const scopeRuns    = scope.flatMap(d => d.runs).filter(r => !run || r.key === run);
+    const totalExpected = scopeRuns.reduce((s, r) => s + r.expected, 0);
+    const dsEntry      = list.find(d => d.key === selected);
+    const runs         = (dsEntry ? dsEntry.runs : []).map(r => ({ ...r, active: r.key === selRun }));
     const completionPct = totalExpected ? Math.round((totalDone / totalExpected) * 100) : 0;
 
     const byModel  = byModelR.rows;
@@ -81,6 +87,11 @@ router.get('/', async (req, res) => {
       allActive: selected === datasets.ALL,
       selectedDataset: selected,
       selectedLabel: selected === datasets.ALL ? 'Tüm veri setleri' : datasets.label(selected),
+      runs,
+      showRuns:    runs.length > 1,
+      allRunsActive: selRun === datasets.ALL,
+      selectedRun: selRun,
+      selectedRunLabel: run ? datasets.runLabel(run) : '',
       overview: {
         totalResponses: totalDone,
         correctCount,

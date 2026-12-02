@@ -20,7 +20,7 @@
   <div class="container-fluid">
 
     <div class="mb-3">
-      <a href="/responses?dataset={{row.dataset}}" class="btn btn-sm btn-outline-secondary">
+      <a href="/responses?dataset={{row.dataset}}&run={{row.run_tag}}" class="btn btn-sm btn-outline-secondary">
         <i class="bi bi-arrow-left me-1"></i>Listeye Dön
       </a>
     </div>
@@ -153,7 +153,11 @@
               </tr>
               <tr>
                 <td class="text-muted">Çalıştırma</td>
-                <td><code>{{row.run_tag}}</code></td>
+                <td><code>{{row.run_tag}}</code><br><small class="text-muted">{{runLabel}}</small></td>
+              </tr>
+              <tr>
+                <td class="text-muted">Zenginleştirilen</td>
+                <td class="small">{{enrichLabel}}</td>
               </tr>
               <tr>
                 <td class="text-muted">Tarih</td>
@@ -162,6 +166,20 @@
             </table>
           </div>
         </div>
+
+        {{!-- Modele gönderilen prompt (yeni çalıştırmalarda saklanır) --}}
+        {{#if row.prompt_text}}
+        <div class="card mb-3">
+          <div class="card-header">
+            <a class="card-title mb-0 h5 text-decoration-none" data-bs-toggle="collapse" href="#promptText">
+              <i class="bi bi-send me-2"></i>Gönderilen Prompt <small class="text-muted">(tıkla)</small>
+            </a>
+          </div>
+          <div id="promptText" class="collapse">
+            <div class="card-body p-0"><pre class="response-box m-0">{{row.prompt_text}}</pre></div>
+          </div>
+        </div>
+        {{/if}}
 
         {{!-- Model yanıtı --}}
         <div class="card mb-3">

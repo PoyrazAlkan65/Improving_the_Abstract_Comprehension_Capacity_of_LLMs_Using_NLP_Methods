@@ -99,41 +99,85 @@ def seed_arn_questions(questions_file: str, run_tag: str) -> int:
     return len(todo)
 
 
+def enrich_choices(dataset: str) -> int:
+    """
+    Veri setindeki soruların seçeneklerini NER ve NER+W2V ile zenginleştirip
+    questions.choices_ner / choices_nerw2v (JSON dizi, A..E sırası) sütunlarına yazar.
+    Zaten zenginleştirilmiş sorular atlanır. İşlenen soru sayısını döndürür.
+    """
+    import json
+
+    with get_conn() as conn, conn.cursor() as cur:
+        cur.execute("""
+            SELECT question_id, choice_a, choice_b, choice_c, choice_d, choice_e
+              FROM questions
+             WHERE dataset = %s AND (choices_ner IS NULL OR choices_nerw2v IS NULL)
+             ORDER BY question_id
+        """, (dataset,))
+        todo = cur.fetchall()
+        if not todo:
+            return 0
+
+        from augment import ner_enrich, nerw2v_enrich
+        for i, (qid, *choices) in enumerate(todo, 1):
+            choices = [c for c in choices if c]
+            cur.execute("""
+                UPDATE questions SET choices_ner = %s, choices_nerw2v = %s WHERE question_id = %s
+            """, (
+                json.dumps([ner_enrich(c) for c in choices], ensure_ascii=False),
+                json.dumps([nerw2v_enrich(c) for c in choices], ensure_ascii=False),
+                qid,
+            ))
+            if i % 10 == 0:
+                print(f"  {i}/{len(todo)} sorunun seçenekleri zenginleştirildi...")
+        conn.commit()
+
+    print(f"{dataset}: {len(todo)} sorunun seçenekleri NER ve NER+W2V ile zenginleştirildi.")
+    return len(todo)
+
+
 def save_response(question_id: int, model: str, prompt_type: str,
                   predicted: str, is_correct: bool,
                   response: str, error: str = "",
                   dataset: str = "bigbench_abstract_narrative",
-                  run_tag: str = None) -> None:
+                  run_tag: str = "v1_bigbench_2026-04",
+                  enrich_target: str = "question",
+                  prompt_text: str = None) -> None:
     assert prompt_type in PROMPT_TYPES, f"Geçersiz prompt_type: {prompt_type}"
+    assert enrich_target in ("question", "choices"), f"Geçersiz enrich_target: {enrich_target}"
     with get_conn() as conn, conn.cursor() as cur:
         cur.execute("""
             INSERT INTO model_responses
                 (question_id, model, prompt_type, predicted, is_correct, response, error,
-                 dataset, run_tag)
-            VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s)
-            ON CONFLICT (question_id, model, prompt_type) DO UPDATE SET
-                predicted  = EXCLUDED.predicted,
-                is_correct = EXCLUDED.is_correct,
-                response   = EXCLUDED.response,
-                error      = EXCLUDED.error,
-                dataset    = EXCLUDED.dataset,
-                run_tag    = EXCLUDED.run_tag,
-                created_at = NOW()
+                 dataset, run_tag, enrich_target, prompt_text)
+            VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+            ON CONFLICT (question_id, model, prompt_type, run_tag) DO UPDATE SET
+                predicted     = EXCLUDED.predicted,
+                is_correct    = EXCLUDED.is_correct,
+                response      = EXCLUDED.response,
+                error         = EXCLUDED.error,
+                dataset       = EXCLUDED.dataset,
+                enrich_target = EXCLUDED.enrich_target,
+                prompt_text   = EXCLUDED.prompt_text,
+                created_at    = NOW()
         """, (question_id, model, prompt_type, predicted, is_correct, response, error,
-              dataset, run_tag))
+              dataset, run_tag, enrich_target, prompt_text))
         conn.commit()
 
 
-def is_done(question_id: int, model: str, prompt_type: str) -> bool:
+def is_done(question_id: int, model: str, prompt_type: str, run_tag: str = None) -> bool:
+    """run_tag verilirse yalnızca o çalıştırmada cevap var mı diye bakar."""
+    sql = "SELECT 1 FROM model_responses WHERE question_id=%s AND model=%s AND prompt_type=%s"
+    params = [question_id, model, prompt_type]
+    if run_tag:
+        sql += " AND run_tag=%s"
+        params.append(run_tag)
     with get_conn() as conn, conn.cursor() as cur:
-        cur.execute(
-            "SELECT 1 FROM model_responses WHERE question_id=%s AND model=%s AND prompt_type=%s",
-            (question_id, model, prompt_type)
-        )
+        cur.execute(sql, params)
         return cur.fetchone() is not None
 
 
-def accuracy_summary(dataset: str = "bigbench_abstract_narrative") -> None:
+def accuracy_summary(dataset: str = "bigbench_abstract_narrative", run_tag: str = None) -> None:
     with get_conn() as conn, conn.cursor() as cur:
         cur.execute("""
             SELECT prompt_type, model,
@@ -141,10 +185,10 @@ def accuracy_summary(dataset: str = "bigbench_abstract_narrative") -> None:
                    SUM(CASE WHEN is_correct THEN 1 ELSE 0 END)           AS correct,
                    ROUND(100.0 * SUM(CASE WHEN is_correct THEN 1 ELSE 0 END) / COUNT(*), 1) AS pct
             FROM model_responses
-            WHERE dataset = %s
+            WHERE dataset = %s AND (%s::text IS NULL OR run_tag = %s)
             GROUP BY prompt_type, model
             ORDER BY prompt_type, pct DESC
-        """, (dataset,))
+        """, (dataset, run_tag, run_tag))
         rows = cur.fetchall()
 
     current_type = None

@@ -4,10 +4,16 @@ ARN (Analogical Reasoning on Narratives) değerlendirmesi.
 Seçilmiş 100 ARN sorusunu (arn_selected_100.json) soru soru, 3 prompt türünde
 (original / ner / nerw2v) ve 6 modelde çalıştırır; cevapları model_responses
 tablosuna dataset='arn' ve run_tag ile yazar. Yarıda kalırsa kaldığı yerden
-devam eder (DB'de olanı atlar).
+devam eder (o run_tag'de DB'de olanı atlar).
+
+Zenginleştirme hedefi (--enrich):
+  choices  (varsayılan, v2) → sorgu hikâyesi düz, A/B seçenekleri NER / NER+W2V
+  question (v1)             → sorgu hikâyesi NER / NER+W2V, seçenekler düz
+Her hedef ayrı run_tag ile saklanır; biri diğerinin üstüne yazmaz.
 
 Kullanım:
-  python evaluate_arn.py                 # tam çalıştırma
+  python evaluate_arn.py                 # tam çalıştırma (seçenek zenginleştirme)
+  python evaluate_arn.py --enrich question   # v1 düzeni
   python evaluate_arn.py --limit 1       # ilk 1 soru (test)
   python evaluate_arn.py --models openai/gpt-5.2
   python evaluate_arn.py --rate 2 --workers 48   # varsayılan: ≤2 istek/sn, 48 eşzamanlı
@@ -19,12 +25,17 @@ import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from string import Template
 
-from db import seed_arn_questions, save_response, is_done, accuracy_summary, PROMPT_TYPES
+from db import (seed_arn_questions, enrich_choices, save_response, is_done,
+                accuracy_summary, PROMPT_TYPES)
 from evaluate import ask_model, setup_logging, log
 
 QUESTIONS_FILE = "arn_selected_100.json"
 DATASET = "arn"
-RUN_TAG = "arn_v1_2026-12-02"
+RUN_TAGS = {
+    "question": "arn_v1_2026-12-02",          # sorgu hikâyesi zenginleştirildi
+    "choices":  "arn_v2_choices_2026-12-02",  # seçenekler zenginleştirildi
+}
+DEFAULT_ENRICH = "choices"
 
 RATE_PER_SEC = 2.0            # en fazla saniyede 2 istek başlatılır
 MAX_WORKERS  = 48             # aynı anda açık istek; ort. ~20 sn gecikmede 2/sn için ≥40 gerekir
@@ -156,14 +167,25 @@ def ask_rate_limited(model: str, prompt: str, limiter: RateLimiter, stop: thread
     return {"success": False, "content": "", "error": "durduruldu", "access_error": True}
 
 
+def build_variants(enrich: str, text, text_ner, text_nerw2v, choices, choices_ner, choices_nerw2v) -> dict:
+    """prompt_type → (sorgu metni, seçenekler)"""
+    if enrich == "choices":
+        return {"original": (text, choices), "ner": (text, choices_ner), "nerw2v": (text, choices_nerw2v)}
+    return {"original": (text, choices), "ner": (text_ner, choices), "nerw2v": (text_nerw2v, choices)}
+
+
 def evaluate_arn(models: list, limit: int = None, rate: float = RATE_PER_SEC,
-                 workers: int = MAX_WORKERS) -> None:
-    seed_arn_questions(QUESTIONS_FILE, RUN_TAG)
+                 workers: int = MAX_WORKERS, enrich: str = DEFAULT_ENRICH) -> None:
+    run_tag = RUN_TAGS[enrich]
+    seed_arn_questions(QUESTIONS_FILE, RUN_TAGS["question"])
+    if enrich == "choices":
+        enrich_choices(DATASET)
 
     from db import get_conn
     with get_conn() as conn, conn.cursor() as cur:
         cur.execute("""
-            SELECT question_id, input, input_ner, input_nerw2v, choice_a, choice_b, correct_letter
+            SELECT question_id, input, input_ner, input_nerw2v, choice_a, choice_b,
+                   choices_ner, choices_nerw2v, correct_letter
               FROM questions WHERE dataset = %s ORDER BY question_id
         """, (DATASET,))
         questions = cur.fetchall()
@@ -172,21 +194,23 @@ def evaluate_arn(models: list, limit: int = None, rate: float = RATE_PER_SEC,
 
     # Görev listesi: soru soru, prompt türü, model sırasıyla; DB'de olanlar atlanır
     tasks, skipped = [], 0
-    for qid, text, text_ner, text_nerw2v, choice_a, choice_b, correct_letter in questions:
-        variants = {"original": text, "ner": text_ner, "nerw2v": text_nerw2v}
+    for qid, text, text_ner, text_nerw2v, choice_a, choice_b, ch_ner, ch_nerw2v, correct_letter in questions:
+        variants = build_variants(enrich, text, text_ner, text_nerw2v, [choice_a, choice_b], ch_ner, ch_nerw2v)
         for prompt_type in PROMPT_TYPES:
-            prompt = build_prompt(variants[prompt_type], [choice_a, choice_b])
+            q_text, q_choices = variants[prompt_type]
+            prompt = build_prompt(q_text, q_choices)
             for model in models:
-                if is_done(qid, model, prompt_type):
+                if is_done(qid, model, prompt_type, run_tag):
                     skipped += 1
                     continue
                 tasks.append((qid, prompt_type, model, prompt, correct_letter.strip()))
 
     total = len(tasks)
     log.info(f"ARN değerlendirmesi: {len(questions)} soru × {len(PROMPT_TYPES)} prompt × {len(models)} model | "
-             f"DB'de mevcut {skipped}, yapılacak {total} | hız ≤{rate}/sn, eşzamanlı ≤{workers} | run_tag={RUN_TAG}")
+             f"DB'de mevcut {skipped}, yapılacak {total} | hız ≤{rate}/sn, eşzamanlı ≤{workers} | "
+             f"zenginleştirme={enrich} run_tag={run_tag}")
     if not total:
-        accuracy_summary(DATASET)
+        accuracy_summary(DATASET, run_tag)
         return
 
     limiter = RateLimiter(rate)
@@ -209,7 +233,8 @@ def evaluate_arn(models: list, limit: int = None, rate: float = RATE_PER_SEC,
             question_id=qid, model=model, prompt_type=prompt_type,
             predicted=predicted, is_correct=is_correct,
             response=result["content"], error=result.get("error", ""),
-            dataset=DATASET, run_tag=RUN_TAG,
+            dataset=DATASET, run_tag=run_tag,
+            enrich_target=enrich, prompt_text=prompt,
         )
         with counter_lock:
             counter["done"] += 1
@@ -233,7 +258,7 @@ def evaluate_arn(models: list, limit: int = None, rate: float = RATE_PER_SEC,
     log.info("=" * 62)
     log.info("ARN SONUÇLARI")
     log.info("=" * 62)
-    accuracy_summary(DATASET)
+    accuracy_summary(DATASET, run_tag)
 
 
 if __name__ == "__main__":
@@ -242,7 +267,9 @@ if __name__ == "__main__":
     ap.add_argument("--models", nargs="+", default=MODELS)
     ap.add_argument("--rate", type=float, default=RATE_PER_SEC, help="Saniyede en fazla istek")
     ap.add_argument("--workers", type=int, default=MAX_WORKERS, help="Eşzamanlı istek sayısı")
+    ap.add_argument("--enrich", choices=sorted(RUN_TAGS), default=DEFAULT_ENRICH,
+                    help="NER/W2V neye uygulansın: choices (seçenekler) | question (sorgu metni)")
     args = ap.parse_args()
 
     setup_logging("logs/evaluate_arn.log")
-    evaluate_arn(args.models, args.limit, args.rate, args.workers)
+    evaluate_arn(args.models, args.limit, args.rate, args.workers, args.enrich)

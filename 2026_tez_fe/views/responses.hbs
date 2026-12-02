@@ -22,10 +22,19 @@
         <form method="GET" action="/responses" class="row g-2 align-items-end">
           <div class="col-auto">
             <label class="form-label mb-0 small">Veri Seti</label>
-            <select name="dataset" class="form-select form-select-sm" onchange="this.form.model.value=''; this.form.submit()">
+            <select name="dataset" class="form-select form-select-sm" onchange="this.form.model.value=''; this.form.run.value='all'; this.form.submit()">
               <option value="all" {{#if (eq filters.dataset 'all')}}selected{{/if}}>Tümü</option>
               {{#each datasets}}
                 <option value="{{key}}" {{#if (eq key ../filters.dataset)}}selected{{/if}}>{{label}} ({{responses}})</option>
+              {{/each}}
+            </select>
+          </div>
+          <div class="col-auto">
+            <label class="form-label mb-0 small">Çalıştırma</label>
+            <select name="run" class="form-select form-select-sm" {{#unless runs.length}}disabled{{/unless}}>
+              <option value="all" {{#if (eq filters.run 'all')}}selected{{/if}}>Tümü</option>
+              {{#each runs}}
+                <option value="{{key}}" {{#if (eq key ../filters.run)}}selected{{/if}}>{{label}} ({{responses}})</option>
               {{/each}}
             </select>
           </div>
@@ -90,7 +99,7 @@
             {{#each rows}}
             <tr>
               <td class="text-muted small">{{id}}</td>
-              <td><span class="badge text-bg-{{datasetColor dataset}}">{{datasetShort dataset}}</span></td>
+              <td><span class="badge text-bg-{{datasetColor dataset}}">{{datasetShort dataset}}</span> <span class="badge text-bg-light border" title="{{run_tag}}">{{runShort run_tag}}</span></td>
               <td><strong>{{questionLabel question_id dataset}}</strong></td>
               <td class="text-muted small" style="max-width:280px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;">
                 {{truncate input_preview 100}}
@@ -126,12 +135,12 @@
         <nav>
           <ul class="pagination pagination-sm mb-0">
             <li class="page-item {{#unless pagination.hasPrev}}disabled{{/unless}}">
-              <a class="page-link" href="?dataset={{filters.dataset}}&model={{filters.model}}&prompt_type={{filters.prompt_type}}&correct={{filters.correct}}&page={{pagination.prev}}">
+              <a class="page-link" href="?dataset={{filters.dataset}}&run={{filters.run}}&model={{filters.model}}&prompt_type={{filters.prompt_type}}&correct={{filters.correct}}&page={{pagination.prev}}">
                 <i class="bi bi-chevron-left"></i>
               </a>
             </li>
             <li class="page-item {{#unless pagination.hasNext}}disabled{{/unless}}">
-              <a class="page-link" href="?dataset={{filters.dataset}}&model={{filters.model}}&prompt_type={{filters.prompt_type}}&correct={{filters.correct}}&page={{pagination.next}}">
+              <a class="page-link" href="?dataset={{filters.dataset}}&run={{filters.run}}&model={{filters.model}}&prompt_type={{filters.prompt_type}}&correct={{filters.correct}}&page={{pagination.next}}">
                 <i class="bi bi-chevron-right"></i>
               </a>
             </li>

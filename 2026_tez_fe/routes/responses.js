@@ -15,12 +15,16 @@ router.get('/', async (req, res) => {
     const list    = await datasets.listDatasets();
     // Sorgular sayfasında varsayılan: tüm veri setleri
     const dataset = datasets.resolve(req.query.dataset || datasets.ALL, list, datasets.ALL);
+    // Sorgular sayfasında çalıştırma varsayılanı: tümü
+    const run     = datasets.resolveRun(req.query.run || datasets.ALL, dataset, list, datasets.ALL);
+    const dsEntry = list.find(d => d.key === dataset);
 
     const conditions = [];
     const params     = [];
     let   idx        = 1;
 
     if (dataset !== datasets.ALL) { conditions.push(`mr.dataset = $${idx++}`); params.push(dataset); }
+    if (run     !== datasets.ALL) { conditions.push(`mr.run_tag = $${idx++}`); params.push(run); }
     if (model)       { conditions.push(`mr.model = $${idx++}`);       params.push(model); }
     if (prompt_type) { conditions.push(`mr.prompt_type = $${idx++}`); params.push(prompt_type); }
     if (correct === 'true')  conditions.push('mr.is_correct = true');
@@ -31,7 +35,7 @@ router.get('/', async (req, res) => {
 
     const [rowsR, countR, modelsR] = await Promise.all([
       pool.query(`
-        SELECT mr.id, mr.question_id, mr.model, mr.prompt_type, mr.dataset,
+        SELECT mr.id, mr.question_id, mr.model, mr.prompt_type, mr.dataset, mr.run_tag,
                mr.predicted, mr.is_correct, mr.created_at,
                LEFT(q.input, 120) AS input_preview
         FROM model_responses mr
@@ -61,7 +65,8 @@ router.get('/', async (req, res) => {
       rows:   rowsR.rows,
       models: modelsR.rows.map(r => r.model),
       datasets: list,
-      filters: { dataset, model, prompt_type, correct },
+      runs:     dsEntry ? dsEntry.runs : [],
+      filters: { dataset, run, model, prompt_type, correct },
       pagination: {
         current:      currentPage,
         total:        totalPages,
@@ -87,7 +92,8 @@ router.get('/:id', async (req, res) => {
       SELECT mr.*,
              q.input, q.input_ner, q.input_nerw2v,
              q.choice_a, q.choice_b, q.choice_c, q.choice_d, q.choice_e,
-             q.correct_letter, q.correct_answer, q.source_id, q.meta
+             q.correct_letter, q.correct_answer, q.source_id, q.meta,
+             q.choices_ner, q.choices_nerw2v
       FROM model_responses mr
       JOIN questions q ON q.question_id = mr.question_id
       WHERE mr.id = $1
@@ -97,16 +103,21 @@ router.get('/:id', async (req, res) => {
 
     const row = result.rows[0];
 
-    const inputVariant =
+    // Bu çalıştırmada neyin zenginleştirildiğine göre modele giden metinler
+    const choicesEnriched = row.enrich_target === 'choices';
+    const inputVariant = choicesEnriched ? row.input :
       row.prompt_type === 'ner'    ? (row.input_ner    || row.input) :
       row.prompt_type === 'nerw2v' ? (row.input_nerw2v || row.input) :
       row.input;
+    const enrichedChoices = !choicesEnriched ? null :
+      row.prompt_type === 'ner'    ? row.choices_ner :
+      row.prompt_type === 'nerw2v' ? row.choices_nerw2v : null;
 
     // Boş seçenekler (ARN'de yalnızca A/B var) gösterilmez
     const choices = ['A', 'B', 'C', 'D', 'E']
-      .map(letter => ({
+      .map((letter, i) => ({
         letter,
-        text:        row[`choice_${letter.toLowerCase()}`],
+        text:        (enrichedChoices && enrichedChoices[i]) || row[`choice_${letter.toLowerCase()}`],
         isCorrect:   (row.correct_letter || '').trim() === letter,
         isPredicted: row.predicted === letter,
       }))
@@ -119,6 +130,9 @@ router.get('/:id', async (req, res) => {
       inputVariant,
       choices,
       datasetLabel: datasets.label(row.dataset),
+      runLabel:     datasets.runLabel(row.run_tag),
+      enrichLabel:  row.prompt_type === 'original' ? 'yok (original)' :
+                    choicesEnriched ? 'seçenekler' : 'soru / sorgu metni',
       meta: row.meta || null,
     });
   } catch (err) {
