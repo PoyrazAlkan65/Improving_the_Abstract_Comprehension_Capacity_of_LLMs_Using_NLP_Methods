@@ -162,4 +162,28 @@ router.get('/', async (req, res) => {
   }
 });
 
+// ── Proje tanıtım sayfası ────────────────────────────────────────────────────
+router.get('/proje', async (req, res) => {
+  try {
+    const data = await compare.overview();
+    const project = require('../lib/project');
+    const fmt = v => ((v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v).toFixed(1)).replace('.', ',');
+    const bb = data.runs.find(r => r.dataset === 'BIG-bench');
+    res.render('project', {
+      currentPage: 'project',
+      title: 'Proje',
+      summary: {
+        totalResponses: data.datasets.reduce((s, d) => s + d.responses, 0).toLocaleString('tr-TR'),
+        bigbenchDeltas: bb ? `${fmt(bb.dNer)} / ${fmt(bb.dNerw2v)}` : '–',
+      },
+      project:    project.PROJECT,
+      benchmarks: project.BENCHMARKS,
+      planned:    project.PLANNED,
+    });
+  } catch (err) {
+    console.error(err);
+    res.status(500).send('<pre>DB Hatası: ' + err.message + '</pre>');
+  }
+});
+
 module.exports = router;

@@ -1,0 +1,82 @@
+<div class="app-content-header">
+  <div class="container-fluid">
+    <div class="row">
+      <div class="col-sm-8"><h3 class="mb-0">Proje</h3></div>
+      <div class="col-sm-4"><ol class="breadcrumb float-sm-end"><li class="breadcrumb-item"><a href="/">Dashboard</a></li><li class="breadcrumb-item active">Proje</li></ol></div>
+    </div>
+  </div>
+</div>
+
+<div class="app-content">
+  <div class="container-fluid">
+
+    {{!-- Bölüm A: Proje --}}
+    <div class="card mb-3 border-0 shadow-sm project-hero">
+      <div class="card-body">
+        <div class="small text-uppercase text-muted fw-semibold mb-1">{{project.kind}}</div>
+        <h4 class="mb-1">{{project.titleTr}}</h4>
+        <div class="text-muted fst-italic mb-3">{{project.titleEn}}</div>
+        <div class="row g-4">
+          <div class="col-lg-6">
+            <p class="mb-2"><strong>Amaç.</strong> Büyük dil modelleri anlatıları değerlendirirken yüzeysel kelime benzerliklerinden etkilenebilir. Bu çalışma; soyut anlatı anlama, uzak analojileri tespit etme, anlatının temel mesajını ve örtük/ahlaki dersini çıkarma yeteneklerinin geleneksel NLP yöntemleriyle (POS/NER etiketleme, kelime vektörleri) zenginleştirilmiş prompt'larla iyileştirilip iyileştirilemeyeceğini araştırır.</p>
+            <p class="mb-0"><strong>Araştırma sorusu.</strong> Geleneksel NLP yöntemleriyle yapılan prompt zenginleştirme, LLM'lerin yüzeysel kelime benzerliğini aşıp gerçek soyut anlatı ilişkilerini anlamasını iyileştirir mi?</p>
+          </div>
+          <div class="col-lg-6">
+            <div class="fw-semibold mb-1">Yöntem (bu panelde ölçülen)</div>
+            <ul class="small mb-0 ps-3">
+              <li>3 prompt türü: <span class="badge bg-secondary">original</span> ham metin · <span class="badge bg-info">ner</span> her kelimeye spaCy NER/POS etiketi (ör. <code>John[PERSON] waited[VERB]</code>) · <span class="badge bg-primary">nerw2v</span> NER/POS + isim/fiil/sıfatlar için GloVe (<code>glove-wiki-gigaword-100</code>) vektörlerinden kosinüs benzerliğine göre en yakın 3 kelime.</li>
+              <li>Zenginleştirmenin hedefi iki şekilde denendi: <strong>soru metni</strong> veya <strong>seçenekler</strong> (diğeri düz bırakılarak); her biri ayrı çalıştırma.</li>
+              <li>6 model (Vercel AI Gateway): Claude Opus 4.5, Gemini 2.5 Pro, GPT-5.2, Grok-4.7 (BIG-bench'te Grok-3), DeepSeek-R1, Llama 4 Scout.</li>
+              <li>Her veri setinden <strong>seed 42 ile seçilmiş 100 soru</strong>; aynı sorular tüm modellerde ve prompt türlerinde.</li>
+              <li>Toplam <strong>{{summary.totalResponses}} model cevabı</strong>; yeni çalıştırmalarda modele gönderilen prompt da saklanıyor.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    {{!-- Bölüm B: Kullanılan benchmark'lar --}}
+    <h5 class="mb-2"><i class="bi bi-journal-bookmark me-2"></i>Kullanılan benchmark'lar</h5>
+    <div class="row g-3 mb-4">
+      {{#each benchmarks}}
+      <div class="col-xl-3 col-md-6">
+        <div class="card h-100 bench-card" style="border-left:4px solid var(--series-{{inc @index}});">
+          <div class="card-body small">
+            <div class="fw-semibold fs-6 mb-1">{{name}}</div>
+            <div class="mb-2">{{task}}</div>
+            <div class="text-muted mb-2"><i class="bi bi-funnel me-1"></i>{{used}}</div>
+            <ul class="list-unstyled mb-2">
+              {{#each links}}<li><a href="{{url}}" target="_blank" rel="noopener"><i class="bi bi-box-arrow-up-right me-1"></i>{{label}}</a></li>{{/each}}
+            </ul>
+            <span class="badge text-bg-light border">Lisans: {{license}}</span>
+            {{#if note}}<span class="badge text-bg-light border">{{note}}</span>{{/if}}
+          </div>
+        </div>
+      </div>
+      {{/each}}
+    </div>
+
+    <div class="mb-4"><a href="/" class="btn btn-sm btn-primary"><i class="bi bi-graph-up me-1"></i>Gerçek sonuçlar: Genel Bakış</a></div>
+
+    {{!-- Bölüm D: Önceki ön bulgu ve planlanan çalışmalar --}}
+    <div class="row g-3 mb-4">
+      <div class="col-lg-6">
+        <div class="card h-100 border-warning-subtle">
+          <div class="card-header d-block"><h5 class="card-title mb-0"><i class="bi bi-clock-history me-2"></i>Önceki ön bulgu</h5></div>
+          <div class="card-body small">
+            <p class="mb-0 fst-italic">Önceki çalışmada (GPT-4, Gemini 2.0 Flash, ~100 BIG-bench sorusu) POS + Word2Vec zenginleştirmesiyle ~%4 artış raporlanmıştı. Bu sonuç güncel 6 modelle tekrarlanamadı (BIG-bench: {{summary.bigbenchDeltas}} puan). Önceki ölçüm bu panelin veritabanında yer almıyor.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <div class="card h-100">
+          <div class="card-header d-block"><h5 class="card-title mb-0"><i class="bi bi-list-check me-2"></i>Henüz yapılmayanlar (planlanan)</h5></div>
+          <div class="card-body small">
+            <ul class="mb-0 ps-3">{{#each planned}}<li>{{this}}</li>{{/each}}</ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
