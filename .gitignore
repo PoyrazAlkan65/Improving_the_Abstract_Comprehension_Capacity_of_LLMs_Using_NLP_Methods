@@ -209,3 +209,6 @@ __marimo__/
 
 # Node.js
 node_modules/
+
+# Python kuralı lib/ Node panelinin kendi kodunu da dışlıyordu
+!2026_tez_fe/lib/
