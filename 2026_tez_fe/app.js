@@ -12,6 +12,7 @@ app.engine('hbs', engine({
   partialsDir: path.join(__dirname, 'views/partials'),
   helpers: {
     inc:         (i)     => i + 1,
+    scoreClass:  (ok, n) => ok === n ? 'text-bg-success' : ok === 0 ? 'text-bg-danger' : 'text-bg-warning',
     json:        (v)     => JSON.stringify(v).replace(/</g, '\\u003c'),
     // Modellerin sabit renk sırası (renk modele bağlı, sıralamaya değil)
     modelSlot:   (k)     => ({ 'claude-opus-4.5': 1, 'gemini-2.5-pro': 2, 'gpt-5.2': 3, grok: 4, 'deepseek-r1': 5, 'llama-4-scout': 6 }[k] || 1),
