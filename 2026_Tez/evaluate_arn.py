@@ -109,6 +109,7 @@ def evaluate_arn(models: list, limit: int = None) -> None:
     total = len(questions) * len(models) * len(PROMPT_TYPES)
     done = 0
     delay_state = {"delay": RATE_NORMAL, "fail_count": 0}
+    run_start = time.monotonic()
     log.info(f"ARN değerlendirmesi: {len(questions)} soru × {len(PROMPT_TYPES)} prompt × {len(models)} model = {total} sorgu | run_tag={RUN_TAG}")
 
     for qid, text, text_ner, text_nerw2v, choice_a, choice_b, correct_letter in questions:
@@ -126,6 +127,7 @@ def evaluate_arn(models: list, limit: int = None) -> None:
                     continue
 
                 log.info(f"{tag} | gecikme={delay_state['delay']:.0f}s")
+                t0 = time.monotonic()
                 while True:
                     result = ask_with_backoff(model, prompt, delay_state)
                     if result["success"]:
@@ -142,7 +144,10 @@ def evaluate_arn(models: list, limit: int = None) -> None:
 
                 predicted = parse_answer_ab(result["content"]) if result["success"] else "?"
                 is_correct = predicted == correct_letter.strip()
-                log.info(f"{tag} → tahmin={predicted} doğru={correct_letter} {'✓' if is_correct else '✗'}")
+                elapsed = time.monotonic() - t0
+                elapsed_total = time.monotonic() - run_start
+                log.info(f"{tag} → tahmin={predicted} doğru={correct_letter} {'✓' if is_correct else '✗'} "
+                         f"| süre={elapsed:.1f}s | toplam={elapsed_total / 60:.1f}dk")
 
                 save_response(
                     question_id=qid, model=model, prompt_type=prompt_type,
