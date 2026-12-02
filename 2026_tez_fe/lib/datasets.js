@@ -5,6 +5,7 @@ const LABELS = {
   bigbench_abstract_narrative: 'BIG-bench Abstract Narrative',
   arn: 'ARN — Analogical Reasoning on Narratives',
   morables: 'MORABLES — Moral Fables (MCQA)',
+  analobench: 'AnaloBench — T1 Subset S10',
 };
 
 // Çalıştırmaların (run_tag) kısa açıklamaları
@@ -14,6 +15,8 @@ const RUN_LABELS = {
   'arn_v2_choices_2026-12-02': 'v2 — seçenekler zenginleştirildi',
   'morables_v1_choices_2026-12-02':  'v1 — seçenekler zenginleştirildi',
   'morables_v2_question_2026-12-02': 'v2 — fabl zenginleştirildi',
+  'analobench_v1_choices_2026-12-02':  'v1 — adaylar zenginleştirildi',
+  'analobench_v2_question_2026-12-02': 'v2 — sorgu hikâyesi zenginleştirildi',
 };
 
 const DEFAULT_DATASET = 'bigbench_abstract_narrative';

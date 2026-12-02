@@ -18,9 +18,10 @@ app.engine('hbs', engine({
     // ARN: question_id = 100000 + ARN id, MORABLES: 200000 + kayıt sırası
     questionLabel: (id, ds) =>
       ds === 'arn'      ? `ARN-${String(id - 100000).padStart(4, '0')}` :
-      ds === 'morables' ? `MOR-${String(id - 200000).padStart(4, '0')}` : `Q${id}`,
-    datasetShort:  (ds)     => ({ bigbench_abstract_narrative: 'BIG-bench', arn: 'ARN', morables: 'MORABLES' }[ds] || ds),
-    datasetColor:  (ds)     => ({ bigbench_abstract_narrative: 'secondary', arn: 'warning', morables: 'success' }[ds] || 'dark'),
+      ds === 'morables' ? `MOR-${String(id - 200000).padStart(4, '0')}` :
+      ds === 'analobench' ? `ANB-${String(id - 300000).padStart(4, '0')}` : `Q${id}`,
+    datasetShort:  (ds)     => ({ bigbench_abstract_narrative: 'BIG-bench', arn: 'ARN', morables: 'MORABLES', analobench: 'AnaloBench' }[ds] || ds),
+    datasetColor:  (ds)     => ({ bigbench_abstract_narrative: 'secondary', arn: 'warning', morables: 'success', analobench: 'info' }[ds] || 'dark'),
     // MORABLES seçenek türleri (çeldirici sınıfları)
     choiceClass:   (c)      => ({
       ground_truth:        'doğru ders',
