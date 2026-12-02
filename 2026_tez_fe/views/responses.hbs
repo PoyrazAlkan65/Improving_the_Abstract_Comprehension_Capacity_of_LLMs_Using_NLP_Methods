@@ -19,7 +19,16 @@
     {{!-- Filtreler --}}
     <div class="card mb-3">
       <div class="card-body py-2">
-        <form method="GET" action="/responses" class="row g-2 align-items-end">
+        <form method="GET" action="/responses" class="row g-2 align-items-end" id="filterForm">
+          <div class="col-auto">
+            <label class="form-label mb-0 small">Görünüm</label>
+            <div class="btn-group btn-group-sm d-flex" role="group">
+              <input type="radio" class="btn-check" name="view" id="vGrouped" value="grouped" {{#if grouped}}checked{{/if}} onchange="this.form.submit()">
+              <label class="btn btn-outline-primary" for="vGrouped" title="Aynı sorunun 3 hali yan yana"><i class="bi bi-layout-three-columns me-1"></i>Gruplu</label>
+              <input type="radio" class="btn-check" name="view" id="vList" value="list" {{#unless grouped}}checked{{/unless}} onchange="this.form.submit()">
+              <label class="btn btn-outline-primary" for="vList" title="Her cevap ayrı satır"><i class="bi bi-list-ul me-1"></i>Liste</label>
+            </div>
+          </div>
           <div class="col-auto">
             <label class="form-label mb-0 small">Veri Seti</label>
             <select name="dataset" class="form-select form-select-sm" onchange="this.form.model.value=''; this.form.run.value='all'; this.form.submit()">
@@ -47,6 +56,17 @@
               {{/each}}
             </select>
           </div>
+          {{#if grouped}}
+          <div class="col-auto">
+            <label class="form-label mb-0 small">3 halin sonucu</label>
+            <select name="outcome" class="form-select form-select-sm">
+              <option value="">Tümü</option>
+              <option value="mixed"     {{#if (eq filters.outcome 'mixed')}}selected{{/if}}>Farklı (prompt'a göre değişen)</option>
+              <option value="all_true"  {{#if (eq filters.outcome 'all_true')}}selected{{/if}}>Hepsi doğru</option>
+              <option value="all_false" {{#if (eq filters.outcome 'all_false')}}selected{{/if}}>Hepsi yanlış</option>
+            </select>
+          </div>
+          {{else}}
           <div class="col-auto">
             <label class="form-label mb-0 small">Prompt Türü</label>
             <select name="prompt_type" class="form-select form-select-sm">
@@ -64,14 +84,19 @@
               <option value="false" {{#if (eq filters.correct 'false')}}selected{{/if}}>✗ Yanlış</option>
             </select>
           </div>
+          {{/if}}
           <div class="col-auto">
             <button type="submit" class="btn btn-sm btn-primary">Filtrele</button>
-            <a href="/responses" class="btn btn-sm btn-outline-secondary ms-1">Sıfırla</a>
+            <a href="/responses{{#unless grouped}}?view=list{{/unless}}" class="btn btn-sm btn-outline-secondary ms-1">Sıfırla</a>
           </div>
-          <div class="col-auto ms-auto">
-            <span class="text-muted small">
-              {{pagination.from}}–{{pagination.to}} / {{pagination.totalRecords}} kayıt
-            </span>
+          <div class="col-auto ms-auto text-end">
+            <div class="btn-group btn-group-sm mb-1">
+              <a class="btn btn-success" href="/responses/export.xlsx?{{qs}}" title="Ekrandaki filtrelerle"><i class="bi bi-file-earmark-excel me-1"></i>Excel (filtreli)</a>
+              <a class="btn btn-outline-success" href="/responses/export.xlsx?scope=all" title="Tüm veri setleri ve çalıştırmalar"><i class="bi bi-database-down me-1"></i>Excel (tüm veri)</a>
+            </div>
+            <div class="text-muted small">
+              {{pagination.from}}–{{pagination.to}} / {{pagination.totalRecords}} {{#if grouped}}grup{{else}}kayıt{{/if}}
+            </div>
           </div>
         </form>
       </div>
@@ -80,6 +105,49 @@
     {{!-- Tablo --}}
     <div class="card">
       <div class="card-body p-0">
+        {{#if grouped}}
+        <table class="table table-sm table-hover mb-0 align-middle">
+          <thead class="table-light">
+            <tr>
+              <th>Veri Seti</th>
+              <th>Soru</th>
+              <th>Soru Önizleme</th>
+              <th>Model</th>
+              <th class="text-center">Doğru</th>
+              <th class="text-center tri-h">original</th>
+              <th class="text-center tri-h">ner</th>
+              <th class="text-center tri-h">nerw2v</th>
+              <th class="text-center">Skor</th>
+            </tr>
+          </thead>
+          <tbody>
+            {{#each rows}}
+            <tr>
+              <td>
+                <span class="badge text-bg-{{datasetColor dataset}}">{{datasetShort dataset}}</span>
+                <span class="badge text-bg-light border" title="{{run_tag}}">{{runShort run_tag}} · {{#if (eq enrich_target 'choices')}}seçenek{{else}}soru{{/if}}</span>
+              </td>
+              <td><strong>{{questionLabel question_id dataset}}</strong></td>
+              <td class="text-muted small" style="max-width:260px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;" title="{{input_preview}}">{{input_preview}}</td>
+              <td><small>{{modelShort model}}</small></td>
+              <td class="text-center"><strong>{{correct_letter}}</strong></td>
+              {{#each cells}}
+              <td class="text-center tri">
+                {{#if id}}
+                <a href="/responses/{{id}}" class="tri-cell {{#if ok}}ok{{else}}bad{{/if}}" title="{{prompt}}: tahmin {{pred}} — detay">
+                  <strong>{{pred}}</strong> {{#if ok}}✓{{else}}✗{{/if}}
+                </a>
+                {{else}}<span class="text-muted">–</span>{{/if}}
+              </td>
+              {{/each}}
+              <td class="text-center"><span class="badge {{scoreClass n_ok n_total}}">{{n_ok}}/{{n_total}}</span></td>
+            </tr>
+            {{else}}
+            <tr><td colspan="9" class="text-center text-muted py-4">Kayıt bulunamadı.</td></tr>
+            {{/each}}
+          </tbody>
+        </table>
+        {{else}}
         <table class="table table-sm table-hover mb-0">
           <thead class="table-light">
             <tr>
@@ -126,6 +194,7 @@
             {{/each}}
           </tbody>
         </table>
+        {{/if}}
       </div>
 
       {{!-- Sayfalama --}}
@@ -135,20 +204,15 @@
         <nav>
           <ul class="pagination pagination-sm mb-0">
             <li class="page-item {{#unless pagination.hasPrev}}disabled{{/unless}}">
-              <a class="page-link" href="?dataset={{filters.dataset}}&run={{filters.run}}&model={{filters.model}}&prompt_type={{filters.prompt_type}}&correct={{filters.correct}}&page={{pagination.prev}}">
-                <i class="bi bi-chevron-left"></i>
-              </a>
+              <a class="page-link" href="?{{qs}}&page={{pagination.prev}}"><i class="bi bi-chevron-left"></i></a>
             </li>
             <li class="page-item {{#unless pagination.hasNext}}disabled{{/unless}}">
-              <a class="page-link" href="?dataset={{filters.dataset}}&run={{filters.run}}&model={{filters.model}}&prompt_type={{filters.prompt_type}}&correct={{filters.correct}}&page={{pagination.next}}">
-                <i class="bi bi-chevron-right"></i>
-              </a>
+              <a class="page-link" href="?{{qs}}&page={{pagination.next}}"><i class="bi bi-chevron-right"></i></a>
             </li>
           </ul>
         </nav>
       </div>
       {{/if}}
-
     </div>
 
   </div>
