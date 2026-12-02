@@ -10,15 +10,22 @@ from db import save_response, is_done, accuracy_summary, PROMPT_TYPES
 
 load_dotenv()
 
-logging.basicConfig(
-    level=logging.INFO,
-    format="%(asctime)s [%(levelname)s] %(message)s",
-    handlers=[
-        logging.StreamHandler(),
-        logging.FileHandler("evaluate.log", encoding="utf-8"),
-    ],
-)
-log = logging.getLogger(__name__)
+log = logging.getLogger("evaluate")
+
+
+def setup_logging(log_file: str = "evaluate.log") -> None:
+    """Konsol + dosya loglamasını açar (import edildiğinde değil, çalıştırılınca)."""
+    log_dir = os.path.dirname(log_file)
+    if log_dir:
+        os.makedirs(log_dir, exist_ok=True)
+    logging.basicConfig(
+        level=logging.INFO,
+        format="%(asctime)s [%(levelname)s] %(message)s",
+        handlers=[
+            logging.StreamHandler(),
+            logging.FileHandler(log_file, encoding="utf-8"),
+        ],
+    )
 
 # ── Modeller (6 farklı firma) ────────────────────────────────────────────────
 MODELS = [
@@ -245,4 +252,5 @@ def evaluate(questions_file: str = QUESTIONS_FILE,
 
 
 if __name__ == "__main__":
+    setup_logging()
     evaluate()

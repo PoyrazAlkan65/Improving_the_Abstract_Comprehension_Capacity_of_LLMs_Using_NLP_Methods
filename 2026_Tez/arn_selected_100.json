@@ -1,0 +1,1609 @@
+{
+  "source": "ARN - Analogical Reasoning on Narratives",
+  "dataset": "arn",
+  "total_questions": 100,
+  "seed": 42,
+  "id_offset": 100000,
+  "questions": [
+    {
+      "id": 100014,
+      "source_id": "14",
+      "input": "Harry moved into an assisted living facility.  He met Anna, who also lived in the facility.  They fell madly in love and could be seen walking the halls with their walkers holding hands and loving each other's company. This was odd for all the staff and also for their relatives and children but they couldn't do anything about it since they were just old and they could do anything they wanted to.",
+      "choices": [
+        "Marie had been married five times. Each relationship had been better than the last, but ultimately, the relationships had all failed - not due to Marie. By the time she was 74, she had been divorced five times, had not a penny to her name and had given up on finding 'the one'. When the time came for her to move into a retirement home, she did so begrudgingly. That afternoon, when walking down a corridor, she bumped into a resident and fell instantly for him. Suddenly, everything that had led to that moment felt worth it.",
+        "In a small but lively Assisted Living Facility (ALF), a group of elderly residents sought togetherness and affection amidst their daily routines. Among them was Henry, a charming yet impulsive gentleman in his late 80s, who found himself entangled in a love affair with Anna, a free-spirited and vivacious resident. Despite the skeptical glances and whispers from their fellow residents and cohabitants, Henry and Anna would secretly redezvous in secluded corners of the ALF, cherishing stolen moments of happiness, although all people were having consensus that this is not reasonable."
+      ],
+      "correct_letter": "B",
+      "correct_answer": "In a small but lively Assisted Living Facility (ALF), a group of elderly residents sought togetherness and affection amidst their daily routines. Among them was Henry, a charming yet impulsive gentleman in his late 80s, who found himself entangled in a love affair with Anna, a free-spirited and vivacious resident. Despite the skeptical glances and whispers from their fellow residents and cohabitants, Henry and Anna would secretly redezvous in secluded corners of the ALF, cherishing stolen moments of happiness, although all people were having consensus that this is not reasonable.",
+      "meta": {
+        "proverb": "There's no fool like an old fool",
+        "analogy_level": "near",
+        "distractor_similarity": "high"
+      }
+    },
+    {
+      "id": 100024,
+      "source_id": "24",
+      "input": "John was waiting in line to buy tickets. He was waiting for more than two hours. Right before he got to the ticket window, Steve and Joe decided to cut in line to purchase their tickets. John, angry and disgruntled, went with his best judgment and decided not to cause a scene. When he got to the window, the ticket agent announced that he won a pair of free tickets.",
+      "choices": [
+        "Sue and Katie both wanted tickets to the Luke Bryan concert. They were going to go on sale at 7 o'clock AM. Sue was up and ready to go at six thirty. Katie was tired, and decided she would just get the tickets later. The minute the tickets went on sale, Sue snagged one. She was so excited already for the concert. By the time Katie got on her computer, and tried to get tickets, they were sold out.",
+        "One of my friend has been working hard since years to be best athlete and play for the country. Though he had many financial problems and other challenges but he never gave up and after a lot of waiting a day came when he was selected to be part of national team to represent in upcoming Olympics."
+      ],
+      "correct_letter": "B",
+      "correct_answer": "One of my friend has been working hard since years to be best athlete and play for the country. Though he had many financial problems and other challenges but he never gave up and after a lot of waiting a day came when he was selected to be part of national team to represent in upcoming Olympics.",
+      "meta": {
+        "proverb": "Good things come to those that wait",
+        "analogy_level": "far",
+        "distractor_similarity": "high"
+      }
+    },
+    {
+      "id": 100052,
+      "source_id": "52",
+      "input": "Little Ellie looked down at her sweater.  The sleeve was starting to unravel.  Afraid of ruining her favorite article of clothing, she ran to the house and gathered her sewing needle and thread.  She fixed it just in time to prevent it from falling apart.",
+      "choices": [
+        "In a small dwelling tucked away in the countryside, lived a family of weavers. Every day, they tirelessly worked on their looms, creating beautiful tapestries. One fateful day, a small tear appeared in one of their prized creations, but they ignored it, thinking it was insignificant. Weeks passed, and that small tear unraveled into a massive hole, ruining the entire tapestry. Regret washed over them as they realized that had they addressed the tear in time, they could have saved hours of painstaking work.",
+        "Ben is carpenter and we used him to build our house but every time he builds somethings it is not straight and not look good. So we asked him why and he reason out with so many other things, instead of hold it accountable for not doing a good job, he will make excuses instead. He did not have enough skills as a carpenter but he wants a good salary or money."
+      ],
+      "correct_letter": "A",
+      "correct_answer": "In a small dwelling tucked away in the countryside, lived a family of weavers. Every day, they tirelessly worked on their looms, creating beautiful tapestries. One fateful day, a small tear appeared in one of their prized creations, but they ignored it, thinking it was insignificant. Weeks passed, and that small tear unraveled into a massive hole, ruining the entire tapestry. Regret washed over them as they realized that had they addressed the tear in time, they could have saved hours of painstaking work.",
+      "meta": {
+        "proverb": "A stitch in time saves nine",
+        "analogy_level": "near",
+        "distractor_similarity": "low"
+      }
+    },
+    {
+      "id": 100055,
+      "source_id": "55",
+      "input": "Max was a ferocious looking and sounding canine.  People walking by him would cross to the other side of the road.  One day a deaf man was walking by the yard and Max was going off with his incessant yowling.  Max ran to the sidewalk, still yepping, but let the man walk by unscathed.",
+      "choices": [
+        "In response to being ignored by her so-called friend at the party, she decided to balance things out by not responding to her messages the next day.  She later found out that her friend's boyfriend had left her and that was why she was so quiet at the party. She felt terrible for ignoring her messages the next day and wished she had not responded in this negative way.",
+        "Billy was so excited to win the race for class president. He worked so hard to win, and he was so proud of himself. His opponent wasn't so happy. He kept telling Billy that he was going to make sure he failed as president, and that everyone would be sorry they voted for him. But considering that he did the same thing last year, Billy knew it was all talk."
+      ],
+      "correct_letter": "B",
+      "correct_answer": "Billy was so excited to win the race for class president. He worked so hard to win, and he was so proud of himself. His opponent wasn't so happy. He kept telling Billy that he was going to make sure he failed as president, and that everyone would be sorry they voted for him. But considering that he did the same thing last year, Billy knew it was all talk.",
+      "meta": {
+        "proverb": "A barking dog never bites",
+        "analogy_level": "far",
+        "distractor_similarity": "low"
+      }
+    },
+    {
+      "id": 100062,
+      "source_id": "62",
+      "input": "She was the artistic type. Throughout her school years, most of the friends she made were in her art classes. Even once they graduated, her and her artist friends would get together on weekends to talk about their work and paint together.",
+      "choices": [
+        "When walking along the beach, John notices that there were specific parts of the beach which was occupied with people running and other parts where people just laid down and relaxed.",
+        "The girl had heard the rumors that were circulating around the school about her best friend. She always chose not to believe them. But lately, her gut instinct told her different and she couldn't help but wonder if what they were saying held atleast a little truth. Afterall, how could a rumor get started if it wasn't partly true?"
+      ],
+      "correct_letter": "A",
+      "correct_answer": "When walking along the beach, John notices that there were specific parts of the beach which was occupied with people running and other parts where people just laid down and relaxed.",
+      "meta": {
+        "proverb": "Birds of a feather flock together",
+        "analogy_level": "far",
+        "distractor_similarity": "high"
+      }
+    },
+    {
+      "id": 100066,
+      "source_id": "66",
+      "input": "It was i wondered how James was unable to win the marathon after spending enough time in training, it was till i found out that he was involved in many sport activities.",
+      "choices": [
+        "My sister said I was a crafting addict.  I don't know how to do any craft well, but I can sew a bit, crochet a bit, paint a bit, and draw a bit.  I like to spend time doing all these crafts, but don't want to get particularly good at any one thing.",
+        "Brenda threw caution to wind and signed up for a marathon on a whim. She had to drop out after the first 5 miles."
+      ],
+      "correct_letter": "A",
+      "correct_answer": "My sister said I was a crafting addict.  I don't know how to do any craft well, but I can sew a bit, crochet a bit, paint a bit, and draw a bit.  I like to spend time doing all these crafts, but don't want to get particularly good at any one thing.",
+      "meta": {
+        "proverb": "Jack of all trades, master of none",
+        "analogy_level": "far",
+        "distractor_similarity": "high"
+      }
+    },
+    {
+      "id": 100089,
+      "source_id": "89",
+      "input": "A man wanted to start his job at a company where his friends used to work as well. They were telling him about all the bad thing about the company and the not so condusive environment they were working in, but he wasn't believing them since he thought they are only trying to take over his job. When he started the job, he saw all the descriptions with his own eyes and it was actually real.",
+      "choices": [
+        "As he drove into work one morning, Walter decided he was underpaid.  He let himself become angry and resentful about his salary. The point he missed was to ask someone who knew the rules to represent him and not himself that was unaware of all the rules in a new country he was working.   When he got to his office, he interrupted a meeting the boss was having to ask for a raise.  The boss told Walter to calm down and come back later.  Instead, Walter got angrier, swore at his boss, and called him vile, insulting names.  Instead of getting a raise, Walter got fired.",
+        "John, a hardworking and dedicated father, worked tirelessly at his job as a supervisor in a small printing company. His sole motivation was to support and provide happiness for his family. Every day, he would go to work with a smile on his face, knowing that the long hours and late nights were worth it when he saw the joy on his children's faces. As he looked at a picture of his family on his desk, he realized that their happiness was worth more than any material success could ever be."
+      ],
+      "correct_letter": "B",
+      "correct_answer": "John, a hardworking and dedicated father, worked tirelessly at his job as a supervisor in a small printing company. His sole motivation was to support and provide happiness for his family. Every day, he would go to work with a smile on his face, knowing that the long hours and late nights were worth it when he saw the joy on his children's faces. As he looked at a picture of his family on his desk, he realized that their happiness was worth more than any material success could ever be.",
+      "meta": {
+        "proverb": "A picture paints a thousand words",
+        "analogy_level": "near",
+        "distractor_similarity": "high"
+      }
+    },
+    {
+      "id": 100094,
+      "source_id": "94",
+      "input": "He had been dreading his birthday for many months and had been trying to pretend that he was not about to hit this fearsome milestone. On the day of his birthday, however, he was pleasantly surprised to get a phone call from his company. He had been given a surprise promotion and was now the deputy in charge of his company! Suddenly, things seemed to be moving for him in a way they never had before.",
+      "choices": [
+        "A diligent and hardworking employee finally reaches his 40th birthday, feeling a sense of anticipation and determination. Inspired by this milestone, he sets ambitious goals for himself in his career, aspiring to achieve unprecedented progress and success in his role at a thriving business. Motivated by the support and guidance of his boss, he embarks on a journey of growth, knowing that the best is yet to come.",
+        "Don was worried about the promotion at work. Murray from accounting was angling for it and Don was nervous. He planned to just hope for the best, as usual, but his sense of entitlement wouldn't allow it. Don went straight to the boss and told him about what Murray had been up to-the embezzling, the corporate espionage, the affairs, all of it. The boss had no choice but to let Murray go and give Don the promotion. Don was glad he had decided to be proactive-even if none of it was true."
+      ],
+      "correct_letter": "A",
+      "correct_answer": "A diligent and hardworking employee finally reaches his 40th birthday, feeling a sense of anticipation and determination. Inspired by this milestone, he sets ambitious goals for himself in his career, aspiring to achieve unprecedented progress and success in his role at a thriving business. Motivated by the support and guidance of his boss, he embarks on a journey of growth, knowing that the best is yet to come.",
+      "meta": {
+        "proverb": "Life begins at forty",
+        "analogy_level": "near",
+        "distractor_similarity": "high"
+      }
+    },
+    {
+      "id": 100097,
+      "source_id": "97",
+      "input": "Somehow I thought that having turned fourty a few weeks back, I was past correction. Most of my ideas and views had crystallized into habits. If there was anything I wasn't doing, then I probably would never do it. But watching my two-old nephew play with a butterfly, and show me how many wings it has, something I had never bothered to check, makes me wonder if I am as knowledgeable as I thought I am.",
+      "choices": [
+        "Ken lived in a retirement home. His family visited him every week. Then COVID-19 hit and visits were forbidden. Ken missed his family so he asked one of the nurses to help him download a video chat app. Ken wrote down the steps on a piece of paper as the nurse explained all the icons. After that Ken visited his family every week--virtually.",
+        "Starting college was an exciting experience for him. He no longer had parents telling him to be home by curfew. There were parties every weekend. He wanted to make the most of his newfound freedom and stayed out partying late into the night, and as a result not being able to wake up early in the morning. Eventually this took a toll. He could not focus in class and his grades suffered, then he started waking up early every day and everything went back to normal perfect conditions."
+      ],
+      "correct_letter": "A",
+      "correct_answer": "Ken lived in a retirement home. His family visited him every week. Then COVID-19 hit and visits were forbidden. Ken missed his family so he asked one of the nurses to help him download a video chat app. Ken wrote down the steps on a piece of paper as the nurse explained all the icons. After that Ken visited his family every week--virtually.",
+      "meta": {
+        "proverb": "You are never too old to learn",
+        "analogy_level": "far",
+        "distractor_similarity": "low"
+      }
+    },
+    {
+      "id": 100115,
+      "source_id": "115",
+      "input": "Sue had a really big project to do for work. She knew how important it was, but she just couldn't get herself to get started. Every day she told herself she'd get started, but every day she came up with more reasons not to. Finally, it was the day before, and she knew she didn't have a choice but to get it done.  She felt so much pressure, and had to rush so much to get it done.",
+      "choices": [
+        "Sarah, a dedicated employee, had been given a major assignment at work with a tight deadline. Determined to succeed, she spent countless hours at her desk, pouring her energy and creativity into the project. Despite facing several distractions and temptations to procrastinate, Sarah stayed focused and committed to finishing the assignment on time. In the end, her hard work paid off and she completed the task, and after that she had the time to go enjoy her life for a couple of days doing the things she was eager to do during the time she was involved in the project.",
+        "Jack's first major work assignment went very well; he completed it early and under budget, with rave reviews from his clients. Based on this assignment, Jack's supervisor gave him another job, which was also completed above expectations. The more Jack showed his competence, the more opportunities were sent his way."
+      ],
+      "correct_letter": "A",
+      "correct_answer": "Sarah, a dedicated employee, had been given a major assignment at work with a tight deadline. Determined to succeed, she spent countless hours at her desk, pouring her energy and creativity into the project. Despite facing several distractions and temptations to procrastinate, Sarah stayed focused and committed to finishing the assignment on time. In the end, her hard work paid off and she completed the task, and after that she had the time to go enjoy her life for a couple of days doing the things she was eager to do during the time she was involved in the project.",
+      "meta": {
+        "proverb": "Procastination is thief of time",
+        "analogy_level": "near",
+        "distractor_similarity": "low"
+      }
+    },
+    {
+      "id": 100131,
+      "source_id": "131",
+      "input": "There was a powerful storm one night on the farm. Pa took us down into the cellar and just about that time it sounded like a train roared past or house. After we came out of the cellar we saw the whole farm leveled to the ground. And there as Pa, picking up the piece of his shattered home telling us there's nothing we can do about about the storm so we might as well start rebuilding the house.",
+      "choices": [
+        "Once upon a time, in a quiet residence nestled on the outskirts of a bustling city, a dedicated group of agents, consisting of the narrator's family, decided to take matters into their own hands. With the desire to bring new life to their beloved household, they initiated a full-scale house reconstruction. Walls were torn down, rooms were rearranged, and passions were ignited. However, after days of tireless work, they realized that perhaps they had been too hasty in their decisions, for the end result was not what they had envisioned. Nonetheless, they remained optimistic, knowing that it was pointless to dwell on past mistakes when they could instead focus on finding creative solutions to embrace the beauty in imperfection.",
+        "There was once a poor farmer with two young adult boys.  One boy went off into the world to make his way, and left his poor father and brother alone to tend the farm by themselves.  The farm soon fell into disrepair as the work fell behind.  The boy was lost in the world, and finally went home to his father.  He asked for forgiveness for his selfish ways.  The father forgave the son for the harm that had been caused by his actions."
+      ],
+      "correct_letter": "A",
+      "correct_answer": "Once upon a time, in a quiet residence nestled on the outskirts of a bustling city, a dedicated group of agents, consisting of the narrator's family, decided to take matters into their own hands. With the desire to bring new life to their beloved household, they initiated a full-scale house reconstruction. Walls were torn down, rooms were rearranged, and passions were ignited. However, after days of tireless work, they realized that perhaps they had been too hasty in their decisions, for the end result was not what they had envisioned. Nonetheless, they remained optimistic, knowing that it was pointless to dwell on past mistakes when they could instead focus on finding creative solutions to embrace the beauty in imperfection.",
+      "meta": {
+        "proverb": "It's no use crying over spilt milk",
+        "analogy_level": "near",
+        "distractor_similarity": "high"
+      }
+    },
+    {
+      "id": 100136,
+      "source_id": "136",
+      "input": "John decided that he should go for a run, but didn't realize that he couldn't run as far as he ran. John ended up falling over after only running a mile and had to call for a ride home.",
+      "choices": [
+        "John is always studying or working, getting up early in the morning so that he can accomplish more tasks. He enjoys working 2 jobs, because he can add to his savings account. He reads quite a bit on a lot of subjects. Whenever we invite him to parties, he declines, saying that he doesn't want to drink or eat too much.",
+        "Alias, a skilled spy known for his extravagant lifestyle, found himself in deep debt due to his reckless spending habits. Determined to regain control of his financial situation, he decided to take on a simple undercover mission that required him to adopt a more modest lifestyle. Embracing the challenge, Alias graciously accepted the lesson of living within his means and successfully completed his mission, ultimately realizing that he needed to take into account his own financial situation as well before doing anything."
+      ],
+      "correct_letter": "B",
+      "correct_answer": "Alias, a skilled spy known for his extravagant lifestyle, found himself in deep debt due to his reckless spending habits. Determined to regain control of his financial situation, he decided to take on a simple undercover mission that required him to adopt a more modest lifestyle. Embracing the challenge, Alias graciously accepted the lesson of living within his means and successfully completed his mission, ultimately realizing that he needed to take into account his own financial situation as well before doing anything.",
+      "meta": {
+        "proverb": "Cut your coat to suit your cloth",
+        "analogy_level": "near",
+        "distractor_similarity": "low"
+      }
+    },
+    {
+      "id": 100143,
+      "source_id": "143",
+      "input": "She had a ton of schoolwork to do, and she hadn't taken any time to relax in weeks. She was getting so stressed and tired that it was hard for her to concentrate and she was working slowly. She decided to take a day off to sleep and watch her favorite shows. The next day she returned to her schoolwork with renewed vigor and concentration.",
+      "choices": [
+        "She spent hours every day studying and doing classwork. It was hard to remain focused on school when there were so many distractions begging for her attention. However, she powered through and come summer vacation she had passed with flying colors and had plenty of time to relax and have fun.",
+        "my whole youth I smoked a lot of pot. less and less as I got older. More and more pessimistic I became at the world. I found smoking once a week on Friday night not only gave me something to look forward to, but brought me peace."
+      ],
+      "correct_letter": "B",
+      "correct_answer": "my whole youth I smoked a lot of pot. less and less as I got older. More and more pessimistic I became at the world. I found smoking once a week on Friday night not only gave me something to look forward to, but brought me peace.",
+      "meta": {
+        "proverb": "A little of what you fancy does you good",
+        "analogy_level": "far",
+        "distractor_similarity": "high"
+      }
+    },
+    {
+      "id": 100147,
+      "source_id": "147",
+      "input": "One day a homeowner was performing regular maintenance of his property. He paid attention to every aspect of the place - from the garden to the facade of the house. He maintained it as a sense of pride and personal fastidiousness. On one fine day, he looked up to gaze upon his house wherein the distance he spotted a neighbour's house. He saw with some envy that his neighbour's house appeared more pristine than he could ever hope to attain with his.",
+      "choices": [
+        "Once upon a time, there was a diligent man named Alex who had a burning desire to enhance the cleanliness of his house. However, he found it challenging to achieve this goal as he lived in a rather messy neighborhood. One day, Alex moved in next door and took it upon himself to lend a neighbor a helping hand in his cleaning endeavors. Alex knew at that time that the house he had previously was spotless.",
+        "The home was a modest one and not in the best state of repair but he had loved every second of his six months there. So when he overheard a neighbour criticising his garden he was livid. It might not be the smartest garden on the block, he  thought, but it was his and nobody was going to say anything bad about it."
+      ],
+      "correct_letter": "A",
+      "correct_answer": "Once upon a time, there was a diligent man named Alex who had a burning desire to enhance the cleanliness of his house. However, he found it challenging to achieve this goal as he lived in a rather messy neighborhood. One day, Alex moved in next door and took it upon himself to lend a neighbor a helping hand in his cleaning endeavors. Alex knew at that time that the house he had previously was spotless.",
+      "meta": {
+        "proverb": "Distance lends enchantment to the view",
+        "analogy_level": "near",
+        "distractor_similarity": "high"
+      }
+    },
+    {
+      "id": 100162,
+      "source_id": "162",
+      "input": "Years of eating fast food caught up with Mike when he suffered a stroke one morning before work. He survived and vowed to take better care of his health to avoid more trouble.",
+      "choices": [
+        "He was overwhelmed by the amount of charts and presentations he had due at the end of the week. Creating material was not his forte. His workmate complained to him that he was overwhelmed as well because he needed to interview three people for a new job, also by the end of the week. While he was not good at creating materials he had managed many job interviews. His workmate was excellent at charts and presentations. So they approached their manager to as if they could help each other out and ended up successfully doing it all.",
+        "Once upon a time, in a bustling city, there was a diligent man named John who worked at a successful company in the heart of downtown. He was a smart and hardworking employee, but he neglected his health due to his hectic work schedule. However, one day, John fell seriously ill and had to take a long break from work. This experience made him realize that taking care of his health should have been his top priority, as it would have prevented the ailment from happening in the first place."
+      ],
+      "correct_letter": "B",
+      "correct_answer": "Once upon a time, in a bustling city, there was a diligent man named John who worked at a successful company in the heart of downtown. He was a smart and hardworking employee, but he neglected his health due to his hectic work schedule. However, one day, John fell seriously ill and had to take a long break from work. This experience made him realize that taking care of his health should have been his top priority, as it would have prevented the ailment from happening in the first place.",
+      "meta": {
+        "proverb": "Prevention is better than cure",
+        "analogy_level": "near",
+        "distractor_similarity": "low"
+      }
+    },
+    {
+      "id": 100164,
+      "source_id": "164",
+      "input": "Tony was cleaning out his pantry, and noticed that he had several boxes of cookies that he wasn't going to eat. He knew his neighbor Joe liked those cookies, so he brought them over to his house and asked if he'd like them. Joe was so excited, and accepted the cookies. The next day, Tony was working in his yard, and was having a great deal of trouble pulling some weeds out of his garden. Joe was outside, and asked Joe if he'd help. Joe felt he was obligated to help, since Tony was nice enough to give him cookies the day before.",
+      "choices": [
+        "Greg wanted more horsepower from his motor. Bob suggested a supercharger. Greg argued superchargers consume power to run so he was going to fit a turbocharger because it was free power. Bob then told Greg turbochargers consume power due to cylinder backpressure just as superchargers consume power via their belt drive. Greg was disappointed that all forms of forced induction took power in order to create power.",
+        "The Coleman family lived next door to a grumpy old man. The old man's house was in shambles, while The Colemans took pride in their home. They had often tried to help the old man fix his gutters and trim his rosebushes, but the old man yelled at them every time. Eventually, the Colemans decided to leave him alone and embrace his unsightly yard. They felt it gave them neighborhood character and made peace with it."
+      ],
+      "correct_letter": "A",
+      "correct_answer": "Greg wanted more horsepower from his motor. Bob suggested a supercharger. Greg argued superchargers consume power to run so he was going to fit a turbocharger because it was free power. Bob then told Greg turbochargers consume power due to cylinder backpressure just as superchargers consume power via their belt drive. Greg was disappointed that all forms of forced induction took power in order to create power.",
+      "meta": {
+        "proverb": "There's no such thing as a free lunch",
+        "analogy_level": "far",
+        "distractor_similarity": "high"
+      }
+    },
+    {
+      "id": 100179,
+      "source_id": "179",
+      "input": "Bill always prided himself on his intelligence and entrepreneurial spirit. His big dream was to build a company that was big enough that he could get someone else to do all of the work, while he sat back, looking over everything, and pulling in all of the profits. And that's exactly what he did.",
+      "choices": [
+        "Ken and Dell had to get their rooms clean before they could get their allowances for the week. Dell spent all day cleaning his room while Ken was out swimming in the pool. At the end of the day The boys both got their allowance and Dell was upset because Ken spent all day in the pool instead of cleaning. Ken then paid his little sister a cut of his allowance for cleaning his room and told Dell he was a sucker for not doing that himself.",
+        "Bill liked bubble gum. He would do anything for a stick of its juicy splendor. With each day Bill ate more and more bubble gum until one day he looked in the mirror and all his teeth were gone. All those years of eating bubble gum turns out the bubble gum rotted away all his teeth."
+      ],
+      "correct_letter": "A",
+      "correct_answer": "Ken and Dell had to get their rooms clean before they could get their allowances for the week. Dell spent all day cleaning his room while Ken was out swimming in the pool. At the end of the day The boys both got their allowance and Dell was upset because Ken spent all day in the pool instead of cleaning. Ken then paid his little sister a cut of his allowance for cleaning his room and told Dell he was a sucker for not doing that himself.",
+      "meta": {
+        "proverb": "Only fools and horses work",
+        "analogy_level": "far",
+        "distractor_similarity": "low"
+      }
+    },
+    {
+      "id": 100187,
+      "source_id": "187",
+      "input": "The man had been playing poker for four hours and it was nearing midnight. The man had brought a hundred dollars in the evening to gamble. His luck had been poor, but not particularly so. The man had fifty dollars remaining of what he brought. The man decided to go to sleep instead of continuing to lose money.",
+      "choices": [
+        "In a heated poker game, Jack found himself losing hand after hand. Determined to quit poker and get some much-needed sleep, he made a risky move and bet all his remaining funds. To his surprise, his fellow poker players folded, giving him half of the pot. With a mix of relief and disappointment, it was better than losing everything all at once.",
+        "The man was pretty terrible at poker. One night, it was not due to any particular improvement of his skills, but he won everyone else's money. He was dealt hand after hand that justified going all in and calling all bluffing challengers. The man felt like he won the lottery because he knew it was furthest away from a game of skill that night."
+      ],
+      "correct_letter": "A",
+      "correct_answer": "In a heated poker game, Jack found himself losing hand after hand. Determined to quit poker and get some much-needed sleep, he made a risky move and bet all his remaining funds. To his surprise, his fellow poker players folded, giving him half of the pot. With a mix of relief and disappointment, it was better than losing everything all at once.",
+      "meta": {
+        "proverb": "Half a loaf is better than no bread",
+        "analogy_level": "near",
+        "distractor_similarity": "high"
+      }
+    },
+    {
+      "id": 100190,
+      "source_id": "190",
+      "input": "The man was nervous about giving a speech in public. He dreaded it so much that he even delayed fully practicing his speech. When the man gave the speech, he stumbled over words and left out a whole section that was several minutes long that he had no confidence in fluently delivering.",
+      "choices": [
+        "In order to add some humor to his speech he crafted a several-minute-long anecdote with a punchline at the end. When he showed the speech to a friend she said it took him too long to get to the point. Together, they came up with a few one-liners he could sprinkle throughout his speech. The audience loved it.",
+        "At a large company, a project had been designated to staff to produce, develop and release new software for release to the public. It was the intention that everyone contribute, in order to meet these goals. But everybody's mistake was that nobody checked the code that was already there and the documents they had to read through before starting anything. Exactly because of this and not properly being prepared for the project, the end result was a haphazard release, with the software identified as buggy, unintuitive and unfit for purpose."
+      ],
+      "correct_letter": "B",
+      "correct_answer": "At a large company, a project had been designated to staff to produce, develop and release new software for release to the public. It was the intention that everyone contribute, in order to meet these goals. But everybody's mistake was that nobody checked the code that was already there and the documents they had to read through before starting anything. Exactly because of this and not properly being prepared for the project, the end result was a haphazard release, with the software identified as buggy, unintuitive and unfit for purpose.",
+      "meta": {
+        "proverb": "Look before you leap",
+        "analogy_level": "far",
+        "distractor_similarity": "high"
+      }
+    },
+    {
+      "id": 100192,
+      "source_id": "192",
+      "input": "He always kept his house neat and orderly. Everything had its place. Nothing was unkempt or out of date. Whenever anyone came over to visit he would keep a sharp eye on them to ensure that they didn't move anything or make a mess.",
+      "choices": [
+        "In a quaint English cottage, the owner took immense pride in maintaining the tidiness and currentness of their home. With dedication and precision, they diligently dusted every surface, ensuring that not a speck of dirt or clutter was out of place. As guests arrived, the homeowner's watchful eyes examined each visitor with meticulous attention, ensuring that they're abiding by all the rules he had in his house.",
+        "A young girl, known for her messiness, was trying very hard to get her life organized.  She took the afternoon to clean up her house and get rid of the clutter.  Although she was happy when her task was complete, she was keep thinking about her plan to keep her stuff organized.  As time went on, her house was just as messy as before, and it was only being worried that was making her frustrated."
+      ],
+      "correct_letter": "A",
+      "correct_answer": "In a quaint English cottage, the owner took immense pride in maintaining the tidiness and currentness of their home. With dedication and precision, they diligently dusted every surface, ensuring that not a speck of dirt or clutter was out of place. As guests arrived, the homeowner's watchful eyes examined each visitor with meticulous attention, ensuring that they're abiding by all the rules he had in his house.",
+      "meta": {
+        "proverb": "An Englishman's home is his castle",
+        "analogy_level": "near",
+        "distractor_similarity": "high"
+      }
+    },
+    {
+      "id": 100199,
+      "source_id": "199",
+      "input": "She was applying for a new part-time job with a company culture that was about being a tight-knit family. She loved the ping pong tables in the offices, and all of the other extensive amenities that the opportunity provided. Her boss had really dug into her private life, too, asking about her dog, her roommates, and her family. Part-time turned to full-time, she realized, as the company invested lots of money and effort to encourage their employees to want to work overtime. She quit her job for a position that was less emotionally invested.",
+      "choices": [
+        "Once upon a time, in the bustling city of Workplaces, a diligent Worker set out on a mission to find new part-time employment. Fueled by the desire for a close-knit work environment, the Worker carefully researched various prospective employers. After several interviews, the Worker finally found the perfect fit, a small business that valued teamwork and camaraderie. Little did the Worker know, this decision would prove to be a true blessing, as the close-knit work environment nurtured their skills and led to great personal and professional growth that he learnt about after five years being there.",
+        "He was a natural night owl and preferred to get in as many hours sleep as he could, but his new job demanded that he start at seven in the morning! Although he grumbled, he needed the money and so continued with the job. Within three months he was promoted and given a generous payrise. His employer also paid for him to go on an educational course and provided health insurance."
+      ],
+      "correct_letter": "A",
+      "correct_answer": "Once upon a time, in the bustling city of Workplaces, a diligent Worker set out on a mission to find new part-time employment. Fueled by the desire for a close-knit work environment, the Worker carefully researched various prospective employers. After several interviews, the Worker finally found the perfect fit, a small business that valued teamwork and camaraderie. Little did the Worker know, this decision would prove to be a true blessing, as the close-knit work environment nurtured their skills and led to great personal and professional growth that he learnt about after five years being there.",
+      "meta": {
+        "proverb": "Hindsight is always twenty-twenty",
+        "analogy_level": "near",
+        "distractor_similarity": "high"
+      }
+    },
+    {
+      "id": 100207,
+      "source_id": "207",
+      "input": "The boy was working hard at his studies and made sure to do his homework every day. He missed out on some socializing with friends and cut back on video games and TV. By the end of the year, he had the highest grade in the class.",
+      "choices": [
+        "Once upon a time, there was a diligent student named Emily who had set a goal to achieve top marks in her class. She spent countless hours studying and sacrificing her social activities. As the semester went on, her hard work paid off and she reaped the rewards of her efforts by receiving the highest grades in the class.",
+        "She had done the math and found that she could blow off her homework for the last two weeks of class and still pass, so based on that assumption, she even enrolled in 3 classes that had this class as a prerequisite . Confident in her abilities, she failed the class and all the planning she had done ended up being completely futile."
+      ],
+      "correct_letter": "A",
+      "correct_answer": "Once upon a time, there was a diligent student named Emily who had set a goal to achieve top marks in her class. She spent countless hours studying and sacrificing her social activities. As the semester went on, her hard work paid off and she reaped the rewards of her efforts by receiving the highest grades in the class.",
+      "meta": {
+        "proverb": "You reap what you sow",
+        "analogy_level": "near",
+        "distractor_similarity": "low"
+      }
+    },
+    {
+      "id": 100210,
+      "source_id": "210",
+      "input": "There was a powerful storm one night on the farm. Pa took us down into the cellar and just about that time it sounded like a train roared past or house. After we came out of the cellar we saw the whole farm leveled to the ground. And there as Pa, picking up the piece of his shattered home telling us there's nothing we can do about about the storm so we might as well start rebuilding the house.",
+      "choices": [
+        "He lived in a very diverse neighborhood where everyone kept to themselves, and they didn't want to talk to other residents. After moving to this neighborhood he started to doubt the decision he made until one night the house across the street caught fire. At 2am the firetrucks arrived and put out the fire while all of the neighbors rushed over to the family and asked what they could do to help and to console them, although they were not close at all at the end of the day.",
+        "Once upon a time, in a quiet residence nestled on the outskirts of a bustling city, a dedicated group of agents, consisting of the narrator's family, decided to take matters into their own hands. With the desire to bring new life to their beloved household, they initiated a full-scale house reconstruction. Walls were torn down, rooms were rearranged, and passions were ignited. However, after days of tireless work, they realized that perhaps they had been too hasty in their decisions, for the end result was not what they had envisioned. Nonetheless, they remained optimistic, knowing that it was pointless to dwell on past mistakes when they could instead focus on finding creative solutions to embrace the beauty in imperfection."
+      ],
+      "correct_letter": "B",
+      "correct_answer": "Once upon a time, in a quiet residence nestled on the outskirts of a bustling city, a dedicated group of agents, consisting of the narrator's family, decided to take matters into their own hands. With the desire to bring new life to their beloved household, they initiated a full-scale house reconstruction. Walls were torn down, rooms were rearranged, and passions were ignited. However, after days of tireless work, they realized that perhaps they had been too hasty in their decisions, for the end result was not what they had envisioned. Nonetheless, they remained optimistic, knowing that it was pointless to dwell on past mistakes when they could instead focus on finding creative solutions to embrace the beauty in imperfection.",
+      "meta": {
+        "proverb": "It's no use crying over spilt milk",
+        "analogy_level": "near",
+        "distractor_similarity": "high"
+      }
+    },
+    {
+      "id": 100225,
+      "source_id": "225",
+      "input": "The other kids at the high school mocked him for being a nerd and studying all the time. He didn't go to parties and spent his time working on his science projects. When college admissions letters came in the spring of senior year, he got accepted to every college he applied to. Plus he won a science competition and a scholarship to pay for school. His hard work had paid off in the long run.",
+      "choices": [
+        "Tim had just turned five years old and was the happiest kid you'd have ever met. That was until Alec, his little brother came along. With every passing day Alec got more and more attention, more love, more toys, and he rubbed Tim's face in it. That was until one day Tim had enough and told Alec that just because he was Mom and Dad's new favorite child that it didn't mean he no longer mattered.",
+        "There is a dispute now between friends over the score of a game. The last word went to the person who had the highest score so now the whole group of friends believes that he is the better one in the game. No one believes the other person now is better at the game."
+      ],
+      "correct_letter": "B",
+      "correct_answer": "There is a dispute now between friends over the score of a game. The last word went to the person who had the highest score so now the whole group of friends believes that he is the better one in the game. No one believes the other person now is better at the game.",
+      "meta": {
+        "proverb": "He who laughs last laughs longest",
+        "analogy_level": "far",
+        "distractor_similarity": "low"
+      }
+    },
+    {
+      "id": 100229,
+      "source_id": "229",
+      "input": "The team launched a relentless attack and kept its opponent on its toes the entire game, and this was working better than the other strategy to just wait for them to come and they could counter attack and retaliate.",
+      "choices": [
+        "Once upon a time in the bustling city of New York, a young corporate professional named Alice found herself trapped in a cutthroat corporate environment. She maneuvered through the treacherous streets of Wall Street, witnessing colleagues stabbing each other in the back for promotions and power. Determined not to fall victim to their malicious tactics, Alice decided to adopt a ruthless approach and take charge of her career, leaving her adversaries bewildered and powerless in her wake. This was, she wasn't defending herself anymore and had a proactive approach instead.",
+        "When James met his big brother's girlfriend, he advised him that he better not marry her because she was 30 years younger than him, and she might want to marry him for his money. But the big brother was determined to marry her because he loved her. After one year of marriage, his girlfriend left him after she took all his money. He remembered his younger brother's advice and said, He's younger, but he's wiser than me, I wish I'd listened to him."
+      ],
+      "correct_letter": "A",
+      "correct_answer": "Once upon a time in the bustling city of New York, a young corporate professional named Alice found herself trapped in a cutthroat corporate environment. She maneuvered through the treacherous streets of Wall Street, witnessing colleagues stabbing each other in the back for promotions and power. Determined not to fall victim to their malicious tactics, Alice decided to adopt a ruthless approach and take charge of her career, leaving her adversaries bewildered and powerless in her wake. This was, she wasn't defending herself anymore and had a proactive approach instead.",
+      "meta": {
+        "proverb": "The best defense is a good offense",
+        "analogy_level": "near",
+        "distractor_similarity": "low"
+      }
+    },
+    {
+      "id": 100235,
+      "source_id": "235",
+      "input": "Jake kept chatting on WhatsApp every five minutes instead of focusing on his work. He ended up taking twice as long as his colleagues",
+      "choices": [
+        "Once upon a time, Sarah, a diligent young woman, embarked on a journey to establish her own successful business. With unwavering focus and a meticulous plan, she immersed herself in countless hours of hard work, striving to achieve efficiency in every aspect. However, amidst her fascinating entrepreneurial journey, she found herself entangled in a romantic relationship with a charming stranger, leading to distractions that jeopardized her work ethic and ultimately hindered her chances of long-term success.",
+        "A homeless man was struggling for money to live. In the past he had worked as a senior lecturer at a university and his work and research had been commendable. Due to some unfortunate life events, he was now in the position of being homeless with not enough to eat. Nobody would offer him a job and he couldn't find a place to stay. One day, he was offered the role as a grave digger - and though it was considered a depressing job, he could not be happier. He put all his effort into his role and found joy."
+      ],
+      "correct_letter": "A",
+      "correct_answer": "Once upon a time, Sarah, a diligent young woman, embarked on a journey to establish her own successful business. With unwavering focus and a meticulous plan, she immersed herself in countless hours of hard work, striving to achieve efficiency in every aspect. However, amidst her fascinating entrepreneurial journey, she found herself entangled in a romantic relationship with a charming stranger, leading to distractions that jeopardized her work ethic and ultimately hindered her chances of long-term success.",
+      "meta": {
+        "proverb": "Don't mix business with pleasure",
+        "analogy_level": "near",
+        "distractor_similarity": "low"
+      }
+    },
+    {
+      "id": 100256,
+      "source_id": "256",
+      "input": "The man couldn't understand why his wife had been so distant lately. He'd tried just about everything he could to make her happy. Late one night, he came across her phone showing an image of his wife with another man. His fears had been confirmed, and with that one picture, he understood everything that was happening for the past couple of months.",
+      "choices": [
+        "John, a devoted husband, spent hours searching for the perfect anniversary gift to please his wife, Mary. He finally stumbled upon a stunning painting that captured his heart. The exquisite piece, filled with vibrant colors and intricate details, conveyed the immense love and admiration he felt for Mary without uttering a single word. As he presented the artwork to his wife, her eyes shimmered with tears of joy, expressing the depth of their love for each other.",
+        "The first time he saw his wife he thought she was the most beautiful thing he had ever seen. She had red curly hair, a beguiling smile and a mischievous twinkle in her eyes. Sixty years on, holding her hand in the hospital for the last time, he did not see the grey hair, the dazed expression, the fear and confusion. To him, she was the twenty two year old he had fallen in love with, and this was all because of the first time he saw her with all the beauty that she showed to him first."
+      ],
+      "correct_letter": "A",
+      "correct_answer": "John, a devoted husband, spent hours searching for the perfect anniversary gift to please his wife, Mary. He finally stumbled upon a stunning painting that captured his heart. The exquisite piece, filled with vibrant colors and intricate details, conveyed the immense love and admiration he felt for Mary without uttering a single word. As he presented the artwork to his wife, her eyes shimmered with tears of joy, expressing the depth of their love for each other.",
+      "meta": {
+        "proverb": "A picture paints a thousand words",
+        "analogy_level": "near",
+        "distractor_similarity": "high"
+      }
+    },
+    {
+      "id": 100284,
+      "source_id": "284",
+      "input": "The homeless crowdsourced micro worker was very cold, tired, and hungry.  It was deep in the night.  He was huddled behind the public library dumpster doing micro work using the free library Wi-Fi.  At 50 cents per hour, per estimated he had two hours to go before he could earn enough money for food for tomorrow.  He sighed and kept working.",
+      "choices": [
+        "The unhoused collaborative laborer, down on their luck, sought refuge and a way to better their situation at the nearest public library. With worn-out shoes and determination in their eyes, they utilized the library's internet to search for job opportunities, filling out applications late into the night. Life's challenges hit them hard, but they refused to succumb, relentlessly pursuing a brighter future amidst the stacks of books and whispers of hope.",
+        "The homeless crowdsourced micro worker was in the public library using the free Wi-Fi to do his micro work tasks.  He asked the idle librarian who was just sitting doing nothing at his desk, Don't you feel guilty getting paid when you don't need to do work?  The librarian replied, I managed to get a master degree in librarianship due to my high IQ. This job is my reward. You must be dumb since you are working hard."
+      ],
+      "correct_letter": "A",
+      "correct_answer": "The unhoused collaborative laborer, down on their luck, sought refuge and a way to better their situation at the nearest public library. With worn-out shoes and determination in their eyes, they utilized the library's internet to search for job opportunities, filling out applications late into the night. Life's challenges hit them hard, but they refused to succumb, relentlessly pursuing a brighter future amidst the stacks of books and whispers of hope.",
+      "meta": {
+        "proverb": "Life's not all beer and skittles",
+        "analogy_level": "near",
+        "distractor_similarity": "high"
+      }
+    },
+    {
+      "id": 100286,
+      "source_id": "286",
+      "input": "Fred and Dwayne wanted to get together for spring break.  Fred had the nicest house, but it was so remote it was hard to get to.  They finally decided they really wanted to spend time together, so Fred met Dwayne in town instead.",
+      "choices": [
+        "In a small town, two buddies named Jack and Ben were determined to start a band. However, they lacked the essential equipment needed to practice and perform. Undeterred, they decided to reach out to the local music store for help. When they understood that all the especial equipments that they needed were first of all out of the country and also only found in a specific branch of a certain store, they decided to work countless hours and do any possible job to save the money to travel to that certain store and buy the equipments they needed for the band.",
+        "Although the friend really was innocent, he got arrested alongside his friends for being at the wrong place at the wrong time, but mostly because of his friends being the usual suspects."
+      ],
+      "correct_letter": "A",
+      "correct_answer": "In a small town, two buddies named Jack and Ben were determined to start a band. However, they lacked the essential equipment needed to practice and perform. Undeterred, they decided to reach out to the local music store for help. When they understood that all the especial equipments that they needed were first of all out of the country and also only found in a specific branch of a certain store, they decided to work countless hours and do any possible job to save the money to travel to that certain store and buy the equipments they needed for the band.",
+      "meta": {
+        "proverb": "If the mountain won't come to Mohammed, then Mohammed must go to the mountain",
+        "analogy_level": "near",
+        "distractor_similarity": "low"
+      }
+    },
+    {
+      "id": 100293,
+      "source_id": "293",
+      "input": "Sue went to her friend Katie for some help. Sue was in desperate need of someone to help her move. She had to be out of her apartment by the weekend, and there was no way she could do it on her own. Katie knew that if she was in that position, she would want Sue to help her. So she made sure to help Sue.",
+      "choices": [
+        "I was in real estate for many years. Became very successful, and made a small fortune. My ego grew with my bank account. Time passed, the market crashed and stay down. I lost everything, I mean everything. I found myself looking for help, or a hand up from the kind of people that I used to be. Luckily, they were better people then myself. Lesson learned, I now help anyone I can",
+        "He lived in a very diverse neighborhood where everyone kept to themselves, and they didn't want to talk to other residents. After moving to this neighborhood he started to doubt the decision he made until one night the house across the street caught fire. At 2am the firetrucks arrived and put out the fire while all of the neighbors rushed over to the family and asked what they could do to help and to console them, although they were not close at all at the end of the day."
+      ],
+      "correct_letter": "A",
+      "correct_answer": "I was in real estate for many years. Became very successful, and made a small fortune. My ego grew with my bank account. Time passed, the market crashed and stay down. I lost everything, I mean everything. I found myself looking for help, or a hand up from the kind of people that I used to be. Luckily, they were better people then myself. Lesson learned, I now help anyone I can",
+      "meta": {
+        "proverb": "Do unto others as you would have them do to you",
+        "analogy_level": "far",
+        "distractor_similarity": "high"
+      }
+    },
+    {
+      "id": 100314,
+      "source_id": "314",
+      "input": "i own xrp and knew the air drop was coming for the flare token. I kept putting it off assuming I had plenty of time. When I finally went to collect the tokens now worth a small fortune, the time had passed and I missed out, a lot!!",
+      "choices": [
+        "Wallace planned on taking a sight-seeing trip across town on a hot air balloon. After he'd boarded the hot air balloon something went seriously wrong and the balloon caught fire. At this point the balloon was about 50ft in the air, he figured that by jumping he'd have a good chance at surviving but with broken bones. so he did it. although he had to tolerate the pain, he gained his life back.",
+        "Sue had a really big project to do for work. She knew how important it was, but she just couldn't get herself to get started. Every day she told herself she'd get started, but every day she came up with more reasons not to. Finally, it was the day before, and she knew she didn't have a choice but to get it done.  She felt so much pressure, and had to rush so much to get it done."
+      ],
+      "correct_letter": "B",
+      "correct_answer": "Sue had a really big project to do for work. She knew how important it was, but she just couldn't get herself to get started. Every day she told herself she'd get started, but every day she came up with more reasons not to. Finally, it was the day before, and she knew she didn't have a choice but to get it done.  She felt so much pressure, and had to rush so much to get it done.",
+      "meta": {
+        "proverb": "Procastination is thief of time",
+        "analogy_level": "far",
+        "distractor_similarity": "low"
+      }
+    },
+    {
+      "id": 100319,
+      "source_id": "319",
+      "input": "Many countries refused to believe the earth was getting warmer.  They didn't want to dampen their industrial output by reducing greenhouse gas emissions.  But the sea levels kept rising year after year due to melting polar ice caps.  Finally all countries signed an agreement all try to reduce their greenhouse gas emissions to reduce the global warming.",
+      "choices": [
+        "The West School's volleyball team was undefeated. The players always worked together to score points and win. The East School's volleyball team was the worst in the country. Their players would frequently sabotage each other by hogging the ball, yelling at one another and generally causing their team to lose.",
+        "The general decided that it was worth it to try to invade the northern country in the winter. The invaded country was both enormous and situated in the miserable latitudes. The general like a great conqueror before him was defeated by the combination of weather and resistance to the failed invasion."
+      ],
+      "correct_letter": "A",
+      "correct_answer": "The West School's volleyball team was undefeated. The players always worked together to score points and win. The East School's volleyball team was the worst in the country. Their players would frequently sabotage each other by hogging the ball, yelling at one another and generally causing their team to lose.",
+      "meta": {
+        "proverb": "A house divided against itself cannot stand",
+        "analogy_level": "far",
+        "distractor_similarity": "low"
+      }
+    },
+    {
+      "id": 100327,
+      "source_id": "327",
+      "input": "The two neighbors decided to bury the hatchet. The initial conflict was over a barking dog. The dog then died and there was no longer any noise. The neighbor that had been complaining about the dog sent the other a condolence card and they decided not to resent each other anymore.",
+      "choices": [
+        "My friend an neighbor recently lost his dog. He was so depressed and honest about his feelings. Although some people left him alone, some others tried to help him overcome them pain. He was so grateful for company to help distract him from his grief.",
+        "Wendy was known for holding grudges.  She never forgave anyone.  She was angry at her boss for not giving her a raise as requested. The next time she wanted time off, she didn't ask, she just took it, which was against procedure.  That got her fired.  She should have forgiven her boss and followed procedures for taking leave."
+      ],
+      "correct_letter": "B",
+      "correct_answer": "Wendy was known for holding grudges.  She never forgave anyone.  She was angry at her boss for not giving her a raise as requested. The next time she wanted time off, she didn't ask, she just took it, which was against procedure.  That got her fired.  She should have forgiven her boss and followed procedures for taking leave.",
+      "meta": {
+        "proverb": "Let bygones be bygones",
+        "analogy_level": "far",
+        "distractor_similarity": "high"
+      }
+    },
+    {
+      "id": 100328,
+      "source_id": "328",
+      "input": "She spent most of her teenage years fretting over her appearance, her weight, her skin. Now, at the age of seventy and in failing health she looked back at old photos of that time and realised for the first time just how perfect she had been. This struck her as ironic.",
+      "choices": [
+        "He knew he had a game the following day but he went out with his friends the friday night to celebrate his friend's birthday and came home at midnight. He barely had enough sleep and got up and went to the game workout that day before the actual game and could not perform as well as he thought. He kept doing the same thing throughout years of being and that culminated in many diseases when he got old.",
+        "Even though the rain started early, the woman was determined to complete the hike trip she'd worked hard to plan. The trek was lengthy, and the hard wind didn't make it any easier. Halfway through the trip, a sandy ledge gave way and caused her to slightly twist her ankle. Nearing the end, she came across a clearing filled with colourful flowers swaying in the rain. The journey had been rough, but the view from the end made it all worth it."
+      ],
+      "correct_letter": "A",
+      "correct_answer": "He knew he had a game the following day but he went out with his friends the friday night to celebrate his friend's birthday and came home at midnight. He barely had enough sleep and got up and went to the game workout that day before the actual game and could not perform as well as he thought. He kept doing the same thing throughout years of being and that culminated in many diseases when he got old.",
+      "meta": {
+        "proverb": "Youth is wasted on the young",
+        "analogy_level": "far",
+        "distractor_similarity": "low"
+      }
+    },
+    {
+      "id": 100334,
+      "source_id": "334",
+      "input": "A group of friends is planning to go out to a bar. Thinking about who to invite, they make a short list of people. Instead of inviting a lot of people they decide to invite a small amount of people to make it a more personal occasion.",
+      "choices": [
+        "Kurt loved to fight.  He was a mean man and joined every protest he could.  He would get violent and cause trouble on a regular basis.  One night he picked a fight with someone at a bar.  He pulled a knife but was soon disarmed.  The man he attacked picked up the knife and stabbed Kurt with it.  Kurt bled out quickly and never had time to reflect that he should not have instigated the fight.",
+        "In a bustling pub on a Friday night, two friends sat comfortably at a corner table, indulging in drinks and laughter. However, their joyful duo was soon disrupted by the arrival of a third person, an old acquaintance who couldn't resist joining their company. As the pub grew crowded with conversations and shared anecdotes, the two friends found themselves longing for the solitude and simplicity of their initial companionship."
+      ],
+      "correct_letter": "B",
+      "correct_answer": "In a bustling pub on a Friday night, two friends sat comfortably at a corner table, indulging in drinks and laughter. However, their joyful duo was soon disrupted by the arrival of a third person, an old acquaintance who couldn't resist joining their company. As the pub grew crowded with conversations and shared anecdotes, the two friends found themselves longing for the solitude and simplicity of their initial companionship.",
+      "meta": {
+        "proverb": "Two is company, but three's a crowd",
+        "analogy_level": "near",
+        "distractor_similarity": "low"
+      }
+    },
+    {
+      "id": 100335,
+      "source_id": "335",
+      "input": "Bob wanted to run a marathon in the spring. He thought about the marathon a lot, but many other things got in the way of actually doing the training. Without the necessary instructions and training, he embarked on the marathon but it was completely futile at that point since not preparing for the marathon brought so many injuries.",
+      "choices": [
+        "Bobbie and Susie were training partners and enjoyed entering marathons together. They were friends but competitors. At the end of year marathon, Bobbie beat Susie by 1 minute. Later, Susie said she wished she had lost by 10 minutes instead of being so close.",
+        "Nick was determined to participate in the spring marathon, so they embarked on a rigorous training regimen to prepare themselves for the long race. Conducting intensive instruction sessions, they honed their running skills and built up their endurance. Determined, focused, and well-prepared, Nick confidently stood at the starting line of the marathon, ready to give it their all and achieve their goal."
+      ],
+      "correct_letter": "B",
+      "correct_answer": "Nick was determined to participate in the spring marathon, so they embarked on a rigorous training regimen to prepare themselves for the long race. Conducting intensive instruction sessions, they honed their running skills and built up their endurance. Determined, focused, and well-prepared, Nick confidently stood at the starting line of the marathon, ready to give it their all and achieve their goal.",
+      "meta": {
+        "proverb": "Look before you leap",
+        "analogy_level": "near",
+        "distractor_similarity": "high"
+      }
+    },
+    {
+      "id": 100351,
+      "source_id": "351",
+      "input": "Two old friends decided to invest their savings in the stock market. One wanted to get rich quick and chose a risky stock; while the other was prudent. The one who picked the risky stock lost his savings. Many years ago, both friends had came across the same situation. Like this time, the impetuous one had repeated the same action and picked a risky stock to the same effect. Now that they were doing the same thing, the prudent one was wondering and asking the other one if he wants to change his mind but he was so old to changee any of his traits.",
+      "choices": [
+        "Harry moved into an assisted living facility.  He met Anna, who also lived in the facility.  They fell madly in love and could be seen walking the halls with their walkers holding hands and loving each other's company. This was odd for all the staff and also for their relatives and children but they couldn't do anything about it since they were just old and they could do anything they wanted to.",
+        "My sister recently decided to invest in the stock market.  Although I tried to convince her to diversify her portfolio, she heard great things about one company and decided to invest only with them.  The company had a terrible year and it turned out to be a terrible investment.  My sister lost everything."
+      ],
+      "correct_letter": "A",
+      "correct_answer": "Harry moved into an assisted living facility.  He met Anna, who also lived in the facility.  They fell madly in love and could be seen walking the halls with their walkers holding hands and loving each other's company. This was odd for all the staff and also for their relatives and children but they couldn't do anything about it since they were just old and they could do anything they wanted to.",
+      "meta": {
+        "proverb": "There's no fool like an old fool",
+        "analogy_level": "far",
+        "distractor_similarity": "high"
+      }
+    },
+    {
+      "id": 100394,
+      "source_id": "394",
+      "input": "Kate had a horrible time in high school. She struggled to fit in, and also struggled with her grades. She tried her best to enjoy some basic things, like football games, and some teachers she liked, but basically it was a really hard time for her. When Kate was older, and her friends were talking about the great times they had in high school, Kate shared memories, too. She talked about the football games she had fun at, and her favorite teachers. Time had softened all of the bad memories.",
+      "choices": [
+        "Barney and Ted were sitting in a bar when Ted pointed out two very attractive women on the opposite side of the establishment. Barney scoffed and told him that he needed glasses because the women only looked hot because they were on the opposite side of the bar. Ted disagreed and dragged Barney over to them only to find out that Barney was right, the two women were indeed quite ugly up close.",
+        "Although the girl had struggled in school, she had learned that many other had faced the same circumstances as her. Nearing the end of high school, she realized that she had become friends with a group of kids that had been through the same thing. They had all become friends through their hardships. Their difficulties united them, making them realize they probably would have never been friends had they not suffered, but they had learned to cope together, connecting their bond."
+      ],
+      "correct_letter": "A",
+      "correct_answer": "Barney and Ted were sitting in a bar when Ted pointed out two very attractive women on the opposite side of the establishment. Barney scoffed and told him that he needed glasses because the women only looked hot because they were on the opposite side of the bar. Ted disagreed and dragged Barney over to them only to find out that Barney was right, the two women were indeed quite ugly up close.",
+      "meta": {
+        "proverb": "Distance lends enchantment to the view",
+        "analogy_level": "far",
+        "distractor_similarity": "high"
+      }
+    },
+    {
+      "id": 100408,
+      "source_id": "408",
+      "input": "Amy was home alone on her birthday. She was quite sad until Paul came over with a gift. Paul's arrival made her very happy. Soon she was surprised by more and more of her friends who showed up out of the blue. Before long her house was so full of friends and she was having so much fun Amy forgot how sad she was before everyone showed up.",
+      "choices": [
+        "On her birthday, Sarah had one goal - to be happy. She invited her friends, but sadly, only a few could make it. Little did she know that her buddy Paul had secretly organized a surprise appearance by all their mutual friends. When Sarah opened the door, she was overwhelmed with joy as she saw more and more familiar faces joining the celebration. The room quickly filled with laughter with more people making her happier and her birthday more enjoyable.",
+        "Sue was so annoyed with the way that her friend Amy was treating her. She was just being mean, and wasn't spending any time with her. Sue finally got so fed up, that she took a sweater that she had borrowed from Amy, and tore it to shreds. When Amy found out, she did the same thing to a shirt that she had borrowed from Sue. but this just made everything worse between them."
+      ],
+      "correct_letter": "A",
+      "correct_answer": "On her birthday, Sarah had one goal - to be happy. She invited her friends, but sadly, only a few could make it. Little did she know that her buddy Paul had secretly organized a surprise appearance by all their mutual friends. When Sarah opened the door, she was overwhelmed with joy as she saw more and more familiar faces joining the celebration. The room quickly filled with laughter with more people making her happier and her birthday more enjoyable.",
+      "meta": {
+        "proverb": "The more the merrier",
+        "analogy_level": "near",
+        "distractor_similarity": "high"
+      }
+    },
+    {
+      "id": 100430,
+      "source_id": "430",
+      "input": "The crowdsourced micro worker woke up in his bed, drenched in sweat.  He thought he was so sick, so he called a doctor, but nobody answered. One of his neighbors was overhearing the conversations he had with family and he offered to help. The man accepted with some hesitation since he had just graduated from school, but his services were extremely cruicial and saved the man.",
+      "choices": [
+        "Maria went abroad and she brings something to her friend Jucy a perfume as gift when she's back to her hometown and Jucy still not happy of the gift that Maria gives to her, she wants more than a perfume. Jucy should be content of what Maria gives to her at least Maria is thinking of her.",
+        "He was a struggling crowdsourced micro worker who was too sick to take on other jobs.  Today he had already worked 12 hours and was starting to zone out.  But then he spotted a set of tasks he could do on top of other stuff he'd been doing. He immediately started working since he knew he doesn't have the time to rest at all."
+      ],
+      "correct_letter": "A",
+      "correct_answer": "Maria went abroad and she brings something to her friend Jucy a perfume as gift when she's back to her hometown and Jucy still not happy of the gift that Maria gives to her, she wants more than a perfume. Jucy should be content of what Maria gives to her at least Maria is thinking of her.",
+      "meta": {
+        "proverb": "Don't look a gift horse in the mouth",
+        "analogy_level": "far",
+        "distractor_similarity": "low"
+      }
+    },
+    {
+      "id": 100433,
+      "source_id": "433",
+      "input": "Jessica was single for a long time. She never have a luck finding the right person in her life until one day she meet Mark in her work. Mark has a feeling something special to Jessica. Mark started to courted Jessica. So, Jessica did not hesitate to show her feeling to Mark as well. She has been waiting for a good relationship for a while and it may not come back again. So, now they live happily ever after.",
+      "choices": [
+        "My neighbor Jessica told me that a bunch of thugs broke into her house yesterday and stole her TV and laptops. I told her that she can stay at my house tonight if she felt unsafe, but she declined. She felt that the thugs would likely move on to rob another house and are unlikely to come back to her place.",
+        "One of my friend is always successful in completing his projects at work and this is only due to his due diligence and painstakingly working on the project. He always makes sure all covered, processes has been followed and project has gone through quality checks."
+      ],
+      "correct_letter": "A",
+      "correct_answer": "My neighbor Jessica told me that a bunch of thugs broke into her house yesterday and stole her TV and laptops. I told her that she can stay at my house tonight if she felt unsafe, but she declined. She felt that the thugs would likely move on to rob another house and are unlikely to come back to her place.",
+      "meta": {
+        "proverb": "Lightning never strikes twice in the same place",
+        "analogy_level": "far",
+        "distractor_similarity": "low"
+      }
+    },
+    {
+      "id": 100436,
+      "source_id": "436",
+      "input": "When her husband lost his job and their house payments got behind, she didn't cry and worry. Instead she went and got another part time job and made more income for the family. She worked over 40 hours a week and was able to keep the family from falling behind in their bills and losing their home.",
+      "choices": [
+        "Once upon a time, in a cozy little dwelling, a couple was facing the looming threat of home foreclosure due to mounting bills and financial instability. Determined to take charge of their situation, they sat down together amidst stacks of invoices, devising a plan to bring light back into their lives. With a flicker of hope in their hearts, they set out to tackle their debts head-on, determined to prevent the darkness from consuming their precious home.",
+        "A woman and husband were happily married however, like many couples, had their arguments here and there. For one, she was always annoyed that he never made enough effort around the house. One day, she had enough and threatened divorce. He asked her to stay with him and promised her he would make more effort. However, slowly they both slipped back into their habits."
+      ],
+      "correct_letter": "A",
+      "correct_answer": "Once upon a time, in a cozy little dwelling, a couple was facing the looming threat of home foreclosure due to mounting bills and financial instability. Determined to take charge of their situation, they sat down together amidst stacks of invoices, devising a plan to bring light back into their lives. With a flicker of hope in their hearts, they set out to tackle their debts head-on, determined to prevent the darkness from consuming their precious home.",
+      "meta": {
+        "proverb": "It's better to light a candle than to curse the darkness",
+        "analogy_level": "near",
+        "distractor_similarity": "high"
+      }
+    },
+    {
+      "id": 100441,
+      "source_id": "441",
+      "input": "Bob and Allan were often competing for the same girlfriend. Although there were many other girls they could have dated, they always went after the same girl to date. Their friends encouraged them both to widen their circle, but they both refused to do so.",
+      "choices": [
+        "My friend is really angry with her husband's secretary.  She just found out that her husband was having an affair with the secretary.  She placed all the blame on the secretary for flirting and being inappropriate at work.  She should have been angry with her husband as well because the affair would not have happened unless he was willing to cheat too.",
+        "Bob and Tom quarreled over a girlfriend when they were in high school. Eventually, they became friends again. Many years later, although they were sorry afterward, they both fell for the same girl again, but knowing how it will end miserably, one of them retreated and didn't continue his feelings to avoid the conflict he knew he would happen otherwise."
+      ],
+      "correct_letter": "A",
+      "correct_answer": "My friend is really angry with her husband's secretary.  She just found out that her husband was having an affair with the secretary.  She placed all the blame on the secretary for flirting and being inappropriate at work.  She should have been angry with her husband as well because the affair would not have happened unless he was willing to cheat too.",
+      "meta": {
+        "proverb": "It takes two to tango",
+        "analogy_level": "far",
+        "distractor_similarity": "high"
+      }
+    },
+    {
+      "id": 100448,
+      "source_id": "448",
+      "input": "A small girl, who loved her big brother, waited by the front door for his arrival.  The brother had to go to a far-off town for work.  After a long time waiting on the porch, she sees her big brother come home, loaded with gifts for his baby sister.",
+      "choices": [
+        "She was pissed at her parents.  She just couldn't understand it.  Why was she not allowed to go to Midnight Madness with her friends.  She was almost 15 years old.  Old enough to have a driver's permit.  Her older brother was allowed to go out with her friends.  She should be allowed to as well.  Her parents were enforcing a double standards and that just wasn't fair.",
+        "Once upon a time, there was a little girl who had always yearned for more attention from her older siblings. In her heart, she hoped that one day they would embrace her and shower her with presents. However, as the years went by, she realized that the Christmas season was the only time her brothers and sisters would truly acknowledge her existence, bringing her gifts and sharing moments of joy. In the end, she understood that although Christmas came only once a year, the love and acceptance from her elder siblings would forever remain in her heart."
+      ],
+      "correct_letter": "B",
+      "correct_answer": "Once upon a time, there was a little girl who had always yearned for more attention from her older siblings. In her heart, she hoped that one day they would embrace her and shower her with presents. However, as the years went by, she realized that the Christmas season was the only time her brothers and sisters would truly acknowledge her existence, bringing her gifts and sharing moments of joy. In the end, she understood that although Christmas came only once a year, the love and acceptance from her elder siblings would forever remain in her heart.",
+      "meta": {
+        "proverb": "Christmas comes but once a year",
+        "analogy_level": "near",
+        "distractor_similarity": "low"
+      }
+    },
+    {
+      "id": 100450,
+      "source_id": "450",
+      "input": "Jessica was single for a long time. She never have a luck finding the right person in her life until one day she meet Mark in her work. Mark has a feeling something special to Jessica. Mark started to courted Jessica. So, Jessica did not hesitate to show her feeling to Mark as well. She has been waiting for a good relationship for a while and it may not come back again. So, now they live happily ever after.",
+      "choices": [
+        "He was overwhelmed by the amount of charts and presentations he had due at the end of the week. Creating material was not his forte. His workmate complained to him that he was overwhelmed as well because he needed to interview three people for a new job, also by the end of the week. While he was not good at creating materials he had managed many job interviews. His workmate was excellent at charts and presentations. So they approached their manager to as if they could help each other out and ended up successfully doing it all.",
+        "Once upon a time, in a bustling labor camp situated deep in the heart of a dense forest, the workers toiled day and night to extract precious minerals from the earth. They were trying dig in holes so deep and none of them were working until a german researcher accidentally found a place and extracted precious material. Because of this, so many other researchers started coming to that place to search for the same material. However, finding anything nearly precious only happened once being the first time."
+      ],
+      "correct_letter": "B",
+      "correct_answer": "Once upon a time, in a bustling labor camp situated deep in the heart of a dense forest, the workers toiled day and night to extract precious minerals from the earth. They were trying dig in holes so deep and none of them were working until a german researcher accidentally found a place and extracted precious material. Because of this, so many other researchers started coming to that place to search for the same material. However, finding anything nearly precious only happened once being the first time.",
+      "meta": {
+        "proverb": "Lightning never strikes twice in the same place",
+        "analogy_level": "near",
+        "distractor_similarity": "low"
+      }
+    },
+    {
+      "id": 100452,
+      "source_id": "452",
+      "input": "The girl was always busy and never made time for her father. Her father was kind to her and invited her many places with him. She never made time for him. One day, he died suddenly. The girl was devastated and filled with guilt that she never made time for her loving father before he died. She thought he would be around for many years, but she was wrong. She was able to see how much he meant after he was gone.",
+      "choices": [
+        "The girl and her mother had always been close. Her mom was a single mom, the girl had spent her entire childhood making sure her mom was okay. Once the girl grew up and got married, she had her own kids to take care of. The mother was constantly trying to intervene with the girl's life. The girl finally established boundaries with her mother. She told her how she felt and what she needed from her. Her mother finally let her live her life and accepted the boundaries, causing their relationship to have an even greater bond.",
+        "Our team repeatedly made same mistakes in all projects . Our senior management recommended to review lessons learned from the previous projects which will help team to successfully complete upcoming projects effectively and efficiently. Once we started having lesson learned meetings most of the projects  became successful."
+      ],
+      "correct_letter": "B",
+      "correct_answer": "Our team repeatedly made same mistakes in all projects . Our senior management recommended to review lessons learned from the previous projects which will help team to successfully complete upcoming projects effectively and efficiently. Once we started having lesson learned meetings most of the projects  became successful.",
+      "meta": {
+        "proverb": "Hindsight is always twenty-twenty",
+        "analogy_level": "far",
+        "distractor_similarity": "high"
+      }
+    },
+    {
+      "id": 100458,
+      "source_id": "458",
+      "input": "The school bully had been bullying kids at the school all year long. One day all of the kids stood up to him and said that they were no longer going to deal with his behavior. They told the bully that he could keep up what he was doing, or he could join them on the playground and become friends with them. The bully soon realized that his actions were getting him nowhere and it would be better if he just befriended the rest of the school.",
+      "choices": [
+        "Mat was furious.  He had working in private industry for years, building up his experience and, as a result, his paycheck.  But, Covid hit his industry, and hard.  His employer was shut down.  First a few weeks, but then it turned into over a year.  His best buddy, however, was a government employee.  And, while his buddy had not actually gone to work, either, over the last year, he continued to receive a paycheck.  Mat finally relinquished and submitted his resume to a government agency for a job.",
+        "He had been bullied by the same boy for years and he was miserable. He knew that bullies are usually cowards but this did not comfort him much. He was comforted by the fact that the bully was not very bright, however! It made him laugh to see the bully spending a lot of his time studying ants. This seemed appropriate to him."
+      ],
+      "correct_letter": "A",
+      "correct_answer": "Mat was furious.  He had working in private industry for years, building up his experience and, as a result, his paycheck.  But, Covid hit his industry, and hard.  His employer was shut down.  First a few weeks, but then it turned into over a year.  His best buddy, however, was a government employee.  And, while his buddy had not actually gone to work, either, over the last year, he continued to receive a paycheck.  Mat finally relinquished and submitted his resume to a government agency for a job.",
+      "meta": {
+        "proverb": "If you can't beat em, join em",
+        "analogy_level": "far",
+        "distractor_similarity": "high"
+      }
+    },
+    {
+      "id": 100467,
+      "source_id": "467",
+      "input": "She was in a bad mood and needed to take it out on someone. Her husband had a bad day at work and also felt like he needed someone to take it out on. As soon as he walked in the door coming home from work she started nagging about all the work he needed to get done around the house. He told his wife that she was the one being lazy. They both went to bed angry because neither of them were interested in resolving their conflict.",
+      "choices": [
+        "The couple went to Thailand on their honeymoon. They spent thousand of dollars on adventures and souvenirs. On the flight home, the wife fell asleep with her head on the husband's shoulder. The husband smiled and thought about how much he loved his wife, and that this was his favorite moment of the entire trip.",
+        "In a fit of rage, after a long and stressful day at work, Mark decided to vent his anger on his spouse. He stormed into the bedroom where his partner lay sleeping, upset and frustrated by the events of the day. Little did he realize that his partner also had a bad experience that day and that's why she's sleeping. Surprisingly, she woke up and started calming down Mark, since she knew if she wanted to storm off as well, it wouldn't have been nice all."
+      ],
+      "correct_letter": "B",
+      "correct_answer": "In a fit of rage, after a long and stressful day at work, Mark decided to vent his anger on his spouse. He stormed into the bedroom where his partner lay sleeping, upset and frustrated by the events of the day. Little did he realize that his partner also had a bad experience that day and that's why she's sleeping. Surprisingly, she woke up and started calming down Mark, since she knew if she wanted to storm off as well, it wouldn't have been nice all.",
+      "meta": {
+        "proverb": "It takes two to tango",
+        "analogy_level": "near",
+        "distractor_similarity": "low"
+      }
+    },
+    {
+      "id": 100470,
+      "source_id": "470",
+      "input": "A man wanted to start his job at a company where his friends used to work as well. They were telling him about all the bad thing about the company and the not so condusive environment they were working in, but he wasn't believing them since he thought they are only trying to take over his job. When he started the job, he saw all the descriptions with his own eyes and it was actually real.",
+      "choices": [
+        "The immensity of the grand canyon had been described to me, but I did not grasp it fully until I stood upon its rim, and saw it myself as evidence of its glory.",
+        "He was a natural night owl and preferred to get in as many hours sleep as he could, but his new job demanded that he start at seven in the morning! Although he grumbled, he needed the money and so continued with the job. Within three months he was promoted and given a generous payrise. His employer also paid for him to go on an educational course and provided health insurance."
+      ],
+      "correct_letter": "A",
+      "correct_answer": "The immensity of the grand canyon had been described to me, but I did not grasp it fully until I stood upon its rim, and saw it myself as evidence of its glory.",
+      "meta": {
+        "proverb": "A picture paints a thousand words",
+        "analogy_level": "far",
+        "distractor_similarity": "high"
+      }
+    },
+    {
+      "id": 100477,
+      "source_id": "477",
+      "input": "One day Wilma went to her friend Sara's birthday party. When she went in Sara's home, there is lots of other Sara' friend already there and everyone enjoying party but only Sara is little bit absit because she had big fight with her sister at home and now she want try to tell this whole story to Sara but when she start to tell that story to Sara ,Sara stop her to telling that story because other people can hear all this.",
+      "choices": [
+        "Once upon a time, in a small town, Sara's sister discovered her hidden alias as an undercover agent. Shocked and curious, Sara's sister confronted her about her secret life. Sara, feeling cornered, reluctantly revealed the complete altercation to her sister, narrating the dangerous covert missions she had taken on. As the narrative unfolded, Sara couldn't help but feel a sense of unease, knowing that somebody must be eavesdropping on them.",
+        "Kim's best friend was Amy. Kim looked up to Amy so much. She just loved everything about her. One day, Kim saw Amy fighting with another friend. Amy was being so mean and awful, and Kim couldn't believe it. Kim was so upset that she had seen it, and wished she could go back to a time when she didn't know how awful Amy could be."
+      ],
+      "correct_letter": "A",
+      "correct_answer": "Once upon a time, in a small town, Sara's sister discovered her hidden alias as an undercover agent. Shocked and curious, Sara's sister confronted her about her secret life. Sara, feeling cornered, reluctantly revealed the complete altercation to her sister, narrating the dangerous covert missions she had taken on. As the narrative unfolded, Sara couldn't help but feel a sense of unease, knowing that somebody must be eavesdropping on them.",
+      "meta": {
+        "proverb": "Walls have ears",
+        "analogy_level": "near",
+        "distractor_similarity": "high"
+      }
+    },
+    {
+      "id": 100502,
+      "source_id": "502",
+      "input": "The earliest interaction between the man and his neighbor was a dispute over the neighbor's barking dogs. From that point on, there was animosity and sourness in their neighborly relations even though the barking dogs were moved into the house more often. They would not feel comfortable asking each other for small favors.",
+      "choices": [
+        "My manager always suggests me to practice as much as possible before product presentation to new customers as it will have positive impact on them. I always follow his suggestion and are able to retain customers.",
+        "The two neighbors decided to bury the hatchet. The initial conflict was over a barking dog. The dog then died and there was no longer any noise. The neighbor that had been complaining about the dog sent the other a condolence card and they decided not to resent each other anymore."
+      ],
+      "correct_letter": "A",
+      "correct_answer": "My manager always suggests me to practice as much as possible before product presentation to new customers as it will have positive impact on them. I always follow his suggestion and are able to retain customers.",
+      "meta": {
+        "proverb": "First impressions are the most lasting",
+        "analogy_level": "far",
+        "distractor_similarity": "high"
+      }
+    },
+    {
+      "id": 100506,
+      "source_id": "506",
+      "input": "While giving an interview the CEO recalled the incidents of his past hardships. The audience was amazed on how this successful businessman has fought back after enduring so much pain in the past.",
+      "choices": [
+        "After stopping goals all day, Adrian gets moved from goalie to offense in his soccer game. Adrian runs to the goal and kicks the ball, but misses. A little defeated, he tries again, but fails. Soon after his teammate gets the ball and scores right away. Adrian goes up to his teammate and says you make it look so easy! His teammate replies: it doesn't work this way all the time. sometimes he's also failing badly and sometimes he's good. he can't be all good all the time.",
+        "My friend always opted for the easy work and wanted to be rich and successful with good mental state and daydreaming. He believed in easy money but never succeeded. He always thought that wishing things and thinking about them deeply will bring them to you and he had faith in this idea, for anything he used to seek in his life."
+      ],
+      "correct_letter": "A",
+      "correct_answer": "After stopping goals all day, Adrian gets moved from goalie to offense in his soccer game. Adrian runs to the goal and kicks the ball, but misses. A little defeated, he tries again, but fails. Soon after his teammate gets the ball and scores right away. Adrian goes up to his teammate and says you make it look so easy! His teammate replies: it doesn't work this way all the time. sometimes he's also failing badly and sometimes he's good. he can't be all good all the time.",
+      "meta": {
+        "proverb": "Life's not all beer and skittles",
+        "analogy_level": "far",
+        "distractor_similarity": "low"
+      }
+    },
+    {
+      "id": 100515,
+      "source_id": "515",
+      "input": "Half of the students passing the exam would put us on task to receive the regional funds.  On the other hand if we could get even more students to pass the exam we would receive funds from outside of the region as well.",
+      "choices": [
+        "lost the last of my family in june of 2020. Christmas time came, and I just couldnt bring myself to put up decorations or celebrate. Went over to a friends, they could tell I was down. Within an hour, there was a small crowd of my friends, and we all went to my house and trimmed the Christmas tree and put up decorations.",
+        "A student has signed up to do some part time work in his local store. Now that he is getting some working hours he is making some money. The problem with this is that now he can not dedicate time to his schooling. Trying to balance work and school has become a problem for him."
+      ],
+      "correct_letter": "A",
+      "correct_answer": "lost the last of my family in june of 2020. Christmas time came, and I just couldnt bring myself to put up decorations or celebrate. Went over to a friends, they could tell I was down. Within an hour, there was a small crowd of my friends, and we all went to my house and trimmed the Christmas tree and put up decorations.",
+      "meta": {
+        "proverb": "The more the merrier",
+        "analogy_level": "far",
+        "distractor_similarity": "low"
+      }
+    },
+    {
+      "id": 100539,
+      "source_id": "539",
+      "input": "The man wanted to write a new program to play chess. He thought he could start from scratch and develop something novel. The thing is computer chess has been around since early computing history with many minds working on the problem, and the man could not conceive of anything very original.",
+      "choices": [
+        "The startup was having troubles. They pivoted to a new idea that was somewhat similar to the original idea. Two weeks into this new idea, the members raised the possibility of shifting to a third idea. The leader decided they were too early into their second idea and just beginning to gain momentum.",
+        "Out of desperation, the homeless crowdsourced micro worker called Revenue Canada and asked them to give him back some of the tax money he paid back when he had a job and earned a good wage.  His explained that two people who make the same amount of money in their lifetimes pay the same amount of tax in their lifetimes.  But Revenue Canada only said they have always been aware of this and they don't intend to do anything about it."
+      ],
+      "correct_letter": "B",
+      "correct_answer": "Out of desperation, the homeless crowdsourced micro worker called Revenue Canada and asked them to give him back some of the tax money he paid back when he had a job and earned a good wage.  His explained that two people who make the same amount of money in their lifetimes pay the same amount of tax in their lifetimes.  But Revenue Canada only said they have always been aware of this and they don't intend to do anything about it.",
+      "meta": {
+        "proverb": "Nothing new under the sun",
+        "analogy_level": "far",
+        "distractor_similarity": "low"
+      }
+    },
+    {
+      "id": 100542,
+      "source_id": "542",
+      "input": "The couples was fighting continuously when attending the dinner party thrown by their neighbour. The other guests felt embarrassed as they got to know so many things about the couple's private lives.",
+      "choices": [
+        "Did you know my mom once had an affair with his secretary? He probably started cheating on her because she drinks too much. She would never come home at night to take care of us kids. My aunt was talking about this on the phone in a party. Now all people know about the affair.",
+        "One day at school Mark and Frank started fighting over who was the more attractive between the two of them. As the argument escalated Sue got between them to try and smoothing things over. However, every time Sue agreed with Mark it made Frank mad and every time she agreed with Frank it made Mark mad. Finally Sue told them there was nothing that would make them both happy and she walked off."
+      ],
+      "correct_letter": "A",
+      "correct_answer": "Did you know my mom once had an affair with his secretary? He probably started cheating on her because she drinks too much. She would never come home at night to take care of us kids. My aunt was talking about this on the phone in a party. Now all people know about the affair.",
+      "meta": {
+        "proverb": "Don't wash your dirty linen in public",
+        "analogy_level": "far",
+        "distractor_similarity": "low"
+      }
+    },
+    {
+      "id": 100543,
+      "source_id": "543",
+      "input": "A salesman needed a new car for his job.  Because he was pressed for time, he purchased the first car he saw at the dealer without driving it or carefully understanding its features.   After a week of driving the car to his customers, the man was very unhappy because he was uncomfortable when driving the car and it did not have a radio or the features he wanted to make his driving enjoyable.",
+      "choices": [
+        "Sue hated her car but couldn't afford a new one. She told herself she'd just have to live with it. Then she got into a bad traffic accident, which shook Sue up both physically and emotionally. She was suddenly overwhelmed with court proceedings, insurance paperwork, repair invoices and so on; it was very stressful and Sue thought the accident was the worst thing to ever happen to her. But then the insurance company determined the car a total loss. Soon, Sue was enjoying a brand new car, thanks to the terrible accident and courtesy of her coverage payout.",
+        "John, a hardworking man, urgently needed a car for his new job. He rushed to the nearest vehicle trader and impulsively bought a car without thoroughly inspecting it. However, upon closer examination, he realized that the car was in poor condition and not suitable for his work. Regret and frustration consumed him, as he realized that his haste in buying the car had led to a wasted purchase."
+      ],
+      "correct_letter": "B",
+      "correct_answer": "John, a hardworking man, urgently needed a car for his new job. He rushed to the nearest vehicle trader and impulsively bought a car without thoroughly inspecting it. However, upon closer examination, he realized that the car was in poor condition and not suitable for his work. Regret and frustration consumed him, as he realized that his haste in buying the car had led to a wasted purchase.",
+      "meta": {
+        "proverb": "Haste makes waste",
+        "analogy_level": "near",
+        "distractor_similarity": "high"
+      }
+    },
+    {
+      "id": 100547,
+      "source_id": "547",
+      "input": "The man received presents from family and friends over the holiday. The man received only practical goods and no indulgent or experiential goods. The man was however grateful because these things were free and freed up money for him to make more discretionary purchases of things that were more enjoyable.",
+      "choices": [
+        "A persons friends do not like his family. He thinks that the family is not very nice. The persons decides to tell the person that he needs to stop talking bad about his family or else he will stop being friends with him. The other person decides to stop talking bad about his family.",
+        "Once upon a time, a young woman received a mysterious package from her long-lost uncle. Excited yet curious, she decided to take a peek inside the box, only to find a beautiful, ebony horse statue. Overwhelmed with doubt, she was keep inspecting the gift to understand what exactly it was but eventually she wasn't any closer compared to when she got the gift. Emboldened by her kin's counsel, she gratefully accepted the gift and soon discovered that the horse was actually a hidden compartment, filled with ancient family heirlooms and treasures."
+      ],
+      "correct_letter": "B",
+      "correct_answer": "Once upon a time, a young woman received a mysterious package from her long-lost uncle. Excited yet curious, she decided to take a peek inside the box, only to find a beautiful, ebony horse statue. Overwhelmed with doubt, she was keep inspecting the gift to understand what exactly it was but eventually she wasn't any closer compared to when she got the gift. Emboldened by her kin's counsel, she gratefully accepted the gift and soon discovered that the horse was actually a hidden compartment, filled with ancient family heirlooms and treasures.",
+      "meta": {
+        "proverb": "Don't look a gift horse in the mouth",
+        "analogy_level": "near",
+        "distractor_similarity": "low"
+      }
+    },
+    {
+      "id": 100549,
+      "source_id": "549",
+      "input": "The mother had decided to go back to school. Her kids were all grown and she wanted to better herself and education. Upon arriving on her first day of school, she was slightly embarrassed that she was the oldest person in the classroom. Even with most of the kids half her age, she continued to move forward and grow from her experience. She may have been the oldest one, but she was also very proud of herself for living her dream.",
+      "choices": [
+        "The girl had heard the rumors that were circulating around the school about her best friend. She always chose not to believe them. But lately, her gut instinct told her different and she couldn't help but wonder if what they were saying held atleast a little truth. Afterall, how could a rumor get started if it wasn't partly true?",
+        "One of my colleague at work who is nearly 57 years and he reads 2 books a month, always research about new technologies. Recently, he also passed one of the most difficult IT certification and he is planning to do more certification in near future."
+      ],
+      "correct_letter": "B",
+      "correct_answer": "One of my colleague at work who is nearly 57 years and he reads 2 books a month, always research about new technologies. Recently, he also passed one of the most difficult IT certification and he is planning to do more certification in near future.",
+      "meta": {
+        "proverb": "You are never too old to learn",
+        "analogy_level": "far",
+        "distractor_similarity": "high"
+      }
+    },
+    {
+      "id": 100553,
+      "source_id": "553",
+      "input": "I have a neighbor her name was Joan she doesn't like me for some reasons and I don't like her either for some reasons as well. Then it happens we went to the same school but she have different friends and I have different friends also. But one time we have an assignments or homework in our Math subject that kind of difficult to solve and Joan is not that smart as I thought so for that reason she come to me and ask for help on our assignments and since then she is nice to me and we become friends.",
+      "choices": [
+        "The country's center-left party had been in power for two decades.  They had put in place the subsidized universal health care and unemployment benefits that everyone now takes for granted.  The cost was a federal debt spiraling out of control.  But yesterday's election ended in their shocking defeat.  The center-right party and two far left fringe parties formed a coalition that won by a slim majority.",
+        "The popular girls at school decided that they hated her, and so everyone else did too. Most of the people who used to hang around her now avoided her. There was only one person who would still be seen with her. Those two have stuck together to this day."
+      ],
+      "correct_letter": "A",
+      "correct_answer": "The country's center-left party had been in power for two decades.  They had put in place the subsidized universal health care and unemployment benefits that everyone now takes for granted.  The cost was a federal debt spiraling out of control.  But yesterday's election ended in their shocking defeat.  The center-right party and two far left fringe parties formed a coalition that won by a slim majority.",
+      "meta": {
+        "proverb": "Adversity makes strange bedfellows",
+        "analogy_level": "far",
+        "distractor_similarity": "high"
+      }
+    },
+    {
+      "id": 100564,
+      "source_id": "564",
+      "input": "The girl was excited to get her present from her grandmother. Once she got the gift, she eagerly opened it. She pulled out an old book, she looked at the gift with disgust. She wondered why she would ever get a book from her grandmother when she had expected so much more. Her grandmother then went on to tell her that the book had been a gift that her grandfather had given her when they first started dating and it was very special to her. The girl then felt bad for being rude about the given gift.",
+      "choices": [
+        "I volunteer at a food bank. with the pandemic, everyone is required to wear a mask to shop. Many of the people that come for food get angry that they have to wear a mask and gloves. they dont have a choice if they want food",
+        "She had loved the teddy bear ever since she was a baby, even though she knew she was a bit old for such things now. When her mum gave the bear to her sister, therefore, she was torn between fury and embarrassment that she wanted it back so much. When she tried to get it back from her sister she refused to hand it over, saying that it was hers now. Her mum sided with her sister, saying that she was holding the bear so it was now hers."
+      ],
+      "correct_letter": "A",
+      "correct_answer": "I volunteer at a food bank. with the pandemic, everyone is required to wear a mask to shop. Many of the people that come for food get angry that they have to wear a mask and gloves. they dont have a choice if they want food",
+      "meta": {
+        "proverb": "Don't look a gift horse in the mouth",
+        "analogy_level": "far",
+        "distractor_similarity": "high"
+      }
+    },
+    {
+      "id": 100570,
+      "source_id": "570",
+      "input": "Since moving to Florida, Mary missed her grandchildren. To make matters worse, her daughter-in-law made it difficult to speak to them on a weekly basis.  She felt lonely and out of touch with the her  grandchildren whom  she had spent the past seven years seeing at least three times a week.  Mary decided to volunteer at an after-school program in her neighborhood.  She continued to miss her grandchildren but helping little ones gave her a renewed look on her future.",
+      "choices": [
+        "Mia, our diligent agent, made it her goal to communicate with our local area on a weekly basis. As she built relationships with the kin in our community, she discovered that there were many who felt helpless and frustrated by the darkness surrounding them. Determined to make a difference, Mia took action, spreading light and hope through her regular interactions and support. Through her efforts, she illuminated a path of positivity and empowerment, proving that it was herselft that had to do something to make the situation better.",
+        "Marcie was sick.  She was coughing and had a high temperature.  She wanted nothing to eat or drink.  However, her grandmother brought her come chicken soup and told her it would cure her.  Marcie forced the soup down and soon got over her illness."
+      ],
+      "correct_letter": "A",
+      "correct_answer": "Mia, our diligent agent, made it her goal to communicate with our local area on a weekly basis. As she built relationships with the kin in our community, she discovered that there were many who felt helpless and frustrated by the darkness surrounding them. Determined to make a difference, Mia took action, spreading light and hope through her regular interactions and support. Through her efforts, she illuminated a path of positivity and empowerment, proving that it was herselft that had to do something to make the situation better.",
+      "meta": {
+        "proverb": "It's better to light a candle than to curse the darkness",
+        "analogy_level": "near",
+        "distractor_similarity": "high"
+      }
+    },
+    {
+      "id": 100593,
+      "source_id": "593",
+      "input": "The athletes trekked for 15 days up the mountain, facing everything from rainstorms to body cramps. Some of them had to turn back due to severe dehydration and fatigue. The hikers who made it to the top were elated. They pushed through their physical and mental complaints and were able to make it to the top. Although they could have died, they accepted the risk and made it.",
+      "choices": [
+        "He was desperately worried about his friends when they announced their intention to climb the mountain in the middle of the night, especially as they had all been drinking. He begged them not to go but they laughed at him. They were mortified when they had to be rescued by a police helicopter and the police were very angry with them. He managed to stop himself from saying 'I told you so' but he felt that he was vindicated.",
+        "When I remember the challenges I went through when I was starting my business, I break into tears. But I do not regret a thing. I think that the most precious gold goes through the hottest furnace. There are great and unforgettable lessons that I learned during that period that I will always cherish. It made me better."
+      ],
+      "correct_letter": "B",
+      "correct_answer": "When I remember the challenges I went through when I was starting my business, I break into tears. But I do not regret a thing. I think that the most precious gold goes through the hottest furnace. There are great and unforgettable lessons that I learned during that period that I will always cherish. It made me better.",
+      "meta": {
+        "proverb": "That which does not kill us makes us stronger",
+        "analogy_level": "far",
+        "distractor_similarity": "low"
+      }
+    },
+    {
+      "id": 100601,
+      "source_id": "601",
+      "input": "Somehow I thought that having turned fourty a few weeks back, I was past correction. Most of my ideas and views had crystallized into habits. If there was anything I wasn't doing, then I probably would never do it. But watching my two-old nephew play with a butterfly, and show me how many wings it has, something I had never bothered to check, makes me wonder if I am as knowledgeable as I thought I am.",
+      "choices": [
+        "Ken lived in a retirement home. His family visited him every week. Then COVID-19 hit and visits were forbidden. Ken missed his family so he asked one of the nurses to help him download a video chat app. Ken wrote down the steps on a piece of paper as the nurse explained all the icons. After that Ken visited his family every week--virtually.",
+        "The grandfather looked at his grandson and smiled. His grandson has become a great young man but still has so many lessons to learn. The grandfather enjoys telling him stories and giving him advice. He has taught him that there are certain things in life that no one cannot avoid, that no matter who you are or what you do there are things that are common to everyone and cannot be escaped."
+      ],
+      "correct_letter": "A",
+      "correct_answer": "Ken lived in a retirement home. His family visited him every week. Then COVID-19 hit and visits were forbidden. Ken missed his family so he asked one of the nurses to help him download a video chat app. Ken wrote down the steps on a piece of paper as the nurse explained all the icons. After that Ken visited his family every week--virtually.",
+      "meta": {
+        "proverb": "You are never too old to learn",
+        "analogy_level": "far",
+        "distractor_similarity": "high"
+      }
+    },
+    {
+      "id": 100602,
+      "source_id": "602",
+      "input": "I was out of breath. After an hour of explanation I could not get my decorator to understand how I wanted my office to look. I picked up a furniture book and started flipping through it just to redirect my frustration when I see an ad; it was exactly what I wanted my office to look like. I show the advertisement to my decorator who says, Oh, is that what you want it to look like? Well why didn't you just say so..",
+      "choices": [
+        "Marketing team complained about one of our office colleague that he always bullies them but office colleague denied and said he is always good with them and treat everyone with respect. Nevertheless, one of the human resources agents knew that since there is no promotion or anything merit-based involved, there should be a bit of truth in things people are saying about the complains.",
+        "In the bustling workplace, Sarah had always dreamt of customizing her office decor to reflect her vibrant personality. With goals set and a vision in mind, she tirelessly researched different themes and designs, carefully selecting each piece of artwork and furniture. As the final touches were added, her office transformed into a captivating space that spoke volumes about her creativity, professionalism, and zest for life."
+      ],
+      "correct_letter": "B",
+      "correct_answer": "In the bustling workplace, Sarah had always dreamt of customizing her office decor to reflect her vibrant personality. With goals set and a vision in mind, she tirelessly researched different themes and designs, carefully selecting each piece of artwork and furniture. As the final touches were added, her office transformed into a captivating space that spoke volumes about her creativity, professionalism, and zest for life.",
+      "meta": {
+        "proverb": "A picture paints a thousand words",
+        "analogy_level": "near",
+        "distractor_similarity": "low"
+      }
+    },
+    {
+      "id": 100645,
+      "source_id": "645",
+      "input": "Sam was usually a quiet kid and he had only 3 friends in the school. All his friends were geniuses and as a result all the other kids knew that Sam was also a genius. Indeed Sam was talented in mathematics and coding and it was no surprise when he won a prestigious coding contest.",
+      "choices": [
+        "My mother always told me that she wanted to see ALL my friends, so I always brought them home. These were mostly school friends. When my mother smiled, I knew that she approved. She still does the same thing today and always knows who I spend my time with, to be sure nobody has bad effects on my behaviour.",
+        "Mr. Johnson seemed to bean angry science teacher. Whenever the children would talk he would shout terribly loudly and the whole class would fall silent. However, Sam, a boy in his class began to notice a trend with Mr. Johnson. Though he would shout the roof down, and threaten to send to students to the headmasters and expel them, nothing ever seemed to happen. One day, Sam decided to put this to the test, he stood on his desk and started screaming like a gorilla. Mr. Johnson caught by surprise, simply sat down into his chair and said nothing."
+      ],
+      "correct_letter": "A",
+      "correct_answer": "My mother always told me that she wanted to see ALL my friends, so I always brought them home. These were mostly school friends. When my mother smiled, I knew that she approved. She still does the same thing today and always knows who I spend my time with, to be sure nobody has bad effects on my behaviour.",
+      "meta": {
+        "proverb": "A person is known by the company he keeps",
+        "analogy_level": "far",
+        "distractor_similarity": "low"
+      }
+    },
+    {
+      "id": 100647,
+      "source_id": "647",
+      "input": "have been struggling to find work in these difficult times. I had been very mad, but decided to just do whatever work I could find. Even if it didnt pay well at all, I still felt better at the end of the day",
+      "choices": [
+        "The mountain slope is getting more and more steep, the wind is howling stronger, and the snow was getting outrageous. The climbers are one after the other holding the rope climbing, they are determined to climb to the top, to reach the top of the world.",
+        "i stained my cedar house this last summer in advance thinking about the consequences of not doing so. If I dont, the sun fades and cracks the wood, and could let drafts in."
+      ],
+      "correct_letter": "A",
+      "correct_answer": "The mountain slope is getting more and more steep, the wind is howling stronger, and the snow was getting outrageous. The climbers are one after the other holding the rope climbing, they are determined to climb to the top, to reach the top of the world.",
+      "meta": {
+        "proverb": "It's better to light a candle than to curse the darkness",
+        "analogy_level": "far",
+        "distractor_similarity": "low"
+      }
+    },
+    {
+      "id": 100665,
+      "source_id": "665",
+      "input": "The pastor asked who was concerned about life.  Everyone raised their hands.  He said You are not doing God's will if you let your concerns overwhelm you.  People began to realize that they did spend time thinking about what could happen, instead of taking life as it comes.",
+      "choices": [
+        "In the midst of chaos, Sarah vowed to maintain her composure as her world seemed to crumble around her. Instead of succumbing to worry, she focused on finding solutions and staying positive. Through her unwavering determination, she emerged victorious, proving that a calm mind can conquer any adversity.",
+        "An old man and his young grandson were walking back from the boy's school one rainy afternoon when a car drove by and hitting a nearby puddle splashed the two of them, drenching them from head to foot. The old man laughed. Why aren't you angry grandfather, asked the boy, his nose dripping. 'Because getting soaked proves I'm still alive', replied the old man."
+      ],
+      "correct_letter": "A",
+      "correct_answer": "In the midst of chaos, Sarah vowed to maintain her composure as her world seemed to crumble around her. Instead of succumbing to worry, she focused on finding solutions and staying positive. Through her unwavering determination, she emerged victorious, proving that a calm mind can conquer any adversity.",
+      "meta": {
+        "proverb": "Worrying never did anyone any good",
+        "analogy_level": "near",
+        "distractor_similarity": "low"
+      }
+    },
+    {
+      "id": 100690,
+      "source_id": "690",
+      "input": "Many countries refused to believe the earth was getting warmer.  They didn't want to dampen their industrial output by reducing greenhouse gas emissions.  But the sea levels kept rising year after year due to melting polar ice caps.  Finally all countries signed an agreement all try to reduce their greenhouse gas emissions to reduce the global warming.",
+      "choices": [
+        "The West School's volleyball team was undefeated. The players always worked together to score points and win. The East School's volleyball team was the worst in the country. Their players would frequently sabotage each other by hogging the ball, yelling at one another and generally causing their team to lose.",
+        "The north wind was just too cold.  Spring officially starts in just 19 days but the homeless crowdsourced micro worker was sure he would not survive until then.  One by one the days passed mind-numbingly slowly.  He kept busy doing the micro work that paid a few cents at a time.  Then one day he realized it had been warm ever since the first day of spring.  People were walking around in t-shirts again."
+      ],
+      "correct_letter": "A",
+      "correct_answer": "The West School's volleyball team was undefeated. The players always worked together to score points and win. The East School's volleyball team was the worst in the country. Their players would frequently sabotage each other by hogging the ball, yelling at one another and generally causing their team to lose.",
+      "meta": {
+        "proverb": "A house divided against itself cannot stand",
+        "analogy_level": "far",
+        "distractor_similarity": "low"
+      }
+    },
+    {
+      "id": 100697,
+      "source_id": "697",
+      "input": "Richard was negotiating on the price of a car. He told the salesman what he wanted to pay and the salesman countered with a higher number. Richard sat there for a moment thinking and was about to agree to the price when the salesman offered a lower price. Shocked, Richard sat there trying to figure out why the salesman lowered his price when it happened again. The salesman finally got down to Richards offer and Richard learned he didn't have to say anything to get the job done.",
+      "choices": [
+        "Jim was at the car dealership negotiating on a vehicle. The dealer was asking Jim to pay nearly fifty thousand dollars for it, and giving Jim every reason why he should pay. Jim however, decided not to pay the dealers price and left without the vehicle. The next weekend The manufacturer advertised a sale on all their cars and Jim was able to get the very same vehicle for substantially less money.",
+        "The tax auditor stared at him in the Revenue Canada interrogation room and said sternly, Do you have any unreported income, such as from tips or casual labor?  If so, I expect you to pay income tax on that, even if you are poor and homeless.  The crowdsourced micro worker decided to say nothing."
+      ],
+      "correct_letter": "B",
+      "correct_answer": "The tax auditor stared at him in the Revenue Canada interrogation room and said sternly, Do you have any unreported income, such as from tips or casual labor?  If so, I expect you to pay income tax on that, even if you are poor and homeless.  The crowdsourced micro worker decided to say nothing.",
+      "meta": {
+        "proverb": "Silence is golden",
+        "analogy_level": "far",
+        "distractor_similarity": "high"
+      }
+    },
+    {
+      "id": 100705,
+      "source_id": "705",
+      "input": "A man saw that a really good parking space was unoccupied along with great spaces near it. He was curious if parking was allowed there. He read the signs around but could find no restrictions. The man parked there feeling safe that he would not be ticketed, but then it turned out that the parking was owned by a company and his car was later towed.",
+      "choices": [
+        "In the outer realm of the cosmos, a curious traveler embarked on an odyssey of observation, fixating their gaze upon a peculiar parking spot. Since nobody was using the area or route around that spot, they parked the car there and left, but when they came back to get their car, it wasn't there anymore, somebody had intentionally put a imaginary space there to lure people and steal their car that way.",
+        "Stella whipped the car into the parking spot so fast it took Charlie's breath away and also had a small accident. Still holding on tight Charlie could barely get out the words to tell her she hit the car in the next spot over. She told her it's not important that it's only a small accident, and it shows that she's not a good driver."
+      ],
+      "correct_letter": "A",
+      "correct_answer": "In the outer realm of the cosmos, a curious traveler embarked on an odyssey of observation, fixating their gaze upon a peculiar parking spot. Since nobody was using the area or route around that spot, they parked the car there and left, but when they came back to get their car, it wasn't there anymore, somebody had intentionally put a imaginary space there to lure people and steal their car that way.",
+      "meta": {
+        "proverb": "There's no such thing as a free lunch",
+        "analogy_level": "near",
+        "distractor_similarity": "low"
+      }
+    },
+    {
+      "id": 100728,
+      "source_id": "728",
+      "input": "My new boss told me she and her family had traveled all over the world while she worked as an administrator. She had a close relationship with her children. I asked her where her daughters considered home and she said their home was wherever she was.",
+      "choices": [
+        "Going home for the holidays was enough of her family for the year, since after each day she was remembering all the bad memories she had from her family and siblings, and she was constantly wishing the whole holiday would finish as soon as possible.",
+        "He was excelling in the musical theater industry. From making sets to designing costumes, he looked forward to preparing the actors for their big performance that night. This feeling was something he experienced when he lived with his family as a theater usher in Kansas, hence he was feeling welcomed. At Broadway, he had a sustainable future, and people to support him too."
+      ],
+      "correct_letter": "B",
+      "correct_answer": "He was excelling in the musical theater industry. From making sets to designing costumes, he looked forward to preparing the actors for their big performance that night. This feeling was something he experienced when he lived with his family as a theater usher in Kansas, hence he was feeling welcomed. At Broadway, he had a sustainable future, and people to support him too.",
+      "meta": {
+        "proverb": "Home is where the heart is",
+        "analogy_level": "far",
+        "distractor_similarity": "high"
+      }
+    },
+    {
+      "id": 100736,
+      "source_id": "736",
+      "input": "Pop had been drinking all night and we all knew how he got when he drank. Frustrated, I ran to my room, I was over dealing with all this. My sister wasn't too far behind me. I could hear Pop screaming at the TV, I hid under the covers as we would likely be next. I wasn't sure if I was shaking in anger or fear but when he came bursting through the door I knew what I had to do. I put on my best sleepy voice and told him I was going to bed.",
+      "choices": [
+        "Oliver was quite upset at how he was being treated. He ran to his room, slammed the door and wouldn't come out. Oliver's parents were still yelling at him when they came into his room and Oliver yelled back that they could scold him in the living room and scold him in the kitchen but his room was all he had and he wasn't about to let them scold him in there too.",
+        "In a dark chamber of an ancient castle, two kinfolk stood on the brink of a heated argument. Just as the tension reached its peak, the younger kin entered abruptly, armed not with anger but with a soft yet determined voice. The unexpected approach caught them off guard, diffusing their wrath and setting the stage for a peaceful resolution."
+      ],
+      "correct_letter": "B",
+      "correct_answer": "In a dark chamber of an ancient castle, two kinfolk stood on the brink of a heated argument. Just as the tension reached its peak, the younger kin entered abruptly, armed not with anger but with a soft yet determined voice. The unexpected approach caught them off guard, diffusing their wrath and setting the stage for a peaceful resolution.",
+      "meta": {
+        "proverb": "A soft answer turneth away wrath",
+        "analogy_level": "near",
+        "distractor_similarity": "high"
+      }
+    },
+    {
+      "id": 100741,
+      "source_id": "741",
+      "input": "She had coveted the necklace for months and had become obsessed with the idea of owning it, so when her birthday was coming up she carefully played up to her friend, telling her how beautiful the necklace was and how good it looked on her and what wonderful taste her friend had. She felt sure that this had had an effect on her friend and the necklace would be hers, but when her birthday came around she was deeply disappointed to open her present and find that it was a book on self improvement.",
+      "choices": [
+        "Sue was so annoyed with the way that her friend Amy was treating her. She was just being mean, and wasn't spending any time with her. Sue finally got so fed up, that she took a sweater that she had borrowed from Amy, and tore it to shreds. When Amy found out, she did the same thing to a shirt that she had borrowed from Sue. but this just made everything worse between them.",
+        "My friend always praise teacher to get good marks in the exam and I suggested him just  praise will not help but also hard work to get good marks as our teacher is very strict and he gives value to merit."
+      ],
+      "correct_letter": "B",
+      "correct_answer": "My friend always praise teacher to get good marks in the exam and I suggested him just  praise will not help but also hard work to get good marks as our teacher is very strict and he gives value to merit.",
+      "meta": {
+        "proverb": "Flattery will get you nowhere",
+        "analogy_level": "far",
+        "distractor_similarity": "low"
+      }
+    },
+    {
+      "id": 100742,
+      "source_id": "742",
+      "input": "Bob designed a well-organized project management spreadsheet and loaded it to SharePoint for the other project managers to take a look at. Jack changed the formulas in the costing section. Rachel redesigned the charts. Tom hid several columns. Charlie reformatted cells. When Bob looked at the spreadsheet again, it was unusable.",
+      "choices": [
+        "She had been diagnosed with breast cancer but recovered. She felt surprised why she got the disease because she always leads a healthy life. She thinks that there is no point in worrying about the disease coming back. What she wants to do now is to improve her health condition and monitor her diet.  So she goes to gym every day and changes to a vegan diet. She feels more optimistic and does not worry about the disease anymore.",
+        "The team of ten people thought working together on the spreadsheet would make it easier, but it ended up being a disaster with multiple versions being saved and mixed up. In the end, the document became unusable and had to be restarted from scratch."
+      ],
+      "correct_letter": "B",
+      "correct_answer": "The team of ten people thought working together on the spreadsheet would make it easier, but it ended up being a disaster with multiple versions being saved and mixed up. In the end, the document became unusable and had to be restarted from scratch.",
+      "meta": {
+        "proverb": "Too many cooks spoil the broth",
+        "analogy_level": "near",
+        "distractor_similarity": "low"
+      }
+    },
+    {
+      "id": 100748,
+      "source_id": "748",
+      "input": "David really wanted a better job than he had.  There was no way that he could pay his bills on his pay schedule.  David looked and looked, but it seemed useless.  Still, he wouldn't settle.  He knew the job he was looking for was out there somewhere.  It took three days, but eventually David found a great new job.",
+      "choices": [
+        "She hated her job. When her friends asked her why she didn't get a new one, she responded that she was afraid a new job would be just as bad or even worse. At least she understood how her current job worked and was good at it, though miserable.",
+        "For years scientists said there could be no vaccine for the common cold, which is a virus.  Millions of people suffer from colds each year, and no vaccine was ever introduced.  Surprising, a vaccine was relatively quickly found for COVID, which is a virus.  Amazing what can be done with a bit of research and effort."
+      ],
+      "correct_letter": "B",
+      "correct_answer": "For years scientists said there could be no vaccine for the common cold, which is a virus.  Millions of people suffer from colds each year, and no vaccine was ever introduced.  Surprising, a vaccine was relatively quickly found for COVID, which is a virus.  Amazing what can be done with a bit of research and effort.",
+      "meta": {
+        "proverb": "Seek and you shall find",
+        "analogy_level": "far",
+        "distractor_similarity": "high"
+      }
+    },
+    {
+      "id": 100760,
+      "source_id": "760",
+      "input": "The crowdsourced micro worker had been working on a survey task for twenty minutes.  The task only paid ten cents so he had expected it to take at most ten minutes.  But there were more survey questions to answer, with no end in sight.  Giving up now and returning the task would leave a permanent blemish in his task completion statistics.  That could prevent him from qualifying for future tasks.  He sighed and kept on answering survey questions.",
+      "choices": [
+        "As he browsed the task list, the crowdsourced micro worker lamented missing out on the survey task that paid two dollars. Two dollars could have bought two days worth of rice.  He was hungry but he had no money to buy food.  Then he saw a survey task on the task list that paid ten cents.  He immediately accepted the task and started working.",
+        "There was a young women who absolutely loved to travel. She travelled so much that often she didn't even know which country she was in. One day as she was travelling between Greek islands she became unsure which island to go to. She bought a ticket for a ferry and sat on it for 10 hours towards a hidden island. Half way through, convinced she had made the wrong choice, she jumped off the boat and began to swim towards a different island. Unfortunately for her, she was 10 hours from any island and in a difficult situation."
+      ],
+      "correct_letter": "B",
+      "correct_answer": "There was a young women who absolutely loved to travel. She travelled so much that often she didn't even know which country she was in. One day as she was travelling between Greek islands she became unsure which island to go to. She bought a ticket for a ferry and sat on it for 10 hours towards a hidden island. Half way through, convinced she had made the wrong choice, she jumped off the boat and began to swim towards a different island. Unfortunately for her, she was 10 hours from any island and in a difficult situation.",
+      "meta": {
+        "proverb": "Don't change horses in midstream",
+        "analogy_level": "far",
+        "distractor_similarity": "low"
+      }
+    },
+    {
+      "id": 100777,
+      "source_id": "777",
+      "input": "The boy accidentally hit a baseball through his old neighbor's window. The boy confessed to the act to the old lady. The woman wanted to encourage the boy to continue to be honest in the future and gave him some tasty snacks. After the boy got home, his father confiscated the snacks and told the boy that telling the truth was a gift in itself. The father ate the snacks in private.",
+      "choices": [
+        "In a small dwelling, an elderly resident fostered virtue by setting an important goal for his grandson: to sustain honesty. The boy, wanting to impress his kin, began a journey of self-reflection and growth, admitting his mistakes and taking responsibility for his actions. As time passed, the boy realized that the joy and fulfillment he felt from being truthful and upright were rewards in themselves, leading him to embrace a life of integrity.",
+        "Andy was in trouble and got a teachers note to take home, despite getting an A on his test that day. Samantha overheard Andy's trouble and told her friend June. June told Helen, a fellow choir member who was friend's with Andy's mother and Helen decided to inform her friend of Andy's bad behavior. Andy was surprised when he got home that his mother, and half the town, knew about the note but no one knew about his great test score."
+      ],
+      "correct_letter": "A",
+      "correct_answer": "In a small dwelling, an elderly resident fostered virtue by setting an important goal for his grandson: to sustain honesty. The boy, wanting to impress his kin, began a journey of self-reflection and growth, admitting his mistakes and taking responsibility for his actions. As time passed, the boy realized that the joy and fulfillment he felt from being truthful and upright were rewards in themselves, leading him to embrace a life of integrity.",
+      "meta": {
+        "proverb": "Virtue is its own reward",
+        "analogy_level": "near",
+        "distractor_similarity": "high"
+      }
+    },
+    {
+      "id": 100779,
+      "source_id": "779",
+      "input": "Two old friends decided to invest their savings in the stock market. One wanted to get rich quick and chose a risky stock; while the other was prudent. The one who picked the risky stock lost his savings. Many years ago, both friends had came across the same situation. Like this time, the impetuous one had repeated the same action and picked a risky stock to the same effect. Now that they were doing the same thing, the prudent one was wondering and asking the other one if he wants to change his mind but he was so old to changee any of his traits.",
+      "choices": [
+        "Harry moved into an assisted living facility.  He met Anna, who also lived in the facility.  They fell madly in love and could be seen walking the halls with their walkers holding hands and loving each other's company. This was odd for all the staff and also for their relatives and children but they couldn't do anything about it since they were just old and they could do anything they wanted to.",
+        "The man had invested in a speculative stock. He saw the price of the shares rise and felt like a rich man. The man spent a lot of money vacationing that year and went over his budget. The stock crashed and then the man could not meet his goals for saving money that year."
+      ],
+      "correct_letter": "A",
+      "correct_answer": "Harry moved into an assisted living facility.  He met Anna, who also lived in the facility.  They fell madly in love and could be seen walking the halls with their walkers holding hands and loving each other's company. This was odd for all the staff and also for their relatives and children but they couldn't do anything about it since they were just old and they could do anything they wanted to.",
+      "meta": {
+        "proverb": "There's no fool like an old fool",
+        "analogy_level": "far",
+        "distractor_similarity": "low"
+      }
+    },
+    {
+      "id": 100780,
+      "source_id": "780",
+      "input": "I had to give a presentation in school today.  I was not as prepared as I should have been.  My hands were shaking and I know that I was talking too fast.  I was upset all day by my horrible performance.  I need to just stop thinking about it because it is too late to do anything about it now.",
+      "choices": [
+        "my whole youth I smoked a lot of pot. less and less as I got older. More and more pessimistic I became at the world. I found smoking once a week on Friday night not only gave me something to look forward to, but brought me peace.",
+        "There was a powerful storm one night on the farm. Pa took us down into the cellar and just about that time it sounded like a train roared past or house. After we came out of the cellar we saw the whole farm leveled to the ground. And there as Pa, picking up the piece of his shattered home telling us there's nothing we can do about about the storm so we might as well start rebuilding the house."
+      ],
+      "correct_letter": "B",
+      "correct_answer": "There was a powerful storm one night on the farm. Pa took us down into the cellar and just about that time it sounded like a train roared past or house. After we came out of the cellar we saw the whole farm leveled to the ground. And there as Pa, picking up the piece of his shattered home telling us there's nothing we can do about about the storm so we might as well start rebuilding the house.",
+      "meta": {
+        "proverb": "It's no use crying over spilt milk",
+        "analogy_level": "far",
+        "distractor_similarity": "low"
+      }
+    },
+    {
+      "id": 100783,
+      "source_id": "783",
+      "input": "My cousin always wanted to visit India to see Taj Mahal. He always used to mention and discuss about Taj Mahal to everyone in family and also with friends. However, he stopped discussing about the Taj Mahal after he visited couple of times in India to see Taj Mahal. It looks like his interest faded after seeing Taj Mahal.",
+      "choices": [
+        "Dave got a flyer in the mail.  It said that he had a free weekend at a resort.  All he had to do was check in the meeting room at the resort.  Dave was excited.  He drove down and stood in line waiting to check in.  Dave was ushered into a room with other people waiting and sitting around.  A presentation started.  They wanted Dave to be an investor on rental properties!  Dave's whole weekend at the resort was taken up by long meetings for exchange for his stay.  He didn't have any time to enjoy his stay and had to pay for the gas to get there!",
+        "Once upon a time, there was a young traveler who decided to visit a small village surrounded by lush green fields. Intrigued by the stories circulating about the village's peculiar customs and traditions, the traveler quickly developed a keen interest in exploring further. However, as the days turned into weeks and then months, the traveler became familiar with every corner of the village, gradually unveiling its flaws and shortcomings, ultimately leading to a growing disdain that tainted the initial fascination."
+      ],
+      "correct_letter": "B",
+      "correct_answer": "Once upon a time, there was a young traveler who decided to visit a small village surrounded by lush green fields. Intrigued by the stories circulating about the village's peculiar customs and traditions, the traveler quickly developed a keen interest in exploring further. However, as the days turned into weeks and then months, the traveler became familiar with every corner of the village, gradually unveiling its flaws and shortcomings, ultimately leading to a growing disdain that tainted the initial fascination.",
+      "meta": {
+        "proverb": "Familiarity breeds contempt",
+        "analogy_level": "near",
+        "distractor_similarity": "low"
+      }
+    },
+    {
+      "id": 100790,
+      "source_id": "790",
+      "input": "While everyone was rushing to get the latest iPhone release, Sarah waited a few months until the price dropped.",
+      "choices": [
+        "I was working at a retail store. One day a person came to check out a planter.  He had picked up from the aisle. It did not have the price tag or any identification. Probably it was restocked from the returned object counter. As I was looking around the customer said that the shelf from where he picked up said $7. I knew it would be more expensive than that but I let him have for $7.",
+        "Once upon a time, there was a diligent investor who waited patiently for the perfect moment to buy stocks. After a long period of waiting, the price finally dropped drastically. With unwavering determination, the investor seized the opportunity and made a substantial profit, proving that patience and perseverance indeed lead to success."
+      ],
+      "correct_letter": "B",
+      "correct_answer": "Once upon a time, there was a diligent investor who waited patiently for the perfect moment to buy stocks. After a long period of waiting, the price finally dropped drastically. With unwavering determination, the investor seized the opportunity and made a substantial profit, proving that patience and perseverance indeed lead to success.",
+      "meta": {
+        "proverb": "Good things come to those that wait",
+        "analogy_level": "near",
+        "distractor_similarity": "low"
+      }
+    },
+    {
+      "id": 100812,
+      "source_id": "812",
+      "input": "A young boy with an inquisitive nature spent his time tinkering with objects. One day he was playing with his little wooden wagon. It was of plain and rudimentary design and lacked moving parts. He always wanted to improve it and so he steadily got to modifying it, first with some paint; then filed and drilled holes for attachable and moveable wheels. His friend saw these and they greatly desired what he had done. As he grew older he continued to innovate with everyday objects that eventually everyone would come to want.",
+      "choices": [
+        "Marty liked to piddle around in the workshop.  He wasn't talented but didn't realize it.  He would make a laughable creation and then blame its flaws on anything else but himself.  He kept discarding old and then buying new utensils that he thought would solve his problem, but they never improved the quality of his work.",
+        "In a small village, a young inventor named Marcus was known for his extraordinary creativity. One day, he decided to tackle the age-old problem of trapping mice in a more innovative way. Using his imagination and a simple household item, he reinvented the classic mousetrap, adding clever features that made it more effective and humane. As word spread of his incredible invention, people from all over the world started coming to his doorstep, eager to witness his remarkable creation, and this made him able to even be employed in good engineering industries."
+      ],
+      "correct_letter": "B",
+      "correct_answer": "In a small village, a young inventor named Marcus was known for his extraordinary creativity. One day, he decided to tackle the age-old problem of trapping mice in a more innovative way. Using his imagination and a simple household item, he reinvented the classic mousetrap, adding clever features that made it more effective and humane. As word spread of his incredible invention, people from all over the world started coming to his doorstep, eager to witness his remarkable creation, and this made him able to even be employed in good engineering industries.",
+      "meta": {
+        "proverb": "Build a better mousetrap and the world will beat a path to your doorLink",
+        "analogy_level": "near",
+        "distractor_similarity": "low"
+      }
+    },
+    {
+      "id": 100819,
+      "source_id": "819",
+      "input": "A student did a big test for his class. He studied for it and tried his best to make sure that he had the information he needed to do good on the test. When he got his grade back from the teacher actually he did not do good on the test. Instead of feeling bad about it he decided to move on and not think about it.",
+      "choices": [
+        "The student prayed that the test would be easy instead of studying properly. The exam was so hard and the result was a failure. For a long time, he was constantly blaming the teacher for the hard test. Instead, he could've studied better for the exam, and changed the outcome.",
+        "As I entered the exam room, I was hit with the realization that I had forgotten to study. Panicking, I quickly scanned the questions, desperately trying to recall any relevant information. But instead of giving up and dwelling on my mistake, I took a deep breath and focused on moving forward, aiming to perform admirably on the exam. I did terrible at the exam, but I can't do anything about it, so I just started studying for the next exam I had."
+      ],
+      "correct_letter": "B",
+      "correct_answer": "As I entered the exam room, I was hit with the realization that I had forgotten to study. Panicking, I quickly scanned the questions, desperately trying to recall any relevant information. But instead of giving up and dwelling on my mistake, I took a deep breath and focused on moving forward, aiming to perform admirably on the exam. I did terrible at the exam, but I can't do anything about it, so I just started studying for the next exam I had.",
+      "meta": {
+        "proverb": "It's no use crying over spilt milk",
+        "analogy_level": "near",
+        "distractor_similarity": "high"
+      }
+    },
+    {
+      "id": 100823,
+      "source_id": "823",
+      "input": "Jason was learning a song on guitar when he realized the chords were the same as the last song he played. He started listening to some other songs and noticed many of them had the same chord progression. He looked online and found 50 more songs with the same chord progression. Jason decided this was because there were only so many chords you can play on guitar.",
+      "choices": [
+        "Out of desperation, the homeless crowdsourced micro worker called Revenue Canada and asked them to give him back some of the tax money he paid back when he had a job and earned a good wage.  His explained that two people who make the same amount of money in their lifetimes pay the same amount of tax in their lifetimes.  But Revenue Canada only said they have always been aware of this and they don't intend to do anything about it.",
+        "She was a young musician who looked up to a certain famous rock star. She wanted to be like him in every way and dreamed of meeting him. One day, after a concert, her dream came true. He distractedly signed an autograph, spelling her name wrong, and then pushed past her to get to his dressing room."
+      ],
+      "correct_letter": "A",
+      "correct_answer": "Out of desperation, the homeless crowdsourced micro worker called Revenue Canada and asked them to give him back some of the tax money he paid back when he had a job and earned a good wage.  His explained that two people who make the same amount of money in their lifetimes pay the same amount of tax in their lifetimes.  But Revenue Canada only said they have always been aware of this and they don't intend to do anything about it.",
+      "meta": {
+        "proverb": "Nothing new under the sun",
+        "analogy_level": "far",
+        "distractor_similarity": "low"
+      }
+    },
+    {
+      "id": 100861,
+      "source_id": "861",
+      "input": "The kids were carefree and playing in the yard of the school. Their Spanish teacher looked outside the window and longed to be so happy again. He also was slightly bitter that they did not pay attention in class or spend much effort learning the material while they were at an age where foreign languages could be easily absorbed.",
+      "choices": [
+        "In a small town, a Spanish instructor noticed a young pupil, Luis, who seemed to have lost his joy for learning. Determined to help him regain it, the instructor planned a surprise field trip to the beach. As they sat on the sand, watching the sunset, Luis's eyes sparkled with renewed enthusiasm as he realized that he had been taking for granted the simple pleasures of all the fun he had in his town and with his friends when he was young.",
+        "Alyssa wondered if the professor had thought of every cornercase for the solution. She raises her hand and asks why he went through the problem the way that he did not taking care of a certain case. The professor answers with That's just the way we have always done it. Alyssa offers a new constraint that should be taken into account. Wow! I have never thought of it that way, that is a great idea! said the professor."
+      ],
+      "correct_letter": "A",
+      "correct_answer": "In a small town, a Spanish instructor noticed a young pupil, Luis, who seemed to have lost his joy for learning. Determined to help him regain it, the instructor planned a surprise field trip to the beach. As they sat on the sand, watching the sunset, Luis's eyes sparkled with renewed enthusiasm as he realized that he had been taking for granted the simple pleasures of all the fun he had in his town and with his friends when he was young.",
+      "meta": {
+        "proverb": "Youth is wasted on the young",
+        "analogy_level": "near",
+        "distractor_similarity": "high"
+      }
+    },
+    {
+      "id": 100866,
+      "source_id": "866",
+      "input": "A man wanted to start his job at a company where his friends used to work as well. They were telling him about all the bad thing about the company and the not so condusive environment they were working in, but he wasn't believing them since he thought they are only trying to take over his job. When he started the job, he saw all the descriptions with his own eyes and it was actually real.",
+      "choices": [
+        "The immensity of the grand canyon had been described to me, but I did not grasp it fully until I stood upon its rim, and saw it myself as evidence of its glory.",
+        "The man was having a hard day at work.  Every form that came to his desk needed researched and rewritten.  One of his coworkers handed him a few forms that were perfect and required no further research.  His coworker had handed him a gift which made him feel better about his day."
+      ],
+      "correct_letter": "A",
+      "correct_answer": "The immensity of the grand canyon had been described to me, but I did not grasp it fully until I stood upon its rim, and saw it myself as evidence of its glory.",
+      "meta": {
+        "proverb": "A picture paints a thousand words",
+        "analogy_level": "far",
+        "distractor_similarity": "high"
+      }
+    },
+    {
+      "id": 100867,
+      "source_id": "867",
+      "input": "John, Jack, and Louisa were assigned to work together on a class project. John and Louisa were very good students, and they both worked very hard on their parts of the project. Jack, however, was not interested in this project and did not bother to complete his portion. The teacher was not impressed with their incomplete presentation, and all three students received a low grade.",
+      "choices": [
+        "The boy was nervous on his first day of school. He sat down near some kids who looked and dressed like him at a lunch table. They began to chat and felt like their interests seem to align as well. They were all interested in puzzle games, movies, comic books and science fiction.",
+        "A group of school peers were assigned a collaborative project at their educational institution. Each student had their own part to complete, but one student consistently lagged behind. Despite the hard work and dedication of the others, the project suffered immensely. In the end, their collective effort was undermined by the inability to finish the tasks together."
+      ],
+      "correct_letter": "B",
+      "correct_answer": "A group of school peers were assigned a collaborative project at their educational institution. Each student had their own part to complete, but one student consistently lagged behind. Despite the hard work and dedication of the others, the project suffered immensely. In the end, their collective effort was undermined by the inability to finish the tasks together.",
+      "meta": {
+        "proverb": "A chain is only as strong as its weakest link",
+        "analogy_level": "near",
+        "distractor_similarity": "low"
+      }
+    },
+    {
+      "id": 100879,
+      "source_id": "879",
+      "input": "She was the artistic type. Throughout her school years, most of the friends she made were in her art classes. Even once they graduated, her and her artist friends would get together on weekends to talk about their work and paint together.",
+      "choices": [
+        "At the prestigious School of Arts, a group of talented pals gathered to enhance their artistic abilities. They shared the same passion for creativity and a mutual goal to push their creative boundaries. From painting colorful murals together to organizing vibrant art exhibitions, their collaboration amplified their artistic prowess and created a tight-knit community of friends who uplifted and inspired one another.",
+        "After nights of tirelessly working on a school project, the three friends decide to all come together and work on the project together. There were many questions that some knew and others did not. Within two hours the friends had finished their projects in great detail, and could not believe how great they turned out."
+      ],
+      "correct_letter": "A",
+      "correct_answer": "At the prestigious School of Arts, a group of talented pals gathered to enhance their artistic abilities. They shared the same passion for creativity and a mutual goal to push their creative boundaries. From painting colorful murals together to organizing vibrant art exhibitions, their collaboration amplified their artistic prowess and created a tight-knit community of friends who uplifted and inspired one another.",
+      "meta": {
+        "proverb": "Birds of a feather flock together",
+        "analogy_level": "near",
+        "distractor_similarity": "high"
+      }
+    },
+    {
+      "id": 100921,
+      "source_id": "921",
+      "input": "The little girl hung her head as she walked into the school doors, she felt inadequate. Her mother disheveled and frantic dragged her by the hand into the busy school hallway. The little girl didn't have name brand shoes and she was in a hand me down dress from her sister. She could hear giggles of a group of older girls making fun of her. She broke free from her mom and ran into the bathroom crying.",
+      "choices": [
+        "The mother had decided to go back to school. Her kids were all grown and she wanted to better herself and education. Upon arriving on her first day of school, she was slightly embarrassed that she was the oldest person in the classroom. Even with most of the kids half her age, she continued to move forward and grow from her experience. She may have been the oldest one, but she was also very proud of herself for living her dream.",
+        "In the busy corridor of her school, a young girl walked with her head down, yearning to feel validated and included by her peers. As she passed by, the sound of laughter echoed in her ears, tearing at her fragile confidence. Unbeknownst to her, her mom was quietly watching from a distance, observing her daughter's silent struggle. Determined to help, the mom vowed to remind her daughter that comparisons were unnecessary and that her unique qualities shone brightly, even in the face of adversity."
+      ],
+      "correct_letter": "B",
+      "correct_answer": "In the busy corridor of her school, a young girl walked with her head down, yearning to feel validated and included by her peers. As she passed by, the sound of laughter echoed in her ears, tearing at her fragile confidence. Unbeknownst to her, her mom was quietly watching from a distance, observing her daughter's silent struggle. Determined to help, the mom vowed to remind her daughter that comparisons were unnecessary and that her unique qualities shone brightly, even in the face of adversity.",
+      "meta": {
+        "proverb": "Comparisons are odious",
+        "analogy_level": "near",
+        "distractor_similarity": "high"
+      }
+    },
+    {
+      "id": 100930,
+      "source_id": "930",
+      "input": "Mindy and Roxanne were in the store to stock up for a storm.  Roxanne saw there was only a small bottle of milk left on the shelf.  She needed a gallon and decided to check another store.  Mindy was glad to purchase the small bottle and took it home.  Roxanne couldn't find any milk anywhere else and returned home empty-handed.",
+      "choices": [
+        "Jane across the street was thriving at her high paying CEO position. Jane lost her job every couple of years and had to fight again and again for top positions.  It was a struggle to stay at the top and keep the fancy house and all the new cars sitting in the driveway. However, Joe's mundane job barely paid the bills.  Joe had his job at a reliable company that employed him for over 30 years.  At least, he paid the bills on time, but had little left over for vacations or fancy gadgets.  Still this was better than having nothing at some points in your life which was the situation that Jane wasoi dealing with.",
+        "He had felt fury rising in him when he had felt that the other boy was mocking his clothing. With an edge of danger in his voice, he asked the boy what his point was? Sensing danger, the other boy said meekly that he had no point, that he had just been admiring the boy's jacket."
+      ],
+      "correct_letter": "A",
+      "correct_answer": "Jane across the street was thriving at her high paying CEO position. Jane lost her job every couple of years and had to fight again and again for top positions.  It was a struggle to stay at the top and keep the fancy house and all the new cars sitting in the driveway. However, Joe's mundane job barely paid the bills.  Joe had his job at a reliable company that employed him for over 30 years.  At least, he paid the bills on time, but had little left over for vacations or fancy gadgets.  Still this was better than having nothing at some points in your life which was the situation that Jane wasoi dealing with.",
+      "meta": {
+        "proverb": "Half a loaf is better than no bread",
+        "analogy_level": "far",
+        "distractor_similarity": "low"
+      }
+    },
+    {
+      "id": 100941,
+      "source_id": "941",
+      "input": "Sam made it all the way to VP level of the company. During a background check, it was found that his academic credentials were fake. Sam was fired and his reputation was tarnished.",
+      "choices": [
+        "The company had hired many employees in the past that just did not seem to care. However, Dave was different. When interviewing Dave, Josh, the CEO, could see the spark in his eyes. Josh could see that Dave truly cared about what he did. Dave was hired on the spot.",
+        "A great lottery was being held by the king of Crete.  All the young should get a lottery ticket.  One foolish boy, thinking he would be getting a large amount of money, cheated and make sure he got the winning ticket.  When his number was called, he gladly walked up on stage.  Then, the king announced that he would be going on the ship to be eaten by the Minotaur since it was found out that he was cheating."
+      ],
+      "correct_letter": "B",
+      "correct_answer": "A great lottery was being held by the king of Crete.  All the young should get a lottery ticket.  One foolish boy, thinking he would be getting a large amount of money, cheated and make sure he got the winning ticket.  When his number was called, he gladly walked up on stage.  Then, the king announced that he would be going on the ship to be eaten by the Minotaur since it was found out that he was cheating.",
+      "meta": {
+        "proverb": "Cheaters never win and winners never cheat",
+        "analogy_level": "far",
+        "distractor_similarity": "high"
+      }
+    },
+    {
+      "id": 100942,
+      "source_id": "942",
+      "input": "The girl approached a math problem in her homework. She saw that it had more than one way of getting to the solution. She wondered if she would lose credit if she did not use the method that was just taught in class, instead relying on a method that she had learned outside of class. The girl decided to use the method she just found and got the full credit.",
+      "choices": [
+        "In a prestigious educational institution, an experienced educator devised unique strategies to help students excel. Recognizing that each student had differing strengths and learning styles, the educator employed diverse teaching methods to ensure comprehension. Through innovative approaches, the educator proved that there were countless paths to success.",
+        "Serena was a low-grade student who was well known for pulling the legs of others. Once she found herself indulged in a quarrel with her class fellow. Both went crazy while fighting with each other. One of their teacher found out and reached to them separately and made them realize the importance of being understanding and patient"
+      ],
+      "correct_letter": "A",
+      "correct_answer": "In a prestigious educational institution, an experienced educator devised unique strategies to help students excel. Recognizing that each student had differing strengths and learning styles, the educator employed diverse teaching methods to ensure comprehension. Through innovative approaches, the educator proved that there were countless paths to success.",
+      "meta": {
+        "proverb": "There's more than one way to skin a cat",
+        "analogy_level": "near",
+        "distractor_similarity": "high"
+      }
+    },
+    {
+      "id": 100948,
+      "source_id": "948",
+      "input": "When Joe was in elementary school he was bullied often by the other kids. By the time he got to high school though he had made a few friends. Because he knew what it was like to be alone and have no one standing up for you he would often look for other students alone and go out of his way to make them feel included. If he ever noticed someone being bullied he would step in and try to stop it. Even though he did have friends now, he hoped that if he ever found himself alone someone else would do the same thing for him.",
+      "choices": [
+        "When leaving work one day, she saw one of her coworkers searching desperately in his bag. She asked what was wrong, and her coworker told her that he forgot to bring money for bus fare and couldn't get home. She gave him a couple of dollars for the fare. A few weeks later, she wanted to get something out of the office vending machine but had left her wallet at home. Her coworker bought her something from the machine.",
+        "The school bully had been bullying kids at the school all year long. One day all of the kids stood up to him and said that they were no longer going to deal with his behavior. They told the bully that he could keep up what he was doing, or he could join them on the playground and become friends with them. The bully soon realized that his actions were getting him nowhere and it would be better if he just befriended the rest of the school."
+      ],
+      "correct_letter": "A",
+      "correct_answer": "When leaving work one day, she saw one of her coworkers searching desperately in his bag. She asked what was wrong, and her coworker told her that he forgot to bring money for bus fare and couldn't get home. She gave him a couple of dollars for the fare. A few weeks later, she wanted to get something out of the office vending machine but had left her wallet at home. Her coworker bought her something from the machine.",
+      "meta": {
+        "proverb": "Do unto others as you would have them do to you",
+        "analogy_level": "far",
+        "distractor_similarity": "high"
+      }
+    },
+    {
+      "id": 100960,
+      "source_id": "960",
+      "input": "Three friends conspired to shoplift from the corner store. Two of them stuffed snacks into their pockets while the third kept watch. Later, the third friend felt guilty about what they had done and told the manager of the store. The manager reported the friends to the police.",
+      "choices": [
+        "The clerks at the grocery store were wondering if they should call the police on the shoplifter who was already on his way out of the store. The clerks themselves had stolen some food to take home, so they just watched the shoplifter leave without feeling it their place to stop him.",
+        "All of the kids had practiced for the upcoming field day. They would be competing against the other homerooms. What they didn't have in athleticism they had in solidarity. Never had a group of kids been as close and dedicated to a goal. Except one. Zach was sure that he could surpass everyone in any athletic feat with no practice. True, he was a natural at basketball, football, and any other sport he had tried. But the day of the field day, all the other kids placed in the top three in their respective events -- except Zach who didn't place. If he had beaten even one competitor, the kids would have won. Would have."
+      ],
+      "correct_letter": "B",
+      "correct_answer": "All of the kids had practiced for the upcoming field day. They would be competing against the other homerooms. What they didn't have in athleticism they had in solidarity. Never had a group of kids been as close and dedicated to a goal. Except one. Zach was sure that he could surpass everyone in any athletic feat with no practice. True, he was a natural at basketball, football, and any other sport he had tried. But the day of the field day, all the other kids placed in the top three in their respective events -- except Zach who didn't place. If he had beaten even one competitor, the kids would have won. Would have.",
+      "meta": {
+        "proverb": "A chain is only as strong as its weakest link",
+        "analogy_level": "far",
+        "distractor_similarity": "high"
+      }
+    },
+    {
+      "id": 101012,
+      "source_id": "1012",
+      "input": "A young boy with an inquisitive nature spent his time tinkering with objects. One day he was playing with his little wooden wagon. It was of plain and rudimentary design and lacked moving parts. He always wanted to improve it and so he steadily got to modifying it, first with some paint; then filed and drilled holes for attachable and moveable wheels. His friend saw these and they greatly desired what he had done. As he grew older he continued to innovate with everyday objects that eventually everyone would come to want.",
+      "choices": [
+        "She discovered the secret to making an energy bar that was both delicious and nutritious. Business boomed as exercise nuts, tired of bland energy bars, bought her product by the caseful.",
+        "Marty liked to piddle around in the workshop.  He wasn't talented but didn't realize it.  He would make a laughable creation and then blame its flaws on anything else but himself.  He kept discarding old and then buying new utensils that he thought would solve his problem, but they never improved the quality of his work."
+      ],
+      "correct_letter": "A",
+      "correct_answer": "She discovered the secret to making an energy bar that was both delicious and nutritious. Business boomed as exercise nuts, tired of bland energy bars, bought her product by the caseful.",
+      "meta": {
+        "proverb": "Build a better mousetrap and the world will beat a path to your doorLink",
+        "analogy_level": "far",
+        "distractor_similarity": "low"
+      }
+    },
+    {
+      "id": 101024,
+      "source_id": "1024",
+      "input": "Sue and Lilly have always been good friends. Lilly always admired Sue's sense of style. Lilly decided that she wanted to be as stylish as Sue. So one night she went shopping, and bought a whole bunch of outfits that were the exact same ones that Sue had. She couldn't wait to wear them, and look just like Sue.",
+      "choices": [
+        "Once upon a time in a small village, there were two pals named Tom and Jack. Tom, being an introvert, admired Jack's extroverted personality and started imitating his outgoing nature. Over time, Tom became more confident and people began to appreciate his imitated qualities. Eventually, Tom's imitation not only flattered Jack but also brought him admiration and respect from others.",
+        "Although the friend really was innocent, he got arrested alongside his friends for being at the wrong place at the wrong time, but mostly because of his friends being the usual suspects."
+      ],
+      "correct_letter": "A",
+      "correct_answer": "Once upon a time in a small village, there were two pals named Tom and Jack. Tom, being an introvert, admired Jack's extroverted personality and started imitating his outgoing nature. Over time, Tom became more confident and people began to appreciate his imitated qualities. Eventually, Tom's imitation not only flattered Jack but also brought him admiration and respect from others.",
+      "meta": {
+        "proverb": "Imitation is the sincerest form of flattery",
+        "analogy_level": "near",
+        "distractor_similarity": "low"
+      }
+    },
+    {
+      "id": 101036,
+      "source_id": "1036",
+      "input": "He always kept his house neat and orderly. Everything had its place. Nothing was unkempt or out of date. Whenever anyone came over to visit he would keep a sharp eye on them to ensure that they didn't move anything or make a mess.",
+      "choices": [
+        "The man heard an intruder inside his house. The man turned on the lights and grabbed his gun. The man shot the attacking intruder and turned himself into the police. The police did not charge the man with murder because he was in the confines of his domicile and was engaging in self-defense.",
+        "A young girl, known for her messiness, was trying very hard to get her life organized.  She took the afternoon to clean up her house and get rid of the clutter.  Although she was happy when her task was complete, she was keep thinking about her plan to keep her stuff organized.  As time went on, her house was just as messy as before, and it was only being worried that was making her frustrated."
+      ],
+      "correct_letter": "A",
+      "correct_answer": "The man heard an intruder inside his house. The man turned on the lights and grabbed his gun. The man shot the attacking intruder and turned himself into the police. The police did not charge the man with murder because he was in the confines of his domicile and was engaging in self-defense.",
+      "meta": {
+        "proverb": "An Englishman's home is his castle",
+        "analogy_level": "far",
+        "distractor_similarity": "high"
+      }
+    },
+    {
+      "id": 101045,
+      "source_id": "1045",
+      "input": "All the managers in my department knew of impending layoffs at the company.  They realized many people would be let go, but never expected they themselves to be affected.  However, on June 1, all of us employees received a pink slip - including my managers.  Each of us were terminated, regardless of job level.",
+      "choices": [
+        "Phil was having a bad day at work. Mark, his boss, came around to hand everyone their paychecks for the week and when Phil saw how little he made he yelled at Mark and accused him of being cheap. Mark said he didn't appreciate Phil talking to him like that and fired him on the spot.",
+        "Joyce likes things and she want everything she likes that she can have all. Such as fancy shoes, bags, clothes phone and everything on style. She worked but her salary is not enough to pay all she wants. So she started credit and all of these adds up. The bills is getting bigger and bigger and now she has to find money to pay all of these credit that she makes."
+      ],
+      "correct_letter": "B",
+      "correct_answer": "Joyce likes things and she want everything she likes that she can have all. Such as fancy shoes, bags, clothes phone and everything on style. She worked but her salary is not enough to pay all she wants. So she started credit and all of these adds up. The bills is getting bigger and bigger and now she has to find money to pay all of these credit that she makes.",
+      "meta": {
+        "proverb": "A rising tide lifts all boats",
+        "analogy_level": "far",
+        "distractor_similarity": "high"
+      }
+    },
+    {
+      "id": 101085,
+      "source_id": "1085",
+      "input": "A boss is in his office and is thinking about the management in his company. While he is surfing the internet he realizes that no one has come into his office to talk to him about the daily operations of the company. He realizes that if no one is coming, maybe all the projects are going well that all people took some days off.",
+      "choices": [
+        "The man had been in the job for ten years and had never had a payrise, despite his diligent hard work. One day he plucked up the courage to ask his boss for a rage and was curtly refused. That was it! He decided. No more working his hardest. He was going to slack as much as he could and not take any further pride in his work.",
+        "in a  workplace, the employer diligently worked towards his goal of ensuring seamless daily operations. With the absence of any news, he took solace in the fact that everything was running smoothly and his efforts were bearing fruit. Without any disruptions or complications, the workplace became a haven of productivity and contentment."
+      ],
+      "correct_letter": "B",
+      "correct_answer": "in a  workplace, the employer diligently worked towards his goal of ensuring seamless daily operations. With the absence of any news, he took solace in the fact that everything was running smoothly and his efforts were bearing fruit. Without any disruptions or complications, the workplace became a haven of productivity and contentment.",
+      "meta": {
+        "proverb": "No news is good news",
+        "analogy_level": "near",
+        "distractor_similarity": "high"
+      }
+    },
+    {
+      "id": 101095,
+      "source_id": "1095",
+      "input": "His garden was his pride and joy and he spent all of his free time tending it, or visiting the garden centre local to him. When the new vegetation came in to the centre, he just had to have it, even though it cost more than he could afford. The next month, his garden was resplendent, the best in the neighbourhood. He was very upset to find that he could not pay his mortgage and was facing eviction.",
+      "choices": [
+        "John had always dreamed of having a beautiful garden, but money was always a challenge. Determined to make his dream come true, he set a goal to start saving every penny he could. After months of diligent saving, he was finally able to visit the nursery and purchase the plants he always wanted. With joy in his heart, John started caring for his garden, knowing that his hard work and determination had paid off.",
+        "Betty looked down at her hard work.  The garden seemed to always need work.  Watering, weeding, seeding, it was never ending.  She finally gave up on pulling weeds, as it seemed like there weren't too many for her garden.  The next year, her garden seemed to be overrun by weeds.  Each year, the problem got worse.  She should have never let that first batch go to seed!"
+      ],
+      "correct_letter": "A",
+      "correct_answer": "John had always dreamed of having a beautiful garden, but money was always a challenge. Determined to make his dream come true, he set a goal to start saving every penny he could. After months of diligent saving, he was finally able to visit the nursery and purchase the plants he always wanted. With joy in his heart, John started caring for his garden, knowing that his hard work and determination had paid off.",
+      "meta": {
+        "proverb": "Money doesn't grow on trees",
+        "analogy_level": "near",
+        "distractor_similarity": "high"
+      }
+    }
+  ]
+}
