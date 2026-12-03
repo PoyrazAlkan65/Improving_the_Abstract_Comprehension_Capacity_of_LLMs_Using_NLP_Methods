@@ -5,3 +5,7 @@ spacy==3.8.14
 gensim==4.4.0
 numpy==2.4.4
 scipy==1.17.1
+# Experiment Lab (Tez V2)
+nltk==3.9.2
+pytest==8.4.2
+openpyxl==3.1.5

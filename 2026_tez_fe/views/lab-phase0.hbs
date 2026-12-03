@@ -1,0 +1,66 @@
+<div class="app-content-header">
+  <div class="container-fluid">
+    <div class="row">
+      <div class="col-sm-8"><h3 class="mb-0">Faz 0 — Offline NLP doğrulama</h3></div>
+      <div class="col-sm-4"><ol class="breadcrumb float-sm-end"><li class="breadcrumb-item"><a href="/lab">Experiment Lab</a></li><li class="breadcrumb-item active">Faz 0</li></ol></div>
+    </div>
+  </div>
+</div>
+<div class="app-content">
+  <div class="container-fluid">
+    {{> lab-nav labTab='phase0'}}
+    {{#if empty}}
+      <div class="alert alert-light border">Faz 0 raporu yok. Sunucuda: <code>python -m lab.cli validate</code></div>
+    {{else}}
+    <div class="card mb-3">
+      <div class="card-header d-block"><h5 class="card-title mb-0"><i class="bi bi-bar-chart me-2"></i>Prompt token artışı, B00'a göre (%)</h5>
+        <div class="small text-muted">Yöntem × benchmark · yaklaşık token (kelime/noktalama × 1,3) · değerler alttaki tabloda</div></div>
+      <div class="card-body"><div style="height:280px"><canvas id="incChart"></canvas></div></div>
+    </div>
+
+    <ul class="nav nav-pills mb-3 gap-1 small">
+      <li class="nav-item"><span class="nav-link disabled px-1">Yöntem:</span></li>
+      {{#each methods}}<li class="nav-item"><a class="nav-link py-1 {{#if active}}active{{/if}}" href="/lab/phase0?method={{m}}">{{m}}</a></li>{{/each}}
+    </ul>
+
+    <div class="card mb-3">
+      <div class="card-header"><h5 class="card-title mb-0">{{method}} — benchmark ayrıntısı</h5></div>
+      <div class="card-body p-0 table-responsive">
+        <table class="table table-sm mb-0 small align-middle">
+          <thead class="table-light"><tr><th>Benchmark</th><th class="text-end">n</th><th class="text-end">Coverage</th><th class="text-end">Ort. annotation</th><th class="text-end">+token %</th><th class="text-end">p95 gecikme (ms)</th><th class="text-end">Olumsuzluk korunumu</th><th class="text-end">Span hatası</th><th>Uyarılar</th></tr></thead>
+          <tbody>
+          {{#each cells}}
+            <tr><td>{{short}}</td><td class="text-end">{{n}}</td><td class="text-end">{{trNum coverage}}%</td><td class="text-end">{{trNum ann}}</td><td class="text-end">{{inc}}%</td>
+              <td class="text-end">{{trNum p95}}</td><td class="text-end">{{#if neg}}{{trNum neg}}% ({{negation_texts}}){{else}}–{{/if}}</td><td class="text-end">{{span_errors}}</td><td class="text-muted">{{warn}}</td></tr>
+          {{/each}}
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    {{#each samples}}
+    <div class="card mb-3">
+      <div class="card-header d-block"><h5 class="card-title mb-0">Örnek prompt · {{short}} · {{label}}</h5>
+        <div class="small text-muted">{{annotations}} annotation · <a href="/lab/prompt/{{question_id}}?m={{method_id}}">prompt inspector →</a></div></div>
+      <div class="card-body"><pre class="response-box">{{prompt}}</pre></div>
+    </div>
+    {{/each}}
+    <script>
+      document.addEventListener('DOMContentLoaded', function () {
+        const d = {{{chartJson}}};
+        const css = getComputedStyle(document.documentElement);
+        const colors = [1, 2, 3, 4].map(i => css.getPropertyValue('--series-' + i).trim());
+        new Chart(document.getElementById('incChart'), {
+          type: 'bar',
+          data: { labels: d.labels, datasets: d.series.map((s, i) => ({ label: s.label, data: s.data, backgroundColor: colors[i],
+            borderRadius: 4, borderSkipped: 'start', borderColor: '#fff', borderWidth: 1, maxBarThickness: 18 })) },
+          options: { maintainAspectRatio: false, interaction: { mode: 'index', intersect: false },
+            scales: { y: { beginAtZero: true, ticks: { callback: v => v + '%' }, grid: { color: '#e9ecef' } }, x: { grid: { display: false } } },
+            plugins: { legend: { position: 'bottom', labels: { usePointStyle: true, boxWidth: 8 } },
+                       tooltip: { callbacks: { label: c => `${c.dataset.label}: +${c.parsed.y}%` } } } },
+        });
+      });
+    </script>
+    {{/if}}
+  </div>
+</div>

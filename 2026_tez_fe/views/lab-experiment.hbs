@@ -1,0 +1,165 @@
+<div class="app-content-header">
+  <div class="container-fluid">
+    <div class="row">
+      <div class="col-sm-8"><h3 class="mb-0">Deney <code>{{exp.experiment_id}}</code> <span class="badge text-bg-{{statusColor exp.status}} fs-6 align-middle">{{exp.status}}</span></h3></div>
+      <div class="col-sm-4"><ol class="breadcrumb float-sm-end"><li class="breadcrumb-item"><a href="/lab">Experiment Lab</a></li><li class="breadcrumb-item active">Faz {{exp.phase}}</li></ol></div>
+    </div>
+  </div>
+</div>
+<div class="app-content">
+  <div class="container-fluid">
+
+    <div class="row">
+      <div class="col-lg-3 col-6"><div class="info-box mb-3"><span class="info-box-icon text-bg-primary shadow-sm"><i class="bi bi-list-check"></i></span>
+        <div class="info-box-content"><span class="info-box-text">İlerleme</span><span class="info-box-number">{{prog.done}} / {{prog.expected}}</span>
+          <div class="progress my-1" style="height:4px;"><div class="progress-bar" style="width:{{progPct}}%"></div></div></div></div></div>
+      <div class="col-lg-3 col-6"><div class="info-box mb-3"><span class="info-box-icon text-bg-info shadow-sm"><i class="bi bi-calculator"></i></span>
+        <div class="info-box-content"><span class="info-box-text">Tahmin (çalışacak)</span><span class="info-box-number">{{money exp.estimate.estimate_to_run.cost_usd}}</span>
+          <span class="small text-muted">{{exp.estimate.to_run}} çağrı · {{exp.estimate.reused_results}} yeniden kullanım</span></div></div></div>
+      <div class="col-lg-3 col-6"><div class="info-box mb-3"><span class="info-box-icon text-bg-warning shadow-sm"><i class="bi bi-cash-coin"></i></span>
+        <div class="info-box-content"><span class="info-box-text">Bütçe</span><span class="info-box-number">{{money exp.budget_usd}}</span>
+          <span class="small text-muted">{{#if rep}}harcanan {{money rep.status.cost_usd}}{{else}}harcama yok{{/if}}</span></div></div></div>
+      <div class="col-lg-3 col-6"><div class="info-box mb-3"><span class="info-box-icon text-bg-secondary shadow-sm"><i class="bi bi-collection"></i></span>
+        <div class="info-box-content"><span class="info-box-text">Manifest</span><span class="info-box-number fs-6"><code>{{exp.manifest_id}}</code></span>
+          <span class="small text-muted">{{prog.nq}} soru · şablon {{exp.template_version}} · git {{#if exp.git_sha}}{{exp.git_sha}}{{else}}–{{/if}}</span></div></div></div>
+    </div>
+
+    <div class="card mb-3">
+      <div class="card-header d-block"><h5 class="card-title mb-0"><i class="bi bi-terminal me-2"></i>Komutlar</h5><div class="small text-muted">Panel çalıştırmaz; sunucuda <code>~/tez_deploy</code> içinde.</div></div>
+      <div class="card-body small">
+        {{#if (eq exp.status 'completed')}}{{else}}<pre class="response-box mb-2" style="max-height:none">{{cmd.run}}</pre>{{/if}}
+        <pre class="response-box mb-2" style="max-height:none">{{cmd.report}}</pre>
+        {{#if cmd.approve}}<pre class="response-box mb-0" style="max-height:none">{{cmd.approve}}</pre>{{/if}}
+      </div>
+    </div>
+
+    {{!-- İlerleme matrisi --}}
+    <div class="card mb-3">
+      <div class="card-header d-block"><h5 class="card-title mb-0"><i class="bi bi-grid-3x3 me-2"></i>Koşul × model ilerlemesi</h5>
+        <div class="small text-muted">Önceki fazlardan yeniden kullanılan sonuçlar dahil · hücre: tamamlanan / {{prog.nq}} · doğru</div></div>
+      <div class="card-body p-0 table-responsive">
+        <table class="table table-sm mb-0 small text-center align-middle">
+          <thead class="table-light"><tr><th class="text-start">Koşul</th>{{#each exp.config.models}}<th>{{modelShort this}}</th>{{/each}}</tr></thead>
+          <tbody>
+          {{#each prog.rows}}
+            <tr><td class="text-start"><code>{{method}}</code></td>
+              {{#each cells}}<td>{{n}}/{{expected}} <span class="text-muted">· {{correct}} doğru{{#if api_errors}} · <span class="text-danger">{{api_errors}} API</span>{{/if}}</span></td>{{/each}}</tr>
+          {{/each}}
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    {{#if board}}
+    <div class="card mb-3">
+      <div class="card-header d-block"><h5 class="card-title mb-0"><i class="bi bi-trophy me-2"></i>Yöntem sıralaması (leaderboard)</h5>
+        <div class="small text-muted">Birincil: benchmark macro-average Δ doğruluk (pp) · ⭐ önerilen · ? belirsiz (eşik ±{{rep.tie_margin_pp}} pp) · ❌ elenen · Δ vs C01 = NLP annotation'ın rehber cümleden bağımsız etkisi</div></div>
+      <div class="card-body p-0 table-responsive">
+        <table class="table table-sm table-hover mb-0 small align-middle">
+          <thead class="table-light"><tr><th>#</th><th>Yöntem</th><th class="text-end">Macro Δ</th><th class="text-end">Δ [%95 CI]</th><th class="text-end">Δ vs C01</th><th class="text-end">Baseline</th><th class="text-end">Yöntem</th><th class="text-end">Fixed</th><th class="text-end">Broken</th><th class="text-end">Net gain</th><th class="text-end">Repair</th><th class="text-end">Damage</th><th class="text-end">Parse hata</th><th class="text-end">Token in/out</th><th class="text-end">Maliyet</th></tr></thead>
+          <tbody>
+          {{#each board}}
+            <tr>
+              <td>{{rank}}</td>
+              <td><code>{{method}}</code>{{#if recommended}} ⭐{{/if}}{{#if uncertain}} ?{{/if}}{{#if eliminated}} ❌ <span class="text-danger">{{eliminated}}</span>{{/if}}{{#if flags}}<div class="text-muted">{{flags}}</div>{{/if}}</td>
+              <td class="text-end fw-semibold {{deltaClass macro}}">{{trSigned macro}}</td>
+              <td class="text-end {{deltaClass delta}}">{{trSigned delta}} <span class="text-muted">[{{trNum ciLo}}, {{trNum ciHi}}]</span></td>
+              <td class="text-end {{deltaClass vsC01}}">{{trSigned vsC01}}</td>
+              <td class="text-end">{{trNum base}}%</td><td class="text-end">{{trNum acc}}%</td>
+              <td class="text-end">{{fixed}}</td><td class="text-end">{{broken}}</td><td class="text-end">{{trNum net}}</td>
+              <td class="text-end">{{trNum repair}}%</td><td class="text-end">{{trNum damage}}%</td><td class="text-end">{{trNum parse}}%</td>
+              <td class="text-end">{{tin}}/{{tout}}</td><td class="text-end">{{money cost}}</td>
+            </tr>
+          {{/each}}
+          </tbody>
+        </table>
+      </div>
+      <div class="card-footer small text-muted">{{#each rep.rules}}<div>{{this}}</div>{{/each}}</div>
+    </div>
+
+    <div class="row">
+      <div class="col-xl-6">
+        <div class="card mb-3"><div class="card-header d-block"><h5 class="card-title mb-0">Benchmark × yöntem (Δ pp)</h5>
+          <div class="small text-muted">Mavi: iyileşme · turuncu: kötüleşme · gri: değişim yok</div></div>
+          <div class="card-body p-0 table-responsive"><table class="table table-sm mb-0 small text-center heat">
+            <thead><tr><th class="text-start">Yöntem</th>{{#each heatDs.cols}}<th>{{this}}</th>{{/each}}</tr></thead>
+            <tbody>{{#each heatDs.rows}}<tr><td class="text-start"><code>{{method}}</code></td>{{#each cells}}<td style="{{divStyle this 20}}">{{trSigned this}}</td>{{/each}}</tr>{{/each}}</tbody>
+          </table></div></div>
+      </div>
+      <div class="col-xl-6">
+        <div class="card mb-3"><div class="card-header d-block"><h5 class="card-title mb-0">Model × yöntem (Δ pp)</h5>
+          <div class="small text-muted">Aynı renk ölçeği</div></div>
+          <div class="card-body p-0 table-responsive"><table class="table table-sm mb-0 small text-center heat">
+            <thead><tr><th class="text-start">Yöntem</th>{{#each heatModel.cols}}<th>{{this}}</th>{{/each}}</tr></thead>
+            <tbody>{{#each heatModel.rows}}<tr><td class="text-start"><code>{{method}}</code></td>{{#each cells}}<td style="{{divStyle this 20}}">{{trSigned this}}</td>{{/each}}</tr>{{/each}}</tbody>
+          </table></div></div>
+      </div>
+    </div>
+
+    <div class="row">
+      <div class="col-xl-6"><div class="card mb-3"><div class="card-header d-block"><h5 class="card-title mb-0">Onarma ve bozma oranı (%)</h5>
+        <div class="small text-muted">Repair = düzeltilen / baseline yanlış · Damage = bozulan / baseline doğru</div></div>
+        <div class="card-body"><div style="height:280px"><canvas id="rdChart"></canvas></div></div></div></div>
+      <div class="col-xl-6"><div class="card mb-3"><div class="card-header d-block"><h5 class="card-title mb-0">Kazanım ve input token</h5>
+        <div class="small text-muted">x: ortalama input token (gerçek usage) · y: macro Δ (pp)</div></div>
+        <div class="card-body"><div style="height:280px"><canvas id="costChart"></canvas></div></div></div></div>
+    </div>
+    {{else}}
+    <div class="alert alert-light border">Henüz faz raporu yok. Çalıştırma tamamlandıktan sonra: <code>{{cmd.report}}</code></div>
+    {{/if}}
+
+    {{!-- Örneklem soruları --}}
+    <div class="card mb-3">
+      <div class="card-header d-block"><h5 class="card-title mb-0"><i class="bi bi-collection me-2"></i>Örneklem soruları</h5>
+        <div class="small text-muted">Baseline doğruluğu = mevcut 6 modelin original cevaplarından · prompt inspector ile koşulları karşılaştırın</div></div>
+      <div class="card-body p-0 table-responsive" style="max-height:460px;">
+        <table class="table table-sm table-hover mb-0 small align-middle">
+          <thead class="table-light"><tr><th>Benchmark</th><th>Soru</th><th>Stratum</th><th class="text-end">Baseline acc</th><th>Metin</th><th></th></tr></thead>
+          <tbody>
+          {{#each questions}}
+            <tr><td><span class="badge text-bg-{{datasetColor dataset}}">{{short}}</span></td><td>{{questionLabel question_id dataset}}</td><td>{{stratum}}</td>
+              <td class="text-end">{{trNum acc}}%</td><td class="text-muted">{{truncate preview 110}}</td>
+              <td><a href="/lab/prompt/{{question_id}}?exp={{../exp.experiment_id}}">prompt'lar →</a></td></tr>
+          {{/each}}
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="card mb-3">
+      <div class="card-header"><h5 class="card-title mb-0">Yapılandırma (değişmez kayıt)</h5></div>
+      <div class="card-body"><pre class="response-box">{{configJson}}</pre>{{#if exp.notes}}<div class="small text-muted">Not: {{exp.notes}}</div>{{/if}}</div>
+    </div>
+
+    {{#if hasCharts}}
+    <script>
+      document.addEventListener('DOMContentLoaded', function () {
+        const d = {{{chartsJson}}};
+        const css = getComputedStyle(document.documentElement);
+        const c1 = css.getPropertyValue('--series-1').trim(), c2 = css.getPropertyValue('--series-2').trim();
+        new Chart(document.getElementById('rdChart'), {
+          type: 'bar',
+          data: { labels: d.methods, datasets: [
+            { label: 'Repair', data: d.repair, backgroundColor: c1, borderRadius: 4, borderSkipped: 'start', borderColor: '#fff', borderWidth: 1, maxBarThickness: 18 },
+            { label: 'Damage', data: d.damage, backgroundColor: c2, borderRadius: 4, borderSkipped: 'start', borderColor: '#fff', borderWidth: 1, maxBarThickness: 18 }] },
+          options: { maintainAspectRatio: false, interaction: { mode: 'index', intersect: false },
+            scales: { y: { beginAtZero: true, ticks: { callback: v => v + '%' }, grid: { color: '#e9ecef' } }, x: { grid: { display: false } } },
+            plugins: { legend: { position: 'bottom', labels: { usePointStyle: true, boxWidth: 8 } } } },
+        });
+        new Chart(document.getElementById('costChart'), {
+          type: 'scatter',
+          data: { datasets: [{ label: 'Yöntem', data: d.scatter, backgroundColor: c1, borderColor: '#fff', borderWidth: 2, pointRadius: 6, pointHoverRadius: 8 }] },
+          options: { maintainAspectRatio: false,
+            scales: { x: { title: { display: true, text: 'input token (ort.)' }, grid: { color: '#e9ecef' } },
+                      y: { title: { display: true, text: 'macro Δ (pp)' }, grid: { color: c => c.tick.value === 0 ? '#6c757d' : '#e9ecef' } } },
+            plugins: { legend: { display: false }, tooltip: { callbacks: { label: c => `${c.raw.label}: ${c.raw.y} pp · ${c.raw.x} token` } } } },
+          plugins: [{ id: 'labels', afterDatasetsDraw(chart) {
+            const ctx = chart.ctx; ctx.save(); ctx.font = '11px sans-serif'; ctx.fillStyle = '#191919';
+            chart.getDatasetMeta(0).data.forEach((pt, i) => ctx.fillText(d.scatter[i].label, pt.x + 8, pt.y - 6));
+            ctx.restore(); } }],
+        });
+      });
+    </script>
+    {{/if}}
+  </div>
+</div>

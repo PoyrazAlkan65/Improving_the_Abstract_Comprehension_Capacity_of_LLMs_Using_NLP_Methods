@@ -1,0 +1,192 @@
+<div class="app-content-header">
+  <div class="container-fluid">
+    <div class="row">
+      <div class="col-sm-8"><h3 class="mb-0">Experiment Lab <small class="text-muted fs-6">NLP yöntem geliştirme · aşamalı deney (successive halving)</small></h3></div>
+      <div class="col-sm-4"><ol class="breadcrumb float-sm-end"><li class="breadcrumb-item active">Experiment Lab</li></ol></div>
+    </div>
+  </div>
+</div>
+
+<div class="app-content">
+  <div class="container-fluid">
+  {{#if missing}}
+    <div class="alert alert-warning">Lab tabloları bulunamadı. <code>2026_Tez/migrations/004_lab.sql</code> uygulanmalı.</div>
+  {{else}}
+    {{> lab-nav labTab='home'}}
+
+    <div class="alert alert-light border small mb-3">
+      <i class="bi bi-info-circle me-1"></i>
+      Bu sayfa <strong>salt-okunurdur</strong>. Deneyler sunucuda CLI ile planlanır ve çalıştırılır; ücretli çağrılar yalnızca
+      <code>--confirm-paid</code> ile başlar. Development fazlarının (1–3) doğrulukları zor sorulara ağırlık veren örneklemden gelir;
+      benchmark geneli olarak raporlanmaz.
+    </div>
+
+    {{!-- KPI --}}
+    <div class="row">
+      <div class="col-lg-3 col-6"><div class="info-box mb-3">
+        <span class="info-box-icon text-bg-primary shadow-sm"><i class="bi bi-diagram-3"></i></span>
+        <div class="info-box-content"><span class="info-box-text">Deneyler</span><span class="info-box-number">{{exps.length}}</span>
+          <span class="progress-description small text-muted">{{tot.manifests}} örneklem manifesti</span></div></div></div>
+      <div class="col-lg-3 col-6"><div class="info-box mb-3">
+        <span class="info-box-icon text-bg-success shadow-sm"><i class="bi bi-chat-dots"></i></span>
+        <div class="info-box-content"><span class="info-box-text">Lab sonuçları</span><span class="info-box-number">{{tot.n}}</span>
+          <span class="progress-description small text-muted">API hatası: {{tot.api_errors}}</span></div></div></div>
+      <div class="col-lg-3 col-6"><div class="info-box mb-3">
+        <span class="info-box-icon text-bg-warning shadow-sm"><i class="bi bi-cash-coin"></i></span>
+        <div class="info-box-content"><span class="info-box-text">Harcanan / geliştirme bütçesi</span>
+          <span class="info-box-number">{{money tot.cost}} <small class="text-muted">/ ${{budgetMax}}</small></span>
+          <div class="progress my-1" style="height:4px;"><div class="progress-bar bg-warning" style="width:{{budgetPct}}%"></div></div></div></div></div>
+      <div class="col-lg-3 col-6"><div class="info-box mb-3">
+        <span class="info-box-icon text-bg-secondary shadow-sm"><i class="bi bi-database"></i></span>
+        <div class="info-box-content"><span class="info-box-text">NLP önbelleği</span><span class="info-box-number">{{tot.enrichments}}</span>
+          <span class="progress-description small text-muted">hash anahtarlı annotation</span></div></div></div>
+    </div>
+
+    {{!-- Faz akışı --}}
+    <div class="card mb-3">
+      <div class="card-header d-block"><h5 class="card-title mb-0"><i class="bi bi-signpost-split me-2"></i>Faz akışı</h5>
+        <div class="small text-muted">Bir sonraki ücretli faz otomatik başlamaz: rapor → kullanıcı onayı (<code>approve</code>) → plan → çalıştırma.</div></div>
+      <div class="card-body"><div class="row g-3">
+        {{#each phaseState}}
+        <div class="col">
+          <div class="step-n">{{key}}</div>
+          <div class="fw-semibold">{{title}} <span class="badge text-bg-{{statusColor state}} ms-1">{{state}}</span></div>
+          <div class="small text-muted">{{desc}}</div>
+        </div>
+        {{/each}}
+      </div></div>
+    </div>
+
+    {{!-- Deneyler --}}
+    <div class="card mb-3">
+      <div class="card-header"><h5 class="card-title mb-0"><i class="bi bi-list-task me-2"></i>Deneyler</h5></div>
+      <div class="card-body p-0 table-responsive">
+        <table class="table table-sm table-hover mb-0 align-middle">
+          <thead class="table-light"><tr><th>Deney</th><th>Faz</th><th>Durum</th><th>Modeller</th><th>Koşullar</th><th class="text-end">Plan</th><th class="text-end">Sonuç</th><th class="text-end">Tahmin</th><th class="text-end">Harcanan</th><th class="text-end">Bütçe</th><th>Oluşturma</th></tr></thead>
+          <tbody>
+          {{#each exps}}
+            <tr>
+              <td><a href="/lab/experiment/{{experiment_id}}"><code>{{experiment_id}}</code></a>{{#if notes}}<div class="small text-muted">{{truncate notes 60}}</div>{{/if}}</td>
+              <td>{{phase}}</td>
+              <td><span class="badge text-bg-{{statusColor status}}">{{status}}</span>{{#if dry_run}} <span class="badge text-bg-light border">dry-run</span>{{/if}}</td>
+              <td class="small">{{#each models}}{{modelShort this}}<br>{{/each}}</td>
+              <td class="small">{{join conditions}}</td>
+              <td class="text-end">{{planned}}</td>
+              <td class="text-end">{{results}}</td>
+              <td class="text-end">{{money est.cost_usd}}</td>
+              <td class="text-end">{{money cost}}</td>
+              <td class="text-end">{{money budget_usd}}</td>
+              <td class="small">{{formatDate created_at}}</td>
+            </tr>
+          {{else}}
+            <tr><td colspan="11" class="text-muted text-center py-3">Henüz deney yok. Aşağıdaki komut oluşturucuyla bir dry-run planlayın.</td></tr>
+          {{/each}}
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="row">
+      {{!-- Faz 0 özeti --}}
+      <div class="col-xl-7">
+        <div class="card mb-3">
+          <div class="card-header d-block"><h5 class="card-title mb-0"><i class="bi bi-check2-square me-2"></i>Faz 0 — offline NLP doğrulama</h5>
+            {{#if p0}}<div class="small text-muted">{{p0.n_questions}} soru · hedef <code>{{p0.target}}</code> · B00 prompt ≈ {{p0.b00_prompt_tokens_mean}} token (yaklaşık) · <a href="/lab/phase0">ayrıntı ve örnek prompt'lar →</a></div>{{/if}}</div>
+          <div class="card-body p-0 table-responsive">
+          {{#if p0}}
+            <table class="table table-sm mb-0 align-middle small">
+              <thead class="table-light"><tr><th>Yöntem</th><th class="text-end">NLP hata</th><th class="text-end">Coverage</th><th class="text-end">Ort. ann.</th><th class="text-end">Prompt token</th><th class="text-end">+token</th><th class="text-end">Gecikme (ms)</th><th class="text-end">Olumsuzluk</th><th class="text-end">Metin korunumu</th></tr></thead>
+              <tbody>
+              {{#each p0rows}}
+                <tr><td><a href="/lab/phase0?method={{method_id}}">{{method_id}}</a></td><td class="text-end">{{trNum err}}%</td><td class="text-end">{{trNum coverage}}%</td>
+                  <td class="text-end">{{trNum ann}}</td><td class="text-end">{{tok}}</td><td class="text-end">+{{inc}} ({{incPct}}%)</td>
+                  <td class="text-end">{{trNum lat}}</td><td class="text-end">{{#if neg}}{{trNum neg}}%{{else}}–{{/if}}</td><td class="text-end">{{trNum kept}}%</td></tr>
+              {{/each}}
+              </tbody>
+            </table>
+          {{else}}
+            <div class="p-3 text-muted">Faz 0 raporu yok. <code>python -m lab.cli validate</code></div>
+          {{/if}}
+          </div>
+        </div>
+      </div>
+
+      {{!-- Örneklem manifestleri --}}
+      <div class="col-xl-5">
+        <div class="card mb-3">
+          <div class="card-header d-block"><h5 class="card-title mb-0"><i class="bi bi-collection me-2"></i>Örneklem manifestleri (10 → 30 → 100)</h5>
+            <div class="small text-muted">Değiştirilemez; iç içe: Faz 2, Faz 1 sorularını aynı sırada içerir.</div></div>
+          <div class="card-body p-0 table-responsive">
+            <table class="table table-sm mb-0 small">
+              <thead class="table-light"><tr><th>Manifest</th><th>Benchmark</th><th class="text-end">n</th><th class="text-end">kolay</th><th class="text-end">orta</th><th class="text-end">zor</th><th class="text-end">fill</th></tr></thead>
+              <tbody>
+              {{#each manifests}}
+                {{#each datasets}}
+                <tr>{{#if @first}}<td rowspan="{{../datasets.length}}"><code>{{../manifest_id}}</code><div class="text-muted">toplam {{../total}}</div></td>{{/if}}
+                  <td>{{short}}</td><td class="text-end">{{n}}</td><td class="text-end">{{easy}}</td><td class="text-end">{{medium}}</td><td class="text-end">{{hard}}</td><td class="text-end">{{fill}}</td></tr>
+                {{/each}}
+              {{else}}
+                <tr><td colspan="7" class="text-muted text-center py-3">Manifest yok.</td></tr>
+              {{/each}}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    {{!-- Komut oluşturucu --}}
+    <div class="card mb-3">
+      <div class="card-header d-block"><h5 class="card-title mb-0"><i class="bi bi-terminal me-2"></i>Deney kurulumu → CLI komutu</h5>
+        <div class="small text-muted">Seçimler yalnızca komut üretir; panel çalıştırmaz. Sunucuda <code>~/tez_deploy</code> dizininde çalıştırın. Faz 2/3 için önce onay kaydı gerekir.</div></div>
+      <div class="card-body">
+        <form method="get" action="/lab" class="row g-2 align-items-end small">
+          <div class="col-md-1"><label class="form-label mb-0">Faz</label>
+            <select name="phase" class="form-select form-select-sm">
+              <option value="1" {{#if (eq cmd.form.phase '1')}}selected{{/if}}>1</option>
+              <option value="2" {{#if (eq cmd.form.phase '2')}}selected{{/if}}>2</option>
+              <option value="3" {{#if (eq cmd.form.phase '3')}}selected{{/if}}>3</option></select></div>
+          <div class="col-md-4"><label class="form-label mb-0">Yöntemler (boş = varsayılan)</label><div>
+            {{#each allMethods}}<label class="me-2"><input type="checkbox" name="methods" value="{{this}}" {{#if (includes ../cmd.form.methods this)}}checked{{/if}}> {{this}}</label>{{/each}}</div></div>
+          <div class="col-md-3"><label class="form-label mb-0">Modeller (boş = pilot)</label>
+            <input name="models" class="form-control form-control-sm" value="{{cmd.form.models}}" placeholder="nvidia/nemotron-3.5-lightning-free openai/gpt-6-luna"></div>
+          <div class="col-md-2"><label class="form-label mb-0">Hedef</label>
+            <select name="target" class="form-select form-select-sm">
+              <option value="question_only" {{#if (eq cmd.form.target 'question_only')}}selected{{/if}}>question_only</option>
+              <option value="choices_only" {{#if (eq cmd.form.target 'choices_only')}}selected{{/if}}>choices_only</option>
+              <option value="question_and_choices" {{#if (eq cmd.form.target 'question_and_choices')}}selected{{/if}}>question_and_choices</option></select></div>
+          <div class="col-md-1"><label class="form-label mb-0">Seed</label><input name="seed" class="form-control form-control-sm" value="{{cmd.form.seed}}"></div>
+          <div class="col-md-1"><label class="form-label mb-0">Bütçe $</label><input name="budget" class="form-control form-control-sm" value="{{cmd.form.budget}}" placeholder="0.50"></div>
+          <div class="col-md-12 d-flex gap-3 align-items-center">
+            <label><input type="checkbox" name="nocontrol" value="1" {{#if cmd.form.nocontrol}}checked{{/if}}> C01 kontrolünü çıkar</label>
+            <button class="btn btn-sm btn-primary">Komutu oluştur</button></div>
+        </form>
+        <div class="mt-3 small">
+          <div class="mb-1"><span class="badge text-bg-info">1 · dry-run plan</span> çağrı/token/maliyet tahmini, API çağrısı yok</div>
+          <pre class="response-box mb-2" style="max-height:none">{{cmd.plan}}</pre>
+          <div class="mb-1"><span class="badge text-bg-danger">2 · çalıştır</span> ücretli — yalnızca plan raporunu inceledikten sonra</div>
+          <pre class="response-box mb-2" style="max-height:none">{{cmd.run}}
+{{cmd.resume}}</pre>
+          <div class="mb-1"><span class="badge text-bg-success">3 · rapor ve onay</span></div>
+          <pre class="response-box mb-0" style="max-height:none">{{cmd.report}}
+{{cmd.approve}}</pre>
+        </div>
+      </div>
+    </div>
+
+    {{!-- Yöntemler --}}
+    <div class="card mb-3">
+      <div class="card-header"><h5 class="card-title mb-0"><i class="bi bi-boxes me-2"></i>Yöntem kayıt defteri</h5></div>
+      <div class="card-body p-0 table-responsive">
+        <table class="table table-sm mb-0 small">
+          <thead class="table-light"><tr><th>Kimlik</th><th>Sürüm</th><th>Ad</th><th>Açıklama</th></tr></thead>
+          <tbody>
+          {{#each methods}}<tr><td><code>{{method_id}}</code>{{#if is_control}} <span class="badge text-bg-light border">kontrol</span>{{/if}}</td><td>{{version}}</td><td>{{name}}</td><td class="text-muted">{{description}}</td></tr>{{/each}}
+          <tr class="text-muted"><td colspan="4">Mevcut deneyler: D01 = original · D02 = ner · D03 = nerw2v (model_responses, değişmez)</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  {{/if}}
+  </div>
+</div>

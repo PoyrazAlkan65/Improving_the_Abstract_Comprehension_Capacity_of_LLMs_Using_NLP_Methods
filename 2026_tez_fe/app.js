@@ -50,6 +50,21 @@ app.engine('hbs', engine({
       partial_story:       'kısmi hikâye',
     }[c] || c),
     // run_tag → kısa sürüm etiketi (arn_v2_choices_2026-12-02 → v2)
+    // Experiment Lab: ıraksak (diverging) ısı rengi — negatif turuncu, 0 gri, pozitif mavi; değer hücrede yazılı
+    divStyle:      (v, span) => {
+      if (v == null) return 'background:#f8f9fa;color:#6c757d;';
+      const t = Math.max(-1, Math.min(1, v / (span || 20)));
+      const mix = (a, b, k) => Math.round(a + (b - a) * k);
+      const [r, g, b] = t >= 0 ? [mix(241, 37, t), mix(243, 125, t), mix(245, 224, t)]
+                               : [mix(241, 244, -t), mix(243, 114, -t), mix(245, 48, -t)];
+      return `background:rgb(${r},${g},${b});color:${Math.abs(t) > 0.6 ? '#fff' : '#191919'};`;
+    },
+    money:         (v)      => v == null ? '–' : '$' + Number(v).toFixed(4),
+    statusColor:   (s)      => ({ planned: 'secondary', running: 'primary', paused: 'warning', completed: 'success',
+                                  stopped_budget: 'danger', failed: 'danger', 'tamam': 'success', 'sürüyor': 'primary',
+                                  'planlandı': 'info', bekliyor: 'light' }[s] || 'secondary'),
+    includes:      (arr, v) => Array.isArray(arr) && arr.includes(v),
+    join:          (arr, sep) => Array.isArray(arr) ? arr.join(typeof sep === 'string' ? sep : ', ') : '',
     runShort:      (tag)    => { const m = /(?:^|_)(v\d+)/.exec(tag || ''); return m ? m[1] : (tag || '-'); },
   },
 }));
@@ -60,6 +75,7 @@ app.use(express.urlencoded({ extended: false }));
 
 app.use('/',          require('./routes/dashboard'));
 app.use('/responses', require('./routes/responses'));
+app.use('/lab',       require('./routes/lab'));
 
 const PORT = process.env.PORT || 3000;
 app.listen(PORT, () => console.log(`Panel: http://localhost:${PORT}`));

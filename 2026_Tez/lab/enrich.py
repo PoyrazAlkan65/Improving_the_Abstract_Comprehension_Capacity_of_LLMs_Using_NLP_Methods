@@ -1,0 +1,63 @@
+"""
+Zenginleştirme servisi: soru metni/seçenekler için yöntem çıktısını (önbellekli) üretir
+ve V2 prompt'unu kurar.
+
+SIZINTI KORUMASI: NLP yöntemine yalnızca ilgili METİN verilir. correct_letter, meta
+(ör. MORABLES choice_classes, ARN analogy_level) veya model sonuçları hiçbir zaman
+enrich()'e geçmez. tests/test_leakage.py bunu doğrular.
+"""
+from .common import sha256
+from .nlp import registry
+from .nlp.base import nlp_model_id
+from .prompts import TEMPLATE_VERSION, build_prompt, prompt_hash
+
+FIELDS = ("choice_a", "choice_b", "choice_c", "choice_d", "choice_e")
+
+
+class Enricher:
+    def __init__(self, store=None, config_overrides: dict = None):
+        self.store = store
+        self.overrides = config_overrides or {}
+        self._mem = {}
+
+    def enrich_text(self, method_id: str, text: str, question_id: int = None, field: str = "question") -> dict:
+        m = registry.get(method_id)
+        cfg = m.config(self.overrides.get(m.method_id))
+        if m.is_control:
+            return m.enrich(text, cfg)
+        key = m.cache_key(text, cfg)
+        if key in self._mem:
+            return self._mem[key]
+        out = self.store.get_enrichment(key) if self.store is not None else None
+        if out is None:
+            out = m.enrich(text, cfg)
+            if self.store is not None:
+                self.store.put_enrichment(key, m.method_id, m.version, sha256(cfg), nlp_model_id(),
+                                          sha256(text), question_id, field, out)
+        self._mem[key] = out
+        return out
+
+    def build(self, q: dict, method_id: str, target: str = "question_only") -> dict:
+        """q: store.questions() kaydı. Dönüş: prompt metni, hash, kullanılan yöntem çıktıları."""
+        m = registry.get(method_id)
+        ds, text, choices = q["dataset"], q["input"], q["choices"]
+        if m.method_id == "B00":
+            prompt = build_prompt(ds, text, choices, "B00", target)
+            outs = {}
+        elif m.method_id == "C01":
+            prompt = build_prompt(ds, text, choices, "C01", target)
+            outs = {}
+        else:
+            outs = {}
+            q_block, c_blocks = "", None
+            if target in ("question_only", "question_and_choices"):
+                outs["question"] = self.enrich_text(m.method_id, text, q["question_id"], "question")
+                q_block = outs["question"]["annotation_block"]
+            if target in ("choices_only", "question_and_choices"):
+                c_blocks = []
+                for f, c in zip(FIELDS, choices):
+                    outs[f] = self.enrich_text(m.method_id, c, q["question_id"], f)
+                    c_blocks.append(outs[f]["annotation_block"])
+            prompt = build_prompt(ds, text, choices, "NLP", target, q_block, c_blocks)
+        return {"prompt": prompt, "prompt_hash": prompt_hash(prompt), "template_version": TEMPLATE_VERSION,
+                "method_id": m.method_id, "method_version": m.version, "outputs": outs}

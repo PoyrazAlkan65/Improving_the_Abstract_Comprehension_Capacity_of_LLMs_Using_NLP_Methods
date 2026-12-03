@@ -1,0 +1,41 @@
+<div class="app-content-header">
+  <div class="container-fluid">
+    <div class="row">
+      <div class="col-sm-8"><h3 class="mb-0">Prompt inspector <small class="text-muted fs-6">{{questionLabel q.question_id q.dataset}} · {{datasetShort q.dataset}}</small></h3></div>
+      <div class="col-sm-4"><ol class="breadcrumb float-sm-end"><li class="breadcrumb-item"><a href="/lab">Experiment Lab</a></li>
+        {{#if back}}<li class="breadcrumb-item"><a href="/lab/experiment/{{back}}">{{back}}</a></li>{{/if}}<li class="breadcrumb-item active">Prompt</li></ol></div>
+    </div>
+  </div>
+</div>
+<div class="app-content">
+  <div class="container-fluid">
+    <div class="question-box mb-3 small"><div class="text-muted mb-1">Orijinal metin (tüm koşullarda değişmeden gönderilir) · doğru cevap: <strong>{{q.correct_letter}}</strong></div>{{q.input}}</div>
+
+    {{#if prompts.length}}
+    <ul class="nav nav-pills mb-3 gap-1 small">
+      <li class="nav-item"><span class="nav-link disabled px-1">Koşul:</span></li>
+      {{#each prompts}}<li class="nav-item"><a class="nav-link py-1 {{#if active}}active{{/if}}" href="?m={{method_id}}{{#if ../back}}&exp={{../back}}{{/if}}">{{method_id}}{{#if (eq target 'none')}}{{else}} <span class="opacity-75">· {{target}}</span>{{/if}}</a></li>{{/each}}
+    </ul>
+
+    <div class="row">
+      <div class="col-xl-6">
+        <div class="card mb-3"><div class="card-header d-block"><h5 class="card-title mb-0">B00 — baseline prompt</h5><div class="small text-muted">şablon {{base.template_version}}</div></div>
+          <div class="card-body"><pre class="response-box" style="max-height:640px">{{base.text}}</pre>
+            {{#each base.results}}<div class="small"><code>{{modelShort model}}</code> → {{predicted}} {{#if is_correct}}<span class="text-success">✓</span>{{else}}<span class="text-danger">✗</span>{{/if}} <span class="text-muted">{{error_kind}} · {{input_tokens}}/{{output_tokens}} token</span></div>{{/each}}
+          </div></div>
+      </div>
+      <div class="col-xl-6">
+        <div class="card mb-3"><div class="card-header d-block"><h5 class="card-title mb-0">{{active.method_id}} — eklenen kısım</h5><div class="small text-muted">B00'a göre fark (rehber cümle + annotation)</div></div>
+          <div class="card-body">
+            {{#if active.added}}<pre class="response-box" style="max-height:640px;background:#0f2a4a">{{active.added}}</pre>{{else}}<div class="text-muted small">Fark yok (B00).</div>{{/if}}
+            {{#each active.results}}<div class="small"><code>{{modelShort model}}</code> → {{predicted}} {{#if is_correct}}<span class="text-success">✓</span>{{else}}<span class="text-danger">✗</span>{{/if}} <span class="text-muted">{{error_kind}} · {{input_tokens}}/{{output_tokens}} token{{#if reasoning_tokens}} ({{reasoning_tokens}} reasoning){{/if}} · {{money cost}}</span>
+              {{#if response}}<div class="text-muted fst-italic">{{truncate response 200}}</div>{{/if}}</div>{{/each}}
+          </div></div>
+        <details class="mb-3"><summary class="small">Tam prompt ({{active.method_id}})</summary><pre class="response-box mt-2">{{active.text}}</pre></details>
+      </div>
+    </div>
+    {{else}}
+      <div class="alert alert-light border">Bu soru için kayıtlı prompt yok (soru henüz bir plana dahil edilmedi).</div>
+    {{/if}}
+  </div>
+</div>

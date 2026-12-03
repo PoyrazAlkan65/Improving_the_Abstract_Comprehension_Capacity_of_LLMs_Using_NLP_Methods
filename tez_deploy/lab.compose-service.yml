@@ -1,0 +1,24 @@
+# ~/tez_deploy/docker-compose.yml içindeki 'lab' servisi (referans kopya; sunucudaki compose git dışıdır).
+  lab:
+    image: tez_lab
+    build:
+      context: .
+      dockerfile: lab.Dockerfile
+    profiles: ["eval"]
+    restart: "no"
+    user: "1000:1000"
+    env_file: .env
+    environment:
+      DB_HOST: postgres
+      DB_PORT: 5432
+      HOME: /tmp
+      PYTHONUNBUFFERED: "1"
+      PYTHONDONTWRITEBYTECODE: "1"
+    working_dir: /repo/2026_Tez
+    volumes:
+      - /home/professor/WWW/WWW/Improving_the_Abstract_Comprehension_Capacity_of_LLMs_Using_NLP_Methods:/repo
+      - ./logs:/repo/2026_Tez/logs
+    depends_on:
+      postgres:
+        condition: service_healthy
+    command: ["python", "-m", "lab.cli", "status"]
