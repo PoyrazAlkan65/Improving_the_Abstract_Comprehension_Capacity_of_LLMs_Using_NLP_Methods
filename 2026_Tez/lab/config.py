@@ -18,9 +18,13 @@ DEFAULTS = {
     # Smoke test sonrasında kalibre edilir; değişirse gen_config_hash değişir → yeni istekler.
     "models": {
         "meta/llama-4-scout": {"extra_body": {"providerOptions": {"gateway": {"only": ["deepinfra"]}}}},
+        # Faz 1 ilk çalıştırma (2026-12-04): 2048 sınırında 20 çağrının 11'i reasoning içinde kesildi
+        # (ort. ~1.450 output token, %90+ reasoning). Ücretsiz model → sınır yükseltildi.
+        "nvidia/nemotron-3.5-lightning-free": {"params": {"max_tokens": 16384}},
     },
     # Maliyet tahmini için çağrı başına varsayılan output token (reasoning dahil). Smoke test ile kalibre edilir.
-    "est_output_tokens": {"default": 600},
+    "est_output_tokens": {"default": 600, "openai/gpt-6-luna": 200,
+                          "nvidia/nemotron-3.5-lightning-free": 2000},
     "budget": {
         "dry_run": True,
         "phase_1_max_usd": 0.50,
@@ -31,7 +35,7 @@ DEFAULTS = {
         "final_requires_approval": True,
         "request_limit_factor": 1.10,          # planlanan istek sayısının en fazla %10 fazlası (retry'lar)
     },
-    "runtime": {"workers": 4, "rate_per_sec": 1.0, "max_retries": 6, "timeout_s": 180},
+    "runtime": {"workers": 4, "rate_per_sec": 1.0, "max_retries": 6, "timeout_s": 300},
     "gateway_base_url": "https://ai-gateway.vercel.sh/v1",
     "local_base_url": "http://localhost:11434/v1",
 }
