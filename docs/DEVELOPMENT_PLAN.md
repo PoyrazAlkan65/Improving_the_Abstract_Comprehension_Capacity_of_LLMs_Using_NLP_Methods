@@ -23,7 +23,7 @@ Durum: ✅ tamam · ⏳ bekliyor · 🔒 kullanıcı onayı gerekli
 | 17 | Experiment Lab paneli | ✅ | `2026_tez_fe/routes/lab.js` ve diğerleri |
 | 18 | Unit / integration testleri | ✅ | `2026_Tez/tests/` (52 test, API yok) |
 | 19 | Faz 1 dry-run raporu | ✅ | `docs/reports/phase1_dry_run.md` (720 çağrı, ~$0.14) |
-| 20 | Gerçek pilot | 🔒 | önce 2–4 çağrılık smoke test, sonra `run --confirm-paid` |
+| 20 | Gerçek pilot (Faz 1) | ✅ | `P1-20261203-233540`, $0.054; hiçbir yöntem B00'ı geçmedi → Faz 2 kararı kullanıcıda |
 
 ## Sıradaki adımlar
 1. 🔒 Smoke test (kullanıcı onayıyla, < $0.01): her pilot modelde 1–2 B00 çağrısı. Kontrol edilecekler:
