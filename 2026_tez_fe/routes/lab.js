@@ -5,7 +5,7 @@ const router = express.Router();
 const lab = require('../lib/lab');
 
 const RUN = 'docker compose --profile eval run --rm lab';
-const ALL_METHODS = ['D08', 'D07-rb', 'D06', 'D04', 'D05', 'D09', 'D10'];
+const ALL_METHODS = ['D08', 'D07-rb', 'D06', 'D04', 'D05', 'D09', 'D10', 'D04-ng', 'D05-ng', 'D07-rb-ng', 'D06-ng', 'D08-ng', 'D09-ng', 'D10-ng'];
 const fail = (res, err) => { console.error(err); res.status(500).send(`<pre>${String(err.stack || err).replace(/</g, '&lt;')}</pre>`); };
 const pct = (x) => x == null ? null : Math.round(1000 * x) / 10;
 const r1 = (x) => x == null ? null : Math.round(10 * x) / 10;

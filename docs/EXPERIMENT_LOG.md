@@ -21,3 +21,8 @@ Saatler UTC. Her kayıt: ne yapıldı · sonuç · maliyet · onay.
   - Sonuç: **hiçbir koşul B00'ı geçmedi.** C01 (yalnız rehber cümle) −6,2 pp. Yöntemlerin C01'e göre farkı −7,5 … +1,2 pp. D04/D05 −5 pp (C01'e göre +1,2), D09/D10 en kötü (−12,5/−13,8). Kazanım yalnız MORABLES'ta pozitif.
   - Kurallara göre mekanik öneri D05, D04, D07-rb; hepsi için "bozma > onarma" uyarısı var. **Faz 2 onayı verilmedi**, kullanıcı kararı bekleniyor.
   - Rapor: `docs/reports/phase1_report_P1-20261203-233540.md`.
+- **Faz 1b — rehbersiz annotation** (kullanıcı: "2 ile devam et"). Commit 81e93d3 ile `Dxx-ng` varyantları eklendi (B00 + annotation bölümü + not, GUIDANCE yok; NLP çıktısı ortak). Deney `P1-20261204-194509`: D04/D05/D07-rb ve -ng varyantları, aynı 40 soru. 400 sonuç yeniden kullanıldı, 240 yeni çağrı, API hatası 0, $0.0171.
+  - Δ (pp, B00'a göre): D04-ng −5,0 (D04 −5,0) · D05-ng −6,2 (D05 −5,0) · D07-rb-ng −11,2 (D07-rb −7,5).
+  - **Hipotez desteklenmedi:** rehber cümleyi çıkarmak kaybı gidermiyor; -ng varyantları eşit ya da daha kötü. Kayıp yalnız rehber cümleden gelmiyor.
+  - Dikkat: tüm koşullar aynı tek B00 çalıştırmasıyla karşılaştırılıyor ve hepsi negatif. B00 şanslı bir çekilişse (reasoning modellerinde temperature 0 da deterministik değil) bu sistematik negatifliği açıklayabilir. Gürültü tabanını ölçmek için B00 tekrarı (repeat_id=1, 80 çağrı, ~$0.003) önerildi; kullanıcı onayı bekleniyor.
+  - Rapor: `docs/reports/phase1_report_P1-20261204-194509.md`. Lab toplam harcama $0.071.

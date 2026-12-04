@@ -116,7 +116,7 @@ async function promptInspector(qid, models) {
                                       ORDER BY method_id, model`, [qid, models || null])).rows;
   const byHash = {};
   for (const r of results) (byHash[r.prompt_hash] = byHash[r.prompt_hash] || []).push(r);
-  const order = ['B00', 'C01', 'D08', 'D07-rb', 'D06', 'D04', 'D05', 'D09', 'D10'];
+  const order = ['B00', 'C01', 'D08', 'D07-rb', 'D06', 'D04', 'D05', 'D09', 'D10', 'D08-ng', 'D07-rb-ng', 'D06-ng', 'D04-ng', 'D05-ng', 'D09-ng', 'D10-ng'];
   prompts.sort((a, b) => (order.indexOf(a.method_id) + 99 * (order.indexOf(a.method_id) < 0)) -
                          (order.indexOf(b.method_id) + 99 * (order.indexOf(b.method_id) < 0)));
   const base = prompts.find(p => p.method_id === 'B00');
