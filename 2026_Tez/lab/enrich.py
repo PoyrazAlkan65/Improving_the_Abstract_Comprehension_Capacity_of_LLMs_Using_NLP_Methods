@@ -22,6 +22,7 @@ class Enricher:
 
     def enrich_text(self, method_id: str, text: str, question_id: int = None, field: str = "question") -> dict:
         m = registry.get(method_id)
+        m = getattr(m, "base", m)          # -ng varyantı: temel yöntemin çıktısı/önbelleği
         cfg = m.config(self.overrides.get(m.method_id))
         if m.is_control:
             return m.enrich(text, cfg)
@@ -58,6 +59,7 @@ class Enricher:
                 for f, c in zip(FIELDS, choices):
                     outs[f] = self.enrich_text(m.method_id, c, q["question_id"], f)
                     c_blocks.append(outs[f]["annotation_block"])
-            prompt = build_prompt(ds, text, choices, "NLP", target, q_block, c_blocks)
+            cond = "NLP" if getattr(m, "guidance", True) else "NLP_NG"
+            prompt = build_prompt(ds, text, choices, cond, target, q_block, c_blocks)
         return {"prompt": prompt, "prompt_hash": prompt_hash(prompt), "template_version": TEMPLATE_VERSION,
                 "method_id": m.method_id, "method_version": m.version, "outputs": outs}

@@ -92,7 +92,8 @@ def _annotation_section(dataset: str, target: str, q_block: str, choice_blocks: 
 def build_prompt(dataset: str, question: str, choices: list, condition: str = "B00",
                  target: str = "question_only", q_block: str = "", choice_blocks: list = None) -> str:
     """
-    condition: 'B00' (baseline) | 'C01' (instruction-only) | 'NLP' (annotation'lı)
+    condition: 'B00' (baseline) | 'C01' (instruction-only) | 'NLP' (rehber + annotation)
+               | 'NLP_NG' (annotation, rehber cümle yok)
     q_block / choice_blocks: yöntemin annotation_block çıktıları (yalnızca NLP koşulunda kullanılır).
     """
     t = TASKS[dataset]
@@ -108,7 +109,7 @@ def build_prompt(dataset: str, question: str, choices: list, condition: str = "B
     ]
     if condition in ("C01", "NLP"):
         sections.append(GUIDANCE)
-    if condition == "NLP":
+    if condition in ("NLP", "NLP_NG"):
         sections.append(_annotation_section(dataset, target, q_block, choice_blocks or [""] * len(letters)))
         sections.append(ANNOTATION_NOTE)
     sections.append(answer_instruction(letters))

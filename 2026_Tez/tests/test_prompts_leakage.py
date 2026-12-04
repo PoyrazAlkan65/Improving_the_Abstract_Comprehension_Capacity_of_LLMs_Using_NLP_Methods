@@ -58,3 +58,21 @@ def test_parse_answer_matches_legacy_runner():
     for c in cases:
         for letters in ("AB", "ABCD", "ABCDE"):
             assert parse_answer(c, letters) == runner.parse_answer(c, letters)
+
+
+def test_no_guidance_variant(store):
+    """Dxx-ng = B00 + annotation bölümü: rehber cümle yok, annotation temel yöntemle aynı, önbellek paylaşılır."""
+    from lab.prompts import GUIDANCE
+    q = store.questions(dataset="arn")[0]
+    enr = Enricher(store)
+    for base in ("D04", "D05", "D07-rb"):
+        full = enr.build(q, base)
+        ng = enr.build(q, base + "-ng")
+        b00 = enr.build(q, "B00")["prompt"]
+        assert GUIDANCE in full["prompt"] and GUIDANCE not in ng["prompt"]
+        assert ng["prompt"] == full["prompt"].replace(GUIDANCE + "\n\n", "")
+        assert ng["outputs"]["question"] == full["outputs"]["question"]
+        assert ng["method_id"] == base + "-ng" and ng["prompt_hash"] != full["prompt_hash"]
+        # B00'dan tek fark annotation bölümü
+        head = b00.rsplit("Respond with only", 1)[0]
+        assert ng["prompt"].startswith(head)
