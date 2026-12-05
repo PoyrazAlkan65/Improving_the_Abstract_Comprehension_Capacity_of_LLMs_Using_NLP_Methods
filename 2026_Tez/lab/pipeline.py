@@ -96,8 +96,8 @@ def build_requests(store, cfg, items, models, conditions, target, repeat_id=0, e
         q = qs[it["question_id"]]
         for cond in conditions:
             m = registry.get(cond)
-            tgt = CONTROL_TARGET if m.is_control else target
             built = enricher.build(q, m.method_id, "question_only" if m.is_control else target)
+            tgt = CONTROL_TARGET if m.is_control else built["target"]   # D12: sabit hedef (choices_only)
             est_in = approx_tokens(built["prompt"])
             for model in models:
                 gen = C.gen_config(cfg, model)

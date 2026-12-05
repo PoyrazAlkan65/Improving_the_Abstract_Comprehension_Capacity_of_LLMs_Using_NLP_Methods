@@ -13,6 +13,8 @@ Yeni koşullar:
   D08     Discourse relation tagging
   D09     SRPE (seçici D07-rb + D08)
   D10     Dense annotation kontrolü (filtresiz D07-rb + D08)
+  D11     Anlatı dönüm noktası çıkarımı (ENDING/TURN/RESOLUTION/CLOSING_SPEECH) — Faz D S1 hatası
+  D12     Yüzeysel örtüşme işareti (hikâye × seçenek, choices_only sabit) — Faz D literalizm
   X01     Teşhis (Faz D): B00 + yapılandırılmış düşünce zinciri (öz → seçenek analizi → karar)
   Dxx-ng  Aynı yöntem, rehber cümle (GUIDANCE) OLMADAN: B00 + annotation bölümü + not.
           Faz 1 bulgusu (C01 < B00) üzerine eklendi; annotation etkisini rehber cümleden ayırır.
@@ -21,8 +23,10 @@ from ..common import approx_tokens
 from .base import PromptEnrichmentMethod
 from .dependency import DependencyRelations
 from .discourse import DiscourseRelationTagger
+from .overlap import SurfaceOverlapMarker
 from .srl import RuleBasedRoleExtractor
 from .srpe import SRPE, DenseRelational
+from .turning import TurningPointExtractor
 from .wordnet import WordNetHypernym, WSDWordNetHypernym
 
 LEGACY_IDS = {"D01": "original", "D02": "ner", "D03": "nerw2v"}
@@ -86,12 +90,15 @@ METHODS = {m.method_id: m for m in (
     Baseline(), InstructionOnly(), CoTDiagnostic(),
     WordNetHypernym(), WSDWordNetHypernym(), DependencyRelations(),
     RuleBasedRoleExtractor(), DiscourseRelationTagger(), SRPE(), DenseRelational(),
+    TurningPointExtractor(), SurfaceOverlapMarker(),
 )}
-for _b in ("D04", "D05", "D07-rb", "D06", "D08", "D09", "D10"):
+for _b in ("D04", "D05", "D07-rb", "D06", "D08", "D09", "D10", "D11", "D12"):
     _v = NoGuidance(METHODS[_b])
     METHODS[_v.method_id] = _v
 
-NLP_METHODS = ["D08", "D07-rb", "D06", "D04", "D05", "D09", "D10"]   # geliştirme / test önceliği
+NLP_METHODS = ["D08", "D07-rb", "D06", "D04", "D05", "D09", "D10"]   # Faz 1 varsayılanı (değişmez)
+PHASE_D_METHODS = ["D11", "D12"]                                  # Faz D hata analizinden türeyen yöntemler
+ALL_NLP_METHODS = NLP_METHODS + PHASE_D_METHODS
 CONTROLS = ["B00", "C01"]
 DIAGNOSTICS = ["X01"]
 

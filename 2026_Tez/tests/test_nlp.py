@@ -5,7 +5,7 @@ from lab.prompts import build_prompt
 
 from conftest import TEXTS
 
-ALL = registry.NLP_METHODS
+ALL = registry.ALL_NLP_METHODS
 
 
 def _strip_time(out):
@@ -115,3 +115,99 @@ def test_controls_have_no_annotations():
     for mid in ("B00", "C01"):
         out = registry.get(mid).enrich(TEXTS[0])
         assert out["annotations"] == [] and out["annotation_block"] == ""
+
+
+# ── D11 dönüm noktası / D12 yüzeysel örtüşme (Faz D sonrası) ──────────────────
+FABLE = ('A Fox saw some grapes hanging high on a vine. He jumped again and again, but he could not reach them. '
+         'Finally he walked away. "I am sure they are sour," he said to himself.')
+
+
+def test_d11_turning_points():
+    out = registry.get("D11").enrich(FABLE)
+    types = _types(out)
+    assert types[0] == "ENDING" and "TURN" in types and "RESOLUTION" in types and "CLOSING_SPEECH" in types
+    turn = [a for a in out["annotations"] if a["type"] == "TURN"][0]
+    assert turn["cue"]["text"] == "but" and "could not reach them" in turn["span"]["text"]
+    speech = [a for a in out["annotations"] if a["type"] == "CLOSING_SPEECH"][0]
+    assert "sour" in speech["span"]["text"]
+    for a in out["annotations"]:
+        s = a["span"]
+        assert 0 <= s["start"] < s["end"] <= len(FABLE)
+    assert "ENDING (sentence" in out["annotation_block"]
+
+
+def test_d11_short_ending_and_noise_cues():
+    m = registry.get("D11")
+    out = m.enrich("The ant worked all summer. The grasshopper sang. Winter came. He starved.")
+    end = [a for a in out["annotations"] if a["type"] == "ENDING"][0]
+    assert "Winter came" in end["span"]["text"] and "He starved" in end["span"]["text"]
+    # 'nothing but' ve sıfat 'still' dönüş sayılmaz
+    out2 = m.enrich("He ate nothing but bread every day of his long life. The water was still and quiet there.")
+    assert "TURN" not in _types(out2)
+
+
+def _pair(text, choices, **cfg):
+    return registry.get("D12").enrich_pair(text, choices, cfg or None)
+
+
+def test_d12_overlap_scores_and_flag():
+    choices = ["It is easy to despise what you cannot get.",
+               "The fox thought the grapes hanging on the vine were sour.",
+               "Slow and steady wins the race."]
+    out = _pair(FABLE, choices)
+    sc = [a["score"] for a in out["annotations"]]
+    assert sc[1] > sc[0] and sc[1] > sc[2]
+    assert out["annotations"][1]["highest"] and not out["annotations"][0]["highest"]
+    assert "grapes" in out["annotations"][1]["shared"]
+    assert "[highest surface overlap]" in out["choice_blocks"][1]
+    assert len(out["choice_blocks"]) == 3
+
+
+def test_d12_no_flag_when_close():
+    out = _pair("Tom lost the race.", ["Tom won.", "Tom lost."], margin=0.99)
+    assert not any(a["highest"] for a in out["annotations"])
+
+
+def test_d12_single_text_enrich_is_empty():
+    out = registry.get("D12").enrich(FABLE)
+    assert out["annotations"] == [] and "pairwise_method_needs_choices" in out["warnings"]
+
+
+def test_d12_prompt_and_target(store):
+    from lab.enrich import Enricher
+    from lab.nlp.overlap import NOTE
+    q = store.questions(dataset="morables")[0]
+    enr = Enricher(store)
+    for target in ("question_only", "choices_only", "question_and_choices"):
+        b = enr.build(q, "D12", target)
+        assert b["target"] == "choices_only"
+        p = b["prompt"]
+        assert "[Option A]" in p and "SURFACE_OVERLAP" in p and "not shared meaning" in p
+        assert f'"""\n{q["input"]}\n"""' in p and all(c in p for c in q["choices"])
+    ng = enr.build(q, "D12-ng")
+    assert ng["target"] == "choices_only" and "Before answering" not in ng["prompt"]
+    assert "Before answering" in enr.build(q, "D12")["prompt"]
+    # deterministik ve önbellekli
+    assert Enricher(None).build(q, "D12")["prompt"] == enr.build(q, "D12")["prompt"]
+
+
+def test_pipeline_records_d12_target(store):
+    from lab import config as C
+    from lab.pipeline import build_requests
+    items = [{"question_id": q["question_id"]} for q in store.questions(dataset="arn")[:2]]
+    reqs = build_requests(store, C.load(), items, ["m/x"], ["B00", "D11", "D12"], "question_only")
+    tg = {r["method_id"]: r["target"] for r in reqs}
+    assert tg["D11"] == "question_only" and tg["D12"] == "choices_only"
+
+
+def test_d11_single_quotes_and_early_resolution():
+    m = registry.get("D11")
+    t = ("Friday finally arrived and the Wolf was hungry. He met a Lamb by the stream. "
+         "The Lamb begged for mercy, but the Wolf would not listen. "
+         "He said, 'If it was not you, it was your father. I'm hungry anyway.' Then he ate the Lamb.")
+    out = m.enrich(t)
+    sp = [a["span"]["text"] for a in out["annotations"] if a["type"] == "CLOSING_SPEECH"]
+    assert sp and sp[0].startswith("If it was not you") and sp[0].endswith("anyway.")
+    assert "RESOLUTION" not in _types(out)          # 'finally' ilk cümlede: kapanış değil
+    for a in out["annotations"]:
+        assert t[a["span"]["start"]:a["span"]["end"]] == a["span"]["text"] or a["type"] != "CLOSING_SPEECH"

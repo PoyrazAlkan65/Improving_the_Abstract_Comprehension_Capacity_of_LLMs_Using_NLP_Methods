@@ -103,11 +103,13 @@ def _annotation_section(dataset: str, target: str, q_block: str, choice_blocks: 
 
 
 def build_prompt(dataset: str, question: str, choices: list, condition: str = "B00",
-                 target: str = "question_only", q_block: str = "", choice_blocks: list = None) -> str:
+                 target: str = "question_only", q_block: str = "", choice_blocks: list = None,
+                 extra_note: str = "") -> str:
     """
     condition: 'B00' (baseline) | 'C01' (instruction-only) | 'NLP' (rehber + annotation)
                | 'NLP_NG' (annotation, rehber cümle yok) | 'COT' (X01 teşhis: yapılandırılmış düşünce zinciri)
     q_block / choice_blocks: yöntemin annotation_block çıktıları (yalnızca NLP koşulunda kullanılır).
+    extra_note: yönteme özgü açıklama (ör. D12 'örtüşme ≠ anlam'); boşsa prompt değişmez.
     """
     t = TASKS[dataset]
     letters = letters_for(dataset)
@@ -124,6 +126,8 @@ def build_prompt(dataset: str, question: str, choices: list, condition: str = "B
         sections.append(GUIDANCE)
     if condition in ("NLP", "NLP_NG"):
         sections.append(_annotation_section(dataset, target, q_block, choice_blocks or [""] * len(letters)))
+        if extra_note:
+            sections.append(extra_note)
         sections.append(ANNOTATION_NOTE)
     if condition == "COT":
         sections.append(COT_INSTRUCTION.format(label=t["text_label"].lower()))

@@ -38,10 +38,37 @@ class Enricher:
         self._mem[key] = out
         return out
 
+    def enrich_pair(self, method_id: str, text: str, choices: list, question_id: int = None) -> dict:
+        """Hikâye × seçenek yöntemleri (ör. D12). Yalnızca metinler verilir; altın/meta verilmez."""
+        m = registry.get(method_id)
+        m = getattr(m, "base", m)
+        cfg = m.config(self.overrides.get(m.method_id))
+        key = m.cache_key(text, cfg, choices)
+        if key in self._mem:
+            return self._mem[key]
+        out = self.store.get_enrichment(key) if self.store is not None else None
+        if out is None:
+            out = m.enrich_pair(text, list(choices), cfg)
+            if self.store is not None:
+                self.store.put_enrichment(key, m.method_id, m.version, sha256(cfg), nlp_model_id(),
+                                          sha256(text, list(choices)), question_id, "pair", out)
+        self._mem[key] = out
+        return out
+
     def build(self, q: dict, method_id: str, target: str = "question_only") -> dict:
         """q: store.questions() kaydı. Dönüş: prompt metni, hash, kullanılan yöntem çıktıları."""
         m = registry.get(method_id)
         ds, text, choices = q["dataset"], q["input"], q["choices"]
+        base = getattr(m, "base", m)
+        if getattr(base, "pairwise", False):
+            target = base.fixed_target
+            out = self.enrich_pair(m.method_id, text, choices, q["question_id"])
+            cond = "NLP" if getattr(m, "guidance", True) else "NLP_NG"
+            note = base.note_text(ds) if out.get("note") else ""
+            prompt = build_prompt(ds, text, choices, cond, target, "", out["choice_blocks"], extra_note=note)
+            return {"prompt": prompt, "prompt_hash": prompt_hash(prompt), "template_version": TEMPLATE_VERSION,
+                    "method_id": m.method_id, "method_version": m.version, "outputs": {"pair": out},
+                    "target": target}
         if m.method_id == "B00":
             prompt = build_prompt(ds, text, choices, "B00", target)
             outs = {}
@@ -65,4 +92,4 @@ class Enricher:
             cond = "NLP" if getattr(m, "guidance", True) else "NLP_NG"
             prompt = build_prompt(ds, text, choices, cond, target, q_block, c_blocks)
         return {"prompt": prompt, "prompt_hash": prompt_hash(prompt), "template_version": TEMPLATE_VERSION,
-                "method_id": m.method_id, "method_version": m.version, "outputs": outs}
+                "method_id": m.method_id, "method_version": m.version, "outputs": outs, "target": target}

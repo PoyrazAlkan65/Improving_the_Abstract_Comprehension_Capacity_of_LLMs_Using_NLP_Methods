@@ -76,3 +76,22 @@ def test_no_guidance_variant(store):
         # B00'dan tek fark annotation bölümü
         head = b00.rsplit("Respond with only", 1)[0]
         assert ng["prompt"].startswith(head)
+
+
+def test_no_answer_leakage_pairwise(store, monkeypatch):
+    """D12 hikâye + seçenekleri alır; altın, meta veya choice_classes hiçbir zaman gitmez."""
+    seen = []
+    m = registry.get("D12")
+    orig = type(m).enrich_pair
+
+    def spy(self, text, choices, config=None):
+        seen.append((text, tuple(choices)))
+        return orig(self, text, choices, config)
+    monkeypatch.setattr(type(m), "enrich_pair", spy)
+    params = list(inspect.signature(orig).parameters)
+    assert params == ["self", "text", "choices", "config"]
+    q = store.questions(dataset="morables")[0]
+    Enricher(None).build(q, "D12")
+    assert seen == [(q["input"], tuple(q["choices"]))]
+    q2 = dict(q, correct_letter="E", meta={"choice_classes": ["x"] * 5})
+    assert Enricher(None).build(q, "D12")["prompt"] == Enricher(None).build(q2, "D12")["prompt"]
