@@ -29,11 +29,13 @@ Durum: ✅ tamam · ⏳ bekliyor · 🔒 kullanıcı onayı gerekli
 | 23 | Faz D teşhis (X01 düşünce zinciri, 35 zor soru × 6 tez modeli) | ✅ | `PD-20261205-065740`, $3.38; `docs/reports/phaseD_ozet_2026-12-05.md` |
 | 24 | Etiket denetimi tablosu (35 soru, insan doğrulaması için) | ✅ | `docs/reports/phaseD_etiket_denetimi.xlsx`, `lab/label_review.py` |
 | 25 | D11 dönüm noktası + D12 yüzeysel örtüşme yöntemleri (ücretsiz, testler 71/71) | ✅ | `docs/reports/phaseD_yontemler_D11_D12.md` |
+| 26 | D11 pilotu (Faz 1 örneklemi, pilot modeller) | ✅ | `P1-20261205-112440`, $0.011; D11 −10, D11-ng −7,5 pp → yardımcı değil |
 
 ## Sıradaki adımlar
 0. **(2026-12-05 itibarıyla güncel)** Faz D sonrası, kullanıcı kararı bekleyenler:
    - 🔒 27 şüpheli/belirsiz etiketin insan denetimi: tablo hazır (`phaseD_etiket_denetimi.xlsx`), kullanıcı/danışman dolduracak.
-   - 🔒 D11/D12 pilotu (ücretli, onay gerekli): zor + kolay sorular, B00 tekrarlarıyla. Ön kontrol D12'nin zayıf olduğunu gösteriyor (literalizm kelime düzeyinde değil); D11 öncelikli.
+   - D11 pilotu tamamlandı: yardımcı değil (−10 / −7,5 pp; zor sorularda düzeltme yok). D12 pilotu yapılmadı (ön kontrolde zayıf).
+   - 🔒 Yön kararı: etiket denetimi sonucu tezin ana bulgusu olabilir ("ortak hataların çoğu benchmark gürültüsü"); NLP yöntemlerinin hiçbiri gürültü tabanını aşmadı.
    - 🔒 Lab harcaması ≈ $3,46 / $5: yeni ücretli deney için bütçe artışı gerekebilir.
    - Aşağıdaki 1–2 tamamlandı; 3 (Faz 2) bu bulgular ışığında yeniden değerlendirilecek.
 1. 🔒 Smoke test (kullanıcı onayıyla, < $0.01): her pilot modelde 1–2 B00 çağrısı. Kontrol edilecekler:
