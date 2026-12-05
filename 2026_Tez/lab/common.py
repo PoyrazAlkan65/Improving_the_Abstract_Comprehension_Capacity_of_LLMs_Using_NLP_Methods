@@ -66,14 +66,22 @@ def parse_answer(text: str, letters: str) -> str:
     return "?"
 
 
+def parse_final_answer(text: str, letters: str) -> str:
+    """Düşünce zinciri cevapları için: SON 'Answer: X' eşleşmesi (gerekçedeki 'A)' satırları yanıltmasın)."""
+    text = re.sub(r"<think>.*?</think>", "", text or "", flags=re.S)
+    hits = re.findall(rf"(?i:answer)\s*[\*:_\-]+\s*\**\[?\(?({'[' + letters + ']'})(?![A-Za-z])", text)
+    return hits[-1] if hits else "?"
+
+
 _REFUSAL_RE = re.compile(
     r"\b(I can(?:no|')t|I am unable|I'm unable|I won't|cannot (?:determine|answer)|"
     r"none of the (?:options|candidates)|neither)\b", re.I)
 
 
-def classify_answer(content: str, letters: str, finish_reason: str = None) -> tuple:
-    """(predicted, error_kind). error_kind: ok | refusal | parse_error | length."""
-    pred = parse_answer(content, letters)
+def classify_answer(content: str, letters: str, finish_reason: str = None, final: bool = False) -> tuple:
+    """(predicted, error_kind). error_kind: ok | refusal | parse_error | length.
+    final=True: düşünce zinciri cevabı, son 'Answer:' satırı esas alınır."""
+    pred = parse_final_answer(content, letters) if final else parse_answer(content, letters)
     if pred != "?":
         return pred, "ok"
     if finish_reason == "length" and not (content or "").strip():

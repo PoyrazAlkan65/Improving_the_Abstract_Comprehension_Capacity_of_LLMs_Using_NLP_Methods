@@ -64,6 +64,19 @@ ANNOTATION_NOTE = ("Select the best answer using the original text. "
                    "Treat the annotations as supplementary information.")
 NO_ANNOTATION = "(no annotations found)"
 
+# X01 teşhis koşulu (Faz D): yapılandırılmış düşünce zinciri. Amaç doğruluğu artırmak değil, modelin
+# hangi adımda (öz çıkarımı / seçenek eşleme / karar) hataya düştüğünü görmek.
+COT_INSTRUCTION = (
+    "Reason step by step and write your reasoning in exactly these three sections:\n"
+    "1. Core message: In one or two sentences, state the underlying message or lesson of the {label}, "
+    "abstracting away from its surface details.\n"
+    "2. Option analysis: For each option, in one or two sentences, say whether it matches the core message "
+    "and why. Distinguish a shared underlying structure or lesson from merely shared surface features "
+    "(topic, setting, characters, wording).\n"
+    "3. Decision: State which option fits best and why it beats the closest alternative.\n"
+    "Then end your response with the final answer on its own line, in exactly this format:\n"
+    "Answer: <letter>")
+
 
 def answer_instruction(letters: str) -> str:
     opts = ", ".join(letters[:-1]) + f" or {letters[-1]}"
@@ -93,7 +106,7 @@ def build_prompt(dataset: str, question: str, choices: list, condition: str = "B
                  target: str = "question_only", q_block: str = "", choice_blocks: list = None) -> str:
     """
     condition: 'B00' (baseline) | 'C01' (instruction-only) | 'NLP' (rehber + annotation)
-               | 'NLP_NG' (annotation, rehber cümle yok)
+               | 'NLP_NG' (annotation, rehber cümle yok) | 'COT' (X01 teşhis: yapılandırılmış düşünce zinciri)
     q_block / choice_blocks: yöntemin annotation_block çıktıları (yalnızca NLP koşulunda kullanılır).
     """
     t = TASKS[dataset]
@@ -112,7 +125,10 @@ def build_prompt(dataset: str, question: str, choices: list, condition: str = "B
     if condition in ("NLP", "NLP_NG"):
         sections.append(_annotation_section(dataset, target, q_block, choice_blocks or [""] * len(letters)))
         sections.append(ANNOTATION_NOTE)
-    sections.append(answer_instruction(letters))
+    if condition == "COT":
+        sections.append(COT_INSTRUCTION.format(label=t["text_label"].lower()))
+    else:
+        sections.append(answer_instruction(letters))
     return "\n\n".join(sections) + "\n"
 
 

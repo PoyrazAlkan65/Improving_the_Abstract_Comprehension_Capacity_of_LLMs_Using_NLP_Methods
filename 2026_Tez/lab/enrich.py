@@ -48,6 +48,9 @@ class Enricher:
         elif m.method_id == "C01":
             prompt = build_prompt(ds, text, choices, "C01", target)
             outs = {}
+        elif m.method_id == "X01":
+            prompt = build_prompt(ds, text, choices, "COT", target)
+            outs = {}
         else:
             outs = {}
             q_block, c_blocks = "", None

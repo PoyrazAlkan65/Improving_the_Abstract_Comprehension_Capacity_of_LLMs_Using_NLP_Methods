@@ -26,3 +26,17 @@ Saatler UTC. Her kayıt: ne yapıldı · sonuç · maliyet · onay.
   - **Hipotez desteklenmedi:** rehber cümleyi çıkarmak kaybı gidermiyor; -ng varyantları eşit ya da daha kötü. Kayıp yalnız rehber cümleden gelmiyor.
   - Dikkat: tüm koşullar aynı tek B00 çalıştırmasıyla karşılaştırılıyor ve hepsi negatif. B00 şanslı bir çekilişse (reasoning modellerinde temperature 0 da deterministik değil) bu sistematik negatifliği açıklayabilir. Gürültü tabanını ölçmek için B00 tekrarı (repeat_id=1, 80 çağrı, ~$0.003) önerildi; kullanıcı onayı bekleniyor.
   - Rapor: `docs/reports/phase1_report_P1-20261204-194509.md`. Lab toplam harcama $0.071.
+
+## 2026-12-05
+- **B00 tekrarı / gürültü tabanı** (kullanıcı onayı: "B00 tekrarını çalıştır"). `plan --methods` boş listeyi kabul edecek şekilde düzeltildi (yalnız B00). Deney `P1-20261205-064336`, repeat_id=1, 80 çağrı, hata 0, $0.0050.
+  - B00 #1 → #2: Luna 22→21/40, Nemotron 21→18/40 (2 kesik/parse); toplam %53,8 → %48,8. **Aynı prompt'ta (soru, model) cevaplarının %20'si (16/80) değişti.**
+  - Sonuç: C01 (−6,2), D04/D05 (−5,0), D04-ng/D05-ng farkları gürültü tabanı içinde; "bozuyor" sonucu desteklenmiyor. D09/D10 (−12,5/−13,8) ve D07-rb-ng (−11,2) gürültünün ~2 katı.
+- **Yön değişikliği (kullanıcı):** tüm modellerin çözemediği sorulara odaklan; düşünce zinciriyle hata adımını bul; ortak hatayı telafi eden NLP yöntemi ara.
+- Ücretsiz analiz (`model_responses`, orijinal prompt): 6 modelin tamamının yanlış yaptığı 19 soru (AnaloBench 8, MORABLES 5, ARN 3, BIG-bench 3); doğruluk ≤%20 olan 35 soru. 19 sorunun 14'ünde modeller **aynı yanlış şıkta** birleşiyor (iki çekilişte de).
+- **Faz D (teşhis)** eklendi: koşul `X01` (B00 + yapılandırılmış düşünce zinciri: öz → seçenek analizi → karar; son satır `Answer:`), manifest `phaseD_seed42_v1` = orijinal doğruluğu ≤0,20 olan 35 soru, 6 tez modeli, bütçe $4. Son `Answer:` satırı ayrıştırılır (`parse_final_answer`). Testler 56/56.
+  - Dry-run `PD-20261205-065631`: 210 istek, tahmin $4,33 (bütçe aşımı → çalıştırılmadı). Kalibrasyon `PD-20261205-065646` (bütçe $0,13): 5 çağrı, $0,063 (gerçek maliyet tahminin ~%25–75'i).
+  - Tam çalıştırma `PD-20261205-065740`: 205 yeni çağrı, API hatası 0, $3,31 (Grok-4.7 $1,35). Faz D toplam $3,38; lab toplam ≈ $3,46 / $5.
+  - Sonuç: CoT ile doğruluk 26/210 (%12,4; aynı sorularda orijinal %6,0 — seçim düşük doğruluğa göre yapıldığı için kısmen ortalamaya dönüş). Model: GPT-5.2 6, Grok 6 (3 cevapsız), Llama 5, Opus 4, Gemini 3, R1 2 /35. **210 cevabın 163'ü (%78) orijinaldeki çoğunluk yanlış şıkkıyla aynı** → hata düşünce zinciriyle düzelmiyor, sistematik.
+  - Hata adımı kodlaması (LLM kodlayıcı, insan doğrulaması bekliyor): S5 etiket şüphesi 116, S1 öz yanlış 32, doğru 26, S2 doğru şık yanlış okunmuş 13, S4 sıralama 13, S3 yüzeysel 7, parse 3. Soru düzeyinde etiket şüphesi: evet 19, belirsiz 8, hayır 8. Etiketi sağlam 8 soruda baskın hata S1 (14) ve S4 (12).
+  - Tekrarlayan davranışlar: (1) metinde izlenebilen/kelimesi geçen dersi seçme, kanonik-metaforik dersi reddetme (MORABLES çeldiricileri: based_on_adjectives 33, partial_story 16, injected_adjectives 12); (2) yakın eş anlamlılarda "daha eksiksiz/nedensel" olanı seçme; (3) son kıvrımı/ironiyi (coda) atlayıp ana olay örgüsünden ders çıkarma; (4) hikâyenin açıkça söylediği gerekçe/duyguya eşleme, dönüm cümlesini kaçırma (AnaloBench); (5) ARN'de konu çekimi.
+  - Rapor: `docs/reports/phaseD_diagnosis_PD-20261205-065740.md`. Kodlama verisi: `docs/reports/phaseD_coding/`.

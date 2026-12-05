@@ -25,6 +25,7 @@ QUOTAS = {"1": {"easy": 2, "medium": 4, "hard": 4},
           "2": {"easy": 6, "medium": 12, "hard": 12}}
 FILL_ORDER = {"hard": ["medium", "easy"], "medium": ["hard", "easy"], "easy": ["medium", "hard"]}
 PARENT = {"2": "1", "3": "2"}
+DIAG_MAX_ACC = 0.20     # Faz D (teşhis): mevcut 'original' doğruluğu ≤ %20 olan TÜM sorular
 
 
 def stratum(acc: float) -> str:
@@ -118,6 +119,9 @@ def select(questions: list, baseline: dict, phase: str, seed: int = 42, previous
             new = [q for s in ("easy", "medium", "hard") for q in picked[s]]
         elif phase == "3":
             new = _order(rest, ds, seed)
+        elif phase == "D":
+            new = sorted([q for q in rest if q["_acc"] is not None and q["_acc"] <= DIAG_MAX_ACC],
+                         key=lambda q: q["question_id"])
         else:
             raise ValueError(f"Faz {phase} için örnekleme tanımlı değil (3B/4 yeni sorular gerektirir).")
 

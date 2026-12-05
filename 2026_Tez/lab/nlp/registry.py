@@ -13,6 +13,7 @@ Yeni koşullar:
   D08     Discourse relation tagging
   D09     SRPE (seçici D07-rb + D08)
   D10     Dense annotation kontrolü (filtresiz D07-rb + D08)
+  X01     Teşhis (Faz D): B00 + yapılandırılmış düşünce zinciri (öz → seçenek analizi → karar)
   Dxx-ng  Aynı yöntem, rehber cümle (GUIDANCE) OLMADAN: B00 + annotation bölümü + not.
           Faz 1 bulgusu (C01 < B00) üzerine eklendi; annotation etkisini rehber cümleden ayırır.
 """
@@ -52,6 +53,13 @@ class InstructionOnly(_Control):
     description = "Annotation'lı koşullarla aynı rehber cümleyi içerir, NLP annotation içermez."
 
 
+class CoTDiagnostic(_Control):
+    method_id = "X01"
+    version = "1.0.0"
+    name = "Structured chain-of-thought diagnostic"
+    description = "Teşhis: öz → seçenek analizi → karar; hata adımını görmek için (yöntem değil)."
+
+
 class NoGuidance(PromptEnrichmentMethod):
     """Bir NLP yönteminin rehber cümlesiz prompt varyantı. NLP çıktısı ve önbellek temel yöntemle aynıdır."""
     guidance = False
@@ -75,7 +83,7 @@ class NoGuidance(PromptEnrichmentMethod):
 
 
 METHODS = {m.method_id: m for m in (
-    Baseline(), InstructionOnly(),
+    Baseline(), InstructionOnly(), CoTDiagnostic(),
     WordNetHypernym(), WSDWordNetHypernym(), DependencyRelations(),
     RuleBasedRoleExtractor(), DiscourseRelationTagger(), SRPE(), DenseRelational(),
 )}
@@ -85,6 +93,7 @@ for _b in ("D04", "D05", "D07-rb", "D06", "D08", "D09", "D10"):
 
 NLP_METHODS = ["D08", "D07-rb", "D06", "D04", "D05", "D09", "D10"]   # geliştirme / test önceliği
 CONTROLS = ["B00", "C01"]
+DIAGNOSTICS = ["X01"]
 
 
 def get(method_id: str) -> PromptEnrichmentMethod:

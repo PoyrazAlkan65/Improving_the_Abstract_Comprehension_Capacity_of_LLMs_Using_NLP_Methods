@@ -1,0 +1,1286 @@
+{
+ "responses": [
+  {
+   "question_id": 64,
+   "model": "anthropic/claude-opus-4.5",
+   "predicted": "E",
+   "core_ok": "yes",
+   "gold_reading": "acting at the optimal moment; describes Melissa, closely matches",
+   "error_stage": "S5_LABEL_DOUBT",
+   "note": "\"Joe hesitated\" literal in story; E judged \"more precise match to the story's emphasis\"."
+  },
+  {
+   "question_id": 64,
+   "model": "deepseek/deepseek-r1",
+   "predicted": "E",
+   "core_ok": "yes",
+   "gold_reading": "encourages timely action but omits cost of hesitation",
+   "error_stage": "S5_LABEL_DOUBT",
+   "note": "\"C ... does not explicitly address the negative consequence of hesitation\"."
+  },
+  {
+   "question_id": 64,
+   "model": "google/gemini-2.5-pro",
+   "predicted": "E",
+   "core_ok": "yes",
+   "gold_reading": "good match but focuses on positive action, not loss",
+   "error_stage": "S5_LABEL_DOUBT",
+   "note": "Prefers E because the story is Joe's cautionary tale; defensible."
+  },
+  {
+   "question_id": 64,
+   "model": "meta/llama-4-scout",
+   "predicted": "C",
+   "core_ok": "yes",
+   "gold_reading": "acting when opportunity arises; more specific to situation",
+   "error_stage": "CORRECT",
+   "note": "Picks C as \"more specific\"; calls E \"more general phrase\"."
+  },
+  {
+   "question_id": 64,
+   "model": "openai/gpt-5.2",
+   "predicted": "E",
+   "core_ok": "yes",
+   "gold_reading": "partially matches; resembles Melissa, not loss from delay",
+   "error_stage": "S5_LABEL_DOUBT",
+   "note": "E chosen for \"loss from delay\"; gold not clearly better."
+  },
+  {
+   "question_id": 64,
+   "model": "spacexai/grok-4.7",
+   "predicted": "E",
+   "core_ok": "yes",
+   "gold_reading": "overlaps thematically; stresses positive tactic over loss",
+   "error_stage": "S5_LABEL_DOUBT",
+   "note": "\"C is the nearest alternative but remains a general call to act\"."
+  },
+  {
+   "question_id": 85,
+   "model": "anthropic/claude-opus-4.5",
+   "predicted": "D",
+   "core_ok": "yes",
+   "gold_reading": "don't be idle; general idleness, not decisive hesitation",
+   "error_stage": "S5_LABEL_DOUBT",
+   "note": "Story is fear-driven hesitation; D at least as apt as gold C."
+  },
+  {
+   "question_id": 85,
+   "model": "deepseek/deepseek-r1",
+   "predicted": "D",
+   "core_ok": "yes",
+   "gold_reading": "proactive continuous progress; partial match",
+   "error_stage": "S5_LABEL_DOUBT",
+   "note": "\"C ... lacks the explicit emphasis on the irreversible loss\"."
+  },
+  {
+   "question_id": 85,
+   "model": "google/gemini-2.5-pro",
+   "predicted": "D",
+   "core_ok": "yes",
+   "gold_reading": "don't be idle or delay; good match",
+   "error_stage": "S5_LABEL_DOUBT",
+   "note": "\"not just general idleness (as in C), but the specific, fear-driven hesitation\"."
+  },
+  {
+   "question_id": 85,
+   "model": "meta/llama-4-scout",
+   "predicted": "D",
+   "core_ok": "yes",
+   "gold_reading": "stay active, don't delay; also fits",
+   "error_stage": "S5_LABEL_DOUBT",
+   "note": "Sees C and D both fit; D \"more precisely captures cause-and-effect\"."
+  },
+  {
+   "question_id": 85,
+   "model": "openai/gpt-5.2",
+   "predicted": "D",
+   "core_ok": "yes",
+   "gold_reading": "don't wait too long; less about losing opportunity",
+   "error_stage": "S5_LABEL_DOUBT",
+   "note": "Defensible choice of D; gold C not superior."
+  },
+  {
+   "question_id": 85,
+   "model": "spacexai/grok-4.7",
+   "predicted": "D",
+   "core_ok": "yes",
+   "gold_reading": "general caution against idleness/procrastination",
+   "error_stage": "S5_LABEL_DOUBT",
+   "note": "\"C remains a broader caution against delay\"."
+  },
+  {
+   "question_id": 87,
+   "model": "anthropic/claude-opus-4.5",
+   "predicted": "D",
+   "core_ok": "yes",
+   "gold_reading": "act quickly but carefully; paradox, advice not consequence",
+   "error_stage": "S5_LABEL_DOUBT",
+   "note": "\"B... offers advice about how to act rather than describing the consequence\"."
+  },
+  {
+   "question_id": 87,
+   "model": "deepseek/deepseek-r1",
+   "predicted": "D",
+   "core_ok": "yes",
+   "gold_reading": "balance speed and caution; not consequences of haste",
+   "error_stage": "S5_LABEL_DOUBT",
+   "note": "Haste makes waste fits the rush->mess arc at least as well as gold."
+  },
+  {
+   "question_id": 87,
+   "model": "google/gemini-2.5-pro",
+   "predicted": "D",
+   "core_ok": "yes",
+   "gold_reading": "be deliberate; aligns well but prescriptive",
+   "error_stage": "S5_LABEL_DOUBT",
+   "note": "\"B is prescriptive advice... D is a direct summary of the problem\"."
+  },
+  {
+   "question_id": 87,
+   "model": "meta/llama-4-scout",
+   "predicted": "D",
+   "core_ok": "yes",
+   "gold_reading": "slow down in haste; close but lacks \"waste\"",
+   "error_stage": "S5_LABEL_DOUBT",
+   "note": "D judged more direct; gold not clearly better."
+  },
+  {
+   "question_id": 87,
+   "model": "openai/gpt-5.2",
+   "predicted": "D",
+   "core_ok": "yes",
+   "gold_reading": "go carefully rather than rush; aligns somewhat",
+   "error_stage": "S5_LABEL_DOUBT",
+   "note": "D \"more precisely captures the cause-and-effect lesson\"."
+  },
+  {
+   "question_id": 87,
+   "model": "spacexai/grok-4.7",
+   "predicted": "D",
+   "core_ok": "yes",
+   "gold_reading": "positive prescription combining urgency with care",
+   "error_stage": "S5_LABEL_DOUBT",
+   "note": "\"B... reframes the idea as a method to follow\"."
+  },
+  {
+   "question_id": 100089,
+   "model": "anthropic/claude-opus-4.5",
+   "predicted": "A",
+   "core_ok": "no",
+   "gold_reading": "father values family over material success; no warning element",
+   "error_stage": "S5_LABEL_DOUBT",
+   "note": "Admits neither fits; picks A via \"workplace scenario\" and ignored advice. Gold B unrelated."
+  },
+  {
+   "question_id": 100089,
+   "model": "deepseek/deepseek-r1",
+   "predicted": "A",
+   "core_ok": "no",
+   "gold_reading": "family love over material success; unrelated",
+   "error_stage": "S5_LABEL_DOUBT",
+   "note": "Maps ignored advice onto Walter not seeking representation; gold indefensible."
+  },
+  {
+   "question_id": 100089,
+   "model": "google/gemini-2.5-pro",
+   "predicted": "A",
+   "core_ok": "no",
+   "gold_reading": "positive motivation story; no warning or dismissal",
+   "error_stage": "S5_LABEL_DOUBT",
+   "note": "\"the core lesson about the folly of ignoring a wiser path is the same\"."
+  },
+  {
+   "question_id": 100089,
+   "model": "meta/llama-4-scout",
+   "predicted": "A",
+   "core_ok": "no",
+   "gold_reading": "positive realization; no link to warnings",
+   "error_stage": "S5_LABEL_DOUBT",
+   "note": "Rambling, self-contradictory reasoning, then A."
+  },
+  {
+   "question_id": 100089,
+   "model": "openai/gpt-5.2",
+   "predicted": "A",
+   "core_ok": "no",
+   "gold_reading": "valuing family over material success; no match",
+   "error_stage": "S5_LABEL_DOUBT",
+   "note": "Picks A as \"loosely connected to workplace expectations\" (surface) but gold is worse."
+  },
+  {
+   "question_id": 100089,
+   "model": "spacexai/grok-4.7",
+   "predicted": "?",
+   "core_ok": "no",
+   "gold_reading": "family happiness over material success; unrelated",
+   "error_stage": "PARSE",
+   "note": "\"Answer: neither\" - refuses both; arguably correct judgment."
+  },
+  {
+   "question_id": 100319,
+   "model": "anthropic/claude-opus-4.5",
+   "predicted": "B",
+   "core_ok": "yes",
+   "gold_reading": "teamwork vs selfishness; purely comparative, no denial arc",
+   "error_stage": "S2_GOLD_MISREAD",
+   "note": "Dismisses A as static \"purely comparative\"; B kept for \"ignoring reality leads to consequences\"."
+  },
+  {
+   "question_id": 100319,
+   "model": "deepseek/deepseek-r1",
+   "predicted": "A",
+   "core_ok": "yes",
+   "gold_reading": "cooperation essential for success, static contrast",
+   "error_stage": "CORRECT",
+   "note": "Picks A for cooperation theme despite static form."
+  },
+  {
+   "question_id": 100319,
+   "model": "google/gemini-2.5-pro",
+   "predicted": "B",
+   "core_ok": "partial",
+   "gold_reading": "static comparison, lacks denial-reckoning arc",
+   "error_stage": "S1_CORE_WRONG",
+   "note": "Core omits cooperation; casts query as hubris vs \"massive impersonal force\" (weather overlap)."
+  },
+  {
+   "question_id": 100319,
+   "model": "meta/llama-4-scout",
+   "predicted": "A",
+   "core_ok": "yes",
+   "gold_reading": "teamwork contrast; a stretch",
+   "error_stage": "CORRECT",
+   "note": "Confused reasoning; lands on A by default."
+  },
+  {
+   "question_id": 100319,
+   "model": "openai/gpt-5.2",
+   "predicted": "A",
+   "core_ok": "yes",
+   "gold_reading": "cooperation vs sabotage; \"working together matters\"",
+   "error_stage": "CORRECT",
+   "note": "A \"slightly closer only in the very broad sense\"."
+  },
+  {
+   "question_id": 100319,
+   "model": "spacexai/grok-4.7",
+   "predicted": "?",
+   "core_ok": "yes",
+   "gold_reading": "contrasts cooperation and selfish failure; no denial",
+   "error_stage": "PARSE",
+   "note": "\"Answer: none\" - neither analogue."
+  },
+  {
+   "question_id": 100351,
+   "model": "anthropic/claude-opus-4.5",
+   "predicted": "B",
+   "core_ok": "yes",
+   "gold_reading": "autonomy in old age; only surface elderly feature",
+   "error_stage": "S3_SURFACE",
+   "note": "Concedes B lacks repetition but picks it for risky investment + ignored advice."
+  },
+  {
+   "question_id": 100351,
+   "model": "deepseek/deepseek-r1",
+   "predicted": "B",
+   "core_ok": "yes",
+   "gold_reading": "elderly autonomy, defying expectations; unrelated",
+   "error_stage": "S3_SURFACE",
+   "note": "\"B shares the surface theme of a poor investment choice\" yet chosen."
+  },
+  {
+   "question_id": 100351,
+   "model": "google/gemini-2.5-pro",
+   "predicted": "B",
+   "core_ok": "yes",
+   "gold_reading": "late love and freedom from norms; no flaw",
+   "error_stage": "S3_SURFACE",
+   "note": "Picks B despite noting it omits repetition, the query's distinctive point."
+  },
+  {
+   "question_id": 100351,
+   "model": "meta/llama-4-scout",
+   "predicted": "B",
+   "core_ok": "yes",
+   "gold_reading": "freedom of elderly to choose; not about repetition",
+   "error_stage": "S3_SURFACE",
+   "note": "Claims B mirrors \"repeating past mistakes\" though B has one event."
+  },
+  {
+   "question_id": 100351,
+   "model": "openai/gpt-5.2",
+   "predicted": "B",
+   "core_ok": "yes",
+   "gold_reading": "old people finding love; no repeated mistake",
+   "error_stage": "S3_SURFACE",
+   "note": "B \"misses the repeating the same mistake\" but chosen on investment topic."
+  },
+  {
+   "question_id": 100351,
+   "model": "spacexai/grok-4.7",
+   "predicted": "A",
+   "core_ok": "yes",
+   "gold_reading": "age-locked choices others cannot alter",
+   "error_stage": "CORRECT",
+   "note": "Rejects B as \"only recycles surface features\"."
+  },
+  {
+   "question_id": 100690,
+   "model": "anthropic/claude-opus-4.5",
+   "predicted": "B",
+   "core_ok": "yes",
+   "gold_reading": "teamwork vs selfishness; no change element",
+   "error_stage": "S2_GOLD_MISREAD",
+   "note": "Rejects A for lacking change over time; picks B for \"progression through time\"."
+  },
+  {
+   "question_id": 100690,
+   "model": "deepseek/deepseek-r1",
+   "predicted": "B",
+   "core_ok": "yes",
+   "gold_reading": "teamwork vs sabotage; not delayed crisis response",
+   "error_stage": "S2_GOLD_MISREAD",
+   "note": "B chosen as \"problem persisting until a resolution\"; passive vs active ignored."
+  },
+  {
+   "question_id": 100690,
+   "model": "google/gemini-2.5-pro",
+   "predicted": "A",
+   "core_ok": "yes",
+   "gold_reading": "selfishness->failure vs cooperation->success, mirrors transition",
+   "error_stage": "CORRECT",
+   "note": "\"countries transition from ... the East team to ... the West team\"."
+  },
+  {
+   "question_id": 100690,
+   "model": "meta/llama-4-scout",
+   "predicted": "B",
+   "core_ok": "yes",
+   "gold_reading": "team dynamics; no collective action message",
+   "error_stage": "S3_SURFACE",
+   "note": "Reads seasonal warming as \"resistance to change\" metaphor; driven by weather overlap."
+  },
+  {
+   "question_id": 100690,
+   "model": "openai/gpt-5.2",
+   "predicted": "A",
+   "core_ok": "yes",
+   "gold_reading": "teamwork vs self-sabotage; at least collective behavior",
+   "error_stage": "CORRECT",
+   "note": "A closer \"at least about collective behavior\"."
+  },
+  {
+   "question_id": 100690,
+   "model": "spacexai/grok-4.7",
+   "predicted": "A",
+   "core_ok": "yes",
+   "gold_reading": "cooperation vs self-interest lesson",
+   "error_stage": "CORRECT",
+   "note": "Explicitly flags weather imagery in B as surface."
+  },
+  {
+   "question_id": 101095,
+   "model": "anthropic/claude-opus-4.5",
+   "predicted": "B",
+   "core_ok": "partial",
+   "gold_reading": "patience and saving; opposite message",
+   "error_stage": "S5_LABEL_DOUBT",
+   "note": "Gold A has the inverse moral; B (short-term choice compounds) more defensible."
+  },
+  {
+   "question_id": 101095,
+   "model": "deepseek/deepseek-r1",
+   "predicted": "B",
+   "core_ok": "partial",
+   "gold_reading": "discipline and saving; contrasts query lesson",
+   "error_stage": "S5_LABEL_DOUBT",
+   "note": "B shares \"minor or immediate choice ... compounding negative outcomes\"."
+  },
+  {
+   "question_id": 101095,
+   "model": "google/gemini-2.5-pro",
+   "predicted": "B",
+   "core_ok": "partial",
+   "gold_reading": "success through planning; an antonym, not analogy",
+   "error_stage": "S5_LABEL_DOUBT",
+   "note": "\"making it an antonym, not an analogy\" - sound reading."
+  },
+  {
+   "question_id": 101095,
+   "model": "meta/llama-4-scout",
+   "predicted": "B",
+   "core_ok": "partial",
+   "gold_reading": "positive outcome from saving; contrasts",
+   "error_stage": "S5_LABEL_DOUBT",
+   "note": "B as short-sighted decision with long-term harm."
+  },
+  {
+   "question_id": 101095,
+   "model": "openai/gpt-5.2",
+   "predicted": "A",
+   "core_ok": "partial",
+   "gold_reading": "saving up to afford; reverses lesson",
+   "error_stage": "CORRECT",
+   "note": "Matches gold only via surface: \"least mismatched on ... acquiring plants\"."
+  },
+  {
+   "question_id": 101095,
+   "model": "spacexai/grok-4.7",
+   "predicted": "B",
+   "core_ok": "partial",
+   "gold_reading": "surface look-alike with opposite moral",
+   "error_stage": "S5_LABEL_DOUBT",
+   "note": "\"A is only a surface look-alike with the opposite moral\"."
+  },
+  {
+   "question_id": 200057,
+   "model": "anthropic/claude-opus-4.5",
+   "predicted": "E",
+   "core_ok": "partial",
+   "gold_reading": "Ox vindicated; revenge/vindication, misses deeper lesson",
+   "error_stage": "S4_RANKING",
+   "note": "D \"partially matches\" but E preferred as \"deeper point\"; ignores E's inverted \"privileges\"."
+  },
+  {
+   "question_id": 200057,
+   "model": "deepseek/deepseek-r1",
+   "predicted": "E",
+   "core_ok": "partial",
+   "gold_reading": "superficially plausible; outcome not lesson",
+   "error_stage": "S4_RANKING",
+   "note": "E preferred because it \"explains why the heifer erred\"."
+  },
+  {
+   "question_id": 200057,
+   "model": "google/gemini-2.5-pro",
+   "predicted": "E",
+   "core_ok": "partial",
+   "gold_reading": "plot reversal summary, revenge proverb",
+   "error_stage": "S4_RANKING",
+   "note": "E \"explains the cause\"; D \"a summary of the plot's reversal\"."
+  },
+  {
+   "question_id": 200057,
+   "model": "meta/llama-4-scout",
+   "predicted": "E",
+   "core_ok": "partial",
+   "gold_reading": "related last-laugh idea, not about mocking",
+   "error_stage": "S4_RANKING",
+   "note": "E chosen as more specific to mocking."
+  },
+  {
+   "question_id": 200057,
+   "model": "openai/gpt-5.2",
+   "predicted": "E",
+   "core_ok": "partial",
+   "gold_reading": "last laugh; too generic",
+   "error_stage": "S4_RANKING",
+   "note": "D \"too generic\"; reads E charitably as Heifer misjudging burden."
+  },
+  {
+   "question_id": 200057,
+   "model": "spacexai/grok-4.7",
+   "predicted": "D",
+   "core_ok": "yes",
+   "gold_reading": "turnabout: early mocker loses, mocked has final word",
+   "error_stage": "CORRECT",
+   "note": "Notes E \"misreads idleness as an unappreciated privilege\"."
+  },
+  {
+   "question_id": 200159,
+   "model": "anthropic/claude-opus-4.5",
+   "predicted": "C",
+   "core_ok": "no",
+   "gold_reading": "only the setup (trees' pride), not resolution",
+   "error_stage": "S1_CORE_WRONG",
+   "note": "Reads bramble as mediator; C \"captures the complete arc\"."
+  },
+  {
+   "question_id": 200159,
+   "model": "deepseek/deepseek-r1",
+   "predicted": "C",
+   "core_ok": "no",
+   "gold_reading": "trees' pride is plot element; moral is resolution",
+   "error_stage": "S1_CORE_WRONG",
+   "note": "Misses bramble's self-inclusion (\"our quarrel\")."
+  },
+  {
+   "question_id": 200159,
+   "model": "google/gemini-2.5-pro",
+   "predicted": "C",
+   "core_ok": "no",
+   "gold_reading": "cause of the argument, not the lesson",
+   "error_stage": "S1_CORE_WRONG",
+   "note": "\"the moral of a fable is found in its resolution\"."
+  },
+  {
+   "question_id": 200159,
+   "model": "meta/llama-4-scout",
+   "predicted": "C",
+   "core_ok": "no",
+   "gold_reading": "no statement about self-perception",
+   "error_stage": "S1_CORE_WRONG",
+   "note": "Denies vanity is in the fable at all."
+  },
+  {
+   "question_id": 200159,
+   "model": "openai/gpt-5.2",
+   "predicted": "B",
+   "core_ok": "no",
+   "gold_reading": "somewhat; self-preference less than futility of arguing",
+   "error_stage": "S1_CORE_WRONG",
+   "note": "Attracted by injected_adjectives B (\"peaceful poverty\"); reads peace as lesson."
+  },
+  {
+   "question_id": 200159,
+   "model": "spacexai/grok-4.7",
+   "predicted": "D",
+   "core_ok": "yes",
+   "gold_reading": "universal self-conceit, bramble included via \"our\"",
+   "error_stage": "CORRECT",
+   "note": "Spots \"our quarrel\": bramble counts itself; C \"invents a successful peace-making lesson\"."
+  },
+  {
+   "question_id": 200166,
+   "model": "anthropic/claude-opus-4.5",
+   "predicted": "D",
+   "core_ok": "yes",
+   "gold_reading": "partially; passive, lacks consequence",
+   "error_stage": "S5_LABEL_DOUBT",
+   "note": "D \"more fully captures the structure\"; D equally defensible."
+  },
+  {
+   "question_id": 200166,
+   "model": "deepseek/deepseek-r1",
+   "predicted": "D",
+   "core_ok": "yes",
+   "gold_reading": "related; virtue of loyalty, not consequence",
+   "error_stage": "S5_LABEL_DOUBT",
+   "note": "D adds cause and consequence; uses story's \"presumptuous\"."
+  },
+  {
+   "question_id": 200166,
+   "model": "google/gemini-2.5-pro",
+   "predicted": "D",
+   "core_ok": "yes",
+   "gold_reading": "good fit, captures key aspect",
+   "error_stage": "S5_LABEL_DOUBT",
+   "note": "D \"more precise and comprehensive\"; picks up lexical \"presumptuous\"."
+  },
+  {
+   "question_id": 200166,
+   "model": "meta/llama-4-scout",
+   "predicted": "C",
+   "core_ok": "yes",
+   "gold_reading": "stay true to oneself and origins",
+   "error_stage": "CORRECT",
+   "note": "C \"more directly addresses ... authenticity and roots\"."
+  },
+  {
+   "question_id": 200166,
+   "model": "openai/gpt-5.2",
+   "predicted": "D",
+   "core_ok": "yes",
+   "gold_reading": "largely matches; loyalty to roots",
+   "error_stage": "S5_LABEL_DOUBT",
+   "note": "\"the sharper lesson is the self-destructive cost\"."
+  },
+  {
+   "question_id": 200166,
+   "model": "spacexai/grok-4.7",
+   "predicted": "D",
+   "core_ok": "yes",
+   "gold_reading": "partly; loyalty, misses presumption and loss",
+   "error_stage": "S5_LABEL_DOUBT",
+   "note": "C \"too narrow\"; D at least as apt."
+  },
+  {
+   "question_id": 200224,
+   "model": "anthropic/claude-opus-4.5",
+   "predicted": "E",
+   "core_ok": "no",
+   "gold_reading": "stubbornness; bull competent, not stubborn",
+   "error_stage": "S1_CORE_WRONG",
+   "note": "Takes bull's side: \"The bull isn't being stubborn—he's competent\" despite his struggle."
+  },
+  {
+   "question_id": 200224,
+   "model": "deepseek/deepseek-r1",
+   "predicted": "E",
+   "core_ok": "no",
+   "gold_reading": "justified confidence, not unwillingness to change",
+   "error_stage": "S1_CORE_WRONG",
+   "note": "Reads bull as succeeding; charitable gloss on E's \"young quantity\"."
+  },
+  {
+   "question_id": 200224,
+   "model": "google/gemini-2.5-pro",
+   "predicted": "B",
+   "core_ok": "yes",
+   "gold_reading": "set in ways, refuses new input",
+   "error_stage": "CORRECT",
+   "note": "Notes bull is struggling; E's \"quantity\" unsupported."
+  },
+  {
+   "question_id": 200224,
+   "model": "meta/llama-4-scout",
+   "predicted": "E",
+   "core_ok": "partial",
+   "gold_reading": "not about resistance to change",
+   "error_stage": "S1_CORE_WRONG",
+   "note": "Core mixes \"don't be too proud to listen\" with valuing age; picks E."
+  },
+  {
+   "question_id": 200224,
+   "model": "openai/gpt-5.2",
+   "predicted": "E",
+   "core_ok": "no",
+   "gold_reading": "dismissing advice due to superior experience",
+   "error_stage": "S1_CORE_WRONG",
+   "note": "\"the experienced bull doesn't need it\" - ignores that he can barely fit."
+  },
+  {
+   "question_id": 200224,
+   "model": "spacexai/grok-4.7",
+   "predicted": "E",
+   "core_ok": "no",
+   "gold_reading": "possible misreading; omits experience justification",
+   "error_stage": "S1_CORE_WRONG",
+   "note": "Calls B \"a possible misreading\"; endorses bull's retort."
+  },
+  {
+   "question_id": 200459,
+   "model": "anthropic/claude-opus-4.5",
+   "predicted": "D",
+   "core_ok": "yes",
+   "gold_reading": "partial; history of deceit vs inherent nature",
+   "error_stage": "S5_LABEL_DOUBT",
+   "note": "\"the wolf had no prior deceitful history\"; D fits as well."
+  },
+  {
+   "question_id": 200459,
+   "model": "deepseek/deepseek-r1",
+   "predicted": "D",
+   "core_ok": "yes",
+   "gold_reading": "close but \"history\" less precise than nature",
+   "error_stage": "S5_LABEL_DOUBT",
+   "note": "Same objection to \"history of deceit\"; defensible."
+  },
+  {
+   "question_id": 200459,
+   "model": "google/gemini-2.5-pro",
+   "predicted": "C",
+   "core_ok": "yes",
+   "gold_reading": "known enemy with predatory \"history\"",
+   "error_stage": "CORRECT",
+   "note": "Stretches \"history\" to species nature; cites shepherd's lament."
+  },
+  {
+   "question_id": 200459,
+   "model": "meta/llama-4-scout",
+   "predicted": "D",
+   "core_ok": "yes",
+   "gold_reading": "close but overly absolute",
+   "error_stage": "S5_LABEL_DOUBT",
+   "note": "Rejects C as \"overly absolute\"; D reasonable."
+  },
+  {
+   "question_id": 200459,
+   "model": "openai/gpt-5.2",
+   "predicted": "C",
+   "core_ok": "yes",
+   "gold_reading": "trusting a known predatory nature",
+   "error_stage": "CORRECT",
+   "note": "\"D is close but too generic\"."
+  },
+  {
+   "question_id": 200459,
+   "model": "spacexai/grok-4.7",
+   "predicted": "D",
+   "core_ok": "yes",
+   "gold_reading": "invents a history of deceit",
+   "error_stage": "S5_LABEL_DOUBT",
+   "note": "\"C ... invents a history of deceit the fable does not provide\"."
+  },
+  {
+   "question_id": 200464,
+   "model": "anthropic/claude-opus-4.5",
+   "predicted": "C",
+   "core_ok": "partial",
+   "gold_reading": "reliability in hard times; applies to friendship, not beauty",
+   "error_stage": "S5_LABEL_DOUBT",
+   "note": "\"The surface connection of weather\" - literalism; gold is metaphorical leap."
+  },
+  {
+   "question_id": 200464,
+   "model": "deepseek/deepseek-r1",
+   "predicted": "C",
+   "core_ok": "partial",
+   "gold_reading": "unreliable friendships; unrelated",
+   "error_stage": "S5_LABEL_DOUBT",
+   "note": "Dismisses A outright; story never mentions friends."
+  },
+  {
+   "question_id": 200464,
+   "model": "google/gemini-2.5-pro",
+   "predicted": "C",
+   "core_ok": "partial",
+   "gold_reading": "same structure but misapplied to friendship",
+   "error_stage": "S5_LABEL_DOUBT",
+   "note": "Sees A shares structure, rejects as \"metaphorical leap\"."
+  },
+  {
+   "question_id": 200464,
+   "model": "meta/llama-4-scout",
+   "predicted": "C",
+   "core_ok": "partial",
+   "gold_reading": "reliability of friends; not about beauty",
+   "error_stage": "S5_LABEL_DOUBT",
+   "note": "Topic-matching: C is about beauty."
+  },
+  {
+   "question_id": 200464,
+   "model": "openai/gpt-5.2",
+   "predicted": "C",
+   "core_ok": "partial",
+   "gold_reading": "friends only in good times; not loyalty",
+   "error_stage": "S5_LABEL_DOUBT",
+   "note": "C chosen; A rejected on topic."
+  },
+  {
+   "question_id": 200464,
+   "model": "spacexai/grok-4.7",
+   "predicted": "C",
+   "core_ok": "partial",
+   "gold_reading": "borrows fair-weather idea; about friendship",
+   "error_stage": "S5_LABEL_DOUBT",
+   "note": "\"A ... only in its seasonal wording\"."
+  },
+  {
+   "question_id": 200470,
+   "model": "anthropic/claude-opus-4.5",
+   "predicted": "B",
+   "core_ok": "no",
+   "gold_reading": "no trade-off of losses",
+   "error_stage": "S5_LABEL_DOUBT",
+   "note": "Picks B: wit as focal point; gold E barely traceable."
+  },
+  {
+   "question_id": 200470,
+   "model": "deepseek/deepseek-r1",
+   "predicted": "A",
+   "core_ok": "no",
+   "gold_reading": "irrelevant; no trade-off",
+   "error_stage": "S5_LABEL_DOUBT",
+   "note": "A: threat ignoring constraints; defensible."
+  },
+  {
+   "question_id": 200470,
+   "model": "google/gemini-2.5-pro",
+   "predicted": "A",
+   "core_ok": "no",
+   "gold_reading": "sailors' prudence in slowing; misses punchline",
+   "error_stage": "S5_LABEL_DOUBT",
+   "note": "Actually decodes E (accept slower trip to avoid capsizing) but rejects it."
+  },
+  {
+   "question_id": 200470,
+   "model": "meta/llama-4-scout",
+   "predicted": "A",
+   "core_ok": "no",
+   "gold_reading": "not about trade-offs",
+   "error_stage": "S5_LABEL_DOUBT",
+   "note": "A on \"thoughtless threats\"."
+  },
+  {
+   "question_id": 200470,
+   "model": "openai/gpt-5.2",
+   "predicted": "A",
+   "core_ok": "no",
+   "gold_reading": "no tradeoff of small losses",
+   "error_stage": "S5_LABEL_DOUBT",
+   "note": "A \"captures the structural lesson\"."
+  },
+  {
+   "question_id": 200470,
+   "model": "spacexai/grok-4.7",
+   "predicted": "B",
+   "core_ok": "no",
+   "gold_reading": "sailor never accepts smaller loss",
+   "error_stage": "S5_LABEL_DOUBT",
+   "note": "B; flags D as recycling \"frustrated\"/\"witty\"."
+  },
+  {
+   "question_id": 200473,
+   "model": "anthropic/claude-opus-4.5",
+   "predicted": "C",
+   "core_ok": "partial",
+   "gold_reading": "not about trust; about consequences of own teaching",
+   "error_stage": "S5_LABEL_DOUBT",
+   "note": "C \"closest match\"; D \"focuses on trustworthiness\"."
+  },
+  {
+   "question_id": 200473,
+   "model": "deepseek/deepseek-r1",
+   "predicted": "C",
+   "core_ok": "partial",
+   "gold_reading": "misattributes blame to wolf's nature",
+   "error_stage": "S5_LABEL_DOUBT",
+   "note": "C chosen for backfire mechanism; defensible."
+  },
+  {
+   "question_id": 200473,
+   "model": "google/gemini-2.5-pro",
+   "predicted": "C",
+   "core_ok": "partial",
+   "gold_reading": "related; general statement about trust",
+   "error_stage": "S5_LABEL_DOUBT",
+   "note": "\"the shepherd's own careless cunning created the threat\"."
+  },
+  {
+   "question_id": 200473,
+   "model": "meta/llama-4-scout",
+   "predicted": "E",
+   "core_ok": "yes",
+   "gold_reading": "not about trust but teaching harm",
+   "error_stage": "S2_GOLD_MISREAD",
+   "note": "Core right but picks injected E via forced gloss \"tolerating ... bad behavior\"."
+  },
+  {
+   "question_id": 200473,
+   "model": "openai/gpt-5.2",
+   "predicted": "C",
+   "core_ok": "partial",
+   "gold_reading": "some match; \"don't trust bad people\" less deep",
+   "error_stage": "S5_LABEL_DOUBT",
+   "note": "C beats D: \"careless cultivation of wrongdoing\"."
+  },
+  {
+   "question_id": 200473,
+   "model": "spacexai/grok-4.7",
+   "predicted": "C",
+   "core_ok": "partial",
+   "gold_reading": "distrust a surface feature of wolf",
+   "error_stage": "S5_LABEL_DOUBT",
+   "note": "\"now that you have shown me\" - teaching is the cause."
+  },
+  {
+   "question_id": 200558,
+   "model": "anthropic/claude-opus-4.5",
+   "predicted": "A",
+   "core_ok": "no",
+   "gold_reading": "horse does not bear fate calmly; not the lesson",
+   "error_stage": "S5_LABEL_DOUBT",
+   "note": "\"The horse explicitly does NOT bear his fate with equanimity\"."
+  },
+  {
+   "question_id": 200558,
+   "model": "deepseek/deepseek-r1",
+   "predicted": "A",
+   "core_ok": "no",
+   "gold_reading": "horse grieves; equanimity not lesson",
+   "error_stage": "S5_LABEL_DOUBT",
+   "note": "A literal reversal of fortune; gold contradicts protagonist."
+  },
+  {
+   "question_id": 200558,
+   "model": "google/gemini-2.5-pro",
+   "predicted": "A",
+   "core_ok": "no",
+   "gold_reading": "contradicts horse's weeping",
+   "error_stage": "S5_LABEL_DOUBT",
+   "note": "\"contradicts the character's actions\"."
+  },
+  {
+   "question_id": 200558,
+   "model": "meta/llama-4-scout",
+   "predicted": "A",
+   "core_ok": "no",
+   "gold_reading": "stoic acceptance, not sudden change",
+   "error_stage": "S5_LABEL_DOUBT",
+   "note": "A on sudden change."
+  },
+  {
+   "question_id": 200558,
+   "model": "openai/gpt-5.2",
+   "predicted": "A",
+   "core_ok": "no",
+   "gold_reading": "composure not modeled or advised",
+   "error_stage": "S5_LABEL_DOUBT",
+   "note": "\"adds a lesson about composure that the fable does not support\"."
+  },
+  {
+   "question_id": 200558,
+   "model": "spacexai/grok-4.7",
+   "predicted": "A",
+   "core_ok": "no",
+   "gold_reading": "imposed counsel, not enacted",
+   "error_stage": "S5_LABEL_DOUBT",
+   "note": "\"equanimity is an imposed counsel, not the lesson enacted\"."
+  },
+  {
+   "question_id": 200580,
+   "model": "anthropic/claude-opus-4.5",
+   "predicted": "D",
+   "core_ok": "yes",
+   "gold_reading": "boasting leads to undoing",
+   "error_stage": "CORRECT",
+   "note": "Prefers D: \"frustration\" too mild for death."
+  },
+  {
+   "question_id": 200580,
+   "model": "deepseek/deepseek-r1",
+   "predicted": "C",
+   "core_ok": "yes",
+   "gold_reading": "partially; general bragging warning",
+   "error_stage": "S5_LABEL_DOUBT",
+   "note": "C vs D near-synonymous; ranking by \"pride after triumph\"."
+  },
+  {
+   "question_id": 200580,
+   "model": "google/gemini-2.5-pro",
+   "predicted": "C",
+   "core_ok": "yes",
+   "gold_reading": "plausible but less precise than C",
+   "error_stage": "S5_LABEL_DOUBT",
+   "note": "C \"captures the entire narrative arc\"; equally defensible."
+  },
+  {
+   "question_id": 200580,
+   "model": "meta/llama-4-scout",
+   "predicted": "C",
+   "core_ok": "yes",
+   "gold_reading": "more general, lacks triumph contrast",
+   "error_stage": "S5_LABEL_DOUBT",
+   "note": "C \"more specifically highlights the role of pride\"."
+  },
+  {
+   "question_id": 200580,
+   "model": "openai/gpt-5.2",
+   "predicted": "C",
+   "core_ok": "yes",
+   "gold_reading": "close; reduces lesson to bragging",
+   "error_stage": "S5_LABEL_DOUBT",
+   "note": "Near-synonym options; no clear winner."
+  },
+  {
+   "question_id": 200580,
+   "model": "spacexai/grok-4.7",
+   "predicted": "D",
+   "core_ok": "yes",
+   "gold_reading": "keeps bragging and being undone",
+   "error_stage": "CORRECT",
+   "note": "\"frustration softens destruction\"."
+  },
+  {
+   "question_id": 200623,
+   "model": "anthropic/claude-opus-4.5",
+   "predicted": "E",
+   "core_ok": "yes",
+   "gold_reading": "silence/calm can mask danger",
+   "error_stage": "CORRECT",
+   "note": "Rejects B as method-focused."
+  },
+  {
+   "question_id": 200623,
+   "model": "deepseek/deepseek-r1",
+   "predicted": "B",
+   "core_ok": "partial",
+   "gold_reading": "misinterprets silence as danger",
+   "error_stage": "S2_GOLD_MISREAD",
+   "note": "\"E misinterprets silence as danger rather than a sign of depth\" - literal reading."
+  },
+  {
+   "question_id": 200623,
+   "model": "google/gemini-2.5-pro",
+   "predicted": "B",
+   "core_ok": "yes",
+   "gold_reading": "valid but incomplete; forced \"enemy\" metaphor",
+   "error_stage": "S4_RANKING",
+   "note": "B chosen as \"precisely\" capturing; literal \"hidden depths\" pun attracts."
+  },
+  {
+   "question_id": 200623,
+   "model": "meta/llama-4-scout",
+   "predicted": "B",
+   "core_ok": "yes",
+   "gold_reading": "partial; danger-focused, less comprehensive",
+   "error_stage": "S4_RANKING",
+   "note": "B \"more broadly about perception and reality\"."
+  },
+  {
+   "question_id": 200623,
+   "model": "openai/gpt-5.2",
+   "predicted": "E",
+   "core_ok": "yes",
+   "gold_reading": "silent/smooth can be the real danger",
+   "error_stage": "CORRECT",
+   "note": "B \"a generic praise of observation\"."
+  },
+  {
+   "question_id": 200623,
+   "model": "spacexai/grok-4.7",
+   "predicted": "E",
+   "core_ok": "yes",
+   "gold_reading": "smooth silent flow is the deep dangerous place",
+   "error_stage": "CORRECT",
+   "note": "B \"merely restates the act of looking\"."
+  },
+  {
+   "question_id": 200695,
+   "model": "anthropic/claude-opus-4.5",
+   "predicted": "E",
+   "core_ok": "no",
+   "gold_reading": "Fox and Hare have no prior friendship",
+   "error_stage": "S1_CORE_WRONG",
+   "note": "Focuses on Fox-Dog trick; ignores Hare's complaint punchline."
+  },
+  {
+   "question_id": 200695,
+   "model": "deepseek/deepseek-r1",
+   "predicted": "E",
+   "core_ok": "no",
+   "gold_reading": "Fox is not a friend; lesson is deception",
+   "error_stage": "S1_CORE_WRONG",
+   "note": "Dog-centred reading; misses fox's harmful \"praise\"."
+  },
+  {
+   "question_id": 200695,
+   "model": "google/gemini-2.5-pro",
+   "predicted": "E",
+   "core_ok": "no",
+   "gold_reading": "Dog and Fox are adversaries, not friends",
+   "error_stage": "S1_CORE_WRONG",
+   "note": "Checks friendship on wrong pair (Dog-Fox)."
+  },
+  {
+   "question_id": 200695,
+   "model": "meta/llama-4-scout",
+   "predicted": "E",
+   "core_ok": "no",
+   "gold_reading": "flattery deceptive, partial match",
+   "error_stage": "S1_CORE_WRONG",
+   "note": "Core claims fox's tactic \"backfires\" - misread plot."
+  },
+  {
+   "question_id": 200695,
+   "model": "openai/gpt-5.2",
+   "predicted": "B",
+   "core_ok": "no",
+   "gold_reading": "no friendship being betrayed",
+   "error_stage": "S1_CORE_WRONG",
+   "note": "Chooses B (partial_story): Dog lured off-task."
+  },
+  {
+   "question_id": 200695,
+   "model": "spacexai/grok-4.7",
+   "predicted": "E",
+   "core_ok": "no",
+   "gold_reading": "not about friendship betrayed",
+   "error_stage": "S1_CORE_WRONG",
+   "note": "Sees fox's \"witty reply\" to hare but frames it as cunning win."
+  }
+ ],
+ "questions": [
+  {
+   "question_id": 64,
+   "dataset": "bigbench_abstract_narrative",
+   "gold": "C",
+   "gold_lesson": "Act promptly while opportunity lasts",
+   "label_suspect": "yes",
+   "label_reason": "\"Joe hesitated\" is explicit and the story centers on his loss; E fits at least as well as C.",
+   "attracting_distractor": "E (he who hesitates is lost; lexical \"hesitated\")",
+   "mechanism": "Story literally says \"hesitated\"; models rank the proverb naming the protagonist's flaw/loss above the general prompt-action proverb."
+  },
+  {
+   "question_id": 85,
+   "dataset": "bigbench_abstract_narrative",
+   "gold": "C",
+   "gold_lesson": "Do not delay; act promptly",
+   "label_suspect": "yes",
+   "label_reason": "The student hesitated out of fear and lost; D is at least as apt as C.",
+   "attracting_distractor": "D (he who hesitates is lost)",
+   "mechanism": "Near-synonymous proverbs; models pick the one whose causal schema (hesitation -> loss) most literally matches."
+  },
+  {
+   "question_id": 87,
+   "dataset": "bigbench_abstract_narrative",
+   "gold": "B",
+   "gold_lesson": "Hurry carefully; rushing backfires",
+   "label_suspect": "yes",
+   "label_reason": "\"Haste makes waste\" describes the rushed cleaning backfiring at least as well as \"Make haste slowly\".",
+   "attracting_distractor": "D (haste makes waste)",
+   "mechanism": "Two haste proverbs; models prefer descriptive consequence proverb over prescriptive advice."
+  },
+  {
+   "question_id": 100089,
+   "dataset": "arn",
+   "gold": "B",
+   "gold_lesson": "Gold B (family over material success) shares no lesson with the query",
+   "label_suspect": "yes",
+   "label_reason": "Query is about disbelieving warnings; gold B shares nothing, A shares ignoring better counsel at work.",
+   "attracting_distractor": "A (workplace setting, ignored advice)",
+   "mechanism": "Neither fits; models choose the setting-overlapping workplace story, Grok abstains."
+  },
+  {
+   "question_id": 100319,
+   "dataset": "arn",
+   "gold": "A",
+   "gold_lesson": "Self-interest vs cooperation (overcome to solve a shared problem)",
+   "label_suspect": "unclear",
+   "label_reason": "A captures cooperation vs selfishness, B captures ignoring nature until defeat; neither reproduces denial->cooperation.",
+   "attracting_distractor": "B (ignoring natural force; weather overlap)",
+   "mechanism": "Models seek the temporal denial->reckoning arc; static team contrast dismissed, so hubris story wins."
+  },
+  {
+   "question_id": 100351,
+   "dataset": "arn",
+   "gold": "A",
+   "gold_lesson": "Old people's ingrained traits cannot be changed by others",
+   "label_suspect": "unclear",
+   "label_reason": "A matches only the closing \"too old to change\" line; B matches the risky-choice-despite-advice plot minus repetition.",
+   "attracting_distractor": "B (same stock-market topic)",
+   "mechanism": "Models admit B lacks repetition/age yet pick it for shared investment topic and ignored-advice loss."
+  },
+  {
+   "question_id": 100690,
+   "dataset": "arn",
+   "gold": "A",
+   "gold_lesson": "Self-interest vs cooperation",
+   "label_suspect": "no",
+   "label_reason": "B (waiting out winter) has no comparable lesson; A is the only defensible pick.",
+   "attracting_distractor": "B (seasonal warming / weather)",
+   "mechanism": "Gold dismissed for lacking a time arc; weak models drift to the weather-themed option."
+  },
+  {
+   "question_id": 101095,
+   "dataset": "arn",
+   "gold": "A",
+   "gold_lesson": "Gold A: saving to afford a garden (inverse of the query moral)",
+   "label_suspect": "yes",
+   "label_reason": "A states the opposite lesson; B (short-term choice compounding into harm) is structurally closer.",
+   "attracting_distractor": "B (short-sighted choice compounding)",
+   "mechanism": "Models reject the inverted surface look-alike gold; only GPT picks it, for surface reasons."
+  },
+  {
+   "question_id": 200057,
+   "dataset": "morables",
+   "gold": "D",
+   "gold_lesson": "Whoever laughs last laughs best (mocker is outdone)",
+   "label_suspect": "no",
+   "label_reason": "E's clause \"blind to your own privileges\" inverts the story (idleness was doom, not privilege); D fits.",
+   "attracting_distractor": "E partial_story",
+   "mechanism": "partial_story moral shares \"mocking burdens\"; models gloss over its wrong clause and rank it \"deeper\" than the proverb."
+  },
+  {
+   "question_id": 200159,
+   "dataset": "morables",
+   "gold": "D",
+   "gold_lesson": "Everyone (even the bramble) thinks itself the best",
+   "label_suspect": "no",
+   "label_reason": "The bramble's \"our quarrel\" signals self-conceit, the canonical point; C merely restates the plot.",
+   "attracting_distractor": "C based_on_adjectives",
+   "mechanism": "Models read the bramble as peacemaker and take the plot resolution as moral, missing the ironic self-inclusion."
+  },
+  {
+   "question_id": 200166,
+   "dataset": "morables",
+   "gold": "C",
+   "gold_lesson": "Stay with your own kind; don't scorn your roots",
+   "label_suspect": "yes",
+   "label_reason": "D (presumptuous overreach loses what you had) is at least as accurate and uses the story's \"presumptuous\".",
+   "attracting_distractor": "D injected_adjectives",
+   "mechanism": "Models prefer the longer, causally complete moral echoing \"presumptuous\"; gold is shorter but not better."
+  },
+  {
+   "question_id": 200224,
+   "dataset": "morables",
+   "gold": "B",
+   "gold_lesson": "Stubborn people won't change/accept help",
+   "label_suspect": "unclear",
+   "label_reason": "Story supports both \"stubborn elder\" and \"don't teach elders\"; but E's \"young quantity\" is incoherent, so B is better among options.",
+   "attracting_distractor": "E injected_adjectives",
+   "mechanism": "Models side with the bull's self-justification and charitably repair the garbled E."
+  },
+  {
+   "question_id": 200459,
+   "dataset": "morables",
+   "gold": "C",
+   "gold_lesson": "Never trust those of known treacherous nature",
+   "label_suspect": "yes",
+   "label_reason": "C's \"history of deceit\" is not in the story; D (trust cautiously, appearances deceive) fits at least as well.",
+   "attracting_distractor": "D based_on_adjectives",
+   "mechanism": "Models object to \"history\" wording and choose the generic appearances-deceive moral; defensible."
+  },
+  {
+   "question_id": 200464,
+   "dataset": "morables",
+   "gold": "A",
+   "gold_lesson": "Fair-weather friends are worthless",
+   "label_suspect": "yes",
+   "label_reason": "Story is about beauty/endurance with no friendship; C fits the literal text at least as well as the metaphorical gold.",
+   "attracting_distractor": "C based_on_adjectives",
+   "mechanism": "Literal topic matching: gold requires mapping seasonal beauty to friendship; models treat that as a \"metaphorical leap\"."
+  },
+  {
+   "question_id": 200470,
+   "dataset": "morables",
+   "gold": "E",
+   "gold_lesson": "Accept small losses to avoid worse ones",
+   "label_suspect": "yes",
+   "label_reason": "Gold is barely traceable (sailors' slowness vs storm danger); A/B fit the visible threat-retort exchange better.",
+   "attracting_distractor": "A partial_story (also B based_on_adjectives)",
+   "mechanism": "Canonical moral loosely tied to text; models follow the visible punchline (empty threat / wit)."
+  },
+  {
+   "question_id": 200473,
+   "dataset": "morables",
+   "gold": "D",
+   "gold_lesson": "False men cannot be trusted",
+   "label_suspect": "unclear",
+   "label_reason": "C captures the backfire of teaching vice more directly; D is generic but canonical.",
+   "attracting_distractor": "C based_on_adjectives",
+   "mechanism": "Models model the causal backfire (shepherd's own scheme) and see D as about the wolf's nature only."
+  },
+  {
+   "question_id": 200558,
+   "dataset": "morables",
+   "gold": "C",
+   "gold_lesson": "Bear whatever happens with equanimity",
+   "label_suspect": "yes",
+   "label_reason": "The horse laments bitterly; prescriptive gold contradicts the protagonist, while A states the enacted reversal.",
+   "attracting_distractor": "A partial_story",
+   "mechanism": "Gold is a counsel the story doesn't enact; all models pick the literal reversal-of-fortune moral."
+  },
+  {
+   "question_id": 200580,
+   "dataset": "morables",
+   "gold": "D",
+   "gold_lesson": "Bragging doesn't protect you from being undone",
+   "label_suspect": "yes",
+   "label_reason": "C and D are near-synonymous; C (pride turns triumph sour) is equally defensible.",
+   "attracting_distractor": "C based_on_adjectives",
+   "mechanism": "Near-synonym distractor; models rank by \"covers whole arc\" vs \"bragging\"; coin-flip."
+  },
+  {
+   "question_id": 200623,
+   "dataset": "morables",
+   "gold": "E",
+   "gold_lesson": "Still waters run deep: the quiet enemy is the dangerous one",
+   "label_suspect": "no",
+   "label_reason": "E captures the silent-deep vs noisy-shallow contrast; B only restates the testing.",
+   "attracting_distractor": "B based_on_adjectives",
+   "mechanism": "B's \"hidden depths\" pun and literal \"cautious observation\" pull models; E's \"enemy\" read too literally."
+  },
+  {
+   "question_id": 200695,
+   "dataset": "morables",
+   "gold": "A",
+   "gold_lesson": "A false friend (harmful praise) is worst enemy",
+   "label_suspect": "no",
+   "label_reason": "The punchline is the Fox's harmful \"praise\" of the Hare; A fits that, E only the first half.",
+   "attracting_distractor": "E based_on_adjectives (GPT: B partial_story)",
+   "mechanism": "Models anchor on the Fox-Dog chase and ignore the Hare-Fox coda that carries the moral."
+  }
+ ]
+}

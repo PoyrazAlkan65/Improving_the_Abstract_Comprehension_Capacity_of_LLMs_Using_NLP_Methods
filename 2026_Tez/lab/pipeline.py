@@ -30,7 +30,7 @@ from .prompts import TEMPLATE_VERSION
 from .provider import ProviderError
 
 CONTROL_TARGET = "none"
-PAID_PHASES = ("1", "2", "3", "3B")
+PAID_PHASES = ("1", "2", "3", "3B", "D")
 
 
 class PlanError(Exception):
@@ -136,8 +136,10 @@ def estimate(reqs: list, prices: dict) -> dict:
 
 
 def _resolve_methods(store, phase, methods, models, cfg):
+    if phase == "D":        # teşhis: NLP yöntemi yok, tez modelleri
+        return [], list(models or cfg["strong_models"]), None
     if phase == "1":
-        return list(methods or registry.NLP_METHODS), list(models or cfg["pilot_models"]), None
+        return list(registry.NLP_METHODS if methods is None else methods), list(models or cfg["pilot_models"]), None
     if phase in ("2", "3", "3B"):
         d = store.decision(phase)
         if d is None:
@@ -162,7 +164,10 @@ def plan(store, cfg, phase: str, models=None, methods=None, target="question_onl
     if phase == "3B":
         raise PlanError("Faz 3B yeni doğrulama soruları gerektirir (henüz DB'ye yüklenmedi).")
     man = sampling.create_manifest(store, phase, seed)
-    conditions = ["B00"] + (["C01"] if include_control else []) + [registry.get(m).method_id for m in methods]
+    if phase == "D":
+        conditions = list(registry.DIAGNOSTICS)
+    else:
+        conditions = ["B00"] + (["C01"] if include_control else []) + [registry.get(m).method_id for m in methods]
     reqs = build_requests(store, cfg, man["items"], models, conditions, target, repeat_id)
     seen_prompts = set()
     for r in reqs:                      # panel prompt inspector'ı çalıştırmadan önce de çalışsın
@@ -331,7 +336,8 @@ def run(store, cfg, experiment_id: str, provider, confirm_paid=False, workers=No
                 with lock:
                     counts["api_error"] += 1
             else:
-                pred, kind = classify_answer(res["content"], letters_for(r["dataset"]), res.get("finish_reason"))
+                pred, kind = classify_answer(res["content"], letters_for(r["dataset"]), res.get("finish_reason"),
+                                             final=r["method_id"] in registry.DIAGNOSTICS)
                 if res.get("provider_cost") is not None:
                     actual, src = res["provider_cost"], "provider"
                 elif getattr(provider, "paid", True) is False:

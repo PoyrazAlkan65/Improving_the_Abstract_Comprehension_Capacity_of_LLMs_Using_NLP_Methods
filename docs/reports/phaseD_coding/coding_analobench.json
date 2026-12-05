@@ -1,0 +1,936 @@
+{
+ "responses": [
+  {
+   "question_id": 300035,
+   "model": "anthropic/claude-opus-4.5",
+   "predicted": "A",
+   "core_ok": "partial",
+   "gold_reading": "practical risk-avoidance choice: drive instead of walk",
+   "error_stage": "S5",
+   "note": "C read as 'risk management, not sentimental' - A sentiment match is more defensible than gold"
+  },
+  {
+   "question_id": 300035,
+   "model": "deepseek/deepseek-r1",
+   "predicted": "A",
+   "core_ok": "partial",
+   "gold_reading": "risk management and practicality",
+   "error_stage": "S5",
+   "note": "C 'centers on risk management and practicality' - sentiment-over-novelty reading shared by all"
+  },
+  {
+   "question_id": 300035,
+   "model": "google/gemini-2.5-pro",
+   "predicted": "A",
+   "core_ok": "partial",
+   "gold_reading": "cost-benefit risk management, not sentiment",
+   "error_stage": "S5",
+   "note": "C 'a cost-benefit analysis, not a choice based on sentiment'; A arguably better than gold"
+  },
+  {
+   "question_id": 300035,
+   "model": "meta/llama-4-scout",
+   "predicted": "A",
+   "core_ok": "partial",
+   "gold_reading": "practical decision to avoid risk",
+   "error_stage": "S5",
+   "note": "C 'practical decision to avoid risk'; A chosen on sentimental value"
+  },
+  {
+   "question_id": 300035,
+   "model": "openai/gpt-5.2",
+   "predicted": "A",
+   "core_ok": "partial",
+   "gold_reading": "risk management before presentation",
+   "error_stage": "S5",
+   "note": "C 'risk management'; A matches 'emotional investment'"
+  },
+  {
+   "question_id": 300035,
+   "model": "spacexai/grok-4.7",
+   "predicted": "A",
+   "core_ok": "partial",
+   "gold_reading": "risk calculation sacrificing a liked routine",
+   "error_stage": "S5",
+   "note": "C 'a risk calculation that sacrifices a liked routine'; A chosen"
+  },
+  {
+   "question_id": 300047,
+   "model": "anthropic/claude-opus-4.5",
+   "predicted": "D",
+   "core_ok": "yes",
+   "gold_reading": "goes 'all in' on ceremony despite social risk",
+   "error_stage": "CORRECT",
+   "note": "Mapped 'stakes everything' to Sally's commitment; rejected C as surface (cryptic smile)"
+  },
+  {
+   "question_id": 300047,
+   "model": "deepseek/deepseek-r1",
+   "predicted": "C",
+   "core_ok": "partial",
+   "gold_reading": "conviction vs society, lacks strategic risk",
+   "error_stage": "S5",
+   "note": "Core framed as 'leveraging a hidden advantage'; C's surprise-witness reveal arguably as close"
+  },
+  {
+   "question_id": 300047,
+   "model": "google/gemini-2.5-pro",
+   "predicted": "C",
+   "core_ok": "no",
+   "gold_reading": "unwavering conviction defying norms, no hidden advantage",
+   "error_stage": "S5",
+   "note": "'ace in the hole' core; C mirrors hidden asset + suspenseful reveal, defensible"
+  },
+  {
+   "question_id": 300047,
+   "model": "meta/llama-4-scout",
+   "predicted": "C",
+   "core_ok": "no",
+   "gold_reading": "standing firm in beliefs vs norms",
+   "error_stage": "S1",
+   "note": "Core generic 'patience and perseverance pay off'; misses all-in commitment"
+  },
+  {
+   "question_id": 300047,
+   "model": "openai/gpt-5.2",
+   "predicted": "C",
+   "core_ok": "partial",
+   "gold_reading": "steadfast unpopular beliefs; conviction vs norms",
+   "error_stage": "S5",
+   "note": "Calls C only 'partially matches' (no personal risk) yet picks it; D dismissed"
+  },
+  {
+   "question_id": 300047,
+   "model": "spacexai/grok-4.7",
+   "predicted": "C",
+   "core_ok": "partial",
+   "gold_reading": "stubborn devotion, conviction not concealed advantage",
+   "error_stage": "S5",
+   "note": "Hidden-advantage + suspense structure; C defensible, D read as mere conviction"
+  },
+  {
+   "question_id": 300063,
+   "model": "anthropic/claude-opus-4.5",
+   "predicted": "A",
+   "core_ok": "no",
+   "gold_reading": "tolerates shared flat, no transformation or success",
+   "error_stage": "S1",
+   "note": "Core = 'inadequate thing becomes success'; misses 'beggars can't be choosers' acceptance of free/cheap option"
+  },
+  {
+   "question_id": 300063,
+   "model": "deepseek/deepseek-r1",
+   "predicted": "A",
+   "core_ok": "partial",
+   "gold_reading": "endurance and hope, lacks creative transformation",
+   "error_stage": "S1",
+   "note": "Core on creativity beating limited resources; reads A as 'inner value vs appearance'"
+  },
+  {
+   "question_id": 300063,
+   "model": "google/gemini-2.5-pro",
+   "predicted": "A",
+   "core_ok": "no",
+   "gold_reading": "hardship endured, never reframed as positive",
+   "error_stage": "S1",
+   "note": "Core reframed as 'perceived flaw becomes strength'; B called mere 'surface theme'"
+  },
+  {
+   "question_id": 300063,
+   "model": "meta/llama-4-scout",
+   "predicted": "A",
+   "core_ok": "no",
+   "gold_reading": "acceptance and long-term goals",
+   "error_stage": "S1",
+   "note": "Core 'style comes from within'; success arc over forced acceptance"
+  },
+  {
+   "question_id": 300063,
+   "model": "openai/gpt-5.2",
+   "predicted": "A",
+   "core_ok": "partial",
+   "gold_reading": "accept undesirable situation, hope for later",
+   "error_stage": "S1",
+   "note": "Admits A 'lacks make-do creatively' element but still picks it over B"
+  },
+  {
+   "question_id": 300063,
+   "model": "spacexai/grok-4.7",
+   "predicted": "A",
+   "core_ok": "partial",
+   "gold_reading": "surface money-and-compromise setting only",
+   "error_stage": "S1",
+   "note": "B 'merely recycles a money-and-compromise setting' - treats gold's key relation as surface"
+  },
+  {
+   "question_id": 300080,
+   "model": "anthropic/claude-opus-4.5",
+   "predicted": "D",
+   "core_ok": "yes",
+   "gold_reading": "dedication-driven positive growth, not overcoming harm",
+   "error_stage": "S5",
+   "note": "Core names 'desire is the essential first step'; D's literal 'first step to comeback' preferred - defensible"
+  },
+  {
+   "question_id": 300080,
+   "model": "deepseek/deepseek-r1",
+   "predicted": "A",
+   "core_ok": "partial",
+   "gold_reading": "internal drive leads to transformation",
+   "error_stage": "CORRECT",
+   "note": "Correct via internal-motivation parallel, not via 'X begins with Y' seed"
+  },
+  {
+   "question_id": 300080,
+   "model": "google/gemini-2.5-pro",
+   "predicted": "D",
+   "core_ok": "partial",
+   "gold_reading": "continuous growth, no low point or recovery",
+   "error_stage": "S5",
+   "note": "Low point -> resolve -> first step arc; D fits query narrative at least as well"
+  },
+  {
+   "question_id": 300080,
+   "model": "meta/llama-4-scout",
+   "predicted": "A",
+   "core_ok": "partial",
+   "gold_reading": "transformation through dedication",
+   "error_stage": "CORRECT",
+   "note": "Correct but via generic 'transformation through perseverance'"
+  },
+  {
+   "question_id": 300080,
+   "model": "openai/gpt-5.2",
+   "predicted": "D",
+   "core_ok": "partial",
+   "gold_reading": "positive growth journey, not breaking a harmful habit",
+   "error_stage": "S5",
+   "note": "'turning point -> decisive first step -> resolve'; D defensible"
+  },
+  {
+   "question_id": 300080,
+   "model": "spacexai/grok-4.7",
+   "predicted": "D",
+   "core_ok": "partial",
+   "gold_reading": "steady dedication without crisis-driven decision",
+   "error_stage": "S5",
+   "note": "'recognition of a fallen state, a decisive opening action'; D defensible"
+  },
+  {
+   "question_id": 300107,
+   "model": "anthropic/claude-opus-4.5",
+   "predicted": "A",
+   "core_ok": "yes",
+   "gold_reading": "idle time leads to obsession; lesson about moving on",
+   "error_stage": "CORRECT",
+   "note": "Correct: 'shares the structural element of having unexpected free time and deciding how to spend it'"
+  },
+  {
+   "question_id": 300107,
+   "model": "deepseek/deepseek-r1",
+   "predicted": "B",
+   "core_ok": "no",
+   "gold_reading": "overcoming nostalgia, letting go",
+   "error_stage": "S1",
+   "note": "Core = 'meticulous planning leads to success'; B chosen on preparation"
+  },
+  {
+   "question_id": 300107,
+   "model": "google/gemini-2.5-pro",
+   "predicted": "B",
+   "core_ok": "partial",
+   "gold_reading": "passive negative use of free time",
+   "error_stage": "S1",
+   "note": "Core includes free time but emphasises 'meticulously planned project'; B lacks free time"
+  },
+  {
+   "question_id": 300107,
+   "model": "meta/llama-4-scout",
+   "predicted": "A",
+   "core_ok": "no",
+   "gold_reading": "moving on from past nostalgia",
+   "error_stage": "CORRECT",
+   "note": "Correct by accident: core is moralising 'revenge gives temporary amusement'"
+  },
+  {
+   "question_id": 300107,
+   "model": "openai/gpt-5.2",
+   "predicted": "A",
+   "core_ok": "yes",
+   "gold_reading": "boredom leads to nostalgic fixation",
+   "error_stage": "CORRECT",
+   "note": "Correct; notes A only closest 'by structural similarity'"
+  },
+  {
+   "question_id": 300107,
+   "model": "spacexai/grok-4.7",
+   "predicted": "B",
+   "core_ok": "no",
+   "gold_reading": "free time is only a surface similarity",
+   "error_stage": "S1",
+   "note": "Core = preparation enables success; calls free time 'only a surface similarity'"
+  },
+  {
+   "question_id": 300111,
+   "model": "anthropic/claude-opus-4.5",
+   "predicted": "C",
+   "core_ok": "yes",
+   "gold_reading": "proving capability via pranks when underestimated",
+   "error_stage": "S2",
+   "note": "Core fine; A read via its stated motive ('prove himself'), missing 'no obligations -> pranks'; C picked for authority figure"
+  },
+  {
+   "question_id": 300111,
+   "model": "deepseek/deepseek-r1",
+   "predicted": "C",
+   "core_ok": "yes",
+   "gold_reading": "self-validation, not loss of control",
+   "error_stage": "S2",
+   "note": "C via 'correction via authority's intervention' though Billy never unsupervised"
+  },
+  {
+   "question_id": 300111,
+   "model": "google/gemini-2.5-pro",
+   "predicted": "C",
+   "core_ok": "yes",
+   "gold_reading": "individual proving capability to gain responsibility",
+   "error_stage": "S2",
+   "note": "Maps sensationalism to 'chaos' and editor to teacher - role matching"
+  },
+  {
+   "question_id": 300111,
+   "model": "meta/llama-4-scout",
+   "predicted": "C",
+   "core_ok": "partial",
+   "gold_reading": "proving potential by unconventional means",
+   "error_stage": "S2",
+   "note": "Adds moral 'self-control'; C via realisation and correction"
+  },
+  {
+   "question_id": 300111,
+   "model": "openai/gpt-5.2",
+   "predicted": "C",
+   "core_ok": "yes",
+   "gold_reading": "underestimated, pranks to demonstrate competence",
+   "error_stage": "S2",
+   "note": "Admits C differs; picks on 'abruptly corrected by an authority figure'"
+  },
+  {
+   "question_id": 300111,
+   "model": "spacexai/grok-4.7",
+   "predicted": "C",
+   "core_ok": "yes",
+   "gold_reading": "lack of responsibilities leads to recognition of talent",
+   "error_stage": "S2",
+   "note": "'C does not fully match' but 'alone links an authority figure's intervention'"
+  },
+  {
+   "question_id": 300114,
+   "model": "anthropic/claude-opus-4.5",
+   "predicted": "C",
+   "core_ok": "partial",
+   "gold_reading": "early action for competition/opportunity, not problem prevention",
+   "error_stage": "S5",
+   "note": "Saw D's 'acting early' but chose C as 'flip side' of escalation; C as defensible as gold"
+  },
+  {
+   "question_id": 300114,
+   "model": "deepseek/deepseek-r1",
+   "predicted": "A",
+   "core_ok": "partial",
+   "gold_reading": "seizing opportunities through early action",
+   "error_stage": "S5",
+   "note": "A (preventive map) picked; prevention-by-preparedness as close as gold's 'act early'"
+  },
+  {
+   "question_id": 300114,
+   "model": "google/gemini-2.5-pro",
+   "predicted": "C",
+   "core_ok": "partial",
+   "gold_reading": "early bird: gaining advantage, not prevention",
+   "error_stage": "S5",
+   "note": "C: small misbehaviour escalates - mirrors 'small issues grow' mechanism"
+  },
+  {
+   "question_id": 300114,
+   "model": "meta/llama-4-scout",
+   "predicted": "A",
+   "core_ok": "partial",
+   "gold_reading": "planning and acting early for success",
+   "error_stage": "S5",
+   "note": "A as preventive strategy; noted D 'similar in theme' but rejected"
+  },
+  {
+   "question_id": 300114,
+   "model": "openai/gpt-5.2",
+   "predicted": "C",
+   "core_ok": "partial",
+   "gold_reading": "early arrival for shopping advantage",
+   "error_stage": "S5",
+   "note": "C escalation structure; D 'early bird' rejected"
+  },
+  {
+   "question_id": 300114,
+   "model": "spacexai/grok-4.7",
+   "predicted": "C",
+   "core_ok": "partial",
+   "gold_reading": "early arrival secures scarce rewards",
+   "error_stage": "S5",
+   "note": "C 'minor matters turning into serious trouble through lack of prompt attention'"
+  },
+  {
+   "question_id": 300186,
+   "model": "anthropic/claude-opus-4.5",
+   "predicted": "D",
+   "core_ok": "yes",
+   "gold_reading": "'nick of time' but rescue by another, not own task",
+   "error_stage": "S4",
+   "note": "Explicitly notes A's 'nick of time' but ranks D higher for self-driven effort and emotional arc"
+  },
+  {
+   "question_id": 300186,
+   "model": "deepseek/deepseek-r1",
+   "predicted": "D",
+   "core_ok": "partial",
+   "gold_reading": "close call but external aid in danger",
+   "error_stage": "S4",
+   "note": "Acknowledges 'close call'; prefers D for effort and deadline-like race"
+  },
+  {
+   "question_id": 300186,
+   "model": "google/gemini-2.5-pro",
+   "predicted": "D",
+   "core_ok": "yes",
+   "gold_reading": "survival via rescue, not own last-minute effort",
+   "error_stage": "S4",
+   "note": "Says D captures 'down-to-the-wire' though marathon has no deadline; rejects rescue"
+  },
+  {
+   "question_id": 300186,
+   "model": "meta/llama-4-scout",
+   "predicted": "C",
+   "core_ok": "no",
+   "gold_reading": "overcoming life-threatening situation with help",
+   "error_stage": "S3",
+   "note": "Generic perseverance core; picks C because it involves a 'team' - surface match"
+  },
+  {
+   "question_id": 300186,
+   "model": "openai/gpt-5.2",
+   "predicted": "D",
+   "core_ok": "yes",
+   "gold_reading": "'nick of time' but external rescue",
+   "error_stage": "S4",
+   "note": "'A partly similar in nick of time' yet D 'even if there isn't an explicit clock deadline'"
+  },
+  {
+   "question_id": 300186,
+   "model": "spacexai/grok-4.7",
+   "predicted": "D",
+   "core_ok": "partial",
+   "gold_reading": "last-second rescue, external salvation",
+   "error_stage": "S4",
+   "note": "Rejects A as 'external salvation'; D chosen on exhaustion/relief emotional payoff"
+  },
+  {
+   "question_id": 300205,
+   "model": "anthropic/claude-opus-4.5",
+   "predicted": "C",
+   "core_ok": "no",
+   "gold_reading": "indulgence after deprivation, not recuperation",
+   "error_stage": "S5",
+   "note": "C: harm recognised -> health-protecting change; at least as defensible as gold's 'reward after toil'"
+  },
+  {
+   "question_id": 300205,
+   "model": "deepseek/deepseek-r1",
+   "predicted": "C",
+   "core_ok": "no",
+   "gold_reading": "indulgence after deprivation",
+   "error_stage": "S5",
+   "note": "C via 'problem -> realization -> health-focused resolution'"
+  },
+  {
+   "question_id": 300205,
+   "model": "google/gemini-2.5-pro",
+   "predicted": "C",
+   "core_ok": "no",
+   "gold_reading": "celebration after deprivation, not burnout recovery",
+   "error_stage": "S5",
+   "note": "C 'structurally identical'; A flagged as surface foil"
+  },
+  {
+   "question_id": 300205,
+   "model": "meta/llama-4-scout",
+   "predicted": "C",
+   "core_ok": "no",
+   "gold_reading": "celebrating success after hard work",
+   "error_stage": "S5",
+   "note": "Hesitant; C via change for well-being"
+  },
+  {
+   "question_id": 300205,
+   "model": "openai/gpt-5.2",
+   "predicted": "C",
+   "core_ok": "no",
+   "gold_reading": "earning money then indulging",
+   "error_stage": "S5",
+   "note": "C 'partially matches' but best; B 'celebration/spending'"
+  },
+  {
+   "question_id": 300205,
+   "model": "spacexai/grok-4.7",
+   "predicted": "C",
+   "core_ok": "no",
+   "gold_reading": "celebratory spending after financial struggle",
+   "error_stage": "S5",
+   "note": "C keeps 'noticing harm and choosing health'"
+  },
+  {
+   "question_id": 300258,
+   "model": "anthropic/claude-opus-4.5",
+   "predicted": "C",
+   "core_ok": "partial",
+   "gold_reading": "mercy/teaching moment, not personal risk",
+   "error_stage": "S5",
+   "note": "C: knowingly chooses risky unconventional path - clearly closer than gold D"
+  },
+  {
+   "question_id": 300258,
+   "model": "deepseek/deepseek-r1",
+   "predicted": "C",
+   "core_ok": "partial",
+   "gold_reading": "compassion over punishment, guiding others",
+   "error_stage": "S5",
+   "note": "C: deliberate unconventional choice despite skepticism"
+  },
+  {
+   "question_id": 300258,
+   "model": "google/gemini-2.5-pro",
+   "predicted": "C",
+   "core_ok": "partial",
+   "gold_reading": "pedagogical choice about others, not personal risk",
+   "error_stage": "S5",
+   "note": "C: 'calculated, personal, high-stakes choice is identical'"
+  },
+  {
+   "question_id": 300258,
+   "model": "meta/llama-4-scout",
+   "predicted": "C",
+   "core_ok": "partial",
+   "gold_reading": "leniency toward academic dishonesty",
+   "error_stage": "S5",
+   "note": "C: conscious choice despite complications"
+  },
+  {
+   "question_id": 300258,
+   "model": "openai/gpt-5.2",
+   "predicted": "C",
+   "core_ok": "partial",
+   "gold_reading": "leniency and second chances",
+   "error_stage": "S5",
+   "note": "C 'matches well'"
+  },
+  {
+   "question_id": 300258,
+   "model": "spacexai/grok-4.7",
+   "predicted": "C",
+   "core_ok": "partial",
+   "gold_reading": "understanding response to misconduct",
+   "error_stage": "S5",
+   "note": "C: informed deliberate choice of risky path"
+  },
+  {
+   "question_id": 300274,
+   "model": "anthropic/claude-opus-4.5",
+   "predicted": "B",
+   "core_ok": "no",
+   "gold_reading": "cautionary tale about futile spending, opposite message",
+   "error_stage": "S5",
+   "note": "Only gold link is 'not all X' phrasing; B (hardship -> fulfilment) more defensible"
+  },
+  {
+   "question_id": 300274,
+   "model": "deepseek/deepseek-r1",
+   "predicted": "B",
+   "core_ok": "no",
+   "gold_reading": "warns against persisting with ineffective solutions",
+   "error_stage": "S5",
+   "note": "B as closest 'meaningful rewards require overcoming hardship'"
+  },
+  {
+   "question_id": 300274,
+   "model": "google/gemini-2.5-pro",
+   "predicted": "B",
+   "core_ok": "no",
+   "gold_reading": "cautionary tale with opposite message",
+   "error_stage": "S5",
+   "note": "D read as opposite message - correct reading"
+  },
+  {
+   "question_id": 300274,
+   "model": "meta/llama-4-scout",
+   "predicted": "B",
+   "core_ok": "no",
+   "gold_reading": "limits of money",
+   "error_stage": "S5",
+   "note": "B via hardship for fulfilling outcome"
+  },
+  {
+   "question_id": 300274,
+   "model": "openai/gpt-5.2",
+   "predicted": "B",
+   "core_ok": "no",
+   "gold_reading": "misguided persistence / sunk costs",
+   "error_stage": "S5",
+   "note": "B partial match; D sunk costs"
+  },
+  {
+   "question_id": 300274,
+   "model": "spacexai/grok-4.7",
+   "predicted": "A",
+   "core_ok": "no",
+   "gold_reading": "money cannot solve every problem",
+   "error_stage": "S5",
+   "note": "Lone A pick: 'hard path undertaken with resolve'; still as defensible as D"
+  },
+  {
+   "question_id": 300279,
+   "model": "anthropic/claude-opus-4.5",
+   "predicted": "C",
+   "core_ok": "partial",
+   "gold_reading": "learning from defeat, respecting superior skill",
+   "error_stage": "S1",
+   "note": "Core = 'show must go on' perseverance; misses the piece-by-piece cascade of damage; oscillated B/C"
+  },
+  {
+   "question_id": 300279,
+   "model": "deepseek/deepseek-r1",
+   "predicted": "A",
+   "core_ok": "partial",
+   "gold_reading": "humility and growth from failure",
+   "error_stage": "S1",
+   "note": "A chosen via 'dedication leading to success'"
+  },
+  {
+   "question_id": 300279,
+   "model": "google/gemini-2.5-pro",
+   "predicted": "A",
+   "core_ok": "no",
+   "gold_reading": "defeat and learning, opposite of persevering",
+   "error_stage": "S1",
+   "note": "Idiosyncratic core: quality 'revealed through resilient actions'; A by forced mapping"
+  },
+  {
+   "question_id": 300279,
+   "model": "meta/llama-4-scout",
+   "predicted": "C",
+   "core_ok": "partial",
+   "gold_reading": "learning from adversity",
+   "error_stage": "S1",
+   "note": "C via generic 'hard work leads to success'"
+  },
+  {
+   "question_id": 300279,
+   "model": "openai/gpt-5.2",
+   "predicted": "C",
+   "core_ok": "partial",
+   "gold_reading": "losing and gaining respect",
+   "error_stage": "S1",
+   "note": "Admits 'none truly capture' lesson; C by shared perseverance theme"
+  },
+  {
+   "question_id": 300279,
+   "model": "spacexai/grok-4.7",
+   "predicted": "C",
+   "core_ok": "partial",
+   "gold_reading": "total defeat plus side benefit",
+   "error_stage": "S4",
+   "note": "Notes B 'also features successive damaging blows' but ranks C by positive spirit"
+  },
+  {
+   "question_id": 300282,
+   "model": "anthropic/claude-opus-4.5",
+   "predicted": "C",
+   "core_ok": "no",
+   "gold_reading": "heeding health warnings, quitting smoking",
+   "error_stage": "S5",
+   "note": "Rightly notes query has 'no moral lesson'; gold rests on lost idiom ('nail in the coffin')"
+  },
+  {
+   "question_id": 300282,
+   "model": "deepseek/deepseek-r1",
+   "predicted": "A",
+   "core_ok": "no",
+   "gold_reading": "reactive avoidance of harm",
+   "error_stage": "S5",
+   "note": "A via 'deliberate steps' - weak but gold is no better"
+  },
+  {
+   "question_id": 300282,
+   "model": "google/gemini-2.5-pro",
+   "predicted": "D",
+   "core_ok": "no",
+   "gold_reading": "persuaded by others to abandon habit",
+   "error_stage": "S5",
+   "note": "D via 'deliberate self-directed choice'"
+  },
+  {
+   "question_id": 300282,
+   "model": "meta/llama-4-scout",
+   "predicted": "A",
+   "core_ok": "no",
+   "gold_reading": "health risks and others' influence",
+   "error_stage": "S5",
+   "note": "A via 'careful planning'"
+  },
+  {
+   "question_id": 300282,
+   "model": "openai/gpt-5.2",
+   "predicted": "C",
+   "core_ok": "no",
+   "gold_reading": "warnings change behavior",
+   "error_stage": "S5",
+   "note": "C via before->improved-state structure"
+  },
+  {
+   "question_id": 300282,
+   "model": "spacexai/grok-4.7",
+   "predicted": "?",
+   "core_ok": "no",
+   "gold_reading": "quit smoking once dangers concrete",
+   "error_stage": "PARSE",
+   "note": "Answered 'none': 'no option fits' - arguably the most accurate response"
+  },
+  {
+   "question_id": 300318,
+   "model": "anthropic/claude-opus-4.5",
+   "predicted": "D",
+   "core_ok": "partial",
+   "gold_reading": "single late decisive moment, not sustained effort",
+   "error_stage": "S5",
+   "note": "D: underdog + sustained effort -> success; as defensible as gold's 'victory secured'"
+  },
+  {
+   "question_id": 300318,
+   "model": "deepseek/deepseek-r1",
+   "predicted": "D",
+   "core_ok": "partial",
+   "gold_reading": "climactic single action, not gradual effort",
+   "error_stage": "S5",
+   "note": "D: long-term dedication"
+  },
+  {
+   "question_id": 300318,
+   "model": "google/gemini-2.5-pro",
+   "predicted": "D",
+   "core_ok": "partial",
+   "gold_reading": "last-minute victory between equals",
+   "error_stage": "S5",
+   "note": "D: 'campaign analogous to training, election to marathon'"
+  },
+  {
+   "question_id": 300318,
+   "model": "meta/llama-4-scout",
+   "predicted": "D",
+   "core_ok": "partial",
+   "gold_reading": "moment of brilliance",
+   "error_stage": "S5",
+   "note": "D: perseverance; B noted for underestimation"
+  },
+  {
+   "question_id": 300318,
+   "model": "openai/gpt-5.2",
+   "predicted": "D",
+   "core_ok": "partial",
+   "gold_reading": "clutch play, not hard-earned rise",
+   "error_stage": "S5",
+   "note": "D: effort culminating in anticipated earned victory"
+  },
+  {
+   "question_id": 300318,
+   "model": "spacexai/grok-4.7",
+   "predicted": "D",
+   "core_ok": "partial",
+   "gold_reading": "late decisive moment, not long campaign",
+   "error_stage": "S5",
+   "note": "D: relentless effort yielding relief"
+  },
+  {
+   "question_id": 300335,
+   "model": "anthropic/claude-opus-4.5",
+   "predicted": "D",
+   "core_ok": "yes",
+   "gold_reading": "persistence rewarded; dream comes true after waiting",
+   "error_stage": "S2",
+   "note": "Missed A's prerequisite (no invite yet); stretched D: 'health as foundation'"
+  },
+  {
+   "question_id": 300335,
+   "model": "deepseek/deepseek-r1",
+   "predicted": "B",
+   "core_ok": "yes",
+   "gold_reading": "persistence leading to success",
+   "error_stage": "S5",
+   "note": "B: 'exam, a direct prerequisite' - as good a prerequisite analogy as gold"
+  },
+  {
+   "question_id": 300335,
+   "model": "google/gemini-2.5-pro",
+   "predicted": "D",
+   "core_ok": "yes",
+   "gold_reading": "long wait finally paying off",
+   "error_stage": "S2",
+   "note": "Missed invite-as-prerequisite; D via health as neglected foundation"
+  },
+  {
+   "question_id": 300335,
+   "model": "meta/llama-4-scout",
+   "predicted": "B",
+   "core_ok": "yes",
+   "gold_reading": "perseverance, eventual success",
+   "error_stage": "S5",
+   "note": "B via 'smart studying as foundation' - weak reasoning, defensible pick"
+  },
+  {
+   "question_id": 300335,
+   "model": "openai/gpt-5.2",
+   "predicted": "B",
+   "core_ok": "yes",
+   "gold_reading": "persistence rewarded with invitation",
+   "error_stage": "S5",
+   "note": "B: 'foundation-building adjustment'; B defensible"
+  },
+  {
+   "question_id": 300335,
+   "model": "spacexai/grok-4.7",
+   "predicted": "B",
+   "core_ok": "yes",
+   "gold_reading": "years of effort grant long-desired experience",
+   "error_stage": "S5",
+   "note": "B: 'realization prompting a change' toward goal"
+  }
+ ],
+ "questions": [
+  {
+   "question_id": 300035,
+   "gold": "C",
+   "gold_lesson": "Prefer the plainer, safer option over a more attractive one ('I'd rather X than Y').",
+   "label_suspect": "yes",
+   "label_reason": "Gold shares only an abstract 'rather X than Y' choice; A's sentimental-value-over-novelty matches the query's stated reason far better.",
+   "mechanism": "Models key on the explicit reason (memories/sentiment) and pick the story sharing it; gold's bare choice structure is invisible."
+  },
+  {
+   "question_id": 300047,
+   "gold": "D",
+   "gold_lesson": "Committing totally (staking everything) on what one believes in, whatever the outcome.",
+   "label_suspect": "unclear",
+   "label_reason": "D matches 'all-in' commitment, but C matches concealed strong hand, calm confidence and suspenseful reveal at least as well.",
+   "mechanism": "Query parsed as hidden-advantage + suspense (poker semantics), favouring the surprise-witness story over plain conviction."
+  },
+  {
+   "question_id": 300063,
+   "gold": "B",
+   "gold_lesson": "When broke, you take what you can get ('beggars can't be choosers').",
+   "label_suspect": "unclear",
+   "label_reason": "Gold matches the seed proposition, but the expanded query's dominant arc (outdated thing turns into a hit) better resembles A.",
+   "mechanism": "Core extracted from the story's ending (success, reframing) rather than its pivot (accepting a free imperfect item); B dismissed as surface."
+  },
+  {
+   "question_id": 300080,
+   "gold": "A",
+   "gold_lesson": "A long process begins with a single initial step/desire ('X starts with Y').",
+   "label_suspect": "unclear",
+   "label_reason": "A shares 'career began with first gym visit', but D literally has 'first step to his comeback' after a low point, matching the narrative arc.",
+   "mechanism": "Narrative arc matching (low point -> resolve -> first step) beats the abstract 'beginning' relation; D also contains literal 'first step' wording."
+  },
+  {
+   "question_id": 300107,
+   "gold": "A",
+   "gold_lesson": "Unexpected free time gets consumed by a single self-chosen fixation.",
+   "label_suspect": "no",
+   "label_reason": "A shares idle-time -> fixation; B has no free time at all, only preparation.",
+   "mechanism": "Core abstracted to 'meticulous planning -> success', foregrounding a narrative detail and dropping the free-time trigger."
+  },
+  {
+   "question_id": 300111,
+   "gold": "A",
+   "gold_lesson": "Absence of supervision/responsibility leads people to mischief and pranks.",
+   "label_suspect": "no",
+   "label_reason": "A is weak (motive is proving capability) but C contains no unsupervised misbehaviour at all.",
+   "mechanism": "Models read A by its explicit stated motive and pick C for its authority-figure role, a character-role match."
+  },
+  {
+   "question_id": 300114,
+   "gold": "D",
+   "gold_lesson": "Acting early brings the best result.",
+   "label_suspect": "yes",
+   "label_reason": "D's 'early bird' is about competitive advantage; the query is about preventing small problems escalating, which C and A capture at least as well.",
+   "mechanism": "Gold relies on a proverb-level 'timeliness' link; models correctly distinguish prevention from opportunity-seizing."
+  },
+  {
+   "question_id": 300186,
+   "gold": "A",
+   "gold_lesson": "Something is achieved just in time / in the nick of time.",
+   "label_suspect": "no",
+   "label_reason": "'Just in time' / 'nick of time' is the clear shared key sentence; D has no time pressure.",
+   "mechanism": "Models see A's 'nick of time' but outrank it by agent role (self-driven vs rescued) and shared exhaustion-relief emotional arc."
+  },
+  {
+   "question_id": 300205,
+   "gold": "B",
+   "gold_lesson": "After a long stretch of hard work, one treats oneself to indulgence.",
+   "label_suspect": "yes",
+   "label_reason": "Query motivates the break by health decline, so C (recognise harm -> change) is at least as defensible as B's reward-spending.",
+   "mechanism": "Models follow the query's explicit causal reason (health); gold's 'reward after toil' relation judged as different lesson."
+  },
+  {
+   "question_id": 300258,
+   "gold": "D",
+   "gold_lesson": "Being fully aware (not naive) of a situation and deliberately choosing how to act on it.",
+   "label_suspect": "yes",
+   "label_reason": "C (knowingly choosing a risky unconventional path) matches the query far better than a lenient professor.",
+   "mechanism": "Unanimous, well-reasoned rejection of a weak gold; no model error visible."
+  },
+  {
+   "question_id": 300274,
+   "gold": "D",
+   "gold_lesson": "'Not all X...' - a generalisation learned through a costly experience.",
+   "label_suspect": "yes",
+   "label_reason": "D shares only the 'not all X' sentence frame and conveys the opposite lesson (futile persistence).",
+   "mechanism": "Gold rests on a lexical template; models correctly reject it as opposite message."
+  },
+  {
+   "question_id": 300279,
+   "gold": "B",
+   "gold_lesson": "Something is torn apart piece by piece by a succession of blows.",
+   "label_suspect": "unclear",
+   "label_reason": "B matches the cascade-of-damage structure but not the 'show must go on' resolution; no option captures the perseverance moral.",
+   "mechanism": "Core taken from the closing moral (perseverance); fallback to thematic 'hard work' stories when nothing fits."
+  },
+  {
+   "question_id": 300282,
+   "gold": "B",
+   "gold_lesson": "Hammering a nail (literal) ~ each cigarette is a 'nail in the coffin' (idiom).",
+   "label_suspect": "yes",
+   "label_reason": "The idiom linking query and gold was paraphrased away in B ('a threat to your health'), leaving no recoverable analogy.",
+   "mechanism": "Query has no moral; models force-fit generic process/choice lessons; one abstains."
+  },
+  {
+   "question_id": 300318,
+   "gold": "A",
+   "gold_lesson": "A contest is (all but) won/secured.",
+   "label_suspect": "yes",
+   "label_reason": "Query's arc (underdog, sustained effort, earned victory) matches D at least as well as A's last-minute goal.",
+   "mechanism": "Models weight sustained-effort arc over bare 'victory secured' outcome; A rejected as single decisive moment."
+  },
+  {
+   "question_id": 300335,
+   "gold": "A",
+   "gold_lesson": "A prerequisite must be obtained before the desired goal (job before house; invite before meeting).",
+   "label_suspect": "yes",
+   "label_reason": "B (pass exam to be admitted) is an equally or more explicit prerequisite structure than A.",
+   "mechanism": "All models get the prerequisite core right but read A as 'persistence rewarded', missing the invitation-as-prerequisite."
+  }
+ ]
+}

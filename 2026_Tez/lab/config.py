@@ -17,20 +17,32 @@ DEFAULTS = {
     # Model bazında ek ayar: extra_body (gateway providerOptions / reasoning), parametre çıkarma vb.
     # Smoke test sonrasında kalibre edilir; değişirse gen_config_hash değişir → yeni istekler.
     "models": {
-        "meta/llama-4-scout": {"extra_body": {"providerOptions": {"gateway": {"only": ["deepinfra"]}}}},
+        "meta/llama-4-scout": {"extra_body": {"providerOptions": {"gateway": {"only": ["deepinfra"]}}},
+                               "params": {"max_tokens": 4096}},
         # Faz 1 ilk çalıştırma (2026-12-04): 2048 sınırında 20 çağrının 11'i reasoning içinde kesildi
         # (ort. ~1.450 output token, %90+ reasoning). Ücretsiz model → sınır yükseltildi.
         "nvidia/nemotron-3.5-lightning-free": {"params": {"max_tokens": 16384}},
+        # Faz D (düşünce zinciri teşhisi): reasoning modelleri gizli düşünceyi de max_tokens'tan harcar
+        "openai/gpt-5.2": {"params": {"max_tokens": 8192}},
+        "google/gemini-2.5-pro": {"params": {"max_tokens": 8192}},
+        "deepseek/deepseek-r1": {"params": {"max_tokens": 8192}},
+        "spacexai/grok-4.7": {"params": {"max_tokens": 8192}},
+        "anthropic/claude-opus-4.5": {"params": {"max_tokens": 4096}},
     },
     # Maliyet tahmini için çağrı başına varsayılan output token (reasoning dahil). Smoke test ile kalibre edilir.
     "est_output_tokens": {"default": 600, "openai/gpt-6-luna": 200,
-                          "nvidia/nemotron-3.5-lightning-free": 2000},
+                          "nvidia/nemotron-3.5-lightning-free": 2000,
+                          # Faz D tahminleri (görünür gerekçe ~700 + reasoning); smoke test ile kalibre edilir
+                          "openai/gpt-5.2": 2000, "anthropic/claude-opus-4.5": 900,
+                          "google/gemini-2.5-pro": 3000, "meta/llama-4-scout": 800,
+                          "spacexai/grok-4.7": 2500, "deepseek/deepseek-r1": 3000},
     "budget": {
         "dry_run": True,
         "phase_1_max_usd": 0.50,
         "phase_2_max_usd": 1.00,
         "phase_3_max_usd": 2.00,
         "phase_3B_max_usd": 2.00,
+        "phase_D_max_usd": 4.00,              # teşhis (kullanıcı onayı 2026-12-05: ~$2–4)
         "development_total_max_usd": 5.00,
         "final_requires_approval": True,
         "request_limit_factor": 1.10,          # planlanan istek sayısının en fazla %10 fazlası (retry'lar)

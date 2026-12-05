@@ -24,8 +24,16 @@ Durum: ✅ tamam · ⏳ bekliyor · 🔒 kullanıcı onayı gerekli
 | 18 | Unit / integration testleri | ✅ | `2026_Tez/tests/` (52 test, API yok) |
 | 19 | Faz 1 dry-run raporu | ✅ | `docs/reports/phase1_dry_run.md` (720 çağrı, ~$0.14) |
 | 20 | Gerçek pilot (Faz 1) | ✅ | `P1-20261203-233540`, $0.054; hiçbir yöntem B00'ı geçmedi → Faz 2 kararı kullanıcıda |
+| 21 | Faz 1b rehbersiz annotation (-ng) | ✅ | `P1-20261204-194509`, $0.017; hipotez desteklenmedi |
+| 22 | B00 tekrarı (gürültü tabanı) | ✅ | `P1-20261205-064336`, $0.005; cevapların %20'si değişiyor, ±5 pp gürültü |
+| 23 | Faz D teşhis (X01 düşünce zinciri, 35 zor soru × 6 tez modeli) | ✅ | `PD-20261205-065740`, $3.38; `docs/reports/phaseD_ozet_2026-12-05.md` |
 
 ## Sıradaki adımlar
+0. **(2026-12-05 itibarıyla güncel)** Faz D sonrası, kullanıcı kararı bekleyenler:
+   - 🔒 27 şüpheli/belirsiz etiketin insan denetimi (`phaseD_diagnosis_PD-20261205-065740.md`).
+   - 🔒 Gerçek hatalar için yöntem seçimi: anlatı dönüm noktası çıkarımı (S1) ve/veya yüzeysel örtüşme işareti (literalizm). Zor + kolay sorular ve B00 tekrarlarıyla test.
+   - 🔒 Lab harcaması ≈ $3,46 / $5: yeni ücretli deney için bütçe artışı gerekebilir.
+   - Aşağıdaki 1–2 tamamlandı; 3 (Faz 2) bu bulgular ışığında yeniden değerlendirilecek.
 1. 🔒 Smoke test (kullanıcı onayıyla, < $0.01): her pilot modelde 1–2 B00 çağrısı. Kontrol edilecekler:
    - `temperature` kabul ediliyor mu, reasoning tokenları ne kadar, `Answer: X` ayrıştırılıyor mu?
    - Gerekirse `config.models[...]` (`drop_params` / `extra_body` reasoning ayarı) ve `est_output_tokens` güncellenir, plan yenilenir.
