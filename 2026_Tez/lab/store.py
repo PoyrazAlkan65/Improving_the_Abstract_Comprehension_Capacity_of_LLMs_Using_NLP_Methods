@@ -78,6 +78,16 @@ class PgStore(Store):
             SELECT question_id, AVG(acc), COUNT(*) FROM m GROUP BY 1""")
         return {qid: {"accuracy": float(acc), "n_models": n} for qid, acc, n in rows}
 
+    def dashboard_accuracy(self, question_ids) -> list:
+        """Panel dashboard'unun verisi (model_responses, salt-okunur): question hedefli çalıştırmalarda
+        (soru, model, prompt_type) doğruluğu — çalıştırmalar arası ortalama. Dashboard gibi hatalı satırlar yanlış sayılır."""
+        rows = self._q("""
+            SELECT question_id, model, prompt_type, AVG(is_correct::int)::float, COUNT(*)
+              FROM model_responses
+             WHERE enrich_target = 'question' AND question_id = ANY(%s)
+             GROUP BY 1, 2, 3""", (list(question_ids),))
+        return [{"question_id": q, "model": m, "prompt_type": p, "accuracy": float(a), "n": n} for q, m, p, a, n in rows]
+
     # ── NLP önbelleği ────────────────────────────────────────────────────────
     def get_enrichment(self, cache_key):
         r = self._q("SELECT output FROM lab_enrichments WHERE cache_key = %s", (cache_key,))
@@ -281,6 +291,10 @@ class MemoryStore(Store):
 
     def baseline_accuracy(self):
         return {k: {"accuracy": v, "n_models": 6} for k, v in self._baseline.items()}
+
+    def dashboard_accuracy(self, question_ids):
+        ids = set(question_ids)
+        return [r for r in getattr(self, "dashboard", []) if r["question_id"] in ids]
 
     def get_enrichment(self, k):
         return self.enrich.get(k)

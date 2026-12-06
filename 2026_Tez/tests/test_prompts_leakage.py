@@ -1,3 +1,4 @@
+import pytest
 import inspect
 import os
 
@@ -78,10 +79,11 @@ def test_no_guidance_variant(store):
         assert ng["prompt"].startswith(head)
 
 
-def test_no_answer_leakage_pairwise(store, monkeypatch):
-    """D12 hikâye + seçenekleri alır; altın, meta veya choice_classes hiçbir zaman gitmez."""
+@pytest.mark.parametrize("mid", ["D12", "D16", "CDPE_V1_MINIMAL", "CDPE_V1_SEMANTIC", "CDPE_V1_EXTENDED"])
+def test_no_answer_leakage_pairwise(store, monkeypatch, mid):
+    """D12/D16/CDPE hikâye + seçenekleri alır; altın, meta veya choice_classes hiçbir zaman gitmez."""
     seen = []
-    m = registry.get("D12")
+    m = registry.get(mid)
     orig = type(m).enrich_pair
 
     def spy(self, text, choices, config=None):
@@ -91,7 +93,7 @@ def test_no_answer_leakage_pairwise(store, monkeypatch):
     params = list(inspect.signature(orig).parameters)
     assert params == ["self", "text", "choices", "config"]
     q = store.questions(dataset="morables")[0]
-    Enricher(None).build(q, "D12")
+    Enricher(None).build(q, mid)
     assert seen == [(q["input"], tuple(q["choices"]))]
     q2 = dict(q, correct_letter="E", meta={"choice_classes": ["x"] * 5})
-    assert Enricher(None).build(q, "D12")["prompt"] == Enricher(None).build(q2, "D12")["prompt"]
+    assert Enricher(None).build(q, mid)["prompt"] == Enricher(None).build(q2, mid)["prompt"]

@@ -1,0 +1,40 @@
+{{!-- Bir yöntem deneyi: (koşu, yöntem) — karar, lab × dashboard karşılaştırması, gerekçeler, araştırmacı yorumu --}}
+<div class="card mb-3 border-{{verdict_color}}" id="{{anchor}}">
+  <div class="card-header d-flex flex-wrap align-items-center gap-2">
+    <span class="badge text-bg-{{verdict_color}} fs-6">{{verdict}}</span>
+    <h5 class="card-title mb-0"><code>{{method_id}}</code></h5>
+    {{#if trend}}<span class="text-muted small">({{trend}})</span>{{/if}}
+    <span class="ms-auto small text-muted">
+      {{#if experiment_id}}<a href="/lab/experiment/{{experiment_id}}"><code>{{experiment_id}}</code></a>{{/if}} · Faz {{phase}} ·
+      {{#each models}}{{modelShort this}}{{#unless @last}}, {{/unless}}{{/each}}{{#if n_questions}} · {{n_questions}} soru{{/if}}
+    </span>
+  </div>
+  <div class="card-body">
+    <div class="row g-3">
+      {{#if comp.length}}
+      <div class="col-xl-5">
+        <div class="small fw-semibold mb-1">Lab × dashboard (aynı sorular)</div>
+        <table class="table table-sm small mb-1 align-middle">
+          <thead class="table-light"><tr><th>Kaynak</th><th>Koşul</th><th class="text-end">Doğruluk</th><th class="text-end">Δ (pp)</th><th class="text-end">n</th></tr></thead>
+          <tbody>
+          {{#each comp}}
+            <tr class="{{#if me}}fw-semibold{{/if}}"><td>{{src}}</td><td>{{cond}}</td><td class="text-end">{{acc}}</td>
+              <td class="text-end {{deltaClass delta}}">{{trSigned delta}}</td><td class="text-end text-muted">{{n}}</td></tr>
+          {{/each}}
+          </tbody>
+        </table>
+        <div class="small text-muted">Dashboard: {{dScope}}{{#if dModels}} ({{dModels}}){{/if}}. Dashboard Δ = NER/NER+W2V − original; lab Δ = yöntem − B00. Şablonlar farklıdır (eski / V2).</div>
+        {{#if dSel}}<div class="small text-warning-emphasis mt-1"><i class="bi bi-exclamation-triangle me-1"></i>{{dSel}}</div>{{/if}}
+        {{#if byDs.length}}<div class="small mt-2">Benchmark Δ: {{#each byDs}}<span class="badge text-bg-light border me-1">{{k}} <span class="{{deltaClass v}}">{{trSigned v}}</span></span>{{/each}}</div>{{/if}}
+        {{#if byModel.length}}<div class="small mt-1">Model Δ: {{#each byModel}}<span class="badge text-bg-light border me-1">{{k}} <span class="{{deltaClass v}}">{{trSigned v}}</span></span>{{/each}}</div>{{/if}}
+      </div>
+      {{/if}}
+      <div class="{{#if comp.length}}col-xl-7{{else}}col-12{{/if}}">
+        <div class="small fw-semibold mb-1">Neden {{#if (eq verdict 'İŞE YARADI')}}işe yaradı{{else}}{{#if (eq verdict 'ÇALIŞTIRILMADI')}}henüz sonuç yok{{else}}işe yaramadı{{/if}}{{/if}} — veri tanıları</div>
+        <ul class="small mb-2 ps-3">{{#each reasons}}<li>{{this}}</li>{{/each}}</ul>
+        {{#if note.bulgu}}<div class="small mb-1"><span class="badge text-bg-info me-1">Bulgu</span>{{note.bulgu}}</div>{{/if}}
+        {{#if note.neden}}<div class="small"><span class="badge text-bg-warning me-1">Yorum</span>{{note.neden}}</div>{{/if}}
+      </div>
+    </div>
+  </div>
+</div>

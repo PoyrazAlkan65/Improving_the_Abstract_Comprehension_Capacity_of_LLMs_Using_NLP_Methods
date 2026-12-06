@@ -8,7 +8,6 @@ enrich()'e geçmez. tests/test_leakage.py bunu doğrular.
 """
 from .common import sha256
 from .nlp import registry
-from .nlp.base import nlp_model_id
 from .prompts import TEMPLATE_VERSION, build_prompt, prompt_hash
 
 FIELDS = ("choice_a", "choice_b", "choice_c", "choice_d", "choice_e")
@@ -34,7 +33,7 @@ class Enricher:
             out = m.enrich(text, cfg)
             failed = any(w.startswith("nlp_error") for w in out.get("warnings", []))
             if self.store is not None and not failed:      # hata çıktısı önbelleğe yazılmaz
-                self.store.put_enrichment(key, m.method_id, m.version, sha256(cfg), nlp_model_id(),
+                self.store.put_enrichment(key, m.method_id, m.version, sha256(cfg), m.nlp_id(),
                                           sha256(text), question_id, field, out)
         self._mem[key] = out
         return out
@@ -51,7 +50,7 @@ class Enricher:
         if out is None:
             out = m.enrich_pair(text, list(choices), cfg)
             if self.store is not None:
-                self.store.put_enrichment(key, m.method_id, m.version, sha256(cfg), nlp_model_id(),
+                self.store.put_enrichment(key, m.method_id, m.version, sha256(cfg), m.nlp_id(),
                                           sha256(text, list(choices)), question_id, "pair", out)
         self._mem[key] = out
         return out
@@ -61,12 +60,20 @@ class Enricher:
         m = registry.get(method_id)
         ds, text, choices = q["dataset"], q["input"], q["choices"]
         base = getattr(m, "base", m)
+        if getattr(base, "custom_section", False):     # CDPE: B00 + yöntemin kendi bölümü (boşsa B00 ile aynı)
+            out = self.enrich_pair(m.method_id, text, choices, q["question_id"])
+            section = base.section(ds, out, base.config(self.overrides.get(base.method_id)))
+            prompt = build_prompt(ds, text, choices, "SECTION", extra_section=section)
+            return {"prompt": prompt, "prompt_hash": prompt_hash(prompt), "template_version": TEMPLATE_VERSION,
+                    "method_id": m.method_id, "method_version": m.version, "outputs": {"pair": out},
+                    "target": base.fixed_target, "section": section}
         if getattr(base, "pairwise", False):
             target = base.fixed_target
             out = self.enrich_pair(m.method_id, text, choices, q["question_id"])
             cond = "NLP" if getattr(m, "guidance", True) else "NLP_NG"
             note = base.note_text(ds) if out.get("note") else ""
-            prompt = build_prompt(ds, text, choices, cond, target, "", out["choice_blocks"], extra_note=note)
+            prompt = build_prompt(ds, text, choices, cond, target, out.get("question_block", ""), out["choice_blocks"],
+                                  extra_note=note)        # D16: hikâye bloğu da var; D12: yok
             return {"prompt": prompt, "prompt_hash": prompt_hash(prompt), "template_version": TEMPLATE_VERSION,
                     "method_id": m.method_id, "method_version": m.version, "outputs": {"pair": out},
                     "target": target}

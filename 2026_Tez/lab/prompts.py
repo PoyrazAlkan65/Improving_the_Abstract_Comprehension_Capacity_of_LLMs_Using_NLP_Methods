@@ -7,6 +7,8 @@ emoji/markdown süsleri ve gerekçe isteği çıkarılmış). Tüm koşullar ayn
   B00  : görev + metin + seçenekler + cevap formatı
   C01  : B00 + GUIDANCE                                       (instruction-only kontrol)
   Dxx  : B00 + GUIDANCE + annotation bölümü + ANNOTATION_NOTE (NLP koşulu)
+  CDPE : B00 + yöntemin kendi bölümü ([DISCOURSE RELATION ANALYSIS] … [END …]) — 'SECTION' koşulu;
+         rehber cümle ve genel annotation başlığı yok, bölüm boşsa prompt B00 ile birebir aynıdır
 
 Böylece  Dxx − C01  = NLP annotation etkisi,  C01 − B00 = rehber cümle etkisi.
 Orijinal soru/seçenek metni hiçbir koşulda değiştirilmez.
@@ -104,12 +106,13 @@ def _annotation_section(dataset: str, target: str, q_block: str, choice_blocks: 
 
 def build_prompt(dataset: str, question: str, choices: list, condition: str = "B00",
                  target: str = "question_only", q_block: str = "", choice_blocks: list = None,
-                 extra_note: str = "") -> str:
+                 extra_note: str = "", extra_section: str = "") -> str:
     """
     condition: 'B00' (baseline) | 'C01' (instruction-only) | 'NLP' (rehber + annotation)
                | 'NLP_NG' (annotation, rehber cümle yok) | 'COT' (X01 teşhis: yapılandırılmış düşünce zinciri)
     q_block / choice_blocks: yöntemin annotation_block çıktıları (yalnızca NLP koşulunda kullanılır).
     extra_note: yönteme özgü açıklama (ör. D12 'örtüşme ≠ anlam'); boşsa prompt değişmez.
+    extra_section: 'SECTION' koşulunda seçeneklerden sonra, cevap formatından önce eklenen hazır bölüm (CDPE).
     """
     t = TASKS[dataset]
     letters = letters_for(dataset)
@@ -129,6 +132,8 @@ def build_prompt(dataset: str, question: str, choices: list, condition: str = "B
         if extra_note:
             sections.append(extra_note)
         sections.append(ANNOTATION_NOTE)
+    if condition == "SECTION" and extra_section:
+        sections.append(extra_section)
     if condition == "COT":
         sections.append(COT_INSTRUCTION.format(label=t["text_label"].lower()))
     else:

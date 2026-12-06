@@ -30,7 +30,7 @@ from .prompts import TEMPLATE_VERSION
 from .provider import ProviderError
 
 CONTROL_TARGET = "none"
-PAID_PHASES = ("1", "2", "3", "3B", "D", "E")
+PAID_PHASES = ("1", "2", "3", "3B", "D", "E", "C1", "C3")
 
 
 class PlanError(Exception):
@@ -141,9 +141,11 @@ def _resolve_methods(store, phase, methods, models, cfg):
     if phase == "E":        # bağlaç lab'ı: Faz D zor soruları, tez modelleri; varsayılan rehber cümlesiz (-ng)
         default = [m + "-ng" for m in registry.CONNECTIVE_METHODS]
         return list(default if methods is None else methods), list(models or cfg["strong_models"]), None
+    if phase == "C1":       # CDPE pilotu: 3 varyant, tek ucuz model (config cdpe_models)
+        return list(registry.CDPE_METHODS if methods is None else methods), list(models or cfg["cdpe_models"]), None
     if phase == "1":
         return list(registry.NLP_METHODS if methods is None else methods), list(models or cfg["pilot_models"]), None
-    if phase in ("2", "3", "3B"):
+    if phase in ("2", "3", "3B", "C3"):     # C3: CDPE nihai değerlendirme — C1 raporu sonrası kullanıcı onayı şart
         d = store.decision(phase)
         if d is None:
             raise PlanError(f"Faz {phase} için onay kaydı yok. Önce raporu inceleyip: "
@@ -154,7 +156,7 @@ def _resolve_methods(store, phase, methods, models, cfg):
             if extra:
                 raise PlanError(f"Onaylanmamış yöntem(ler): {extra}. Onaylı: {approved}")
             approved = [registry.get(m).method_id for m in methods]
-        mdl = list(models or d.get("models") or cfg["pilot_models"])
+        mdl = list(models or d.get("models") or cfg["cdpe_models" if phase == "C3" else "pilot_models"])
         return approved, mdl, d
     raise PlanError(f"Faz {phase} bu sürümde planlanamaz (Faz 4: protokol dondurulduktan sonra ayrı süreç).")
 
@@ -170,8 +172,8 @@ def plan(store, cfg, phase: str, models=None, methods=None, target="question_onl
     if phase == "D":
         conditions = list(registry.DIAGNOSTICS)
     else:
-        if phase == "E":
-            include_control = False     # -ng koşulları B00 ile doğrudan karşılaştırılır (Faz 1: C01 < B00)
+        if phase in ("E", "C1", "C3"):
+            include_control = False     # -ng / CDPE koşulları B00 ile doğrudan karşılaştırılır (Faz 1: C01 < B00)
         conditions = ["B00"] + (["C01"] if include_control else []) + [registry.get(m).method_id for m in methods]
     reqs = build_requests(store, cfg, man["items"], models, conditions, target, repeat_id)
     seen_prompts = set()

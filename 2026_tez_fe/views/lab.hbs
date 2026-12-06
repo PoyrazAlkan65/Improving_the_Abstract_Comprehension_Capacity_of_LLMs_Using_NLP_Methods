@@ -57,6 +57,30 @@
       </div></div>
     </div>
 
+    {{!-- Yöntem deneyleri: karar özeti --}}
+    <div class="card mb-3">
+      <div class="card-header d-block"><h5 class="card-title mb-0"><i class="bi bi-clipboard-check me-2"></i>Yöntem deneyleri — işe yaradı mı?</h5>
+        <div class="small text-muted">Her (koşu, yöntem) ayrı deney. Gerekçe ve dashboard karşılaştırması için <a href="/lab/methods">ayrıntı →</a></div></div>
+      <div class="card-body p-0 table-responsive">
+        <table class="table table-sm table-hover mb-0 small align-middle">
+          <thead class="table-light"><tr><th>Yöntem</th><th>Deney</th><th>Karar</th><th class="text-end">Δ (pp) [%95 GA]</th><th class="text-end">B00 ile aynı cevap</th><th class="text-end">Dashboard NER Δ / NER+W2V Δ</th></tr></thead>
+          <tbody>
+          {{#each verdictRows}}
+            <tr><td><a href="/lab/methods#{{anchor}}"><code>{{method_id}}</code></a></td>
+              <td>{{#if experiment_id}}<code>{{experiment_id}}</code>{{/if}}</td>
+              <td><span class="badge text-bg-{{verdict_color}}">{{verdict}}</span></td>
+              {{#if planned}}<td colspan="3" class="text-muted">plan hazır, onay bekliyor</td>{{else}}
+              <td class="text-end {{deltaClass delta}}">{{trSigned delta}} <span class="text-muted">[{{trNum ciLo}}, {{trNum ciHi}}]</span></td>
+              <td class="text-end">{{agree}}</td>
+              <td class="text-end"><span class="{{deltaClass dNer}}">{{trSigned dNer}}</span> / <span class="{{deltaClass dW2v}}">{{trSigned dW2v}}</span></td>{{/if}}</tr>
+          {{else}}
+            <tr><td colspan="6" class="text-muted text-center py-3">Karar kaydı yok: <code>python -m lab.verdict</code></td></tr>
+          {{/each}}
+          </tbody>
+        </table>
+      </div>
+    </div>
+
     {{!-- Deneyler --}}
     <div class="card mb-3">
       <div class="card-header"><h5 class="card-title mb-0"><i class="bi bi-list-task me-2"></i>Deneyler</h5></div>

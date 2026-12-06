@@ -37,11 +37,11 @@ function commandBuilder(q) {
 router.get('/', async (req, res) => {
   try {
     if (!(await lab.tablesExist())) return res.render('lab', { currentPage: 'lab', title: 'Experiment Lab', missing: true });
-    const [tot, exps, mans, meths, p0, lastReport] = await Promise.all([
+    const [tot, exps, mans, meths, p0, lastReport, vd] = await Promise.all([
       lab.totals(), lab.experiments(), lab.manifests(), lab.methods(),
-      lab.latestReport('phase0_validation'), lab.latestReport('phase_report'),
+      lab.latestReport('phase0_validation'), lab.latestReport('phase_report'), lab.verdicts(),
     ]);
-    const budgetMax = 5;
+    const budgetMax = 10;   // lab/config.py development_total_max_usd (2026-12-06 onayı: $5 → $10)
     const phaseState = lab.PHASES.map(p => {
       const e = exps.filter(x => x.phase === p.key);
       let state = 'bekliyor';
@@ -72,7 +72,41 @@ router.get('/', async (req, res) => {
         planned: e.estimate ? e.estimate.planned_requests : null })),
       phaseState, manifests: Object.values(mByPhase), methods: meths, p0, p0rows,
       lastReport, cmd: commandBuilder(req.query), allMethods: ALL_METHODS,
+      verdictRows: vd.entries.map(verdictView),
     });
+  } catch (err) { fail(res, err); }
+});
+
+// Yöntem deneyleri: her (koşu, yöntem) ayrı deney — karar, gerekçe ve dashboard karşılaştırması
+const pctS = v => v == null ? '–' : '%' + (Math.round(1000 * v) / 10).toFixed(1).replace('.', ',');
+function verdictView(e) {
+  const d = e.dashboard || {};
+  const ci = e.delta_ci || [null, null];
+  const comp = e.planned ? [] : [
+    { src: 'Dashboard', cond: 'original (D01)', acc: pctS(d.original), delta: null, n: d.original_n },
+    { src: 'Dashboard', cond: 'NER (D02)', acc: pctS(d.ner), delta: r1(d.ner_delta_pp), n: d.ner_n },
+    { src: 'Dashboard', cond: 'NER+W2V (D03)', acc: pctS(d.nerw2v), delta: r1(d.nerw2v_delta_pp), n: d.nerw2v_n },
+    { src: 'Lab', cond: 'B00 (baseline V2)', acc: pctS(e.baseline_accuracy), delta: null, n: e.pairs },
+    { src: 'Lab', cond: e.method_id, acc: pctS(e.accuracy), delta: r1(e.delta_pp), n: e.pairs, me: true },
+  ];
+  return { ...e, anchor: (e.id || '').replace(/[^A-Za-z0-9_-]/g, '-'), comp,
+    base: pctS(e.baseline_accuracy), acc: pctS(e.accuracy), delta: r1(e.delta_pp), ciLo: r1(ci[0]), ciHi: r1(ci[1]),
+    agree: pctS(e.agreement_with_b00), dOrig: pctS(d.original), dNer: r1(d.ner_delta_pp), dW2v: r1(d.nerw2v_delta_pp),
+    dScope: d.scope, dModels: (d.models_used || []).join(', '), dSel: d.selection_note,
+    byDs: Object.entries(e.by_dataset || {}).map(([k, v]) => ({ k, v: r1(v) })),
+    byModel: Object.entries(e.by_model || {}).map(([k, v]) => ({ k, v: r1(v) })) };
+}
+
+router.get('/methods', async (req, res) => {
+  try {
+    const { entries, noise, updated } = await lab.verdicts();
+    const rows = entries.map(verdictView);
+    const counts = {};
+    for (const e of rows) counts[e.verdict] = (counts[e.verdict] || 0) + 1;
+    res.render('lab-methods', { currentPage: 'lab', title: 'Yöntem deneyleri', rows, updated,
+      counts: Object.entries(counts).map(([k, v]) => ({ k, v, color: (rows.find(x => x.verdict === k) || {}).verdict_color })),
+      noise: noise && noise.flip_rate != null ? { pct: pctS(noise.flip_rate), n: noise.n } : null,
+      cmd: `${RUN} python -m lab.verdict` });
   } catch (err) { fail(res, err); }
 });
 
@@ -102,9 +136,9 @@ router.get('/experiment/:id', async (req, res) => {
   try {
     const exp = await lab.experiment(req.params.id);
     if (!exp) return res.status(404).send('Deney bulunamadı');
-    const [prog, rep, dry, qs] = await Promise.all([
+    const [prog, rep, dry, qs, vd] = await Promise.all([
       lab.progress(exp), lab.latestReport('phase_report', exp.experiment_id),
-      lab.latestReport('dry_run', exp.experiment_id), lab.manifestQuestions(exp.manifest_id),
+      lab.latestReport('dry_run', exp.experiment_id), lab.manifestQuestions(exp.manifest_id), lab.verdicts(),
     ]);
     let board = null, heatDs = null, heatModel = null, charts = null;
     if (rep) {
@@ -131,6 +165,7 @@ router.get('/experiment/:id', async (req, res) => {
     }
     res.render('lab-experiment', {
       currentPage: 'lab', title: exp.experiment_id, exp, prog, rep, dry, board, heatDs, heatModel,
+      verdictRows: vd.entries.filter(e => e.experiment_id === exp.experiment_id).map(verdictView),
       chartsJson: JSON.stringify(charts), hasCharts: !!charts,
       progPct: prog.expected ? Math.round(100 * prog.done / prog.expected) : 0,
       questions: qs.map(q => ({ ...q, short: lab.DS_SHORT[q.dataset], acc: q.info && q.info.baseline_accuracy != null ? pct(q.info.baseline_accuracy) : null })),

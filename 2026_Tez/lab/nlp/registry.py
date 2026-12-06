@@ -17,13 +17,21 @@ Yeni koşullar:
   D12     Yüzeysel örtüşme işareti (hikâye × seçenek, choices_only sabit) — Faz D literalizm
   D13     Bağlaç kapsamlı NER: D08 bağlaçlarının Arg1/Arg2 yan cümlelerine yalnızca NER/POS etiketi (bağlaç lab'ı)
   D14     Bağlaç kapsamlı NER+W2V: D13 + GloVe komşu sözcükler (eski D03'ün bağlaçla sınırlı hali)
+  D15     Bağlaç eş anlamlıları: hikâyedeki bağlaçlar + aynı anlam sınıfından eş anlamlıları (danışman önerisi)
+  D16     Bağlaç eşleşmesi: D15 + şıklardaki aynı/eş anlamlı bağlaç sınıfları, en çok paylaşan işaretli, 'öncelik ver' notu
+  CDPE_V1_MINIMAL / _SEMANTIC / _EXTENDED
+          Bağlaç Tabanlı Prompt Zenginleştirme (CDPE, docs/CDPE.md): kullanıcının connective_analyzer'ı (1.1.0,
+          süzgeçli), kaynak anlatı + her seçenek; B00 + [DISCOURSE RELATION ANALYSIS] bölümü (rehber cümle yok).
+          Fazlar C1 (10 soruluk geliştirme kümesi, tek ucuz model) → onay → C3 (kalan sorular).
   X01     Teşhis (Faz D): B00 + yapılandırılmış düşünce zinciri (öz → seçenek analizi → karar)
   Dxx-ng  Aynı yöntem, rehber cümle (GUIDANCE) OLMADAN: B00 + annotation bölümü + not.
           Faz 1 bulgusu (C01 < B00) üzerine eklendi; annotation etkisini rehber cümleden ayırır.
 """
 from ..common import approx_tokens
 from .base import PromptEnrichmentMethod
+from .cdpe import CDPEExtended, CDPEMinimal, CDPESemantic
 from .connective import ConnectiveScopedNER, ConnectiveScopedNERW2V
+from .connective_syn import ConnectiveMatch, ConnectiveSynonyms
 from .dependency import DependencyRelations
 from .discourse import DiscourseRelationTagger
 from .overlap import SurfaceOverlapMarker
@@ -94,16 +102,19 @@ METHODS = {m.method_id: m for m in (
     WordNetHypernym(), WSDWordNetHypernym(), DependencyRelations(),
     RuleBasedRoleExtractor(), DiscourseRelationTagger(), SRPE(), DenseRelational(),
     TurningPointExtractor(), SurfaceOverlapMarker(),
-    ConnectiveScopedNER(), ConnectiveScopedNERW2V(),
+    ConnectiveScopedNER(), ConnectiveScopedNERW2V(), ConnectiveSynonyms(), ConnectiveMatch(),
+    CDPEMinimal(), CDPESemantic(), CDPEExtended(),
 )}
-for _b in ("D04", "D05", "D07-rb", "D06", "D08", "D09", "D10", "D11", "D12", "D13", "D14"):
+for _b in ("D04", "D05", "D07-rb", "D06", "D08", "D09", "D10", "D11", "D12", "D13", "D14", "D15", "D16"):
     _v = NoGuidance(METHODS[_b])
     METHODS[_v.method_id] = _v
 
 NLP_METHODS = ["D08", "D07-rb", "D06", "D04", "D05", "D09", "D10"]   # Faz 1 varsayılanı (değişmez)
 PHASE_D_METHODS = ["D11", "D12"]                                  # Faz D hata analizinden türeyen yöntemler
 CONNECTIVE_METHODS = ["D08", "D13", "D14"]                         # bağlaç lab'ı (Faz E): ilişki / NER / NER+W2V
-ALL_NLP_METHODS = NLP_METHODS + PHASE_D_METHODS + ["D13", "D14"]
+CONNECTIVE_SYN_METHODS = ["D15", "D16"]                           # danışman önerisi: bağlaç eş anlamlıları / şık eşleşmesi
+ALL_NLP_METHODS = NLP_METHODS + PHASE_D_METHODS + ["D13", "D14", "D15", "D16"]
+CDPE_METHODS = ["CDPE_V1_MINIMAL", "CDPE_V1_SEMANTIC", "CDPE_V1_EXTENDED"]   # bağımsız deney (Faz C1/C3)
 CONTROLS = ["B00", "C01"]
 DIAGNOSTICS = ["X01"]
 

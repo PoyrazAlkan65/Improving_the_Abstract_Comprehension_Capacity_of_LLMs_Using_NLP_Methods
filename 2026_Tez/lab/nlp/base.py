@@ -154,6 +154,10 @@ class PromptEnrichmentMethod:
     def cache_key(self, text: str, config: dict = None) -> str:
         return sha256(self.method_id, self.version, self.config(config), nlp_model_id(), text)
 
+    def nlp_id(self) -> str:
+        """Önbellek kaydındaki NLP modeli kimliği (spaCy kullanmayan yöntemler kendi kimliğini verir, ör. CDPE)."""
+        return nlp_model_id()
+
     def enrich(self, text: str, config: dict = None) -> dict:
         cfg = self.config(config)
         t0 = time.perf_counter()

@@ -1,0 +1,60 @@
+<div class="app-content-header">
+  <div class="container-fluid">
+    <div class="row">
+      <div class="col-sm-8"><h3 class="mb-0">Yöntem deneyleri <small class="text-muted fs-6">her (koşu, yöntem) ayrı bir deney · karar · gerekçe · dashboard karşılaştırması</small></h3></div>
+      <div class="col-sm-4"><ol class="breadcrumb float-sm-end"><li class="breadcrumb-item"><a href="/lab">Experiment Lab</a></li><li class="breadcrumb-item active">Yöntem deneyleri</li></ol></div>
+    </div>
+  </div>
+</div>
+<div class="app-content">
+  <div class="container-fluid">
+    {{> lab-nav labTab='methods'}}
+
+    <div class="alert alert-light border small mb-3">
+      <i class="bi bi-info-circle me-1"></i>
+      <strong>Karar kuralı:</strong> yöntem − B00 doğruluk farkının %95 bootstrap güven aralığı (soru kümeli, eşleştirilmiş).
+      Alt sınır &gt; 0 → <span class="badge text-bg-success">İŞE YARADI</span> · üst sınır &lt; 0 → <span class="badge text-bg-danger">ZARAR VERDİ</span> ·
+      aralık sıfırı kapsıyor → <span class="badge text-bg-secondary">İŞE YARAMADI</span>.
+      {{#if noise}}Gürültü tabanı: aynı prompt'un tekrarında cevapların <strong>{{noise.pct}}</strong>'i değişiyor ({{noise.n}} cevap).{{/if}}
+      "Bulgu" deney günlüğünden, "Yorum" araştırmacı yorumudur (ölçüm değil). Dashboard sütunları aynı sorulardaki mevcut 12.600 sonuçtan gelir.
+      {{#if updated}}<span class="text-muted">Güncelleme: {{formatDate updated}}.</span>{{/if}}
+      Yenilemek için: <code>{{cmd}}</code>
+    </div>
+
+    {{#if rows.length}}
+    <div class="mb-3">{{#each counts}}<span class="badge text-bg-{{color}} me-2 fs-6">{{k}}: {{v}}</span>{{/each}}</div>
+
+    <div class="card mb-3">
+      <div class="card-header"><h5 class="card-title mb-0"><i class="bi bi-table me-2"></i>Özet</h5></div>
+      <div class="card-body p-0 table-responsive">
+        <table class="table table-sm table-hover mb-0 small align-middle">
+          <thead class="table-light"><tr><th>Yöntem</th><th>Deney</th><th>Faz</th><th>Karar</th><th class="text-end">B00 → yöntem</th><th class="text-end">Δ [%95 GA]</th>
+            <th class="text-end">Düzelen / bozulan</th><th class="text-end">B00 ile aynı cevap</th><th class="text-end">Dashboard original</th><th class="text-end">NER Δ</th><th class="text-end">NER+W2V Δ</th></tr></thead>
+          <tbody>
+          {{#each rows}}
+            <tr>
+              <td><a href="#{{anchor}}"><code>{{method_id}}</code></a></td>
+              <td>{{#if experiment_id}}<a href="/lab/experiment/{{experiment_id}}"><code>{{experiment_id}}</code></a>{{/if}}</td>
+              <td>{{phase}}</td>
+              <td><span class="badge text-bg-{{verdict_color}}">{{verdict}}</span></td>
+              {{#if planned}}<td colspan="7" class="text-muted">{{reasons.[0]}}</td>{{else}}
+              <td class="text-end">{{base}} → {{acc}}</td>
+              <td class="text-end {{deltaClass delta}}">{{trSigned delta}} <span class="text-muted">[{{trNum ciLo}}, {{trNum ciHi}}]</span></td>
+              <td class="text-end">{{fixed}} / {{broken}}</td>
+              <td class="text-end">{{agree}}</td>
+              <td class="text-end">{{dOrig}}</td>
+              <td class="text-end {{deltaClass dNer}}">{{trSigned dNer}}</td>
+              <td class="text-end {{deltaClass dW2v}}">{{trSigned dW2v}}</td>{{/if}}
+            </tr>
+          {{/each}}
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    {{#each rows}}{{> lab-verdict-card}}{{/each}}
+    {{else}}
+      <div class="alert alert-warning">Henüz karar kaydı yok. Sunucuda: <code>{{cmd}}</code></div>
+    {{/if}}
+  </div>
+</div>

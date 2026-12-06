@@ -10,6 +10,8 @@ const PHASES = [
   { key: '2', title: 'Faz 2', desc: '30 soru, en iyi 3 yöntem' },
   { key: '3', title: 'Faz 3', desc: '100 soru, 1–2 finalist' },
   { key: '4', title: 'Faz 4', desc: 'Akademik final (bağımsız test)' },
+  { key: 'C1', title: 'CDPE C1', desc: 'Bağlaç tabanlı zenginleştirme pilotu: 10 soru × B00 + 3 varyant, tek ucuz model' },
+  { key: 'C3', title: 'CDPE C3', desc: 'CDPE nihai: kalan sorular × B00 + seçilen varyant' },
 ];
 
 async function tablesExist() {
@@ -22,6 +24,22 @@ async function latestReport(type, experimentId) {
     `SELECT payload, created_at FROM lab_reports WHERE report_type = $1
        AND ($2::text IS NULL OR experiment_id = $2) ORDER BY created_at DESC LIMIT 1`, [type, experimentId || null]);
   return r.rows[0] ? { ...r.rows[0].payload, _created_at: r.rows[0].created_at } : null;
+}
+
+// Yöntem deneyi kararları (python -m lab.verdict): her (koşu, yöntem) ayrı bir kayıt. Koşu başına en yeni rapor.
+async function verdicts() {
+  const r = await pool.query(`SELECT DISTINCT ON (COALESCE(experiment_id, phase)) experiment_id, phase, payload, created_at
+                                FROM lab_reports WHERE report_type = 'method_verdict'
+                               ORDER BY COALESCE(experiment_id, phase), created_at DESC`);
+  const entries = [];
+  let noise = null, updated = null;
+  for (const row of r.rows) {
+    for (const e of row.payload.entries || []) entries.push(e);
+    noise = noise || row.payload.noise;
+    if (!updated || row.created_at > updated) updated = row.created_at;
+  }
+  entries.sort((a, b) => (a.experiment_id || 'Z').localeCompare(b.experiment_id || 'Z') || a.method_id.localeCompare(b.method_id));
+  return { entries, noise, updated };
 }
 
 async function experiments() {
@@ -116,7 +134,8 @@ async function promptInspector(qid, models) {
                                       ORDER BY method_id, model`, [qid, models || null])).rows;
   const byHash = {};
   for (const r of results) (byHash[r.prompt_hash] = byHash[r.prompt_hash] || []).push(r);
-  const order = ['B00', 'C01', 'D08', 'D07-rb', 'D06', 'D04', 'D05', 'D09', 'D10', 'D08-ng', 'D07-rb-ng', 'D06-ng', 'D04-ng', 'D05-ng', 'D09-ng', 'D10-ng'];
+  const order = ['B00', 'C01', 'D08', 'D07-rb', 'D06', 'D04', 'D05', 'D09', 'D10', 'D08-ng', 'D07-rb-ng', 'D06-ng', 'D04-ng', 'D05-ng', 'D09-ng', 'D10-ng',
+                 'CDPE_V1_MINIMAL', 'CDPE_V1_SEMANTIC', 'CDPE_V1_EXTENDED'];
   prompts.sort((a, b) => (order.indexOf(a.method_id) + 99 * (order.indexOf(a.method_id) < 0)) -
                          (order.indexOf(b.method_id) + 99 * (order.indexOf(b.method_id) < 0)));
   const base = prompts.find(p => p.method_id === 'B00');
@@ -133,6 +152,6 @@ async function promptInspector(qid, models) {
 }
 
 module.exports = {
-  DATASETS, DS_SHORT, PHASES, tablesExist, latestReport, experiments, totals, manifests, methods,
+  DATASETS, DS_SHORT, PHASES, tablesExist, latestReport, experiments, verdicts, totals, manifests, methods,
   experiment, progress, manifestQuestions, promptInspector,
 };

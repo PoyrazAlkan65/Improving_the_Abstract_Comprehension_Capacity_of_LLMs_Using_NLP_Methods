@@ -12,6 +12,9 @@ DEFAULTS = {
                            "anthropic/claude-haiku-5.5", "nvidia/nemotron-3.5-lightning"],
     "strong_models": ["openai/gpt-5.2", "anthropic/claude-opus-4.5", "google/gemini-2.5-pro",
                       "meta/llama-4-scout", "spacexai/grok-4.7", "deepseek/deepseek-r1"],
+    # CDPE (Faz C1/C3): tek düşük maliyetli model. gpt-6-luna: Faz 1'de 0 hata, ~130 output token, ~1,5 sn;
+    # Faz 1'in 40 sorusunda B00 sonuçları zaten var (aynı prompt/gen → request_key ile yeniden kullanılır).
+    "cdpe_models": ["openai/gpt-6-luna"],
     # Generation ayarları: tüm koşullar için aynı (model bazında sabit).
     "generation": {"temperature": 0, "max_tokens": 2048},
     # Model bazında ek ayar: extra_body (gateway providerOptions / reasoning), parametre çıkarma vb.
@@ -47,6 +50,8 @@ DEFAULTS = {
         "phase_3B_max_usd": 2.00,
         "phase_D_max_usd": 4.00,              # teşhis (kullanıcı onayı 2026-12-05: ~$2–4)
         "phase_E_max_usd": 6.50,              # bağlaç lab'ı (35 zor soru × 6 model); kullanıcı onayı 2026-12-06 (kalibrasyon ~$5,5)
+        "phase_C1_max_usd": 0.05,             # CDPE pilotu: 10 soru × (B00 + 3 varyant) × 1 ucuz model
+        "phase_C3_max_usd": 0.30,             # CDPE nihai: kalan 390 soru × (B00 + seçilen varyant)
         "development_total_max_usd": 10.00,   # 2026-12-06 kullanıcı onayı: $5 → $10 (Faz E tam koşu)
         "final_requires_approval": True,
         "request_limit_factor": 1.10,          # planlanan istek sayısının en fazla %10 fazlası (retry'lar)

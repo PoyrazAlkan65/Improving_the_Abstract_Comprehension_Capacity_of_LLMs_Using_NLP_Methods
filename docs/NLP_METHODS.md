@@ -17,6 +17,8 @@ Yerel ve deterministik çalışırlar. Generatif LLM, RAG ve öğrenilmiş ağı
 | D08 | Discourse relation tagging | 1.0.0 | açık bağlaç sözlüğü + dependency; CAUSE/RESULT/CONTRAST/CONCESSION/TEMPORAL/CONDITION/PURPOSE + NEGATION | `CONTRAST ("but"): Arg1: "…" \| Arg2: "…"` |
 | D09 | SRPE (seçici) | 1.1.0 | D07-rb + D08, kural tabanlı seçim (aşağıda) | Events / Relations / Negations bölümleri |
 | D10 | Dense kontrol | 1.1.0 | D09 ile aynı çıkarım, filtre/kısaltma yok | aynı biçim, daha uzun |
+| D11–D16 | Faz D/E yöntemleri | — | dönüm noktası, yüzeysel örtüşme, bağlaç NER/GloVe, bağlaç eş anlamlıları | `docs/EXPERIMENT_LOG.md` |
+| CDPE_V1_MINIMAL / _SEMANTIC / _EXTENDED | Connective-Driven Prompt Enrichment | 1.0.0 (analyzer 1.1.0, filtre 1.0.0) | kullanıcının kural tabanlı bağlaç sözlüğü; hikâye + şıklar; aday ilişkiler, PDTB'den esinlenen | `[DISCOURSE RELATION ANALYSIS]` bölümü — ayrıntı `docs/CDPE.md` |
 
 ## Ayrıntılar
 **D04/D05.** Adaylar: alfabetik, ≥3 harf, stopword olmayan NOUN/VERB. Hafif fiiller (be, have, do, get, make, go, say…) ve kişi/yer/kurum varlıkları atlanır. Her lemma bir kez işlenir. Bilgi taşımayan genel üst kavramlar (entity, abstraction, object, act, event, be…) atlanır. D04 "en sık anlam" varsayımıyla hatalı anlam seçebilir (ör. *walkers → four-minute man*); D05 bunu ölçmek için vardır. D05'in çekimser kaldığı kelimeler `wsd_abstain` uyarısıyla sayılır.

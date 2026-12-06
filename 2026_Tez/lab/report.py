@@ -13,8 +13,8 @@ from .common import DATASET_ORDER
 from .metrics import evaluate, rank
 from .pipeline import build_requests
 
-TOP_K = {"1": 3, "2": 1, "3": 1}
-NEXT = {"1": "2", "2": "3", "3": "4"}
+TOP_K = {"1": 3, "2": 1, "3": 1, "C1": 1}
+NEXT = {"1": "2", "2": "3", "3": "4", "C1": "C3"}
 
 
 def collect(store, cfg, experiment: dict) -> tuple:

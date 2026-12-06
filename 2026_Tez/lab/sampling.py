@@ -13,6 +13,11 @@ Strata içinde sıra: seed'li deterministik karıştırma + metadata çeşitlili
 o ana kadar en az temsil edilen metadata anahtarı önce). Bir stratum yetersizse komşu
 stratumdan deterministik kuralla doldurulur ve 'fill:<kaynak>' olarak işaretlenir.
 
+CDPE (docs/CDPE.md):
+Faz C1: 10 soruluk sabit geliştirme kümesi — yalnız NLP özellikleriyle (ilişki kategorisi kapsamı, çok anlamlı
+        bağlaç, bağlaçsız anlatı), benchmark'lar sırayla; doğru cevap/model sonucu kullanılmaz (nlp.cdpe.select_devset)
+Faz C3: C1'de KULLANILMAYAN bütün sorular (iç içe değil, dışlayıcı)
+
 UYARI: Bu örneklem bilinçli olarak zor sorulara ağırlık verir; buradaki doğruluk
 benchmark'ın genel doğruluğu olarak raporlanmaz.
 """
@@ -75,6 +80,8 @@ def select(questions: list, baseline: dict, phase: str, seed: int = 42, previous
     Dönüş: {"items": [...], "fallbacks": [...]}
     """
     previous = previous or []
+    if phase in ("C1", "C3"):
+        return _select_cdpe(questions, baseline, phase, seed, previous)
     prev_ids = {p["question_id"] for p in previous}
     items, fallbacks = [], []
     for ds in DATASET_ORDER:
@@ -139,6 +146,35 @@ def select(questions: list, baseline: dict, phase: str, seed: int = 42, previous
     return {"items": items, "fallbacks": fallbacks}
 
 
+def _select_cdpe(questions: list, baseline: dict, phase: str, seed: int, dev: list) -> dict:
+    """C1: nlp.cdpe.select_devset (yalnız metin özellikleri). C3: dev kümesi dışındaki bütün sorular.
+    difficulty yalnız bilgi amaçlı yazılır (seçimde kullanılmaz)."""
+    from .nlp.cdpe import select_devset
+
+    def diff(qid):
+        b = baseline.get(qid)
+        return None if b is None else round(1 - b["accuracy"], 4)
+    items = []
+    if phase == "C1":
+        picked = select_devset(questions, seed)
+        pos = {}
+        for p in picked:
+            ds = p["dataset"]
+            items.append({"question_id": p["question_id"], "dataset": ds, "position": pos.get(ds, 0),
+                          "stratum": "cdpe_dev", "difficulty": diff(p["question_id"]),
+                          "info": {"selection": "nlp_features_only", **p["info"]}})
+            pos[ds] = pos.get(ds, 0) + 1
+    else:
+        dev_ids = {d["question_id"] for d in dev}
+        for ds in DATASET_ORDER:
+            rest = sorted([q for q in questions if q["dataset"] == ds and q["question_id"] not in dev_ids],
+                          key=lambda q: q["question_id"])
+            for i, q in enumerate(rest):
+                items.append({"question_id": q["question_id"], "dataset": ds, "position": i, "stratum": "cdpe_eval",
+                              "difficulty": diff(q["question_id"]), "info": {"excludes_manifest": "C1"}})
+    return {"items": items, "fallbacks": []}
+
+
 def create_manifest(store, phase: str, seed: int = 42) -> dict:
     """Manifest yoksa oluşturur (değiştirilemez); varsa mevcut olanı döndürür."""
     mid = manifest_id(phase, seed)
@@ -146,6 +182,14 @@ def create_manifest(store, phase: str, seed: int = 42) -> dict:
     if existing:
         return {"manifest_id": mid, "items": existing, "fallbacks": None, "created": False}
     previous = []
+    if phase == "C3":                   # dışlayıcı: C1 geliştirme kümesi değerlendirmede kullanılmaz
+        previous = store.manifest(manifest_id("C1", seed))
+        if not previous:
+            raise RuntimeError("Faz C3 için önce Faz C1 (CDPE geliştirme kümesi) manifesti oluşturulmalı.")
+        res = select(store.questions(), store.baseline_accuracy(), phase, seed, previous)
+        store.save_manifest(mid, phase, seed, res["items"])
+        return {"manifest_id": mid, "items": res["items"], "fallbacks": [], "created": True,
+                "new_items": len(res["items"])}
     if phase in PARENT:
         previous = store.manifest(manifest_id(PARENT[phase], seed))
         if not previous:

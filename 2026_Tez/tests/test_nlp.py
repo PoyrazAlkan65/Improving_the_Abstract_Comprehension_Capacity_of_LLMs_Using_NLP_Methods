@@ -285,3 +285,80 @@ def test_nlp_error_output_not_cached(store, monkeypatch):
     assert any(w.startswith("nlp_error") for w in out["warnings"])
     m = registry.get("D14")
     assert store.get_enrichment(m.cache_key(t, m.config())) is None
+
+
+# ── D15 / D16 bağlaç eş anlamlıları ve şık eşleşmesi (danışman önerisi) ──────
+def test_d15_synonyms_only_for_connectives():
+    out = registry.get("D15").enrich("The fox could not reach the grapes, but he said they were sour.")
+    blk = out["annotation_block"]
+    assert blk.startswith('- "but" ≈ ') and "however" in blk and "yet" in blk
+    assert "because" not in blk and "fox" not in blk and "grapes" not in blk      # yalnız bağlaçlar
+    assert [a["sense"] for a in out["annotations"]] == ["CONTRAST"]
+    # karşıtlık ailesi: although (CONCESSION) da 'but' eş anlamlısı sayılır
+    assert "although" in registry.get("D15").enrich("He was tired, but he kept going.", {"max_synonyms": 20})[
+        "annotation_block"]
+
+
+def test_d15_no_connective_and_dedup():
+    m = registry.get("D15")
+    assert m.enrich("John gave Mary a book.")["annotation_block"] == ""
+    blk = m.enrich("He ran, but he fell. She laughed, but she helped him.")["annotation_block"]
+    assert blk.count('"but"') == 1
+
+
+def test_d16_flags_option_with_synonymous_connective():
+    story = "The ant worked hard all summer, but the grasshopper sang, so he starved in winter."
+    choices = ["Tom studied, however his brother played; therefore his brother failed.",
+               "A cat sat on the mat.",
+               "When the rain came, the farmer smiled."]
+    out = registry.get("D16").enrich_pair(story, choices)
+    opts = [a for a in out["annotations"] if a["type"] == "CONNECTIVE_MATCH"]
+    assert opts[0]["shared"] == ["CONTRAST", "RESULT"] and opts[0]["highest"]
+    assert opts[1]["cues"] == [] and not opts[1]["highest"]
+    assert "[shares the most connective types]" in out["choice_blocks"][0]
+    assert out["choice_blocks"][1] == "- connectives: none"
+    assert '"but" ≈' in out["question_block"]
+
+
+def test_d16_no_flag_on_tie():
+    out = registry.get("D16").enrich_pair("He was rich, but he was sad.", ["Yet she smiled.", "But he cried."])
+    assert not any(a.get("highest") for a in out["annotations"])
+
+
+def test_d16_prompt_has_story_block_options_and_priority_note(store):
+    from lab.enrich import Enricher
+    q = store.questions(dataset="arn")[0]
+    enr = Enricher(store)
+    for target in ("question_only", "choices_only"):
+        b = enr.build(q, "D16", target)
+        assert b["target"] == "question_and_choices"
+        p = b["prompt"]
+        assert "[Query Narrative]" in p and "[Option A]" in p and "[Option B]" in p
+        assert "give them priority" in p and f'"""\n{q["input"]}\n"""' in p
+    assert "Before answering" not in enr.build(q, "D16-ng")["prompt"]
+    # D12 hâlâ hikâye bloğu göstermez
+    assert "[Query Narrative]" not in enr.build(q, "D12")["prompt"]
+
+
+def test_d16_precheck_counts():
+    from lab.connective_precheck import evaluate
+    qs = [{"question_id": 1, "dataset": "arn", "input": "He worked, but he failed.",
+           "choices": ["She tried, however she lost.", "A dog barked."], "correct_letter": "A"},
+          {"question_id": 2, "dataset": "arn", "input": "He worked, but he failed.",
+           "choices": ["She tried, however she lost.", "A dog barked."], "correct_letter": "B"}]
+    res = evaluate(qs, hard_ids={2}, majority={2: "A"})
+    c = res["per"]["arn"]
+    assert c["flag"] == 2 and c["flag_gold"] == 1 and c["chance"] == 1.0
+    assert res["hard"]["flag_majority_wrong"] == 1
+
+
+@pytest.mark.parametrize("mid", registry.CDPE_METHODS)
+def test_cdpe_method_schema(mid):
+    """CDPE: pairwise, sabit hedef, spaCy'siz; enrich_pair çıktısı analiz + uyarılar içerir, metin değişmez."""
+    m = registry.get(mid)
+    assert m.pairwise and m.custom_section and m.fixed_target == "question_and_choices"
+    out = m.enrich_pair(TEXTS[2], ["Despite the rain, he went.", "He slept."])
+    assert out["original_text"] == TEXTS[2] and out["original_choices"][1] == "He slept."
+    assert out["analysis"]["source"]["n_hits"] >= 2 and out["analysis"]["options"][1]["n_hits"] == 0
+    assert out["analysis"]["comparisons"][0]["shared"] == ["concession"]
+    assert m.enrich(TEXTS[2])["warnings"] == ["pairwise_method_needs_choices"]

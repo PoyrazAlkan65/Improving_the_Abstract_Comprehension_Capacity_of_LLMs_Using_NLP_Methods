@@ -136,7 +136,7 @@ def cmd_report(a):
 def cmd_approve(a):
     from .nlp import registry
     st = _store()
-    prev = str(int(a.phase) - 1) if a.phase.isdigit() else "3"
+    prev = {"C3": "C1", "3B": "3"}.get(a.phase) or str(int(a.phase) - 1)
     methods = [registry.get(m).method_id for m in a.methods]
     st.save_decision({"from_phase": prev, "to_phase": a.phase, "methods": methods, "models": a.models,
                       "rules": {"source": "user_approval"}, "approved_by": a.by, "note": a.note})
@@ -169,10 +169,10 @@ def add_commands(sub):
     p = sub.add_parser("prices")
     p.add_argument("--refresh", action="store_true", help="gateway kataloğundan yeni snapshot al")
     p = sub.add_parser("sample")
-    p.add_argument("--phase", required=True, choices=["1", "2", "3", "D", "E"])
+    p.add_argument("--phase", required=True, choices=["1", "2", "3", "D", "E", "C1", "C3"])
     p.add_argument("--seed", type=int, default=42)
     p = sub.add_parser("plan")
-    p.add_argument("--phase", required=True, choices=["1", "2", "3", "D", "E"])
+    p.add_argument("--phase", required=True, choices=["1", "2", "3", "D", "E", "C1", "C3"])
     p.add_argument("--models", nargs="+")
     p.add_argument("--methods", nargs="*", help="boş bırakılırsa (yalnız --methods) yöntem eklenmez: B00 [+ C01]")
     p.add_argument("--target", default="question_only", choices=["question_only", "choices_only", "question_and_choices"])
@@ -196,7 +196,7 @@ def add_commands(sub):
     p.add_argument("--phase", default="1")
     p.add_argument("--experiment-id")
     p = sub.add_parser("approve")
-    p.add_argument("--phase", required=True, choices=["2", "3", "3B", "4"])
+    p.add_argument("--phase", required=True, choices=["2", "3", "3B", "4", "C3"])
     p.add_argument("--methods", nargs="+", required=True)
     p.add_argument("--models", nargs="+")
     p.add_argument("--by", required=True)

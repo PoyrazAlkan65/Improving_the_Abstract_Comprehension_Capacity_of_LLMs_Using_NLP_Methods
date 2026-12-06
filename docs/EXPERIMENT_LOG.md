@@ -90,3 +90,45 @@ Saatler UTC. Her kayıt: ne yapıldı · sonuç · maliyet · onay.
   - Bağlaçlı 31 soru: B00 %6,5 · D08-ng %5,8 · D14-ng %4,5 · D13-ng %3,9. Bağlaçsız 4 soru (200159, 200558, 200623, 300107) değişmedi.
   - Cevapların %87–89'u B00 ile aynı şık → annotation, modellerin seçtiği yanlış şıkkı değiştirmiyor. Faz D bulgusuyla tutarlı: hata sistematik, kelime/varlık/bağlaç düzeyinde değil.
   - Rapor: `docs/reports/phaseE_report_PE-20261206-175100.md`. Raporun mekanik "önerilen: D08-ng" işareti bir öneri değildir: kazanım yok, bozma onarmadan fazla.
+- **Danışman önerisi: bağlaç eş anlamlıları** ("metindeki bağlaçları bul, eş anlamlılarını yaz, her kelimenin değil; şıklarda eş anlamlı bağlaç olan şıklara öncelik ver").
+  - Yeni yöntemler (`lab/nlp/connective_syn.py`):
+    - **D15** (question_only): hikâyedeki bağlaçlar ve yalnız bunların eş anlamlıları. Eş anlamlılar D08 sözlüğündeki aynı anlam sınıfından alınıyor; CONCESSION, CONTRAST ailesine dahil.
+    - **D16** (hikâye × şık, question_and_choices): D15 + her şıktaki bağlaç sınıfları. Hikâyeyle en çok ortak sınıfı paylaşan şık işaretleniyor ve prompt'a "give them priority" notu ekleniyor.
+    - `Enricher.build`: çift tabanlı yöntemlerde `question_block` destekleniyor (D12'de değişiklik yok).
+    - Testler 98/98 (D16 sızıntı testi dahil).
+  - **Ön kontrol (API yok, 400 soru):** `docs/reports/phaseF_baglac_es_anlamli_onkontrol.md`.
+    - İşaretli 90 sorunun 30'unda işaret altınla aynı (%33); şans %35. Beraberlik dahil altın en üstte %53, şans %56.
+    - ARN'de %42 ile şansın (%50) altında. BB ve MOR'da şıkların yalnız %4 ve %7'sinde bağlaç var, kural neredeyse hiç uygulanamıyor.
+    - Faz D zor kümesi: 7 işaretin 1'i altın.
+    - Sonuç: "eş anlamlı bağlaçlı şıkka öncelik" kuralı tek başına sinyal taşımıyor. Ücretli test kullanıcı kararına bırakıldı (kalan bütçe ≈ $1,16).
+  - **Ücretli test** (kullanıcı: "35 zor soru × 3 ucuz model") `PE-20261206-182430`: GPT-5.2, Llama-4-Scout, DeepSeek-R1. B00 Faz E'den yeniden kullanıldı (105), 210 yeni çağrı, hata 0, $0,768. Lab toplam ≈ $9,61 / $10.
+    - B00 %4,8 (5/105).
+    - **D15-ng:** %6,7, Δ +1,9 pp [0,0, 4,8]. 5 düzeltme / 3 bozma, net +2 cevap. Kazanım yalnız AnaloBench'te (+4,4) ve GPT'de (+5,7).
+    - **D16-ng:** %3,8, Δ −1,0 [−6,7, 5,7]. ARN'de −13,3, ön kontrolle tutarlı.
+    - Cevapların %83–85'i B00 ile aynı.
+    - D15'in düzelttiği ve bozduğu sorular örtüşüyor: 100319, 200580 ve 300111 bir modelde düzeliyor, başka modelde bozuluyor. Bu, gürültü tabanıyla (aynı prompt'ta %20 cevap değişimi) tutarlı. D15 için güvenilir bir kazanım yok; D16 zararlı olabilir.
+    - Rapor: `docs/reports/phaseE_report_PE-20261206-182430.md`.
+
+## 2026-12-07
+- **CDPE_V1 (Connective-Driven Prompt Enrichment)** (kullanıcının `connective_analyzer.py` modülü + spesifikasyon: "kendi düzeninde uygula"). Ayrıntı: `docs/CDPE.md`.
+  - Modül `lab/nlp/connective_analyzer.py` (1.1.0, filtre 1.0.0); sözlük tabloları değişmedi. Düzeltmeler: F1 tire sınırı, F2 eşli bağlaçlar, F3 yüzey süzgeci (8 kural), F4 Jaccard (iki taraf boşsa ölçülemedi).
+  - Üç ayrı yöntem: `CDPE_V1_MINIMAL` / `_SEMANTIC` / `_EXTENDED` (hikâye + şıklar, GUIDANCE yok, bağlaç yoksa prompt = B00). Fazlar `C1` (pilot) ve `C3` (final, onay gerekli). Testler 147/147.
+  - **Faz C0** (API yok, 400 soru, `python -m lab.cdpe_cli analyze`):
+    - Kaynak kapsamı 382/400 (%96); şıkların 868/1.600'ünde bağlaç yok (BB 453/500, MOR 400/500).
+    - Ham aday 13.868 → dışlanan 8.790 (X-TO 4.074, X-AND 2.814, X-FOR 1.179).
+    - Çok anlamlı bağlaçlar %44. Ortalama ek token: MINIMAL 328, SEMANTIC 709, EXTENDED 999.
+    - Edat + isim öbeği kullanımı (PDTB-3 §2.5'e göre bağlaç değil): after %56, without %73, for %61 → bilinen yanlış pozitif.
+    - Rapor: `docs/reports/cdpe/C0_analysis.md`. Maliyet $0.
+  - **C1 dry-run** `PC1-20261206-215336`: 10 soruluk geliştirme kümesi (CDPE sonucuna bakılmadan seçildi) × gpt-6-luna × (B00 + 3 varyant) = 40 çağrı, tahmini $0,0083, bütçe $0,05. **Çalıştırılmadı; kullanıcı onayı bekleniyor.**
+  - C3 tahmini (`cdpe_cli estimate --phase C3`, 390 soru): B00 350 yeni + 40 yeniden kullanım ($0,059), MINIMAL $0,078, SEMANTIC $0,093, EXTENDED $0,104. Kalan lab bütçesi ≈ $0,39.
+- **Yöntem deneyi kararları** (kullanıcı: "her deney için işe yaradı / yaramadı ve neden; dashboard ile karşılaştırma; her yöntem ayrı deney"). Maliyet $0, API yok.
+  - `python -m lab.verdict` her (koşu, yöntem) çiftini ayrı değerlendiriyor ve `lab_reports` tablosuna `method_verdict` olarak yazıyor. Panelde yeni sayfa `/lab/methods`; lab ana sayfasında özet tablo, deney sayfasında yöntem kartları var.
+  - Karar kuralı: B00'a göre %95 bootstrap GA. Aynı sorularda B00 tekrarı varsa karar **iki çekilişte de** tutmalı.
+  - Dashboard karşılaştırması: `model_responses` (salt-okunur) içinden aynı sorulardaki original/NER/NER+W2V doğruluğu, eşleşen modellerle. Lab modeli dashboard'da yoksa bütün modeller kullanılıyor.
+  - Gerekçeler iki katmanlı: otomatik veri tanıları ve bu günlüğe dayalı yorum.
+  - Sonuç: 19 yöntem deneyinin **hiçbiri "işe yaradı" değil.**
+    - D08, D09, D10 ve D07-rb-ng ilk B00 çekilişine göre "zarar verdi" çıkıyor, B00 tekrarına göre çıkmıyor → sınırda.
+    - X01 (+5,1 [0, 10,8]) ve D15-ng (+1,9 [0, 4,8]) pozitif eğilimli ama GA sıfırı kapsıyor.
+    - CDPE varyantları "çalıştırılmadı" olarak listelendi.
+  - Uyarı (kartlarda da yazılı): zor 35 soruda dashboard'un NER/NER+W2V farkı (+5,7/+6,7) seçim etkisidir (sorular original doğruluğu düşük olduğu için seçildi). NER'in işe yaradığını göstermez.
+  - Testler 153/153. Rapor: `docs/reports/lab_yontem_kararlari.md`. Panel yeniden derlendi.
