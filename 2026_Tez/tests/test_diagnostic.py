@@ -36,3 +36,12 @@ def test_phase_d_selects_only_hard_questions(store, cfg):
     rows = store.results(experiment_id=p["experiment_id"])
     assert all(r["predicted"] in ("C", "?") for r in rows)
     assert {r["predicted"] for r in rows if r["dataset"] == "arn"} == {"?"}     # ARN'de C yok
+
+
+def test_bare_letter_answer_is_parsed():
+    from lab.common import parse_answer
+    for txt in ("A", " C\n", "**B**", "(D)", "E."):
+        assert classify_answer(txt, "ABCDE") == (txt.strip(" \n*().")[0], "ok")
+    assert parse_answer("F", "ABCDE") == "?"            # geçersiz harf
+    assert parse_answer("A lesson about pride", "ABCDE") == "?"   # cümle başı 'A' cevap değil
+    assert parse_answer("C", "AB") == "?"               # ARN: yalnız A/B

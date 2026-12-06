@@ -62,3 +62,10 @@ def cfg():
     c["runtime"]["rate_per_sec"] = 0          # testte bekleme yok
     c["runtime"]["workers"] = 4
     return c
+
+
+@pytest.fixture(autouse=True)
+def _fake_w2v(monkeypatch):
+    """D14: testlerde GloVe indirilmez; deterministik sahte komşular (gerçek W2V yalnızca sunucu çalıştırmasında)."""
+    from lab.nlp import connective
+    monkeypatch.setattr(connective, "similar_words", lambda lemma, topn=3: tuple(f"{lemma}{i}" for i in range(1, topn + 1)))

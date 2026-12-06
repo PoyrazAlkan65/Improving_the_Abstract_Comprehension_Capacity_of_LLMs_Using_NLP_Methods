@@ -52,12 +52,15 @@ def approx_tokens(text: str) -> int:
 
 
 def parse_answer(text: str, letters: str) -> str:
-    """runner.parse_answer ile aynı: büyük harf, ardından harf gelmemeli; bulunamazsa '?'."""
+    """runner.parse_answer ile aynı (+ yalnız-harf cevabı): büyük harf, ardından harf gelmemeli; bulunamazsa '?'."""
     text = re.sub(r"<think>.*?</think>", "", text or "", flags=re.S)
     L = f"[{letters}]"
     patterns = [
         rf"(?i:answer)(?:\s+(?i:is))?[\s\*:_\-]*\[?\(?\**({L})(?![A-Za-z])",
         rf"(?:^|\n)\s*\**\(?({L})[)\.:]",
+        # 2026-12-06: cevabın tamamı yalnız harf ("A", "**A**", "(A)") — Opus-4.5 yalnız-cevap modunda
+        # 'Answer:' önekini bazen atlıyor. runner.parse_answer'dan tek fark; önceden '?' olanlar dışında etkisiz.
+        rf"^\s*\**\(?({L})\)?\**\.?\s*$",
     ]
     for pat in patterns:
         m = re.search(pat, text)

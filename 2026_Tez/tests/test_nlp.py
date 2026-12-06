@@ -211,3 +211,77 @@ def test_d11_single_quotes_and_early_resolution():
     assert "RESOLUTION" not in _types(out)          # 'finally' ilk cümlede: kapanış değil
     for a in out["annotations"]:
         assert t[a["span"]["start"]:a["span"]["end"]] == a["span"]["text"] or a["type"] != "CLOSING_SPEECH"
+
+
+# ── D13 / D14 bağlaç kapsamlı NER ve NER+W2V (bağlaç lab'ı, Faz E) ────────────
+def test_d13_tags_only_connective_clauses():
+    t = "John visited Paris last year, but he never saw the Eiffel Tower. The weather was nice."
+    out = registry.get("D13").enrich(t)
+    assert len(out["annotations"]) == 1
+    a = out["annotations"][0]
+    assert a["cue"]["text"] == "but" and a["relation"] == "CONTRAST"
+    assert "John[PERSON]" in a["arg1"]["tagged"] and "Paris[GPE]" in a["arg1"]["tagged"]
+    assert "saw[VERB]" in a["arg2"]["tagged"]
+    blk = out["annotation_block"]
+    assert blk.startswith('- "but": Arg1: ') and "CONTRAST" not in blk      # ilişki türü yazılmaz (D08'in işi)
+    assert "weather" not in blk                                              # bağlaçsız cümle etiketlenmez
+    assert "NEGATION" not in blk
+
+
+def test_d13_d14_same_spans_as_d08():
+    for t in TEXTS:
+        d08 = [(a["cue"]["start"], a["arg1"]["start"], a["arg2"]["start"])
+               for a in registry.get("D08").enrich(t)["annotations"] if a["type"] != "NEGATION"]
+        for mid in ("D13", "D14"):
+            got = [(a["cue"]["start"], a["arg1"]["start"], a["arg2"]["start"])
+                   for a in registry.get(mid).enrich(t)["annotations"]]
+            assert got == d08[:8]
+
+
+def test_d13_no_connective():
+    out = registry.get("D13").enrich("John gave Mary a book. She read it in Paris yesterday.")
+    assert out["annotations"] == [] and out["annotation_block"] == ""
+    assert "no_connective" in out["warnings"]
+
+
+def test_d14_adds_neighbours_to_content_words_only():
+    out = registry.get("D14").enrich("The fox could not reach the grapes, so he said they were sour.")
+    blk = out["annotation_block"]
+    assert "grapes[NOUN~grape1,grape2,grape3]" in blk
+    assert "the[DET]" in blk and "the[DET~" not in blk                     # stop-word/işlev sözcüğü komşu almaz
+    import re
+    d13 = registry.get("D13").enrich("The fox could not reach the grapes, so he said they were sour.")
+    assert re.sub(r"~[^\]]+", "", blk) == d13["annotation_block"]           # D14 = D13 + komşular
+
+
+def test_d13_d14_ng_prompts(store):
+    from lab.enrich import Enricher
+    q = store.questions(dataset="arn")[0]
+    enr = Enricher(store)
+    for mid in ("D13", "D14"):
+        g, ng = enr.build(q, mid)["prompt"], enr.build(q, mid + "-ng")["prompt"]
+        assert "Before answering" in g and "Before answering" not in ng
+        assert f'"""\n{q["input"]}\n"""' in ng
+    assert registry.get("D13").cache_key("x") != registry.get("D14").cache_key("x")
+
+
+def test_phase_e_plan_defaults(store, cfg):
+    from lab.pipeline import plan
+    cfg["strong_models"] = ["free/model", "paid/model"]
+    p = plan(store, cfg, "E")
+    assert p["conditions"] == ["B00", "D08-ng", "D13-ng", "D14-ng"]
+    assert p["planned_requests"] == 4 * 4 * 4 * 2        # 4 zor soru/benchmark × 4 benchmark × 4 koşul × 2 model
+    assert p["manifest_id"] == "phaseE_seed42_v1"
+
+
+def test_nlp_error_output_not_cached(store, monkeypatch):
+    from lab.enrich import Enricher
+    from lab.nlp import connective
+    def boom(*a, **k):
+        raise OSError("glove missing")
+    monkeypatch.setattr(connective, "similar_words", boom)
+    t = "John worked hard, but he spent everything he earned."
+    out = Enricher(store).enrich_text("D14", t)
+    assert any(w.startswith("nlp_error") for w in out["warnings"])
+    m = registry.get("D14")
+    assert store.get_enrichment(m.cache_key(t, m.config())) is None

@@ -79,7 +79,7 @@ def phase_report(store, cfg, experiment_id: str, tie_margin_pp: float = None) ->
            "eliminated": eliminated, "flags": flags, "rules": rules, "tie_margin_pp": tie,
            "next_phase": NEXT.get(phase),
            "approve_command": (f"python -m lab.cli approve --phase {NEXT.get(phase)} --methods "
-                               f"{' '.join(recommended)} --by <ad>") if recommended else None}
+                               f"{' '.join(recommended)} --by <ad>") if recommended and NEXT.get(phase) else None}
     store.save_report("phase_report", rep, phase=phase, experiment_id=experiment_id)
     return rep
 

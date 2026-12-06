@@ -32,7 +32,8 @@ class Enricher:
         out = self.store.get_enrichment(key) if self.store is not None else None
         if out is None:
             out = m.enrich(text, cfg)
-            if self.store is not None:
+            failed = any(w.startswith("nlp_error") for w in out.get("warnings", []))
+            if self.store is not None and not failed:      # hata çıktısı önbelleğe yazılmaz
                 self.store.put_enrichment(key, m.method_id, m.version, sha256(cfg), nlp_model_id(),
                                           sha256(text), question_id, field, out)
         self._mem[key] = out

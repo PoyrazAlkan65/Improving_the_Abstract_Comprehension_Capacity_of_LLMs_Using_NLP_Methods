@@ -32,6 +32,18 @@ Durum: ✅ tamam · ⏳ bekliyor · 🔒 kullanıcı onayı gerekli
 | 26 | D11 pilotu (Faz 1 örneklemi, pilot modeller) | ✅ | `P1-20261205-112440`, $0.011; D11 −10, D11-ng −7,5 pp → yardımcı değil |
 
 ## Sıradaki adımlar
+00. **(2026-12-06)** Bağlaç lab'ı (Faz E, D13/D14 + D08-ng):
+   - Kod, testler (84/84) ve önizleme hazır.
+   - Dry-run `PE-20261206-173516`: 840 çağrı, kaba gerçekçi tahmin $5–10, kalan bütçe $1,54.
+   - Kalibrasyon yapıldı ($0,356). Bütçe $10'a çıkarıldı (kullanıcı onayı).
+   - Tam koşu (Grok hariç) `PE-20261206-175100` tamamlandı ($4,53).
+   - Sonuç: D08-ng, D13-ng ve D14-ng B00'ı geçmiyor (Δ −0,6 / −2,3 / −1,1 pp, CI sıfırı kapsıyor); cevapların %88'i B00 ile aynı.
+   - Lab toplam ≈ $8,84 / $10.
+   - 🔒 Kullanıcı kararları:
+     - Grok eklenecek mi?
+     - Kod commit edilecek mi?
+     - Tez yönü: etiket gürültüsü + "NLP annotation sistematik hatayı düzeltmiyor" ana bulgu olarak mı yazılacak?
+   - 🔒 `phaseD_etiket_denetimi_TR.md` kullanıcı tarafından doldurulacak.
 0. **(2026-12-05 itibarıyla güncel)** Faz D sonrası, kullanıcı kararı bekleyenler:
    - 🔒 27 şüpheli/belirsiz etiketin insan denetimi: tablo hazır (`phaseD_etiket_denetimi.xlsx`), kullanıcı/danışman dolduracak.
    - D11 pilotu tamamlandı: yardımcı değil (−10 / −7,5 pp; zor sorularda düzeltme yok). D12 pilotu yapılmadı (ön kontrolde zayıf).

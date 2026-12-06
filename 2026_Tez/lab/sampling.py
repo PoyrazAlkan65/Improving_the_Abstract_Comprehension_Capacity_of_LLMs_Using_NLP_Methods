@@ -119,7 +119,7 @@ def select(questions: list, baseline: dict, phase: str, seed: int = 42, previous
             new = [q for s in ("easy", "medium", "hard") for q in picked[s]]
         elif phase == "3":
             new = _order(rest, ds, seed)
-        elif phase == "D":
+        elif phase in ("D", "E"):          # E (bağlaç lab'ı): Faz D ile aynı zor soru kümesi
             new = sorted([q for q in rest if q["_acc"] is not None and q["_acc"] <= DIAG_MAX_ACC],
                          key=lambda q: q["question_id"])
         else:

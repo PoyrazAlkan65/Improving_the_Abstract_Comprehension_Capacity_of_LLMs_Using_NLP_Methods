@@ -30,7 +30,7 @@ from .prompts import TEMPLATE_VERSION
 from .provider import ProviderError
 
 CONTROL_TARGET = "none"
-PAID_PHASES = ("1", "2", "3", "3B", "D")
+PAID_PHASES = ("1", "2", "3", "3B", "D", "E")
 
 
 class PlanError(Exception):
@@ -138,6 +138,9 @@ def estimate(reqs: list, prices: dict) -> dict:
 def _resolve_methods(store, phase, methods, models, cfg):
     if phase == "D":        # teşhis: NLP yöntemi yok, tez modelleri
         return [], list(models or cfg["strong_models"]), None
+    if phase == "E":        # bağlaç lab'ı: Faz D zor soruları, tez modelleri; varsayılan rehber cümlesiz (-ng)
+        default = [m + "-ng" for m in registry.CONNECTIVE_METHODS]
+        return list(default if methods is None else methods), list(models or cfg["strong_models"]), None
     if phase == "1":
         return list(registry.NLP_METHODS if methods is None else methods), list(models or cfg["pilot_models"]), None
     if phase in ("2", "3", "3B"):
@@ -167,6 +170,8 @@ def plan(store, cfg, phase: str, models=None, methods=None, target="question_onl
     if phase == "D":
         conditions = list(registry.DIAGNOSTICS)
     else:
+        if phase == "E":
+            include_control = False     # -ng koşulları B00 ile doğrudan karşılaştırılır (Faz 1: C01 < B00)
         conditions = ["B00"] + (["C01"] if include_control else []) + [registry.get(m).method_id for m in methods]
     reqs = build_requests(store, cfg, man["items"], models, conditions, target, repeat_id)
     seen_prompts = set()

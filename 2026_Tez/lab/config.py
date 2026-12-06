@@ -32,10 +32,13 @@ DEFAULTS = {
     # Maliyet tahmini için çağrı başına varsayılan output token (reasoning dahil). Smoke test ile kalibre edilir.
     "est_output_tokens": {"default": 600, "openai/gpt-6-luna": 200,
                           "nvidia/nemotron-3.5-lightning-free": 2000,
-                          # Faz D tahminleri (görünür gerekçe ~700 + reasoning); smoke test ile kalibre edilir
-                          "openai/gpt-5.2": 2000, "anthropic/claude-opus-4.5": 900,
-                          "google/gemini-2.5-pro": 3000, "meta/llama-4-scout": 800,
-                          "spacexai/grok-4.7": 2500, "deepseek/deepseek-r1": 3000},
+                          # Yalnız-cevap (Answer: X) kalibrasyonu PE-20261206-173716, 48 çağrı, ortalama output:
+                          # GPT 7, Opus 5, Gemini 1578, Llama 492, Grok 1350, R1 483 → ~%30–60 pay bırakıldı.
+                          # (Faz D CoT değerleri: GPT 2000, Opus 900, Gemini 3000, Llama 800, Grok 2500, R1 3000;
+                          #  X01 gibi düşünce zinciri koşulları için yeniden yükseltin.)
+                          "openai/gpt-5.2": 50, "anthropic/claude-opus-4.5": 20,
+                          "google/gemini-2.5-pro": 2200, "meta/llama-4-scout": 700,
+                          "spacexai/grok-4.7": 2000, "deepseek/deepseek-r1": 800},
     "budget": {
         "dry_run": True,
         "phase_1_max_usd": 0.50,
@@ -43,7 +46,8 @@ DEFAULTS = {
         "phase_3_max_usd": 2.00,
         "phase_3B_max_usd": 2.00,
         "phase_D_max_usd": 4.00,              # teşhis (kullanıcı onayı 2026-12-05: ~$2–4)
-        "development_total_max_usd": 5.00,
+        "phase_E_max_usd": 6.50,              # bağlaç lab'ı (35 zor soru × 6 model); kullanıcı onayı 2026-12-06 (kalibrasyon ~$5,5)
+        "development_total_max_usd": 10.00,   # 2026-12-06 kullanıcı onayı: $5 → $10 (Faz E tam koşu)
         "final_requires_approval": True,
         "request_limit_factor": 1.10,          # planlanan istek sayısının en fazla %10 fazlası (retry'lar)
     },
