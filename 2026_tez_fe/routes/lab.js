@@ -93,6 +93,7 @@ function verdictView(e) {
     base: pctS(e.baseline_accuracy), acc: pctS(e.accuracy), delta: r1(e.delta_pp), ciLo: r1(ci[0]), ciHi: r1(ci[1]),
     agree: pctS(e.agreement_with_b00), dOrig: pctS(d.original), dNer: r1(d.ner_delta_pp), dW2v: r1(d.nerw2v_delta_pp),
     dScope: d.scope, dModels: (d.models_used || []).join(', '), dSel: d.selection_note,
+    uns: e.unsolved && e.unsolved.n ? `${e.unsolved.b00} → ${e.unsolved.method} / ${e.unsolved.n}` : '–',
     byDs: Object.entries(e.by_dataset || {}).map(([k, v]) => ({ k, v: r1(v) })),
     byModel: Object.entries(e.by_model || {}).map(([k, v]) => ({ k, v: r1(v) })) };
 }

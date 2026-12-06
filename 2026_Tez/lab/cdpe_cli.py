@@ -362,6 +362,7 @@ def experiment_report(store, cfg, experiment_id: str) -> dict:
                               "nlp_ms": out["processing_time_ms"], "analysis": out["analysis"],
                               "prompt": b["prompt"]}
     prompts = {r["request_key"]: r["prompt"] for r in reqs}
+    versions = {r["request_key"]: r["method_version"] for r in reqs}     # PgStore.results bu sütunu döndürmeyebilir
     base_prompt = {r["question_id"]: r["prompt"] for r in reqs if r["method_id"] == "B00"}
     idx = {(r["method_id"], r["question_id"], r["model"]): r for r in rows}
     per = {}
@@ -425,7 +426,7 @@ def experiment_report(store, cfg, experiment_id: str) -> dict:
         an = inf["analysis"] if inf else None
         export.append({
             "experiment_id": experiment_id, "question_id": qid, "label": label(r["dataset"], qid),
-            "dataset": r["dataset"], "model": model, "experiment_type": mid, "method_version": r["method_version"],
+            "dataset": r["dataset"], "model": model, "experiment_type": mid, "method_version": r.get("method_version") or versions.get(r["request_key"]),
             "ground_truth": r["correct_letter"],
             "baseline_prediction": b["predicted"] if b else None,
             "experiment_prediction": r["predicted"], "is_correct": r["is_correct"],

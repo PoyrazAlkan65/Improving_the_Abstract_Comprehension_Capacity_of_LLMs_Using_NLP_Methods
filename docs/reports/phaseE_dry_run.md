@@ -1,18 +1,18 @@
-# Faz E dry-run planı — PE-20261206-182430
+# Faz E dry-run planı — PE-20261206-221555
 
 - Manifest: `phaseE_seed42_v1` (seed 42)
 - Modeller: openai/gpt-5.2, meta/llama-4-scout, deepseek/deepseek-r1
-- Koşullar: B00, D15-ng, D16-ng  ·  hedef: `question_only`  ·  şablon v2.0
-- Planlanan istek: **315**  ·  yeniden kullanılan: 105  ·  çalışacak: **210**
-- Tahmini token: input 219,867 · output 108,500 (reasoning dahil varsayım)
-- Tahmini maliyet: **$0.6234**  ·  bütçe $1.1591 (UYGUN)
-- Şimdiye kadar harcanan (lab toplam): $8.8409 / $10.0000
+- Koşullar: B00, CDPE_V1_MINIMAL, CDPE_V1_SEMANTIC, CDPE_V1_EXTENDED  ·  hedef: `question_only`  ·  şablon v2.0
+- Planlanan istek: **420**  ·  yeniden kullanılan: 105  ·  çalışacak: **315**
+- Tahmini token: input 531,267 · output 162,750 (reasoning dahil varsayım)
+- Tahmini maliyet: **$1.1547**  ·  bütçe $1.5000 (UYGUN)
+- Şimdiye kadar harcanan (lab toplam): $9.6087 / $11.5000
 
 | Model | Çağrı | Input token | Output token | Ücretsiz | Fiyat in/out ($/1M) | Maliyet |
 |---|---|---|---|---|---|---|
-| openai/gpt-5.2 | 70 | 73,289 | 3,500 | hayır | 1.75/14.0 | $0.1773 |
-| meta/llama-4-scout | 70 | 73,289 | 49,000 | hayır | 0.17/0.66 | $0.0448 |
-| deepseek/deepseek-r1 | 70 | 73,289 | 56,000 | hayır | 1.35/5.4 | $0.4013 |
+| openai/gpt-5.2 | 105 | 177,089 | 5,250 | hayır | 1.75/14.0 | $0.3834 |
+| meta/llama-4-scout | 105 | 177,089 | 73,500 | hayır | 0.17/0.66 | $0.0786 |
+| deepseek/deepseek-r1 | 105 | 177,089 | 84,000 | hayır | 1.35/5.4 | $0.6927 |
 
 ## Örneklem
 
@@ -26,5 +26,5 @@
 Bu bir dry-run'dır; API çağrısı yapılmadı. Çalıştırmak için (kullanıcı onayıyla):
 
 ```
-python -m lab.cli run --experiment-id PE-20261206-182430 --confirm-paid
+python -m lab.cli run --experiment-id PE-20261206-221555 --confirm-paid
 ```

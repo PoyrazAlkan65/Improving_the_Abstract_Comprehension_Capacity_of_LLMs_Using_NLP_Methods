@@ -221,8 +221,13 @@ def test_phase_c1_plan_run_report(store, cfg):
     mock = MockProvider(lambda model, prompt: "Answer: B" if "DISCOURSE RELATION" in prompt else "Answer: A")
     out = run(store, cfg, p["experiment_id"], mock)
     assert out["status"] == "completed" and mock.calls == 40
+    full = store.results
+    store.results = lambda *x, **k: [{c: v for c, v in r.items() if c not in ("method_version", "error")}
+                                     for r in full(*x, **k)]      # PgStore'un eski sütun kümesi (regresyon)
     rep = experiment_report(store, cfg, p["experiment_id"])
+    store.results = full
     assert set(rep["ranking"]) == set(CDPE) and len(rep["export"]) == 40
+    assert all(r["method_version"] for r in rep["export"])
     row = next(r for r in rep["export"] if r["experiment_type"] == CDPE[0])
     for k in ("question_id", "dataset", "model", "original_prompt", "enriched_prompt", "detected_connectives",
               "discourse_relations", "relation_similarity", "ground_truth", "baseline_prediction",

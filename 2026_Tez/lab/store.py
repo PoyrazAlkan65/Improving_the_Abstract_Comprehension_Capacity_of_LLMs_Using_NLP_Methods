@@ -218,7 +218,7 @@ class PgStore(Store):
     def results(self, question_ids=None, models=None, methods=None, target=None, experiment_id=None) -> list:
         sql = """SELECT request_key, experiment_id, question_id, dataset, model, method_id, target, repeat_id,
                         predicted, correct_letter, is_correct, error_kind, input_tokens, output_tokens,
-                        reasoning_tokens, cost_usd, latency_ms, gen_config_hash, prompt_hash
+                        reasoning_tokens, cost_usd, latency_ms, gen_config_hash, prompt_hash, method_version, error
                    FROM lab_results WHERE TRUE"""
         p = []
         for col, val in (("question_id", question_ids), ("model", models), ("method_id", methods)):
@@ -233,7 +233,7 @@ class PgStore(Store):
             p.append(experiment_id)
         k = ("request_key", "experiment_id", "question_id", "dataset", "model", "method_id", "target", "repeat_id",
              "predicted", "correct_letter", "is_correct", "error_kind", "input_tokens", "output_tokens",
-             "reasoning_tokens", "cost_usd", "latency_ms", "gen_config_hash", "prompt_hash")
+             "reasoning_tokens", "cost_usd", "latency_ms", "gen_config_hash", "prompt_hash", "method_version", "error")
         out = []
         for r in self._q(sql, p):
             d = dict(zip(k, r))

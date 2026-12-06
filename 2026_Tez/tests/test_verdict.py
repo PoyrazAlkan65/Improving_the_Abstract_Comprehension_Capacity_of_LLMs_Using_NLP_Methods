@@ -95,3 +95,13 @@ def test_verdict_must_hold_against_both_b00_draws(store, cfg):
     assert d06["robust"]["verdict"] == "İŞE YARAMADI"            # B00 #2'ye göre fark yok
     assert d06["verdict"] == "İŞE YARAMADI" and d06["trend"].startswith("sınırda")
     assert any("Karar iki çekilişte farklı" in r for r in d06["reasons"])
+
+
+def test_unsolved_questions_counted(store, cfg):
+    """Hiçbir modelin çözemediği soru: B00'da hepsi yanlış, D08'de hepsi doğru → hepsi kurtarılır."""
+    p = plan(store, cfg, "1", models=["free/model"], methods=["D08"], include_control=False)
+    run(store, cfg, p["experiment_id"], MockProvider(_answer_fn(store)))
+    d08 = next(x for x in V.run_all(store, cfg) if x["method_id"] == "D08")
+    u = d08["unsolved"]
+    assert u["n"] > 0 and u["method"] <= u["b00"] and u["rescued"] == u["b00"] - u["method"] + u["lost"]
+    assert any(r.startswith("Hiçbir modelin çözemediği soru") for r in d08["reasons"])

@@ -100,6 +100,22 @@ NOTES = {
                                               "Pilot (C1) sonucu bekleniyor."},
     "CDPE_V1_SEMANTIC": {"bulgu": "", "neden": "MINIMAL + anlamsal işlev ve mantıksal kalıp. Pilot (C1) sonucu bekleniyor."},
     "CDPE_V1_EXTENDED": {"bulgu": "", "neden": "SEMANTIC + sentaktik özellik, benzer/karşıt işlev. Pilot (C1) sonucu bekleniyor."},
+    # 2026-12-07 B seçeneği: Faz D/E zor 35 soru × GPT-5.2 / Llama-4-Scout / DeepSeek-R1 ($1,16)
+    "PE-20261206-221555|CDPE_V1_MINIMAL": {
+        "bulgu": "Zor 35 soru × 3 model: −1,9 [−6,7, 2,9]; 2 düzeltme / 4 bozma; ARN −13,3. Hikâyelerin %97'sinde, "
+                 "şıkların hepsinde bağlaç bulundu (kapsam sorunu yok).",
+        "neden": "Bağlaç ve aday ilişki bilgisi modele ulaştı ama seçtiği şıkkı çoğu soruda değiştirmedi. Bu sorulardaki hata "
+                 "(Faz D) birbirine yakın dersler/atasözleri arasında seçim ve hikâyenin özünü çıkarma; bağlaç ilişkisi bu "
+                 "ayrımı yapan bilgiyi taşımıyor (ör. soru 87: 'Make haste slowly' / 'Haste makes waste' — şıklarda bağlaç "
+                 "yok, hikâyede yalnız 'but'). Aynı sorularda D08-ng (benzer ilişki etiketi) −0,6, D15-ng +1,9 ile tutarlı."},
+    "PE-20261206-221555|CDPE_V1_SEMANTIC": {
+        "bulgu": "Zor 35 soru × 3 model: −1,0 [−4,8, 2,9]; 2 düzeltme / 3 bozma; ortalama +680 token.",
+        "neden": "İlişkilerin anlamsal açıklaması MINIMAL'den biraz iyi ama B00'ı geçmiyor. BB'deki +11,1 tek cevaptır "
+                 "(BB'de 3 soru × 3 model). Açıklama genel bir okuma talimatı; doğru dersi yanlıştan ayıran bilgiyi vermiyor."},
+    "PE-20261206-221555|CDPE_V1_EXTENDED": {
+        "bulgu": "Zor 35 soru × 3 model: −1,0 [−4,8, 2,9]; 2 düzeltme / 3 bozma; ortalama +948 token.",
+        "neden": "Benzer/karşıt işlevli bağlaçlar ve sentaktik ipuçları eklemek SEMANTIC'e bir şey katmadı; daha uzun prompt "
+                 "daha fazla bozma getirmedi ama düzeltme de getirmedi."},
 }
 
 
@@ -164,6 +180,10 @@ def _pct(x):
     return "—" if x is None else f"%{100 * x:.1f}".replace(".", ",")
 
 
+def _uns(u):
+    return "—" if not u or not u.get("n") else f"{u['b00']} → {u['method']} / {u['n']}"
+
+
 def _pp(x):
     return "—" if x is None else f"{x:+.1f}".replace(".", ",")
 
@@ -202,6 +222,10 @@ def reasons(e: dict, agree: float, noise: dict, dash: dict, n_questions: int) ->
     if e.get("datasets_total"):
         R.append(f"Δ {e['datasets_positive']}/{e['datasets_total']} benchmark'ta ve {e['models_positive']}/"
                  f"{e['models_total']} modelde pozitif.")
+    u = e.get("unsolved")
+    if u and u["n"]:
+        R.append(f"Hiçbir modelin çözemediği soru: B00 {u['b00']}/{u['n']} → yöntem {u['method']}/{u['n']} "
+                 f"({u['rescued']} soru en az bir modelde çözüldü, {u['lost']} soru hiçbir modelde çözülemez hâle geldi).")
     if e["baseline_accuracy"] is not None and e["baseline_accuracy"] < 0.15:
         R.append(f"Taban doğruluk çok düşük ({_pct(e['baseline_accuracy'])}): zor kümede modeller çoğunlukla ortak bir "
                  "yanlış şıkta birleşiyor (Faz D); düzeltme alanı dar ve hata sistematik.")
@@ -240,6 +264,13 @@ def experiment_entries(store, cfg, exp: dict, noise: dict) -> list:
     if len(alt_b00) >= 0.8 * len(expected):
         ev_alt = evaluate([r for r in rows if r["method_id"] != "B00"] + alt_b00, methods, expected)
     idx = {(r["method_id"], r["question_id"], r["model"]): r for r in rows}
+    def unsolved(mid):
+        """soru → o koşulda en az bir model doğru mu (yalnız B00 ve yöntem cevabı olan sorular)"""
+        out = {}
+        for (k, q, m_), r in idx.items():
+            if k == mid and r["error_kind"] != "api_error":
+                out[q] = out.get(q, False) or bool(r["is_correct"])
+        return out
     dash = dashboard_compare(store, qids, conf["models"])
     if exp["phase"] in ("D", "E"):     # phaseD/E manifesti: dashboard original doğruluğu ≤ 0,20 olan sorular
         dash["selection_note"] = ("Bu sorular dashboard'daki original doğruluğu düşük (≤ %20) olduğu için seçildi; "
@@ -263,6 +294,11 @@ def experiment_entries(store, cfg, exp: dict, noise: dict) -> list:
                 trend = f"sınırda: B00 #1'e göre {LOWER[verdict]}, B00 #2'ye göre {LOWER[av]}"
                 verdict = "İŞE YARAMADI"
         note = NOTES.get(f"{exp['experiment_id']}|{m}") or NOTES.get(m) or {}
+        sb, sm = unsolved("B00"), unsolved(m)
+        common = [q for q in sm if q in sb]
+        uns = {"n": len(common), "b00": sum(not sb[q] for q in common), "method": sum(not sm[q] for q in common),
+               "rescued": sum((not sb[q]) and sm[q] for q in common), "lost": sum(sb[q] and not sm[q] for q in common)}
+        e["unsolved"] = uns
         out.append({
             "id": f"{exp['experiment_id']}/{m}", "experiment_id": exp["experiment_id"], "phase": exp["phase"],
             "method_id": m, "manifest_id": exp["manifest_id"], "models": conf["models"], "n_questions": len(qids),
@@ -271,7 +307,7 @@ def experiment_entries(store, cfg, exp: dict, noise: dict) -> list:
             "fixed": e["fixed"], "broken": e["broken"], "agreement_with_b00": agree, "robust": e.get("alt"),
             "by_dataset": {SHORT[d]: e["by_dataset"][d]["delta_pp"] for d in DATASET_ORDER if d in e["by_dataset"]},
             "by_model": {norm_model(k): v["delta_pp"] for k, v in e["by_model"].items()},
-            "cost_usd": e["total_cost_usd"], "verdict": verdict, "trend": trend,
+            "cost_usd": e["total_cost_usd"], "verdict": verdict, "trend": trend, "unsolved": e.get("unsolved"),
             "verdict_color": VERDICT_COLORS[verdict],
             "reasons": reasons(e, agree, noise, dash, len(qids)) if e["pairs"] else ["Eşleşen B00 sonucu yok."],
             "note": note, "dashboard": dash,
@@ -335,17 +371,17 @@ def markdown(entries: list) -> str:
          "Her (koşu, yöntem) ayrı bir deneydir. Karar: B00'a göre eşleştirilmiş doğruluk farkının %95 bootstrap güven "
          "aralığı (alt sınır > 0 → işe yaradı; üst sınır < 0 → zarar verdi; aksi hâlde işe yaramadı). "
          "Dashboard sütunları aynı sorulardaki mevcut 12.600 sonuçtan (original / NER / NER+W2V) gelir.", "",
-         "| Deney | Yöntem | Karar | Δ (pp) [%95 GA] | B00 → yöntem | Düzelen / bozulan | B00 ile aynı cevap | "
-         "Dashboard original | NER Δ | NER+W2V Δ |", "|---|---|---|---|---|---|---|---|---|---|"]
+         "| Deney | Yöntem | Karar | Δ (pp) [%95 GA] | B00 → yöntem | Düzelen / bozulan | Hiç çözülemeyen soru B00 → yöntem | "
+         "B00 ile aynı cevap | Dashboard original | NER Δ | NER+W2V Δ |", "|---|---|---|---|---|---|---|---|---|---|---|"]
     for x in entries:
         dsh = x.get("dashboard") or {}
         if x.get("planned"):
-            L.append(f"| {x['experiment_id']} | {x['method_id']} | {x['verdict']} | — | — | — | — | — | — | — |")
+            L.append(f"| {x['experiment_id']} | {x['method_id']} | {x['verdict']} | — | — | — | — | — | — | — | — |")
             continue
         ci = x["delta_ci"]
         L.append(f"| {x['experiment_id']} | {x['method_id']} | **{x['verdict']}** ({x['trend']}) | {_pp(x['delta_pp'])} "
                  f"[{_pp(ci[0])}, {_pp(ci[1])}] | {_pct(x['baseline_accuracy'])} → {_pct(x['accuracy'])} | "
-                 f"{x['fixed']} / {x['broken']} | {_pct(x['agreement_with_b00'])} | {_pct(dsh.get('original'))} | "
+                 f"{x['fixed']} / {x['broken']} | {_uns(x.get('unsolved'))} | {_pct(x['agreement_with_b00'])} | {_pct(dsh.get('original'))} | "
                  f"{_pp(dsh.get('ner_delta_pp'))} | {_pp(dsh.get('nerw2v_delta_pp'))} |")
     for x in entries:
         L += ["", f"## {x['method_id']} — {x['experiment_id']} (Faz {x['phase']}) · **{x['verdict']}**", ""]

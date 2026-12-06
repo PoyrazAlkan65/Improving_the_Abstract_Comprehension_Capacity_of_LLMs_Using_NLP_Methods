@@ -33,13 +33,14 @@ Durum: ✅ tamam · ⏳ bekliyor · 🔒 kullanıcı onayı gerekli
 | 27 | Faz E bağlaç lab'ı (D13/D14 + D08-ng) ve danışman fikri D15/D16 | ✅ | `PE-20261206-175100`, `PE-20261206-182430`; yardımcı değil, D15-ng +1,9 (gürültü düzeyi) |
 | 28 | CDPE_V1 (kullanıcı modülü, 3 varyant, fazlar C0–C3) | ✅ kod · 🔒 C1 | `docs/CDPE.md`, `lab/nlp/cdpe.py`, `lab/cdpe_cli.py`; C0 raporu; C1 dry-run `PC1-20261206-215336` ($0,0083) |
 | 29 | Yöntem deneyi kararları + dashboard karşılaştırması | ✅ | `lab/verdict.py`, panel `/lab/methods`, `docs/reports/lab_yontem_kararlari.md` (testler 153/153) |
+| 30 | CDPE zor 35 soru × 3 model (B seçeneği) | ✅ | `PE-20261206-221555`, $1,16; üç varyant da B00'ı geçmedi (−1,9 / −1,0 / −1,0), çözülemeyen soru 30 → 31–32 |
 
 ## Sıradaki adımlar
 000. **(2026-12-07)** CDPE ve yöntem kararları:
-   - 🔒 C1 pilotu: `python -m lab.cli run --experiment-id PC1-20261206-215336 --confirm-paid` (40 çağrı, ≈ $0,008).
+   - ✅ CDPE zor sorularda ölçüldü (`PE-20261206-221555`): işe yaramadı. C1 pilotu (10 karışık soru, gpt-6-luna) ve C3 artık öncelikli değil; 🔒 yapılıp yapılmayacağı kullanıcı kararı.
    - Sonrasında `cdpe_cli report` → C2 seçimi → 🔒 `approve --phase C3` → C3 planı (≈ $0,33, kalan bütçe ≈ $0,39).
    - Her yeni koşudan sonra `python -m lab.verdict` (panel `/lab/methods`).
-   - 🔒 D15/D16, CDPE ve verdict kodu henüz commit edilmedi.
+   - Kullanıcı isteği (2026-12-07): her adım sonunda otomatik commit + push + sunucu güncel.
    - İsteğe bağlı: C0 spaCy denetiminde `cc` için baş POS kontrolü (and/but/or oranları iyimser).
 00. **(2026-12-06)** Bağlaç lab'ı (Faz E, D13/D14 + D08-ng):
    - Kod, testler (84/84) ve önizleme hazır.

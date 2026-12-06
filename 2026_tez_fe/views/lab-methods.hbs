@@ -29,7 +29,7 @@
       <div class="card-body p-0 table-responsive">
         <table class="table table-sm table-hover mb-0 small align-middle">
           <thead class="table-light"><tr><th>Yöntem</th><th>Deney</th><th>Faz</th><th>Karar</th><th class="text-end">B00 → yöntem</th><th class="text-end">Δ [%95 GA]</th>
-            <th class="text-end">Düzelen / bozulan</th><th class="text-end">B00 ile aynı cevap</th><th class="text-end">Dashboard original</th><th class="text-end">NER Δ</th><th class="text-end">NER+W2V Δ</th></tr></thead>
+            <th class="text-end">Düzelen / bozulan</th><th class="text-end" title="Hiçbir modelin doğru cevaplayamadığı soru sayısı">Hiç çözülemeyen soru<br>B00 → yöntem</th><th class="text-end">B00 ile aynı cevap</th><th class="text-end">Dashboard original</th><th class="text-end">NER Δ</th><th class="text-end">NER+W2V Δ</th></tr></thead>
           <tbody>
           {{#each rows}}
             <tr>
@@ -37,10 +37,11 @@
               <td>{{#if experiment_id}}<a href="/lab/experiment/{{experiment_id}}"><code>{{experiment_id}}</code></a>{{/if}}</td>
               <td>{{phase}}</td>
               <td><span class="badge text-bg-{{verdict_color}}">{{verdict}}</span></td>
-              {{#if planned}}<td colspan="7" class="text-muted">{{reasons.[0]}}</td>{{else}}
+              {{#if planned}}<td colspan="8" class="text-muted">{{reasons.[0]}}</td>{{else}}
               <td class="text-end">{{base}} → {{acc}}</td>
               <td class="text-end {{deltaClass delta}}">{{trSigned delta}} <span class="text-muted">[{{trNum ciLo}}, {{trNum ciHi}}]</span></td>
               <td class="text-end">{{fixed}} / {{broken}}</td>
+              <td class="text-end">{{uns}}</td>
               <td class="text-end">{{agree}}</td>
               <td class="text-end">{{dOrig}}</td>
               <td class="text-end {{deltaClass dNer}}">{{trSigned dNer}}</td>

@@ -132,3 +132,21 @@ Saatler UTC. Her kayıt: ne yapıldı · sonuç · maliyet · onay.
     - CDPE varyantları "çalıştırılmadı" olarak listelendi.
   - Uyarı (kartlarda da yazılı): zor 35 soruda dashboard'un NER/NER+W2V farkı (+5,7/+6,7) seçim etkisidir (sorular original doğruluğu düşük olduğu için seçildi). NER'in işe yaradığını göstermez.
   - Testler 153/153. Rapor: `docs/reports/lab_yontem_kararlari.md`. Panel yeniden derlendi.
+- **CDPE zor sorularda (B seçeneği)** (kullanıcı: "b yi uygula"; bütçe onayı "3 dolara kadar müsaade var, durdurma"). Geliştirme toplamı $10 → $12,75.
+  - Deney `PE-20261206-221555`: Faz D/E'nin 35 zor sorusu × GPT-5.2 / Llama-4-Scout / DeepSeek-R1 × 3 CDPE varyantı. B00 Faz E'den yeniden kullanıldı (105). 315 yeni çağrı, API hatası 0, **$1,16** (tahmin $1,15, tavan $1,50). Lab toplam ≈ $10,77.
+  - Hikâyelerin %97'sinde ve şıkların hepsinde bağlaç var.
+
+    | Koşul (aynı 35 soru × aynı 3 model) | Doğruluk | Hiçbir modelin çözemediği soru |
+    |---|---|---|
+    | Dashboard original (eski şablon) | %2,9 | 33/35 |
+    | Dashboard NER | %8,6 | 27/35 |
+    | Dashboard NER+W2V | %9,5 | 27/35 |
+    | Lab B00 (orijinal, V2) | %4,8 | 30/35 |
+    | + CDPE_V1_MINIMAL | %2,9 (Δ −1,9 [−6,7, 2,9]; 2 düzeltme / 4 bozma) | 32/35 |
+    | + CDPE_V1_SEMANTIC | %3,8 (Δ −1,0 [−4,8, 2,9]; 2 / 3) | 31/35 |
+    | + CDPE_V1_EXTENDED | %3,8 (Δ −1,0 [−4,8, 2,9]; 2 / 3) | 31/35 |
+
+  - Sonuç: **CDPE işe yaramadı.** Cevapların %83–88'i B00 ile aynı. Çözülemeyen soru sayısı azalmadı (30 → 31–32). ARN'de MINIMAL −13,3.
+  - Dashboard'daki "original" satırı seçim etkisiyle düşük: sorular, original doğruluğu düşük olduğu için seçildi. NER/NER+W2V eski şablonla ve başka tarihte soruldu. Bu yüzden CDPE için adil karşılaştırma B00 ile yapılıyor.
+  - Hata düzeltmesi: `cdpe_cli report`, `PgStore.results`'ın döndürmediği `method_version` alanını bekliyordu. Sorguya eklendi ve regresyon testi yazıldı. Karar sayfasına "hiç çözülemeyen soru B00 → yöntem" ölçüsü eklendi. Testler 154/154.
+  - Rapor: `docs/reports/cdpe/E_report_PE-20261206-221555.md`. Dışa aktarma `E_export_*.csv/.json` (prompt'lar dahil).
