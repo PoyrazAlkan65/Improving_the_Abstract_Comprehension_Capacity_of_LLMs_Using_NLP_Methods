@@ -41,7 +41,7 @@ router.get('/', async (req, res) => {
       lab.totals(), lab.experiments(), lab.manifests(), lab.methods(),
       lab.latestReport('phase0_validation'), lab.latestReport('phase_report'), lab.verdicts(),
     ]);
-    const budgetMax = 10;   // lab/config.py development_total_max_usd (2026-12-06 onayı: $5 → $10)
+    const budgetMax = 11.5; // lab/config.py development_total_max_usd (2026-12-06: $5 → $10; 2026-12-07: → $11,50)
     const phaseState = lab.PHASES.map(p => {
       const e = exps.filter(x => x.phase === p.key);
       let state = 'bekliyor';

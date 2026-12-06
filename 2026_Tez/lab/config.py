@@ -52,7 +52,7 @@ DEFAULTS = {
         "phase_E_max_usd": 6.50,              # bağlaç lab'ı (35 zor soru × 6 model); kullanıcı onayı 2026-12-06 (kalibrasyon ~$5,5)
         "phase_C1_max_usd": 0.05,             # CDPE pilotu: 10 soru × (B00 + 3 varyant) × 1 ucuz model
         "phase_C3_max_usd": 0.30,             # CDPE nihai: kalan 390 soru × (B00 + seçilen varyant)
-        "development_total_max_usd": 10.00,   # 2026-12-06 kullanıcı onayı: $5 → $10 (Faz E tam koşu)
+        "development_total_max_usd": 11.50,   # 2026-12-06 onay: $5 → $10 (Faz E); 2026-12-07 onay: → $11,50 (CDPE zor 35 soru × 3 model, B seçeneği)
         "final_requires_approval": True,
         "request_limit_factor": 1.10,          # planlanan istek sayısının en fazla %10 fazlası (retry'lar)
     },
