@@ -30,7 +30,7 @@ from .prompts import TEMPLATE_VERSION
 from .provider import ProviderError
 
 CONTROL_TARGET = "none"
-PAID_PHASES = ("1", "2", "3", "3B", "D", "E", "C1", "C3")
+PAID_PHASES = ("1", "2", "3", "3B", "D", "E", "C1", "C3", "G1", "G2")
 
 
 class PlanError(Exception):
@@ -141,6 +141,13 @@ def _resolve_methods(store, phase, methods, models, cfg):
     if phase == "E":        # bağlaç lab'ı: Faz D zor soruları, tez modelleri; varsayılan rehber cümlesiz (-ng)
         default = [m + "-ng" for m in registry.CONNECTIVE_METHODS]
         return list(default if methods is None else methods), list(models or cfg["strong_models"]), None
+    if phase in ("G1", "G2"):   # Faz G: yöntem açıkça verilmeli (pilot listesinden); D26 pilotta kapalı
+        if not methods:
+            raise PlanError(f"Faz {phase}: --methods zorunlu (pilot: {registry.PHASEG_PILOT}).")
+        bad = [m for m in methods if registry.get(m).method_id not in registry.PHASEG_PILOT]
+        if bad:
+            raise PlanError(f"Faz {phase} pilotunda kapalı / tanımsız yöntem: {bad}. D26 bireysel pilotlardan sonra açılır.")
+        return list(methods), list(models or cfg["phaseg_models"]), None
     if phase == "C1":       # CDPE pilotu: 3 varyant, tek ucuz model (config cdpe_models)
         return list(registry.CDPE_METHODS if methods is None else methods), list(models or cfg["cdpe_models"]), None
     if phase == "1":
@@ -172,7 +179,7 @@ def plan(store, cfg, phase: str, models=None, methods=None, target="question_onl
     if phase == "D":
         conditions = list(registry.DIAGNOSTICS)
     else:
-        if phase in ("E", "C1", "C3"):
+        if phase in ("E", "C1", "C3", "G1", "G2"):
             include_control = False     # -ng / CDPE koşulları B00 ile doğrudan karşılaştırılır (Faz 1: C01 < B00)
         conditions = ["B00"] + (["C01"] if include_control else []) + [registry.get(m).method_id for m in methods]
     reqs = build_requests(store, cfg, man["items"], models, conditions, target, repeat_id)

@@ -1,0 +1,5 @@
+n_pairs,n_questions,flip_rate_pct,flip_ci,correct_to_incorrect,incorrect_to_correct,incorrect_to_different_incorrect,acc_a_pct,acc_b_pct,acc_diff_pp,acc_diff_ci,mcnemar_p,net_flip_share_pct,source,dataset,prompt_identical_verified
+600,100,5.5,"[3.3, 7.7]",11,18,4,79.3,80.5,1.2,"[-0.7, 3.0]",0.26493089646101,21.2,ana veri ARN original: arn_v1_2026-12-02 × arn_v2_choices_2026-12-02,ARN,0/600
+600,100,4.7,"[2.8, 6.8]",14,10,4,75.3,74.7,-0.7,"[-2.3, 0.8]",0.5412561893463135,14.3,ana veri MOR original: morables_v1_choices_2026-12-02 × morables_v2_question_2026-12-02,MOR,600/600
+600,100,7.8,"[5.3, 10.3]",22,15,10,71.7,70.5,-1.2,"[-3.0, 0.7]",0.3240086000878364,14.9,ana veri ANB original: analobench_v1_choices_2026-12-02 × analobench_v2_question_2026-12-02,ANB,600/600
+80,40,22.5,"[13.8, 32.5]",9,5,4,53.8,48.8,-5.0,"[-15.0, 5.0]",0.4239501953125,22.2,"lab B00 repeat 0 × 1 (Faz 1, pilot modeller)",LAB-P1,aynı prompt_hash (request_key yalnız repeat_id ile ayrışır)

@@ -18,6 +18,12 @@ Faz C1: 10 soruluk sabit geliştirme kümesi — yalnız NLP özellikleriyle (il
         bağlaç, bağlaçsız anlatı), benchmark'lar sırayla; doğru cevap/model sonucu kullanılmaz (nlp.cdpe.select_devset)
 Faz C3: C1'de KULLANILMAYAN bütün sorular (iç içe değil, dışlayıcı)
 
+Faz G (Tez V3, docs/reports/phaseG_experiment_design_TR.md):
+Faz G1: tanısal zor küme = Faz D/E ile aynı 35 soru (original doğruluğu ≤ %20) — bağımsız test DEĞİLDİR
+Faz G2: dengeli doğrulama kümesi, benchmark başına 4 easy + 4 medium + 4 hard; daha önce lab'da kullanılmış
+        sorular (Faz 1, D/E, C1 manifestleri) HARİÇ (dışlayıcı). Zor stratum yetersizse komşu stratumdan doldurulmaz,
+        eksik raporlanır (regression-to-the-mean riskini büyütmemek için).
+
 UYARI: Bu örneklem bilinçli olarak zor sorulara ağırlık verir; buradaki doğruluk
 benchmark'ın genel doğruluğu olarak raporlanmaz.
 """
@@ -27,7 +33,10 @@ from collections import Counter
 from .common import DATASET_ORDER, sha256
 
 QUOTAS = {"1": {"easy": 2, "medium": 4, "hard": 4},
-          "2": {"easy": 6, "medium": 12, "hard": 12}}
+          "2": {"easy": 6, "medium": 12, "hard": 12},
+          "G2": {"easy": 4, "medium": 4, "hard": 4}}
+NO_FILL = {"G2"}
+G2_EXCLUDE_MANIFESTS = ("phase1_seed42_v1", "phaseD_seed42_v1", "phaseE_seed42_v1", "phaseC1_seed42_v1")
 FILL_ORDER = {"hard": ["medium", "easy"], "medium": ["hard", "easy"], "easy": ["medium", "hard"]}
 PARENT = {"2": "1", "3": "2"}
 DIAG_MAX_ACC = 0.20     # Faz D (teşhis): mevcut 'original' doğruluğu ≤ %20 olan TÜM sorular
@@ -73,7 +82,8 @@ def _pick(pool: list, k: int, counts: Counter) -> list:
     return chosen
 
 
-def select(questions: list, baseline: dict, phase: str, seed: int = 42, previous: list = None) -> dict:
+def select(questions: list, baseline: dict, phase: str, seed: int = 42, previous: list = None,
+           exclude: set = None) -> dict:
     """
     questions: store.questions() (tüm benchmark'lar); baseline: store.baseline_accuracy()
     previous: üst fazın manifest kayıtları (iç içe genişleme için)
@@ -95,7 +105,7 @@ def select(questions: list, baseline: dict, phase: str, seed: int = 42, previous
         keep = sorted([p for p in previous if p["dataset"] == ds], key=lambda p: p["position"])
         out = [dict(p) for p in keep]
         counts = Counter(diversity_key(next(q for q in dq if q["question_id"] == p["question_id"])) for p in keep)
-        rest = [q for q in dq if q["question_id"] not in prev_ids]
+        rest = [q for q in dq if q["question_id"] not in prev_ids and q["question_id"] not in (exclude or set())]
 
         if phase in QUOTAS:
             # 'fill:x' kaydı kaynağı tutar; kota sayımı için hedef stratum (info.target_stratum) kullanılır
@@ -108,7 +118,7 @@ def select(questions: list, baseline: dict, phase: str, seed: int = 42, previous
                 pools[s] = [q for q in pools[s] if q not in picked[s]]
             for s in ("hard", "medium", "easy"):
                 short = need[s] - len(picked[s])
-                for src in FILL_ORDER[s]:
+                for src in ([] if phase in NO_FILL else FILL_ORDER[s]):
                     if short <= 0:
                         break
                     # hard eksikse medium'un EN ZOR soruları; easy eksikse medium'un EN KOLAYLARI
@@ -126,7 +136,7 @@ def select(questions: list, baseline: dict, phase: str, seed: int = 42, previous
             new = [q for s in ("easy", "medium", "hard") for q in picked[s]]
         elif phase == "3":
             new = _order(rest, ds, seed)
-        elif phase in ("D", "E"):          # E (bağlaç lab'ı): Faz D ile aynı zor soru kümesi
+        elif phase in ("D", "E", "G1"):    # E (bağlaç lab'ı) ve G1 (Faz G tanısal küme): Faz D ile aynı zor sorular
             new = sorted([q for q in rest if q["_acc"] is not None and q["_acc"] <= DIAG_MAX_ACC],
                          key=lambda q: q["question_id"])
         else:
@@ -189,6 +199,12 @@ def create_manifest(store, phase: str, seed: int = 42) -> dict:
         res = select(store.questions(), store.baseline_accuracy(), phase, seed, previous)
         store.save_manifest(mid, phase, seed, res["items"])
         return {"manifest_id": mid, "items": res["items"], "fallbacks": [], "created": True,
+                "new_items": len(res["items"])}
+    if phase == "G2":                   # dışlayıcı: geliştirmede kullanılmış sorular doğrulamaya girmez
+        excl = {p["question_id"] for m in G2_EXCLUDE_MANIFESTS for p in (store.manifest(m) or [])}
+        res = select(store.questions(), store.baseline_accuracy(), phase, seed, [], exclude=excl)
+        store.save_manifest(mid, phase, seed, res["items"])
+        return {"manifest_id": mid, "items": res["items"], "fallbacks": res["fallbacks"], "created": True,
                 "new_items": len(res["items"])}
     if phase in PARENT:
         previous = store.manifest(manifest_id(PARENT[phase], seed))

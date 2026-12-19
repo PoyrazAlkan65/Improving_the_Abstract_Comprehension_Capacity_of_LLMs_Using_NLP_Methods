@@ -23,6 +23,14 @@ Yeni koşullar:
           Bağlaç Tabanlı Prompt Zenginleştirme (CDPE, docs/CDPE.md): kullanıcının connective_analyzer'ı (1.1.0,
           süzgeçli), kaynak anlatı + her seçenek; B00 + [DISCOURSE RELATION ANALYSIS] bölümü (rehber cümle yok).
           Fazlar C1 (10 soruluk geliştirme kümesi, tek ucuz model) → onay → C3 (kalan sorular).
+  D17     Narrative Delexicalization (replacement) · D17-sup: aynı eşleme, ek bölüm olarak   (Faz G, Tez V3)
+  D18     Goal–Outcome Extraction        D19  Narrative Pivot Detection     D20  Temporal Event Reconstruction
+  D21     State Transition Analysis      D22  Relational Abstraction        D23  Counter-Expectation Detection
+  D24     Narrative Structural Compression
+  D25     Adaptive NLP Routing (kural tabanlı, soru başına en fazla bir yöntem)
+  D26     Hybrid Relational Abstraction (D18+D21+D22; ablation D26-x18/-x21/-x22) — pilotta KAPALI
+          Faz G yöntemleri 'STRUCT' koşulunu kullanır: B00 + "Additional linguistic structure" bölümü, rehber
+          cümle yok; çıkarım güvenilir değilse bölüm boş → prompt B00 ile birebir aynı (fallback kaydı).
   X01     Teşhis (Faz D): B00 + yapılandırılmış düşünce zinciri (öz → seçenek analizi → karar)
   Dxx-ng  Aynı yöntem, rehber cümle (GUIDANCE) OLMADAN: B00 + annotation bölümü + not.
           Faz 1 bulgusu (C01 < B00) üzerine eklendi; annotation etkisini rehber cümleden ayırır.
@@ -34,6 +42,9 @@ from .connective import ConnectiveScopedNER, ConnectiveScopedNERW2V
 from .connective_syn import ConnectiveMatch, ConnectiveSynonyms
 from .dependency import DependencyRelations
 from .discourse import DiscourseRelationTagger
+from .narrative_methods import (AdaptiveRouting, CounterExpectation, Delexicalization, DelexicalizationSupplementary,
+                                GoalOutcome, HybridAblation, HybridRelational, NarrativePivot, RelationalAbstraction,
+                                StateTransition, StructuralCompression, TemporalReconstruction)
 from .overlap import SurfaceOverlapMarker
 from .srl import RuleBasedRoleExtractor
 from .srpe import SRPE, DenseRelational
@@ -104,6 +115,9 @@ METHODS = {m.method_id: m for m in (
     TurningPointExtractor(), SurfaceOverlapMarker(),
     ConnectiveScopedNER(), ConnectiveScopedNERW2V(), ConnectiveSynonyms(), ConnectiveMatch(),
     CDPEMinimal(), CDPESemantic(), CDPEExtended(),
+    Delexicalization(), DelexicalizationSupplementary(), GoalOutcome(), NarrativePivot(), TemporalReconstruction(),
+    StateTransition(), RelationalAbstraction(), CounterExpectation(), StructuralCompression(), AdaptiveRouting(),
+    HybridRelational(), HybridAblation("D18"), HybridAblation("D21"), HybridAblation("D22"),
 )}
 for _b in ("D04", "D05", "D07-rb", "D06", "D08", "D09", "D10", "D11", "D12", "D13", "D14", "D15", "D16"):
     _v = NoGuidance(METHODS[_b])
@@ -116,6 +130,10 @@ CONNECTIVE_SYN_METHODS = ["D15", "D16"]                           # danışman �
 ALL_NLP_METHODS = NLP_METHODS + PHASE_D_METHODS + ["D13", "D14", "D15", "D16"]
 CDPE_METHODS = ["CDPE_V1_MINIMAL", "CDPE_V1_SEMANTIC", "CDPE_V1_EXTENDED"]   # bağımsız deney (Faz C1/C3)
 CONTROLS = ["B00", "C01"]
+# Faz G (Tez V3): hata mekanizmasını hedefleyen yöntemler. D26 ve ablation'ları pilotta kapalı.
+PHASEG_METHODS = ["D17", "D17-sup", "D18", "D19", "D20", "D21", "D22", "D23", "D24", "D25"]
+PHASEG_HYBRID = ["D26", "D26-x18", "D26-x21", "D26-x22"]
+PHASEG_PILOT = [m for m in PHASEG_METHODS]
 DIAGNOSTICS = ["X01"]
 
 

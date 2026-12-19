@@ -150,3 +150,19 @@ Saatler UTC. Her kayıt: ne yapıldı · sonuç · maliyet · onay.
   - Dashboard'daki "original" satırı seçim etkisiyle düşük: sorular, original doğruluğu düşük olduğu için seçildi. NER/NER+W2V eski şablonla ve başka tarihte soruldu. Bu yüzden CDPE için adil karşılaştırma B00 ile yapılıyor.
   - Hata düzeltmesi: `cdpe_cli report`, `PgStore.results`'ın döndürmediği `method_version` alanını bekliyordu. Sorguya eklendi ve regresyon testi yazıldı. Karar sayfasına "hiç çözülemeyen soru B00 → yöntem" ölçüsü eklendi. Testler 154/154.
   - Rapor: `docs/reports/cdpe/E_report_PE-20261206-221555.md`. Dışa aktarma `E_export_*.csv/.json` (prompt'lar dahil).
+
+## 2026-12-19
+- **Faz G — Tez V3 hedefli anlatı soyutlama (ücretsiz aşamalar).** Kullanıcı spesifikasyonu "TEZ V3". Ücretli çağrı **yapılmadı**; DB'ye yazma yok (yalnız okuma). Maliyet $0.
+  - **Doğrulama:** 12.600 sonuç, doğruluk tablosu, 18 deney, harcama $10,768 / $12,75 (kalan $1,982), 19 şüpheli etiket → tutarlı. **Farklılık:** "%20 cevap değişimi" yalnız Faz 1 pilot modellerinde (80 çift, %22,5). Ana veride aynı original prompt'un iki çekilişi: 1.800 çiftte %6,0 [4,8, 7,3], Δ −0,2 [−1,2, 0,8]; zor sorularda %13,5. ARN v1'de `prompt_text` boş olduğundan prompt eşitliği doğrulanamadı.
+  - **G0.1:** Fleiss κ 0,71–0,88. Yanlışların tek çeldiricide yakınsaması 0,87–0,90 (şans 0,54–0,60). Geçersiz cevaplar Grok kaynaklı (ARN 20, ANB 11).
+  - **G0.2 literalizm:** desteklenmedi. En benzer çeldirici seçimi fazlası +3,8 [−4,1, 12,1] (TF-IDF); hiçbir ölçü/model anlamlı değil. Havuzlanmış marj–hata ρ −0,12 (p 0,014). MORABLES yanlışları partial_story 64 / based_on_adjectives 53; bu çeldiricilerin TF-IDF'i doğru dersten düşük.
+  - **G0.3:** 70 testte Holm sonrası anlamlı öznitelik yok.
+  - **G0.4 MDE:** 35 × 3 modelde zor havuz 8,4 puan, tüm sorular 6,3 puan.
+  - **Tamamlayıcı verdict:** 22 değerlendirmede Holm p ≥ 0,40. Mevcut `lab.verdict` değiştirilmedi.
+  - **G0.5:** etiket destek raporu + kör görünüm. İnsan kararı 0/35; `phaseD_etiket_denetimi_TR.md` değiştirilmedi.
+  - **Yeni yöntemler** D17, D17-sup, D18–D25, D26 (+ x18/x21/x22 ablation; pilotta kapalı). Prompt koşulu `STRUCT` ("Additional linguistic structure …"); blok boşsa prompt = B00. Önizleme sonrası D22 hassasiyet düzeltmeleri: hafif fiil, parçacıklı fiil, öznesiz, dönüşlü, WordNet morphy. Kapsam %75 → %51.
+  - **G6 kalite (400 soru):** kapsam D17 %31, D18 %51, D19 %51, D20 %16, D21 %55, D22 %51, D23 %1, D24 %100, D25 %70, D26 %83. Determinizm %100.
+  - **Pipeline:** `--phase G1|G2`, `phase_G1/G2_max_usd` $1,00, `phaseg_models`; G2 geliştirme sorularını dışlar ve doldurma yapmaz. Testler **473/473**.
+  - **Maliyet senaryoları** (dry-run hesap; kayıt yok): A $0,37 (üst $0,93) · B $0,74 ($1,85) · C $0,74 ($1,85) · D $0,90 ($2,28; bütçeyi aşar).
+  - Raporlar: `docs/reports/phaseG_{historical_analysis,literalism_analysis,noise_analysis,nlp_methods,preview,experiment_design,cost_estimation,research_recommendation,label_audit_support,label_audit_blind}_TR.md`, ham veriler `docs/reports/phaseG/` (JSON/CSV/XLSX).
+  - 🔒 Bekleyen: G8 ücretli koşu onayı (önerilen Plan C), tez yönü kararı, insan etiket denetimi.

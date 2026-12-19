@@ -60,6 +60,20 @@ class Enricher:
         m = registry.get(method_id)
         ds, text, choices = q["dataset"], q["input"], q["choices"]
         base = getattr(m, "base", m)
+        mode = getattr(base, "prompt_mode", None)
+        if mode in ("struct", "replace", "route"):      # Faz G (D17–D26): STRUCT / REPLACE, boşsa B00 ile aynı
+            if getattr(base, "pairwise", False):
+                out = self.enrich_pair(m.method_id, text, choices, q["question_id"])
+            else:
+                out = self.enrich_text(m.method_id, text, q["question_id"], "question")
+            rep = out.get("replacement_text")
+            if rep:
+                prompt = build_prompt(ds, rep, choices, "B00")
+            else:
+                prompt = build_prompt(ds, text, choices, "STRUCT", q_block=out.get("annotation_block", ""))
+            return {"prompt": prompt, "prompt_hash": prompt_hash(prompt), "template_version": TEMPLATE_VERSION,
+                    "method_id": m.method_id, "method_version": m.version, "outputs": {"question": out},
+                    "target": "question_only", "fallback": bool(out.get("fallback"))}
         if getattr(base, "custom_section", False):     # CDPE: B00 + yöntemin kendi bölümü (boşsa B00 ile aynı)
             out = self.enrich_pair(m.method_id, text, choices, q["question_id"])
             section = base.section(ds, out, base.config(self.overrides.get(base.method_id)))

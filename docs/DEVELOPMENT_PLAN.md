@@ -34,8 +34,18 @@ Durum: ✅ tamam · ⏳ bekliyor · 🔒 kullanıcı onayı gerekli
 | 28 | CDPE_V1 (kullanıcı modülü, 3 varyant, fazlar C0–C3) | ✅ kod · 🔒 C1 | `docs/CDPE.md`, `lab/nlp/cdpe.py`, `lab/cdpe_cli.py`; C0 raporu; C1 dry-run `PC1-20261206-215336` ($0,0083) |
 | 29 | Yöntem deneyi kararları + dashboard karşılaştırması | ✅ | `lab/verdict.py`, panel `/lab/methods`, `docs/reports/lab_yontem_kararlari.md` (testler 153/153) |
 | 30 | CDPE zor 35 soru × 3 model (B seçeneği) | ✅ | `PE-20261206-221555`, $1,16; üç varyant da B00'ı geçmedi (−1,9 / −1,0 / −1,0), çözülemeyen soru 30 → 31–32 |
+| 31 | Faz G0 tarihsel analiz (uyuşma, literalizm, öznitelik, gürültü, etiket desteği) | ✅ | `lab/phaseg/g0.py`, `docs/reports/phaseG_*_TR.md`, `docs/reports/phaseG/` ($0) |
+| 32 | D17–D26 hedefli anlatı yöntemleri (STRUCT prompt koşulu) | ✅ kod | `lab/nlp/narrative_core.py`, `narrative_methods.py`; testler 473/473 |
+| 33 | G6 kalite + önizleme, G1/G2 tasarımı, A–D maliyet senaryoları | ✅ | `lab/phaseg/quality.py`, `design.py`; `phaseG_preview_TR.md`, `phaseG_cost_estimation_TR.md` |
+| 34 | G8 ücretli G1 koşusu (önerilen Plan C: D25 + yeni B00, 210 çağrı, ≈ $0,74, üst $1,85) | 🔒 | onay bekliyor |
 
 ## Sıradaki adımlar
+0000. **(2026-12-19) Faz G (Tez V3):**
+   - ✅ G0, D17–D26, G6 kalite/maliyet, Türkçe raporlar (`docs/reports/phaseG_*_TR.md`). Ücretli çağrı yok.
+   - 🔒 G8: Plan C (veya A) onayı → `plan --phase G1 --methods D25 --repeat-id 1` → `run --confirm-paid`. Koşudan önce D25 kuralları dondurulur.
+   - 🔒 Tez yönü (A/B/C) kararı: `phaseG_research_recommendation_TR.md`.
+   - 🔒 Etiket denetimi: kör görünüm `phaseG_label_audit_blind_TR.md`, kararlar yine `phaseD_etiket_denetimi_TR.md` dosyasına.
+   - G3 (bağımsız küme) için yeni soru ekleme migration'ı ve ayrı bütçe gerekir.
 000. **(2026-12-07)** CDPE ve yöntem kararları:
    - ✅ CDPE zor sorularda ölçüldü (`PE-20261206-221555`): işe yaramadı. C1 pilotu (10 karışık soru, gpt-6-luna) ve C3 artık öncelikli değil; 🔒 yapılıp yapılmayacağı kullanıcı kararı.
    - Sonrasında `cdpe_cli report` → C2 seçimi → 🔒 `approve --phase C3` → C3 planı (≈ $0,33, kalan bütçe ≈ $0,39).
@@ -68,6 +78,8 @@ Durum: ✅ tamam · ⏳ bekliyor · 🔒 kullanıcı onayı gerekli
 4. Faz 3B / 4 için yeni soru seçimi (`select_*.py` + dışlama listesi + hikâye örtüşme kontrolü) ve power analysis.
 
 ## Açık riskler / kararlar
+- Gürültü tabanı düzeltmesi: "%20 cevap değişimi" yalnız pilot modellere ait; tez modellerinde %6,0 (zor sorularda %13,5). Görev 22 satırı tarihsel kayıt olarak bırakıldı.
+- D25 en sık D19'u seçiyor (D11'e yakın); kural sırası ücretli koşudan önce dondurulmalı.
 - D07 gerçek SRL değil (D07-rb). Yerel ve uyumlu bir SRL modeli bulunursa ayrı kimlikle eklenebilir.
 - D09 token artışı (~%75) D07-rb'den (%62) fazla. Faz 1 sonucuna göre `max_frames` ve `rel_arg_tokens` sıkılaştırılabilir (sürüm artırılarak).
 - `tez-dashboard/server.py`'deki gömülü DB parolası temizlenmeli (kullanıcı kararı).

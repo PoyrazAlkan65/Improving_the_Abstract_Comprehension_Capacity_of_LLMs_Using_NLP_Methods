@@ -1,0 +1,499 @@
+{
+ "spent_usd": 10.768,
+ "total_budget_usd": 12.75,
+ "remaining_usd": 1.982,
+ "empirical_costs": {
+  "openai/gpt-5.2": {
+   "n": 300,
+   "mean": 0.0018770149999999997,
+   "p95": 0.004333,
+   "max": 0.0054215
+  },
+  "meta/llama-4-scout": {
+   "n": 301,
+   "mean": 0.0002457308970099666,
+   "p95": 0.0004043,
+   "max": 0.0005208
+  },
+  "deepseek/deepseek-r1": {
+   "n": 301,
+   "mean": 0.008385033887043189,
+   "p95": 0.0217269,
+   "max": 0.0335853
+  }
+ },
+ "prices": {
+  "openai/gpt-5.2": {
+   "input_per_m": 1.75,
+   "output_per_m": 14.0,
+   "cache_read_per_m": 0.175,
+   "fetched_at": "2026-12-03 23:20:55.888347+00:00"
+  },
+  "meta/llama-4-scout": {
+   "input_per_m": 0.17,
+   "output_per_m": 0.66,
+   "cache_read_per_m": null,
+   "fetched_at": "2026-12-03 23:20:55.885302+00:00"
+  },
+  "deepseek/deepseek-r1": {
+   "input_per_m": 1.35,
+   "output_per_m": 5.4,
+   "cache_read_per_m": null,
+   "fetched_at": "2026-12-03 23:20:55.880809+00:00"
+  }
+ },
+ "plans": [
+  {
+   "plan": "A",
+   "models": [
+    "openai/gpt-5.2",
+    "meta/llama-4-scout",
+    "deepseek/deepseek-r1"
+   ],
+   "n_questions": 35,
+   "methods": [
+    "D25"
+   ],
+   "conditions": [
+    "D25"
+   ],
+   "repeat_id": 0,
+   "calls": 105,
+   "method_calls": 105,
+   "b00_calls_new": 0,
+   "b00_cache_reusable": 105,
+   "b00_cache_needed": 105,
+   "input_tokens": 97995,
+   "output_tokens": 54250,
+   "avg_extra_tokens": {
+    "D25": 57.9
+   },
+   "fallback_calls": {
+    "D25": 27
+   },
+   "est_cost_tokens_usd": 0.2987,
+   "est_cost_empirical_usd": 0.3678,
+   "upper_usd": 0.9262,
+   "remaining_after_upper_usd": 1.0557
+  },
+  {
+   "plan": "B",
+   "models": [
+    "openai/gpt-5.2",
+    "meta/llama-4-scout",
+    "deepseek/deepseek-r1"
+   ],
+   "n_questions": 35,
+   "methods": [
+    "D25",
+    "D22"
+   ],
+   "conditions": [
+    "D25",
+    "D22"
+   ],
+   "repeat_id": 0,
+   "calls": 210,
+   "method_calls": 210,
+   "b00_calls_new": 0,
+   "b00_cache_reusable": 105,
+   "b00_cache_needed": 105,
+   "input_tokens": 192489,
+   "output_tokens": 108500,
+   "avg_extra_tokens": {
+    "D25": 57.9,
+    "D22": 24.6
+   },
+   "fallback_calls": {
+    "D25": 27,
+    "D22": 57
+   },
+   "est_cost_tokens_usd": 0.5936,
+   "est_cost_empirical_usd": 0.7355,
+   "upper_usd": 1.8525,
+   "remaining_after_upper_usd": 0.1295
+  },
+  {
+   "plan": "C",
+   "models": [
+    "openai/gpt-5.2",
+    "meta/llama-4-scout",
+    "deepseek/deepseek-r1"
+   ],
+   "n_questions": 35,
+   "methods": [
+    "D25"
+   ],
+   "conditions": [
+    "B00",
+    "D25"
+   ],
+   "repeat_id": 1,
+   "calls": 210,
+   "method_calls": 105,
+   "b00_calls_new": 105,
+   "b00_cache_reusable": null,
+   "b00_cache_needed": null,
+   "input_tokens": 189909,
+   "output_tokens": 108500,
+   "avg_extra_tokens": {
+    "D25": 57.9
+   },
+   "fallback_calls": {
+    "D25": 27
+   },
+   "est_cost_tokens_usd": 0.5907,
+   "est_cost_empirical_usd": 0.7355,
+   "upper_usd": 1.8525,
+   "remaining_after_upper_usd": 0.1295
+  },
+  {
+   "plan": "D",
+   "models": [
+    "openai/gpt-5.2",
+    "meta/llama-4-scout",
+    "deepseek/deepseek-r1"
+   ],
+   "n_questions": 43,
+   "methods": [
+    "D25"
+   ],
+   "conditions": [
+    "B00",
+    "D25"
+   ],
+   "repeat_id": 1,
+   "calls": 258,
+   "method_calls": 129,
+   "b00_calls_new": 129,
+   "b00_cache_reusable": null,
+   "b00_cache_needed": null,
+   "input_tokens": 190164,
+   "output_tokens": 133300,
+   "avg_extra_tokens": {
+    "D25": 65.4
+   },
+   "fallback_calls": {
+    "D25": 27
+   },
+   "est_cost_tokens_usd": 0.6787,
+   "est_cost_empirical_usd": 0.9037,
+   "upper_usd": 2.2759,
+   "remaining_after_upper_usd": -0.294
+  }
+ ],
+ "g1": {
+  "n": 35,
+  "ids": [
+   64,
+   100089,
+   200057,
+   300035,
+   85,
+   100319,
+   200159,
+   300047,
+   87,
+   100351,
+   200166,
+   300063,
+   100690,
+   200224,
+   300080,
+   101095,
+   200459,
+   300107,
+   200464,
+   300111,
+   200470,
+   300114,
+   200473,
+   300186,
+   200558,
+   300205,
+   200580,
+   300258,
+   200623,
+   300274,
+   200695,
+   300279,
+   300282,
+   300318,
+   300335
+  ]
+ },
+ "g2": {
+  "proposal": [
+   {
+    "question_id": 42,
+    "dataset": "BB",
+    "stratum": "easy"
+   },
+   {
+    "question_id": 68,
+    "dataset": "BB",
+    "stratum": "easy"
+   },
+   {
+    "question_id": 50,
+    "dataset": "BB",
+    "stratum": "easy"
+   },
+   {
+    "question_id": 73,
+    "dataset": "BB",
+    "stratum": "easy"
+   },
+   {
+    "question_id": 43,
+    "dataset": "BB",
+    "stratum": "medium"
+   },
+   {
+    "question_id": 55,
+    "dataset": "BB",
+    "stratum": "medium"
+   },
+   {
+    "question_id": 1,
+    "dataset": "BB",
+    "stratum": "medium"
+   },
+   {
+    "question_id": 82,
+    "dataset": "BB",
+    "stratum": "medium"
+   },
+   {
+    "question_id": 70,
+    "dataset": "BB",
+    "stratum": "hard"
+   },
+   {
+    "question_id": 100705,
+    "dataset": "ARN",
+    "stratum": "easy"
+   },
+   {
+    "question_id": 100334,
+    "dataset": "ARN",
+    "stratum": "easy"
+   },
+   {
+    "question_id": 100055,
+    "dataset": "ARN",
+    "stratum": "easy"
+   },
+   {
+    "question_id": 100601,
+    "dataset": "ARN",
+    "stratum": "easy"
+   },
+   {
+    "question_id": 100256,
+    "dataset": "ARN",
+    "stratum": "medium"
+   },
+   {
+    "question_id": 100450,
+    "dataset": "ARN",
+    "stratum": "medium"
+   },
+   {
+    "question_id": 100335,
+    "dataset": "ARN",
+    "stratum": "medium"
+   },
+   {
+    "question_id": 100187,
+    "dataset": "ARN",
+    "stratum": "medium"
+   },
+   {
+    "question_id": 100441,
+    "dataset": "ARN",
+    "stratum": "hard"
+   },
+   {
+    "question_id": 100515,
+    "dataset": "ARN",
+    "stratum": "hard"
+   },
+   {
+    "question_id": 100564,
+    "dataset": "ARN",
+    "stratum": "hard"
+   },
+   {
+    "question_id": 100779,
+    "dataset": "ARN",
+    "stratum": "hard"
+   },
+   {
+    "question_id": 200654,
+    "dataset": "MOR",
+    "stratum": "easy"
+   },
+   {
+    "question_id": 200067,
+    "dataset": "MOR",
+    "stratum": "easy"
+   },
+   {
+    "question_id": 200574,
+    "dataset": "MOR",
+    "stratum": "easy"
+   },
+   {
+    "question_id": 200379,
+    "dataset": "MOR",
+    "stratum": "easy"
+   },
+   {
+    "question_id": 200027,
+    "dataset": "MOR",
+    "stratum": "medium"
+   },
+   {
+    "question_id": 200696,
+    "dataset": "MOR",
+    "stratum": "medium"
+   },
+   {
+    "question_id": 200549,
+    "dataset": "MOR",
+    "stratum": "medium"
+   },
+   {
+    "question_id": 200234,
+    "dataset": "MOR",
+    "stratum": "medium"
+   },
+   {
+    "question_id": 200616,
+    "dataset": "MOR",
+    "stratum": "hard"
+   },
+   {
+    "question_id": 200410,
+    "dataset": "MOR",
+    "stratum": "hard"
+   },
+   {
+    "question_id": 300327,
+    "dataset": "ANB",
+    "stratum": "easy"
+   },
+   {
+    "question_id": 300302,
+    "dataset": "ANB",
+    "stratum": "easy"
+   },
+   {
+    "question_id": 300015,
+    "dataset": "ANB",
+    "stratum": "easy"
+   },
+   {
+    "question_id": 300313,
+    "dataset": "ANB",
+    "stratum": "easy"
+   },
+   {
+    "question_id": 300301,
+    "dataset": "ANB",
+    "stratum": "medium"
+   },
+   {
+    "question_id": 300117,
+    "dataset": "ANB",
+    "stratum": "medium"
+   },
+   {
+    "question_id": 300161,
+    "dataset": "ANB",
+    "stratum": "medium"
+   },
+   {
+    "question_id": 300071,
+    "dataset": "ANB",
+    "stratum": "medium"
+   },
+   {
+    "question_id": 300229,
+    "dataset": "ANB",
+    "stratum": "hard"
+   },
+   {
+    "question_id": 300087,
+    "dataset": "ANB",
+    "stratum": "hard"
+   },
+   {
+    "question_id": 300098,
+    "dataset": "ANB",
+    "stratum": "hard"
+   },
+   {
+    "question_id": 300033,
+    "dataset": "ANB",
+    "stratum": "hard"
+   }
+  ],
+  "available_by_stratum": {
+   "BB": {
+    "medium": 7,
+    "easy": 79,
+    "hard": 1
+   },
+   "ARN": {
+    "medium": 13,
+    "easy": 64,
+    "hard": 7
+   },
+   "MOR": {
+    "easy": 62,
+    "medium": 15,
+    "hard": 2
+   },
+   "ANB": {
+    "easy": 60,
+    "hard": 8,
+    "medium": 8
+   }
+  },
+  "missing": [
+   {
+    "dataset": "bigbench_abstract_narrative",
+    "target_stratum": "hard",
+    "from": null,
+    "missing": 3
+   },
+   {
+    "dataset": "morables",
+    "target_stratum": "hard",
+    "from": null,
+    "missing": 2
+   }
+  ],
+  "excluded_dev": 74
+ },
+ "g3": {
+  "ARN": {
+   "source_items": 1095,
+   "in_db": 100
+  },
+  "MOR": {
+   "source_items": 709,
+   "in_db": 100
+  },
+  "ANB(T1-S10)": {
+   "source_items": 340,
+   "in_db": 100
+  },
+  "BB": {
+   "source_items": null,
+   "in_db": 100
+  }
+ }
+}

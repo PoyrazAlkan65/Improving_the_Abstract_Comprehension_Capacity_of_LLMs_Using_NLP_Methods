@@ -15,6 +15,8 @@ DEFAULTS = {
     # CDPE (Faz C1/C3): tek düşük maliyetli model. gpt-6-luna: Faz 1'de 0 hata, ~130 output token, ~1,5 sn;
     # Faz 1'in 40 sorusunda B00 sonuçları zaten var (aynı prompt/gen → request_key ile yeniden kullanılır).
     "cdpe_models": ["openai/gpt-6-luna"],
+    # Faz G (Tez V3): zor 35 soruda B00 önbelleği bulunan, D15/D16 ve CDPE'de kullanılan 3 düşük maliyetli model
+    "phaseg_models": ["openai/gpt-5.2", "meta/llama-4-scout", "deepseek/deepseek-r1"],
     # Generation ayarları: tüm koşullar için aynı (model bazında sabit).
     "generation": {"temperature": 0, "max_tokens": 2048},
     # Model bazında ek ayar: extra_body (gateway providerOptions / reasoning), parametre çıkarma vb.
@@ -52,6 +54,8 @@ DEFAULTS = {
         "phase_E_max_usd": 6.50,              # bağlaç lab'ı (35 zor soru × 6 model); kullanıcı onayı 2026-12-06 (kalibrasyon ~$5,5)
         "phase_C1_max_usd": 0.05,             # CDPE pilotu: 10 soru × (B00 + 3 varyant) × 1 ucuz model
         "phase_C3_max_usd": 0.30,             # CDPE nihai: kalan 390 soru × (B00 + seçilen varyant)
+        "phase_G1_max_usd": 1.00,             # Faz G tanısal zor küme (35 × 3 model); bütçe artışı DEĞİL, üst sınır
+        "phase_G2_max_usd": 1.00,             # Faz G dengeli doğrulama; geliştirme toplamı ($12,75) yine bağlayıcı
         "development_total_max_usd": 12.75,   # 2026-12-06 onay: $5 → $10 (Faz E); 2026-12-07 onay: CDPE B seçeneği için $3'e kadar ("durdurma, sonuç önemli") → $12,75
         "final_requires_approval": True,
         "request_limit_factor": 1.10,          # planlanan istek sayısının en fazla %10 fazlası (retry'lar)

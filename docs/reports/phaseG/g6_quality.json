@@ -1,0 +1,4014 @@
+{
+ "quality": [
+  {
+   "method": "D17",
+   "name": "Narrative Delexicalization (replacement)",
+   "version": "1.0.0",
+   "n": 400,
+   "coverage_pct": 30.8,
+   "fallback_pct": 69.2,
+   "coverage_hard35": "7/35",
+   "coverage_dev": "17/74",
+   "coverage_by_dataset": {
+    "BB": "43/100",
+    "ARN": "23/100",
+    "MOR": "6/100",
+    "ANB": "51/100"
+   },
+   "empty_extraction_pct": 69.2,
+   "nlp_errors": 0,
+   "fallback_reasons": {
+    "no_person_name": 234,
+    "no_reliable_person_name": 26,
+    "name_in_options": 16,
+    "partial_name_reliability": 1
+   },
+   "avg_items": 1.4,
+   "avg_extra_tokens": -0.1,
+   "max_extra_tokens": 0,
+   "avg_ms": 40.66,
+   "deterministic_pct": 100.0,
+   "quotes": 0,
+   "unsupported_quotes": 0,
+   "negated_events_rendered": 0,
+   "negation_preserved": 0,
+   "entity_consistency_errors": 0,
+   "names_skipped_unreliable": 11,
+   "temporal_conflicts": 0,
+   "temporal_inversions": 0
+  },
+  {
+   "method": "D17-sup",
+   "name": "Narrative Delexicalization (supplementary)",
+   "version": "1.0.0",
+   "n": 400,
+   "coverage_pct": 30.8,
+   "fallback_pct": 69.2,
+   "coverage_hard35": "7/35",
+   "coverage_dev": "17/74",
+   "coverage_by_dataset": {
+    "BB": "43/100",
+    "ARN": "23/100",
+    "MOR": "6/100",
+    "ANB": "51/100"
+   },
+   "empty_extraction_pct": 69.2,
+   "nlp_errors": 0,
+   "fallback_reasons": {
+    "no_person_name": 234,
+    "no_reliable_person_name": 26,
+    "name_in_options": 16,
+    "partial_name_reliability": 1
+   },
+   "avg_items": 1.4,
+   "avg_extra_tokens": 194.3,
+   "max_extra_tokens": 533,
+   "avg_ms": 0.31,
+   "deterministic_pct": 100.0,
+   "quotes": 37,
+   "unsupported_quotes": 3,
+   "negated_events_rendered": 0,
+   "negation_preserved": 0,
+   "entity_consistency_errors": 0,
+   "names_skipped_unreliable": 11,
+   "temporal_conflicts": 0,
+   "temporal_inversions": 0
+  },
+  {
+   "method": "D18",
+   "name": "Goal–Outcome Extraction",
+   "version": "1.0.0",
+   "n": 400,
+   "coverage_pct": 50.8,
+   "fallback_pct": 49.2,
+   "coverage_hard35": "18/35",
+   "coverage_dev": "37/74",
+   "coverage_by_dataset": {
+    "BB": "38/100",
+    "ARN": "55/100",
+    "MOR": "50/100",
+    "ANB": "60/100"
+   },
+   "empty_extraction_pct": 49.2,
+   "nlp_errors": 0,
+   "fallback_reasons": {
+    "no_goal": 197
+   },
+   "avg_items": 1.38,
+   "avg_extra_tokens": 53.6,
+   "max_extra_tokens": 81,
+   "avg_ms": 4.0,
+   "deterministic_pct": 100.0,
+   "quotes": 565,
+   "unsupported_quotes": 1,
+   "negated_events_rendered": 17,
+   "negation_preserved": 15,
+   "entity_consistency_errors": 0,
+   "names_skipped_unreliable": 0,
+   "temporal_conflicts": 0,
+   "temporal_inversions": 0
+  },
+  {
+   "method": "D19",
+   "name": "Narrative Pivot Detection",
+   "version": "1.0.0",
+   "n": 400,
+   "coverage_pct": 50.8,
+   "fallback_pct": 49.2,
+   "coverage_hard35": "18/35",
+   "coverage_dev": "39/74",
+   "coverage_by_dataset": {
+    "BB": "41/100",
+    "ARN": "42/100",
+    "MOR": "46/100",
+    "ANB": "74/100"
+   },
+   "empty_extraction_pct": 49.2,
+   "nlp_errors": 0,
+   "fallback_reasons": {
+    "no_pivot": 197
+   },
+   "avg_items": 1.0,
+   "avg_extra_tokens": 61.6,
+   "max_extra_tokens": 79,
+   "avg_ms": 0.7,
+   "deterministic_pct": 100.0,
+   "quotes": 428,
+   "unsupported_quotes": 5,
+   "negated_events_rendered": 121,
+   "negation_preserved": 119,
+   "entity_consistency_errors": 0,
+   "names_skipped_unreliable": 0,
+   "temporal_conflicts": 0,
+   "temporal_inversions": 0
+  },
+  {
+   "method": "D20",
+   "name": "Temporal Event Reconstruction",
+   "version": "1.0.0",
+   "n": 400,
+   "coverage_pct": 16.0,
+   "fallback_pct": 84.0,
+   "coverage_hard35": "6/35",
+   "coverage_dev": "13/74",
+   "coverage_by_dataset": {
+    "BB": "10/100",
+    "ARN": "16/100",
+    "MOR": "5/100",
+    "ANB": "33/100"
+   },
+   "empty_extraction_pct": 84.0,
+   "nlp_errors": 0,
+   "fallback_reasons": {
+    "no_temporal_relation": 256,
+    "no_temporal_inversion": 80
+   },
+   "avg_items": 1.0,
+   "avg_extra_tokens": 49.8,
+   "max_extra_tokens": 79,
+   "avg_ms": 0.12,
+   "deterministic_pct": 100.0,
+   "quotes": 173,
+   "unsupported_quotes": 0,
+   "negated_events_rendered": 6,
+   "negation_preserved": 6,
+   "entity_consistency_errors": 0,
+   "names_skipped_unreliable": 0,
+   "temporal_conflicts": 0,
+   "temporal_inversions": 73
+  },
+  {
+   "method": "D21",
+   "name": "State Transition Analysis",
+   "version": "1.0.0",
+   "n": 400,
+   "coverage_pct": 54.8,
+   "fallback_pct": 45.2,
+   "coverage_hard35": "17/35",
+   "coverage_dev": "43/74",
+   "coverage_by_dataset": {
+    "BB": "44/100",
+    "ARN": "43/100",
+    "MOR": "57/100",
+    "ANB": "75/100"
+   },
+   "empty_extraction_pct": 45.2,
+   "nlp_errors": 0,
+   "fallback_reasons": {
+    "no_state_transition": 181
+   },
+   "avg_items": 1.57,
+   "avg_extra_tokens": 37.7,
+   "max_extra_tokens": 79,
+   "avg_ms": 0.11,
+   "deterministic_pct": 100.0,
+   "quotes": 359,
+   "unsupported_quotes": 1,
+   "negated_events_rendered": 2,
+   "negation_preserved": 2,
+   "entity_consistency_errors": 0,
+   "names_skipped_unreliable": 0,
+   "temporal_conflicts": 0,
+   "temporal_inversions": 0
+  },
+  {
+   "method": "D22",
+   "name": "Relational Abstraction",
+   "version": "1.0.0",
+   "n": 400,
+   "coverage_pct": 51.2,
+   "fallback_pct": 48.8,
+   "coverage_hard35": "16/35",
+   "coverage_dev": "31/74",
+   "coverage_by_dataset": {
+    "BB": "41/100",
+    "ARN": "41/100",
+    "MOR": "63/100",
+    "ANB": "60/100"
+   },
+   "empty_extraction_pct": 48.8,
+   "nlp_errors": 0,
+   "fallback_reasons": {
+    "no_relation": 195
+   },
+   "avg_items": 1.71,
+   "avg_extra_tokens": 26.3,
+   "max_extra_tokens": 77,
+   "avg_ms": 0.11,
+   "deterministic_pct": 100.0,
+   "quotes": 63,
+   "unsupported_quotes": 0,
+   "negated_events_rendered": 54,
+   "negation_preserved": 54,
+   "entity_consistency_errors": 0,
+   "names_skipped_unreliable": 0,
+   "temporal_conflicts": 0,
+   "temporal_inversions": 0
+  },
+  {
+   "method": "D23",
+   "name": "Counter-Expectation Detection",
+   "version": "1.0.0",
+   "n": 400,
+   "coverage_pct": 1.0,
+   "fallback_pct": 99.0,
+   "coverage_hard35": "1/35",
+   "coverage_dev": "1/74",
+   "coverage_by_dataset": {
+    "BB": "0/100",
+    "ARN": "0/100",
+    "MOR": "1/100",
+    "ANB": "3/100"
+   },
+   "empty_extraction_pct": 99.0,
+   "nlp_errors": 0,
+   "fallback_reasons": {
+    "no_explicit_counter_expectation": 396
+   },
+   "avg_items": 1.0,
+   "avg_extra_tokens": 43.2,
+   "max_extra_tokens": 53,
+   "avg_ms": 0.08,
+   "deterministic_pct": 100.0,
+   "quotes": 8,
+   "unsupported_quotes": 0,
+   "negated_events_rendered": 1,
+   "negation_preserved": 1,
+   "entity_consistency_errors": 0,
+   "names_skipped_unreliable": 0,
+   "temporal_conflicts": 0,
+   "temporal_inversions": 0
+  },
+  {
+   "method": "D24",
+   "name": "Narrative Structural Compression",
+   "version": "1.0.0",
+   "n": 400,
+   "coverage_pct": 99.8,
+   "fallback_pct": 0.2,
+   "coverage_hard35": "35/35",
+   "coverage_dev": "74/74",
+   "coverage_by_dataset": {
+    "BB": "99/100",
+    "ARN": "100/100",
+    "MOR": "100/100",
+    "ANB": "100/100"
+   },
+   "empty_extraction_pct": 0.2,
+   "nlp_errors": 0,
+   "fallback_reasons": {
+    "too_few_events": 1
+   },
+   "avg_items": 12.15,
+   "avg_extra_tokens": 80.5,
+   "max_extra_tokens": 96,
+   "avg_ms": 0.86,
+   "deterministic_pct": 100.0,
+   "quotes": 0,
+   "unsupported_quotes": 0,
+   "negated_events_rendered": 298,
+   "negation_preserved": 295,
+   "entity_consistency_errors": 0,
+   "names_skipped_unreliable": 0,
+   "temporal_conflicts": 0,
+   "temporal_inversions": 0
+  },
+  {
+   "method": "D25",
+   "name": "Adaptive NLP Routing",
+   "version": "1.0.0",
+   "n": 400,
+   "coverage_pct": 69.8,
+   "fallback_pct": 30.2,
+   "coverage_hard35": "26/35",
+   "coverage_dev": "53/74",
+   "coverage_by_dataset": {
+    "BB": "66/100",
+    "ARN": "59/100",
+    "MOR": "67/100",
+    "ANB": "87/100"
+   },
+   "empty_extraction_pct": 30.2,
+   "nlp_errors": 0,
+   "fallback_reasons": {
+    "no_rule_fired": 121
+   },
+   "avg_items": 1.0,
+   "avg_extra_tokens": 54.2,
+   "max_extra_tokens": 81,
+   "avg_ms": 1.3,
+   "deterministic_pct": 100.0,
+   "quotes": 614,
+   "unsupported_quotes": 2,
+   "negated_events_rendered": 0,
+   "negation_preserved": 0,
+   "entity_consistency_errors": 0,
+   "names_skipped_unreliable": 0,
+   "temporal_conflicts": 0,
+   "temporal_inversions": 0
+  },
+  {
+   "method": "D26",
+   "name": "Hybrid Relational Abstraction",
+   "version": "1.0.0",
+   "n": 400,
+   "coverage_pct": 83.0,
+   "fallback_pct": 17.0,
+   "coverage_hard35": "29/35",
+   "coverage_dev": "61/74",
+   "coverage_by_dataset": {
+    "BB": "73/100",
+    "ARN": "78/100",
+    "MOR": "88/100",
+    "ANB": "93/100"
+   },
+   "empty_extraction_pct": 17.0,
+   "nlp_errors": 0,
+   "fallback_reasons": {
+    "all_components_empty": 68
+   },
+   "avg_items": 1.89,
+   "avg_extra_tokens": 69.2,
+   "max_extra_tokens": 121,
+   "avg_ms": 0.74,
+   "deterministic_pct": 100.0,
+   "quotes": 893,
+   "unsupported_quotes": 2,
+   "negated_events_rendered": 0,
+   "negation_preserved": 0,
+   "entity_consistency_errors": 0,
+   "names_skipped_unreliable": 0,
+   "temporal_conflicts": 0,
+   "temporal_inversions": 0
+  },
+  {
+   "method": "D26-x18",
+   "name": "Hybrid Relational Abstraction without D18",
+   "version": "1.0.0",
+   "n": 400,
+   "coverage_pct": 71.8,
+   "fallback_pct": 28.2,
+   "coverage_hard35": "24/35",
+   "coverage_dev": "53/74",
+   "coverage_by_dataset": {
+    "BB": "61/100",
+    "ARN": "61/100",
+    "MOR": "80/100",
+    "ANB": "85/100"
+   },
+   "empty_extraction_pct": 28.2,
+   "nlp_errors": 0,
+   "fallback_reasons": {
+    "all_components_empty": 113
+   },
+   "avg_items": 1.48,
+   "avg_extra_tokens": 50.9,
+   "max_extra_tokens": 118,
+   "avg_ms": 0.47,
+   "deterministic_pct": 100.0,
+   "quotes": 420,
+   "unsupported_quotes": 1,
+   "negated_events_rendered": 0,
+   "negation_preserved": 0,
+   "entity_consistency_errors": 0,
+   "names_skipped_unreliable": 0,
+   "temporal_conflicts": 0,
+   "temporal_inversions": 0
+  },
+  {
+   "method": "D26-x21",
+   "name": "Hybrid Relational Abstraction without D21",
+   "version": "1.0.0",
+   "n": 400,
+   "coverage_pct": 72.0,
+   "fallback_pct": 28.0,
+   "coverage_hard35": "24/35",
+   "coverage_dev": "51/74",
+   "coverage_by_dataset": {
+    "BB": "57/100",
+    "ARN": "69/100",
+    "MOR": "78/100",
+    "ANB": "84/100"
+   },
+   "empty_extraction_pct": 28.0,
+   "nlp_errors": 0,
+   "fallback_reasons": {
+    "all_components_empty": 112
+   },
+   "avg_items": 1.42,
+   "avg_extra_tokens": 57.5,
+   "max_extra_tokens": 121,
+   "avg_ms": 0.53,
+   "deterministic_pct": 100.0,
+   "quotes": 605,
+   "unsupported_quotes": 1,
+   "negated_events_rendered": 0,
+   "negation_preserved": 0,
+   "entity_consistency_errors": 0,
+   "names_skipped_unreliable": 0,
+   "temporal_conflicts": 0,
+   "temporal_inversions": 0
+  },
+  {
+   "method": "D26-x22",
+   "name": "Hybrid Relational Abstraction without D22",
+   "version": "1.0.0",
+   "n": 400,
+   "coverage_pct": 78.2,
+   "fallback_pct": 21.8,
+   "coverage_hard35": "27/35",
+   "coverage_dev": "58/74",
+   "coverage_by_dataset": {
+    "BB": "67/100",
+    "ARN": "74/100",
+    "MOR": "79/100",
+    "ANB": "93/100"
+   },
+   "empty_extraction_pct": 21.8,
+   "nlp_errors": 0,
+   "fallback_reasons": {
+    "all_components_empty": 87
+   },
+   "avg_items": 1.35,
+   "avg_extra_tokens": 60.5,
+   "max_extra_tokens": 121,
+   "avg_ms": 0.54,
+   "deterministic_pct": 100.0,
+   "quotes": 871,
+   "unsupported_quotes": 2,
+   "negated_events_rendered": 0,
+   "negation_preserved": 0,
+   "entity_consistency_errors": 0,
+   "names_skipped_unreliable": 0,
+   "temporal_conflicts": 0,
+   "temporal_inversions": 0
+  }
+ ],
+ "routing_all": [
+  {
+   "D19": 131,
+   "B00": 121,
+   "D20": 64,
+   "D18": 30,
+   "D21": 21,
+   "D22": 20,
+   "D17": 13
+  },
+  {
+   "reliable_narrative_pivot": 131,
+   "none": 121,
+   "reliable_temporal_inversion": 64,
+   "explicit_goal_and_outcome": 30,
+   "reliable_state_transition": 21,
+   "reliable_relational_structure": 20,
+   "high_entity_density": 13
+  }
+ ],
+ "routing_hard35": [
+  {
+   "D19": 12,
+   "B00": 9,
+   "D20": 6,
+   "D18": 4,
+   "D17": 2,
+   "D22": 2
+  },
+  {
+   "reliable_narrative_pivot": 12,
+   "none": 9,
+   "reliable_temporal_inversion": 6,
+   "explicit_goal_and_outcome": 4,
+   "high_entity_density": 2,
+   "reliable_relational_structure": 2
+  }
+ ],
+ "previews": {
+  "D17": [
+   {
+    "question_id": 5,
+    "label": "BB-005",
+    "dataset": "BB",
+    "text": "Ruth couldn't wait to start taking classes again at her community college. Though she soon realized it may not be as easy as she once thought. She leaves work every day and heads to her night classes, and does not get home until midnight, only to get back up at five in the morning the next day. Ruth soon becomes easily burned out and does not know what to do.",
+    "block": "",
+    "replacement_text": "PERSON_1 couldn't wait to start taking classes again at her community college. Though she soon realized it may not be as easy as she once thought. She leaves work every day and heads to her night classes, and does not get home until midnight, only to get back up at five in the morning the next day. PERSON_1 soon becomes easily burned out and does not know what to do.",
+    "routing": null,
+    "warnings": [],
+    "debug": null
+   },
+   {
+    "question_id": 100164,
+    "label": "ARN-0164",
+    "dataset": "ARN",
+    "text": "Tony was cleaning out his pantry, and noticed that he had several boxes of cookies that he wasn't going to eat. He knew his neighbor Joe liked those cookies, so he brought them over to his house and asked if he'd like them. Joe was so excited, and accepted the cookies. The next day, Tony was working in his yard, and was having a great deal of trouble pulling some weeds out of his garden. Joe was outside, and asked Joe if he'd help. Joe felt he was obligated to help, since Tony was nice enough to give him cookies the day before.",
+    "block": "",
+    "replacement_text": "PERSON_1 was cleaning out his pantry, and noticed that he had several boxes of cookies that he wasn't going to eat. He knew his neighbor PERSON_2 liked those cookies, so he brought them over to his house and asked if he'd like them. PERSON_2 was so excited, and accepted the cookies. The next day, PERSON_1 was working in his yard, and was having a great deal of trouble pulling some weeds out of his garden. PERSON_2 was outside, and asked PERSON_2 if he'd help. PERSON_2 felt he was obligated to help, since PERSON_1 was nice enough to give him cookies the day before.",
+    "routing": null,
+    "warnings": [],
+    "debug": null
+   },
+   {
+    "question_id": 300080,
+    "label": "ANB-0080",
+    "dataset": "ANB",
+    "text": "James had been smoking for the last fifteen years, ever since he was a young, rebellious teenager. He tried numerous times to quit smoking, but each attempt ended with him lighting another cigarette. But this time was different; James was determined. The process of quitting smoking starts with a desire to quit smoking, and James's desire was stronger than ever before.\r\n\r\nOne day, he looked at his reflection in the mirror and felt a deep distaste for the man he had become; his teeth were yellowing, his breath was constantly foul and his skin was aging prematurely. He saw himself slowly succumbing to the harmful effects of the cigarettes he was so addicted to. It was then he knew he had to make a change. He didn't want his life to be controlled by an addiction anymore.\r\n\r\nJames tossed his pack of cigarettes in the trash and promised himself that it would be his last. It was the first day of a tough journey, filled with withdrawal symptoms and endless cravings, but James was ready. The desire to quit was his driving force, and he was convinced that he would succeed this time. He had started the process and was ready to see it through to the end.",
+    "block": "",
+    "replacement_text": "PERSON_1 had been smoking for the last fifteen years, ever since he was a young, rebellious teenager. He tried numerous times to quit smoking, but each attempt ended with him lighting another cigarette. But this time was different; PERSON_1 was determined. The process of quitting smoking starts with a desire to quit smoking, and PERSON_1's desire was stronger than ever before.\r\n\r\nOne day, he looked at his reflection in the mirror and felt a deep distaste for the man he had become; his teeth were yellowing, his breath was constantly foul and his skin was aging prematurely. He saw himself slowly succumbing to the harmful effects of the cigarettes he was so addicted to. It was then he knew he had to make a change. He didn't want his life to be controlled by an addiction anymore.\r\n\r\nPERSON_1 tossed his pack of cigarettes in the trash and promised himself that it would be his last. It was the first day of a tough journey, filled with withdrawal symptoms and endless cravings, but PERSON_1 was ready. The desire to quit was his driving force, and he was convinced that he would succeed this time. He had started the process and was ready to see it through to the end.",
+    "routing": null,
+    "warnings": [],
+    "debug": null
+   },
+   {
+    "question_id": 11,
+    "label": "BB-011",
+    "dataset": "BB",
+    "text": "My friend Amir told me that he went to the casino again last week, he lost everything he had and came back with an empty pocket. This weekend he told me that he's going to go to the casino again. I'm willing to bet that he wouldn't be able to afford groceries by next week.",
+    "block": "",
+    "replacement_text": "My friend PERSON_1 told me that he went to the casino again last week, he lost everything he had and came back with an empty pocket. This weekend he told me that he's going to go to the casino again. I'm willing to bet that he wouldn't be able to afford groceries by next week.",
+    "routing": null,
+    "warnings": [],
+    "debug": null
+   },
+   {
+    "question_id": 100570,
+    "label": "ARN-0570",
+    "dataset": "ARN",
+    "text": "Since moving to Florida, Mary missed her grandchildren. To make matters worse, her daughter-in-law made it difficult to speak to them on a weekly basis.  She felt lonely and out of touch with the her  grandchildren whom  she had spent the past seven years seeing at least three times a week.  Mary decided to volunteer at an after-school program in her neighborhood.  She continued to miss her grandchildren but helping little ones gave her a renewed look on her future.",
+    "block": "",
+    "replacement_text": "Since moving to Florida, PERSON_1 missed her grandchildren. To make matters worse, her daughter-in-law made it difficult to speak to them on a weekly basis.  She felt lonely and out of touch with the her  grandchildren whom  she had spent the past seven years seeing at least three times a week.  PERSON_1 decided to volunteer at an after-school program in her neighborhood.  She continued to miss her grandchildren but helping little ones gave her a renewed look on her future.",
+    "routing": null,
+    "warnings": [],
+    "debug": null
+   },
+   {
+    "question_id": 300107,
+    "label": "ANB-0107",
+    "dataset": "ANB",
+    "text": "The much-anticipated Friday afternoon had finally arrived, and to my pleasant surprise, I had no homework assigned for the weekend. I could feel a strange sense of freedom as I stepped off the school bus and took the familiar path to our house. Suddenly, the thought of having nothing to do turned into an exciting idea - I decided I'd devote the whole weekend to annoying my older brother, Jacob. Jacob was the typical older sibling, always bossy and never missing a chance to tease me.\r\n\r\nI began crafting a meticulous plan, fueled by previous unsuccessful attempts to get back at him. My mind began to bubble with ideas - switching his toothpaste with mayonnaise, short-sheeting his bed, pretending to sneak up on him with a plastic spider. I carefully spent the entire Saturday preparing everything, secretly grinning to myself.\r\n\r\nSunday morning arrived, and I was all set to implement my genius plan. First, I woke up early and switched his toothpaste, trying my best to suppress my laughter as I imagined his reaction. As the day progressed, I was enjoying each of his bewildered reactions. By the end of the weekend, I had successfully pulled off all my tricks and enjoyed an entire weekend of hilarity at my brother's expense.",
+    "block": "",
+    "replacement_text": "The much-anticipated Friday afternoon had finally arrived, and to my pleasant surprise, I had no homework assigned for the weekend. I could feel a strange sense of freedom as I stepped off the school bus and took the familiar path to our house. Suddenly, the thought of having nothing to do turned into an exciting idea - I decided I'd devote the whole weekend to annoying my older brother, PERSON_1. PERSON_1 was the typical older sibling, always bossy and never missing a chance to tease me.\r\n\r\nI began crafting a meticulous plan, fueled by previous unsuccessful attempts to get back at him. My mind began to bubble with ideas - switching his toothpaste with mayonnaise, short-sheeting his bed, pretending to sneak up on him with a plastic spider. I carefully spent the entire Saturday preparing everything, secretly grinning to myself.\r\n\r\nSunday morning arrived, and I was all set to implement my genius plan. First, I woke up early and switched his toothpaste, trying my best to suppress my laughter as I imagined his reaction. As the day progressed, I was enjoying each of his bewildered reactions. By the end of the weekend, I had successfully pulled off all my tricks and enjoyed an entire weekend of hilarity at my brother's expense.",
+    "routing": null,
+    "warnings": [],
+    "debug": null
+   },
+   {
+    "question_id": 34,
+    "label": "BB-034",
+    "dataset": "BB",
+    "text": "Gary would tell his children to eat their vegetables.  He was strict about what they ate.  Nevermind that Gary himself wouldn't eat right.  He was unhealthy and overweight.  He soon became sickly because of his diet.  If he had joined in with his children eating their veggies he would have been in perfect health.",
+    "block": "",
+    "replacement_text": "PERSON_1 would tell his children to eat their vegetables.  He was strict about what they ate.  Nevermind that PERSON_1 himself wouldn't eat right.  He was unhealthy and overweight.  He soon became sickly because of his diet.  If he had joined in with his children eating their veggies he would have been in perfect health.",
+    "routing": null,
+    "warnings": [],
+    "debug": null
+   },
+   {
+    "question_id": 300114,
+    "label": "ANB-0114",
+    "dataset": "ANB",
+    "text": "John and Sarah had been married for five years. The initial honeymoon phase faded away, and they started noticing each other's flaws and quirks. Small issues like not putting the toilet seat down or forgetting to pick up groceries on the way home, which used to go unnoticed, were now turning into a cause of frequent squabbles.\r\n\r\nOne day, their mutual friend Mike noticed the tension between them. He advised them to address and resolve these small issues before they grow into bigger problems. Mike reminded them of the love they shared and suggested focusing on open communication to understand each other's perspective.\r\n\r\nTaking Mike's advice to heart, John and Sarah started resolving each small issue immediately instead of letting it fester. They openly discussed their expectations, frustrations, and found ways to compromise. Over time, they noticed a dramatic improvement in their relationship. This made them realize that resolving small issues immediately indeed prevented bigger troubles down the road.",
+    "block": "",
+    "replacement_text": "PERSON_1 and PERSON_2 had been married for five years. The initial honeymoon phase faded away, and they started noticing each other's flaws and quirks. Small issues like not putting the toilet seat down or forgetting to pick up groceries on the way home, which used to go unnoticed, were now turning into a cause of frequent squabbles.\r\n\r\nOne day, their mutual friend PERSON_3 noticed the tension between them. He advised them to address and resolve these small issues before they grow into bigger problems. PERSON_3 reminded them of the love they shared and suggested focusing on open communication to understand each other's perspective.\r\n\r\nTaking PERSON_3's advice to heart, PERSON_1 and PERSON_2 started resolving each small issue immediately instead of letting it fester. They openly discussed their expectations, frustrations, and found ways to compromise. Over time, they noticed a dramatic improvement in their relationship. This made them realize that resolving small issues immediately indeed prevented bigger troubles down the road.",
+    "routing": null,
+    "warnings": [],
+    "debug": null
+   },
+   {
+    "question_id": 64,
+    "label": "BB-064",
+    "dataset": "BB",
+    "text": "Melissa and Joe work together in an office, and they recently got a new boss. The boss asked for their suggestions about what needed to change. Melissa eagerly shared her ideas, while Joe hesitated, wanting to wait to see if the boss's interest was a trap. Since Melissa was the only one to share ideas, the boss implemented several, and those changes were not what Joe would have suggested.",
+    "block": "",
+    "replacement_text": "PERSON_2 and PERSON_1 work together in an office, and they recently got a new boss. The boss asked for their suggestions about what needed to change. PERSON_2 eagerly shared her ideas, while PERSON_1 hesitated, wanting to wait to see if the boss's interest was a trap. Since PERSON_2 was the only one to share ideas, the boss implemented several, and those changes were not what PERSON_1 would have suggested.",
+    "routing": null,
+    "warnings": [],
+    "debug": null
+   },
+   {
+    "question_id": 300214,
+    "label": "ANB-0214",
+    "dataset": "ANB",
+    "text": "John had always had a habit of arguing on the silliest topics. From the best way to fold socks to the correct angle to cut a sandwich, he always had a contrary opinion. It was as if he simply could not resist engaging in trivial disputes, the pettier the better. One day, his colleagues decided to test just how dedicated he was to his habit, so they began a debate over the color of the paperclips they used in the office.\r\n\r\nJohn immediately entered into a fierce argument, insisting that red paperclips were superior in every way. His colleagues watched in bemusement as he railed on about the psychology of color and how red represented power and determination. Meanwhile, an important deadline was looming and work was piling up around them. They tried to refocus John's attention on the mounting tasks but to no avail. \r\n\r\nIt was like he couldn't see the wood for the trees. In his fixation with arguing over insignificant matters, John was losing sight of the bigger picture and the real issues that needed his attention.",
+    "block": "",
+    "replacement_text": "PERSON_1 had always had a habit of arguing on the silliest topics. From the best way to fold socks to the correct angle to cut a sandwich, he always had a contrary opinion. It was as if he simply could not resist engaging in trivial disputes, the pettier the better. One day, his colleagues decided to test just how dedicated he was to his habit, so they began a debate over the color of the paperclips they used in the office.\r\n\r\nPERSON_1 immediately entered into a fierce argument, insisting that red paperclips were superior in every way. His colleagues watched in bemusement as he railed on about the psychology of color and how red represented power and determination. Meanwhile, an important deadline was looming and work was piling up around them. They tried to refocus PERSON_1's attention on the mounting tasks but to no avail. \r\n\r\nIt was like he couldn't see the wood for the trees. In his fixation with arguing over insignificant matters, PERSON_1 was losing sight of the bigger picture and the real issues that needed his attention.",
+    "routing": null,
+    "warnings": [],
+    "debug": null
+   }
+  ],
+  "D17-sup": [
+   {
+    "question_id": 5,
+    "label": "BB-005",
+    "dataset": "BB",
+    "text": "Ruth couldn't wait to start taking classes again at her community college. Though she soon realized it may not be as easy as she once thought. She leaves work every day and heads to her night classes, and does not get home until midnight, only to get back up at five in the morning the next day. Ruth soon becomes easily burned out and does not know what to do.",
+    "block": "Narrative with person names replaced by consistent placeholders:\nPERSON_1 couldn't wait to start taking classes again at her community college. Though she soon realized it may not be as easy as she once thought. She leaves work every day and heads to her night classes, and does not get home until midnight, only to get back up at five in the morning the next day. PERSON_1 soon becomes easily burned out and does not know what to do.",
+    "replacement_text": null,
+    "routing": null,
+    "warnings": [],
+    "debug": null
+   },
+   {
+    "question_id": 100164,
+    "label": "ARN-0164",
+    "dataset": "ARN",
+    "text": "Tony was cleaning out his pantry, and noticed that he had several boxes of cookies that he wasn't going to eat. He knew his neighbor Joe liked those cookies, so he brought them over to his house and asked if he'd like them. Joe was so excited, and accepted the cookies. The next day, Tony was working in his yard, and was having a great deal of trouble pulling some weeds out of his garden. Joe was outside, and asked Joe if he'd help. Joe felt he was obligated to help, since Tony was nice enough to give him cookies the day before.",
+    "block": "Narrative with person names replaced by consistent placeholders:\nPERSON_1 was cleaning out his pantry, and noticed that he had several boxes of cookies that he wasn't going to eat. He knew his neighbor PERSON_2 liked those cookies, so he brought them over to his house and asked if he'd like them. PERSON_2 was so excited, and accepted the cookies. The next day, PERSON_1 was working in his yard, and was having a great deal of trouble pulling some weeds out of his garden. PERSON_2 was outside, and asked PERSON_2 if he'd help. PERSON_2 felt he was obligated to help, since PERSON_1 was nice enough to give him cookies the day before.",
+    "replacement_text": null,
+    "routing": null,
+    "warnings": [],
+    "debug": null
+   },
+   {
+    "question_id": 300080,
+    "label": "ANB-0080",
+    "dataset": "ANB",
+    "text": "James had been smoking for the last fifteen years, ever since he was a young, rebellious teenager. He tried numerous times to quit smoking, but each attempt ended with him lighting another cigarette. But this time was different; James was determined. The process of quitting smoking starts with a desire to quit smoking, and James's desire was stronger than ever before.\r\n\r\nOne day, he looked at his reflection in the mirror and felt a deep distaste for the man he had become; his teeth were yellowing, his breath was constantly foul and his skin was aging prematurely. He saw himself slowly succumbing to the harmful effects of the cigarettes he was so addicted to. It was then he knew he had to make a change. He didn't want his life to be controlled by an addiction anymore.\r\n\r\nJames tossed his pack of cigarettes in the trash and promised himself that it would be his last. It was the first day of a tough journey, filled with withdrawal symptoms and endless cravings, but James was ready. The desire to quit was his driving force, and he was convinced that he would succeed this time. He had started the process and was ready to see it through to the end.",
+    "block": "Narrative with person names replaced by consistent placeholders:\nPERSON_1 had been smoking for the last fifteen years, ever since he was a young, rebellious teenager. He tried numerous times to quit smoking, but each attempt ended with him lighting another cigarette. But this time was different; PERSON_1 was determined. The process of quitting smoking starts with a desire to quit smoking, and PERSON_1's desire was stronger than ever before.\r\n\r\nOne day, he looked at his reflection in the mirror and felt a deep distaste for the man he had become; his teeth were yellowing, his breath was constantly foul and his skin was aging prematurely. He saw himself slowly succumbing to the harmful effects of the cigarettes he was so addicted to. It was then he knew he had to make a change. He didn't want his life to be controlled by an addiction anymore.\r\n\r\nPERSON_1 tossed his pack of cigarettes in the trash and promised himself that it would be his last. It was the first day of a tough journey, filled with withdrawal symptoms and endless cravings, but PERSON_1 was ready. The desire to quit was his driving force, and he was convinced that he would succeed this time. He had started the process and was ready to see it through to the end.",
+    "replacement_text": null,
+    "routing": null,
+    "warnings": [],
+    "debug": null
+   },
+   {
+    "question_id": 11,
+    "label": "BB-011",
+    "dataset": "BB",
+    "text": "My friend Amir told me that he went to the casino again last week, he lost everything he had and came back with an empty pocket. This weekend he told me that he's going to go to the casino again. I'm willing to bet that he wouldn't be able to afford groceries by next week.",
+    "block": "Narrative with person names replaced by consistent placeholders:\nMy friend PERSON_1 told me that he went to the casino again last week, he lost everything he had and came back with an empty pocket. This weekend he told me that he's going to go to the casino again. I'm willing to bet that he wouldn't be able to afford groceries by next week.",
+    "replacement_text": null,
+    "routing": null,
+    "warnings": [],
+    "debug": null
+   },
+   {
+    "question_id": 100570,
+    "label": "ARN-0570",
+    "dataset": "ARN",
+    "text": "Since moving to Florida, Mary missed her grandchildren. To make matters worse, her daughter-in-law made it difficult to speak to them on a weekly basis.  She felt lonely and out of touch with the her  grandchildren whom  she had spent the past seven years seeing at least three times a week.  Mary decided to volunteer at an after-school program in her neighborhood.  She continued to miss her grandchildren but helping little ones gave her a renewed look on her future.",
+    "block": "Narrative with person names replaced by consistent placeholders:\nSince moving to Florida, PERSON_1 missed her grandchildren. To make matters worse, her daughter-in-law made it difficult to speak to them on a weekly basis.  She felt lonely and out of touch with the her  grandchildren whom  she had spent the past seven years seeing at least three times a week.  PERSON_1 decided to volunteer at an after-school program in her neighborhood.  She continued to miss her grandchildren but helping little ones gave her a renewed look on her future.",
+    "replacement_text": null,
+    "routing": null,
+    "warnings": [],
+    "debug": null
+   },
+   {
+    "question_id": 300107,
+    "label": "ANB-0107",
+    "dataset": "ANB",
+    "text": "The much-anticipated Friday afternoon had finally arrived, and to my pleasant surprise, I had no homework assigned for the weekend. I could feel a strange sense of freedom as I stepped off the school bus and took the familiar path to our house. Suddenly, the thought of having nothing to do turned into an exciting idea - I decided I'd devote the whole weekend to annoying my older brother, Jacob. Jacob was the typical older sibling, always bossy and never missing a chance to tease me.\r\n\r\nI began crafting a meticulous plan, fueled by previous unsuccessful attempts to get back at him. My mind began to bubble with ideas - switching his toothpaste with mayonnaise, short-sheeting his bed, pretending to sneak up on him with a plastic spider. I carefully spent the entire Saturday preparing everything, secretly grinning to myself.\r\n\r\nSunday morning arrived, and I was all set to implement my genius plan. First, I woke up early and switched his toothpaste, trying my best to suppress my laughter as I imagined his reaction. As the day progressed, I was enjoying each of his bewildered reactions. By the end of the weekend, I had successfully pulled off all my tricks and enjoyed an entire weekend of hilarity at my brother's expense.",
+    "block": "Narrative with person names replaced by consistent placeholders:\nThe much-anticipated Friday afternoon had finally arrived, and to my pleasant surprise, I had no homework assigned for the weekend. I could feel a strange sense of freedom as I stepped off the school bus and took the familiar path to our house. Suddenly, the thought of having nothing to do turned into an exciting idea - I decided I'd devote the whole weekend to annoying my older brother, PERSON_1. PERSON_1 was the typical older sibling, always bossy and never missing a chance to tease me.\r\n\r\nI began crafting a meticulous plan, fueled by previous unsuccessful attempts to get back at him. My mind began to bubble with ideas - switching his toothpaste with mayonnaise, short-sheeting his bed, pretending to sneak up on him with a plastic spider. I carefully spent the entire Saturday preparing everything, secretly grinning to myself.\r\n\r\nSunday morning arrived, and I was all set to implement my genius plan. First, I woke up early and switched his toothpaste, trying my best to suppress my laughter as I imagined his reaction. As the day progressed, I was enjoying each of his bewildered reactions. By the end of the weekend, I had successfully pulled off all my tricks and enjoyed an entire weekend of hilarity at my brother's expense.",
+    "replacement_text": null,
+    "routing": null,
+    "warnings": [],
+    "debug": null
+   },
+   {
+    "question_id": 34,
+    "label": "BB-034",
+    "dataset": "BB",
+    "text": "Gary would tell his children to eat their vegetables.  He was strict about what they ate.  Nevermind that Gary himself wouldn't eat right.  He was unhealthy and overweight.  He soon became sickly because of his diet.  If he had joined in with his children eating their veggies he would have been in perfect health.",
+    "block": "Narrative with person names replaced by consistent placeholders:\nPERSON_1 would tell his children to eat their vegetables.  He was strict about what they ate.  Nevermind that PERSON_1 himself wouldn't eat right.  He was unhealthy and overweight.  He soon became sickly because of his diet.  If he had joined in with his children eating their veggies he would have been in perfect health.",
+    "replacement_text": null,
+    "routing": null,
+    "warnings": [],
+    "debug": null
+   },
+   {
+    "question_id": 300114,
+    "label": "ANB-0114",
+    "dataset": "ANB",
+    "text": "John and Sarah had been married for five years. The initial honeymoon phase faded away, and they started noticing each other's flaws and quirks. Small issues like not putting the toilet seat down or forgetting to pick up groceries on the way home, which used to go unnoticed, were now turning into a cause of frequent squabbles.\r\n\r\nOne day, their mutual friend Mike noticed the tension between them. He advised them to address and resolve these small issues before they grow into bigger problems. Mike reminded them of the love they shared and suggested focusing on open communication to understand each other's perspective.\r\n\r\nTaking Mike's advice to heart, John and Sarah started resolving each small issue immediately instead of letting it fester. They openly discussed their expectations, frustrations, and found ways to compromise. Over time, they noticed a dramatic improvement in their relationship. This made them realize that resolving small issues immediately indeed prevented bigger troubles down the road.",
+    "block": "Narrative with person names replaced by consistent placeholders:\nPERSON_1 and PERSON_2 had been married for five years. The initial honeymoon phase faded away, and they started noticing each other's flaws and quirks. Small issues like not putting the toilet seat down or forgetting to pick up groceries on the way home, which used to go unnoticed, were now turning into a cause of frequent squabbles.\r\n\r\nOne day, their mutual friend PERSON_3 noticed the tension between them. He advised them to address and resolve these small issues before they grow into bigger problems. PERSON_3 reminded them of the love they shared and suggested focusing on open communication to understand each other's perspective.\r\n\r\nTaking PERSON_3's advice to heart, PERSON_1 and PERSON_2 started resolving each small issue immediately instead of letting it fester. They openly discussed their expectations, frustrations, and found ways to compromise. Over time, they noticed a dramatic improvement in their relationship. This made them realize that resolving small issues immediately indeed prevented bigger troubles down the road.",
+    "replacement_text": null,
+    "routing": null,
+    "warnings": [],
+    "debug": null
+   },
+   {
+    "question_id": 64,
+    "label": "BB-064",
+    "dataset": "BB",
+    "text": "Melissa and Joe work together in an office, and they recently got a new boss. The boss asked for their suggestions about what needed to change. Melissa eagerly shared her ideas, while Joe hesitated, wanting to wait to see if the boss's interest was a trap. Since Melissa was the only one to share ideas, the boss implemented several, and those changes were not what Joe would have suggested.",
+    "block": "Narrative with person names replaced by consistent placeholders:\nPERSON_2 and PERSON_1 work together in an office, and they recently got a new boss. The boss asked for their suggestions about what needed to change. PERSON_2 eagerly shared her ideas, while PERSON_1 hesitated, wanting to wait to see if the boss's interest was a trap. Since PERSON_2 was the only one to share ideas, the boss implemented several, and those changes were not what PERSON_1 would have suggested.",
+    "replacement_text": null,
+    "routing": null,
+    "warnings": [],
+    "debug": null
+   },
+   {
+    "question_id": 300214,
+    "label": "ANB-0214",
+    "dataset": "ANB",
+    "text": "John had always had a habit of arguing on the silliest topics. From the best way to fold socks to the correct angle to cut a sandwich, he always had a contrary opinion. It was as if he simply could not resist engaging in trivial disputes, the pettier the better. One day, his colleagues decided to test just how dedicated he was to his habit, so they began a debate over the color of the paperclips they used in the office.\r\n\r\nJohn immediately entered into a fierce argument, insisting that red paperclips were superior in every way. His colleagues watched in bemusement as he railed on about the psychology of color and how red represented power and determination. Meanwhile, an important deadline was looming and work was piling up around them. They tried to refocus John's attention on the mounting tasks but to no avail. \r\n\r\nIt was like he couldn't see the wood for the trees. In his fixation with arguing over insignificant matters, John was losing sight of the bigger picture and the real issues that needed his attention.",
+    "block": "Narrative with person names replaced by consistent placeholders:\nPERSON_1 had always had a habit of arguing on the silliest topics. From the best way to fold socks to the correct angle to cut a sandwich, he always had a contrary opinion. It was as if he simply could not resist engaging in trivial disputes, the pettier the better. One day, his colleagues decided to test just how dedicated he was to his habit, so they began a debate over the color of the paperclips they used in the office.\r\n\r\nPERSON_1 immediately entered into a fierce argument, insisting that red paperclips were superior in every way. His colleagues watched in bemusement as he railed on about the psychology of color and how red represented power and determination. Meanwhile, an important deadline was looming and work was piling up around them. They tried to refocus PERSON_1's attention on the mounting tasks but to no avail. \r\n\r\nIt was like he couldn't see the wood for the trees. In his fixation with arguing over insignificant matters, PERSON_1 was losing sight of the bigger picture and the real issues that needed his attention.",
+    "replacement_text": null,
+    "routing": null,
+    "warnings": [],
+    "debug": null
+   }
+  ],
+  "D18": [
+   {
+    "question_id": 47,
+    "label": "BB-047",
+    "dataset": "BB",
+    "text": "Everyone in the local book club met once a month to discuss what novel they should read next.  On this occasion, there were three novels suggested and nobody could seem to agree on which would be the best for the group to read.  Unable to come to an agreement, the book club decided to split into three separate groups.",
+    "block": "Goal (Everyone in the local book club): \"to discuss\"\nAction: \"Everyone in the local book club met\"\nOutcome: (not stated)\nGoal status: UNKNOWN\nGoal (the book club): \"to split into three separate groups\"\nOutcome: (not stated)\nGoal status: UNKNOWN",
+    "replacement_text": null,
+    "routing": null,
+    "warnings": [],
+    "debug": null
+   },
+   {
+    "question_id": 100089,
+    "label": "ARN-0089",
+    "dataset": "ARN",
+    "text": "A man wanted to start his job at a company where his friends used to work as well. They were telling him about all the bad thing about the company and the not so condusive environment they were working in, but he wasn't believing them since he thought they are only trying to take over his job. When he started the job, he saw all the descriptions with his own eyes and it was actually real.",
+    "block": "Goal (A man): \"to start his job\"\nAction: \"They were telling him\"\nOutcome: \"he started the job\"\nGoal status: ACHIEVED (evidence: goal predicate realized)\nGoal (they): \"to take over his job\"\nOutcome: (not stated)\nGoal status: UNKNOWN",
+    "replacement_text": null,
+    "routing": null,
+    "warnings": [
+     "budget_dropped_lines:1"
+    ],
+    "debug": null
+   },
+   {
+    "question_id": 200166,
+    "label": "MOR-0166",
+    "dataset": "MOR",
+    "text": "There was a jackdaw who was bigger than the other jackdaws. Scorning his fellows, he joined the company of the ravens, having decided to spend his life as a member of their flock. The ravens, however, did not recognize the voice of this bird or his appearance, so they attacked him and drove him away. Rejected by the ravens, he went back again to the jackdaws. But the jackdaws were angry about his presumptuous behaviour and refused to accept him. The final result was that the jackdaw had nowhere to go.",
+    "block": "Goal: \"to spend his life as a member of their flock\"\nOutcome: \"they attacked him\"\nGoal status: UNKNOWN",
+    "replacement_text": null,
+    "routing": null,
+    "warnings": [],
+    "debug": null
+   },
+   {
+    "question_id": 300013,
+    "label": "ANB-0013",
+    "dataset": "ANB",
+    "text": "Once, there was an accomplished lawyer named Robert. He was highly respected in his field, winning cases with an uncanny ease and expertise. However, he grew tired of the endless lawsuits, the constant debating, and the late-night preparation for trials. He yearned for a drastic change, something that could offer him a chance at a different lifestyle.\r\n\r\nOne day, Robert made a decision that shocked his colleagues. He quit his prestigious job as a lawyer and decided to return to university to obtain an MBA degree. He believed this degree would offer him better job opportunities and a less stressful life. The idea of working within a corporate environment, negotiating deals, and creating business strategies excited him.\r\n\r\nHowever, his aspirations soon met with a harsh reality. After graduating, he found himself lost in an oversaturated job market, struggling to find a place where his new skill set would be valued as much as his old one. He began to realize that every career had its challenges, and it wasn't about chasing what seemed to be better, but rather, finding contentment in what one already has. His journey to become an MBA graduate, although enlightening, did not provide the solution he had hoped for.",
+    "block": "Goal (He): \"to obtain an MBA degree\"\nAction: \"to return to university\"\nOutcome: (not stated)\nGoal status: UNKNOWN\nGoal: \"to find a place\"\nOutcome: \"finding contentment in what one already has\"\nGoal status: ACHIEVED (evidence: goal predicate realized)",
+    "replacement_text": null,
+    "routing": null,
+    "warnings": [],
+    "debug": null
+   },
+   {
+    "question_id": 59,
+    "label": "BB-059",
+    "dataset": "BB",
+    "text": "The crowdsourced micro worker had written the e-book \"One Is A Crowd\" that told the dirty lies behind the crowdsourced micro work industry.  He was sure this would cause the crowdsourced micro work requesters to realize they were wrong and start paying at least a subsistence wage.  But his book did not sell and nothing changed.  He sighed and opened his laptop to resume working on one cent micro work tasks.",
+    "block": "Goal (He): \"to resume working\"\nAction: \"He opened his laptop\"\nOutcome: (not stated)\nGoal status: UNKNOWN",
+    "replacement_text": null,
+    "routing": null,
+    "warnings": [],
+    "debug": null
+   },
+   {
+    "question_id": 100143,
+    "label": "ARN-0143",
+    "dataset": "ARN",
+    "text": "She had a ton of schoolwork to do, and she hadn't taken any time to relax in weeks. She was getting so stressed and tired that it was hard for her to concentrate and she was working slowly. She decided to take a day off to sleep and watch her favorite shows. The next day she returned to her schoolwork with renewed vigor and concentration.",
+    "block": "Goal (She): \"to take a day off\"\nAction: \"she returned to her schoolwork with renewed vigor and concentration\"\nOutcome: (not stated)\nGoal status: UNKNOWN\nGoal (She): \"to sleep\"\nOutcome: (not stated)\nGoal status: UNKNOWN",
+    "replacement_text": null,
+    "routing": null,
+    "warnings": [
+     "budget_dropped_lines:1"
+    ],
+    "debug": null
+   },
+   {
+    "question_id": 200203,
+    "label": "MOR-0203",
+    "dataset": "MOR",
+    "text": "A bird catcher laid out his net, tying some tame doves to the net as decoys. He then stood off at a distance, waiting to see what would happen. Some wild doves flew up to the tame doves and became entangled in the knots of the net. When the bird catcher ran up and began to grab them, the wild doves got angry at the tame doves, since the tame doves had not warned them about the trap even though they were all members of the same species. The tame doves replied, 'Nevertheless, it is better for us to protect the interests of our masters than to please our relations.'",
+    "block": "Goal (it): \"us to protect the interests of our masters\"\nAction: \"it is better\"\nOutcome: (not stated)\nGoal status: UNKNOWN\nGoal (us): \"to please our relations\"\nOutcome: (not stated)\nGoal status: UNKNOWN",
+    "replacement_text": null,
+    "routing": null,
+    "warnings": [
+     "budget_dropped_lines:1"
+    ],
+    "debug": null
+   },
+   {
+    "question_id": 300051,
+    "label": "ANB-0051",
+    "dataset": "ANB",
+    "text": "As October turned into November, I could feel an excitement and slight nervousness bubbling up within me. This year was going to be different because for the first time, I was determined to cook the Thanksgiving dinner from scratch. Always intimidated by the thought of preparing such a large and traditional meal, I had always opted to order from the local deli or have the family gathering at a restaurant. But not this time, I wanted to bring a personal touch to our family gathering.\r\n\r\nMy plan was to start with the turkey, then the stuffing, followed by the cranberry sauce, and finish off with an assortment of delightful sides and desserts. Even though it was a mammoth task, I was ready for the challenge. I spent days researching recipes, procuring the freshest ingredients, and practicing my carving skills.\r\n\r\nThe day arrived, and I was filled with a mix of anticipation and anxiety. It was indeed a whirlwind of activity with the kitchen filled with a delicious aroma, family laughter echoing in the background, and the soulful melody of Thanksgiving songs. At the end of the day, despite the difficulties, the joy I saw on my family's faces while devouring the meal made it all worthwhile. I knew then that it was the beginning of a beautiful tradition, a gesture of love that would be remembered and relished for years to come.",
+    "block": "Goal (I): \"to bring a personal touch to our family gathering\"\nAction: \"I was ready for the challenge\"\nOutcome: (not stated)\nGoal status: UNKNOWN",
+    "replacement_text": null,
+    "routing": null,
+    "warnings": [],
+    "debug": null
+   },
+   {
+    "question_id": 64,
+    "label": "BB-064",
+    "dataset": "BB",
+    "text": "Melissa and Joe work together in an office, and they recently got a new boss. The boss asked for their suggestions about what needed to change. Melissa eagerly shared her ideas, while Joe hesitated, wanting to wait to see if the boss's interest was a trap. Since Melissa was the only one to share ideas, the boss implemented several, and those changes were not what Joe would have suggested.",
+    "block": "Goal: \"to wait\"\nOutcome: (not stated)\nGoal status: UNKNOWN\nGoal: \"to see\"\nAction: \"to wait\"\nOutcome: (not stated)\nGoal status: UNKNOWN",
+    "replacement_text": null,
+    "routing": null,
+    "warnings": [],
+    "debug": null
+   },
+   {
+    "question_id": 100147,
+    "label": "ARN-0147",
+    "dataset": "ARN",
+    "text": "One day a homeowner was performing regular maintenance of his property. He paid attention to every aspect of the place - from the garden to the facade of the house. He maintained it as a sense of pride and personal fastidiousness. On one fine day, he looked up to gaze upon his house wherein the distance he spotted a neighbour's house. He saw with some envy that his neighbour's house appeared more pristine than he could ever hope to attain with his.",
+    "block": "Goal (he): \"to gaze upon his house\"\nAction: \"On one fine day he looked up\"\nOutcome: (not stated)\nGoal status: UNKNOWN\nGoal (he): \"to attain with his\"\nOutcome: (not stated)\nGoal status: UNKNOWN",
+    "replacement_text": null,
+    "routing": null,
+    "warnings": [],
+    "debug": null
+   }
+  ],
+  "D19": [
+   {
+    "question_id": 5,
+    "label": "BB-005",
+    "dataset": "BB",
+    "text": "Ruth couldn't wait to start taking classes again at her community college. Though she soon realized it may not be as easy as she once thought. She leaves work every day and heads to her night classes, and does not get home until midnight, only to get back up at five in the morning the next day. Ruth soon becomes easily burned out and does not know what to do.",
+    "block": "Prior event: \"Ruth couldn't wait to start taking classes again at her community college\"\nPotential turning point (sentence 2/4): \"Though she soon realized it may not be as easy as she once thought\"",
+    "replacement_text": null,
+    "routing": null,
+    "warnings": [
+     "budget_dropped_lines:1"
+    ],
+    "debug": [
+     {
+      "sent": 0,
+      "n_sents": 4,
+      "score": 0.0,
+      "components": {
+       "position": 0.0
+      },
+      "anchor": null
+     },
+     {
+      "sent": 1,
+      "n_sents": 4,
+      "score": 2.833,
+      "components": {
+       "adversative_clause": 1.0,
+       "position": 0.333,
+       "state_change": 1.0,
+       "temporal_transition": 0.5
+      },
+      "anchor": {
+       "cue": "though",
+       "start": 75,
+       "end": 81,
+       "i": 14,
+       "k": 1,
+       "sent": 1
+      }
+     },
+     {
+      "sent": 2,
+      "n_sents": 4,
+      "score": 2.667,
+      "components": {
+       "contrast_marker": 2.0,
+       "position": 0.667
+      },
+      "anchor": {
+       "cue": "only to",
+       "start": 239,
+       "end": 246,
+       "i": 49,
+       "k": 2,
+       "sent": 2
+      }
+     },
+     {
+      "sent": 3,
+      "n_sents": 4,
+      "score": 1.5,
+      "components": {
+       "position": 1.0,
+       "temporal_transition": 0.5
+      },
+      "anchor": null
+     }
+    ]
+   },
+   {
+    "question_id": 100089,
+    "label": "ARN-0089",
+    "dataset": "ARN",
+    "text": "A man wanted to start his job at a company where his friends used to work as well. They were telling him about all the bad thing about the company and the not so condusive environment they were working in, but he wasn't believing them since he thought they are only trying to take over his job. When he started the job, he saw all the descriptions with his own eyes and it was actually real.",
+    "block": "Prior event: \"They were telling him about all the bad thing about the company and the not so condusive environment they were working in\"\nPotential turning point (sentence 2/3): \"he wasn't believing them since he thought they are only trying to take over his job\"",
+    "replacement_text": null,
+    "routing": null,
+    "warnings": [
+     "budget_dropped_lines:1"
+    ],
+    "debug": [
+     {
+      "sent": 0,
+      "n_sents": 3,
+      "score": 0.0,
+      "components": {
+       "position": 0.0
+      },
+      "anchor": null
+     },
+     {
+      "sent": 1,
+      "n_sents": 3,
+      "score": 2.5,
+      "components": {
+       "contrast_marker": 2.0,
+       "position": 0.5
+      },
+      "anchor": {
+       "cue": "but",
+       "start": 206,
+       "end": 209,
+       "i": 42,
+       "k": 1,
+       "sent": 1
+      }
+     },
+     {
+      "sent": 2,
+      "n_sents": 3,
+      "score": 1.0,
+      "components": {
+       "position": 1.0
+      },
+      "anchor": null
+     }
+    ]
+   },
+   {
+    "question_id": 200166,
+    "label": "MOR-0166",
+    "dataset": "MOR",
+    "text": "There was a jackdaw who was bigger than the other jackdaws. Scorning his fellows, he joined the company of the ravens, having decided to spend his life as a member of their flock. The ravens, however, did not recognize the voice of this bird or his appearance, so they attacked him and drove him away. Rejected by the ravens, he went back again to the jackdaws. But the jackdaws were angry about his presumptuous behaviour and refused to accept him. The final result was that the jackdaw had nowhere to go.",
+    "block": "Prior event: \"The ravens\"\nPotential turning point (sentence 3/6): \"however, did not recognize the voice of this bird or his appearance, so they attacked him and drove him away\"\nSubsequent outcome: \"Rejected by the ravens, he went back again to the jackdaws\"",
+    "replacement_text": null,
+    "routing": null,
+    "warnings": [],
+    "debug": [
+     {
+      "sent": 0,
+      "n_sents": 6,
+      "score": 0.0,
+      "components": {
+       "position": 0.0
+      },
+      "anchor": null
+     },
+     {
+      "sent": 1,
+      "n_sents": 6,
+      "score": 1.2,
+      "components": {
+       "position": 0.2,
+       "state_change": 1.0
+      },
+      "anchor": null
+     },
+     {
+      "sent": 2,
+      "n_sents": 6,
+      "score": 3.4,
+      "components": {
+       "contrast_marker": 2.0,
+       "position": 0.4,
+       "resultative": 1.0
+      },
+      "anchor": {
+       "cue": "however",
+       "start": 192,
+       "end": 199,
+       "i": 40,
+       "k": 1,
+       "sent": 2
+      }
+     },
+     {
+      "sent": 3,
+      "n_sents": 6,
+      "score": 0.6,
+      "components": {
+       "position": 0.6
+      },
+      "anchor": null
+     },
+     {
+      "sent": 4,
+      "n_sents": 6,
+      "score": 2.8,
+      "components": {
+       "contrast_marker": 2.0,
+       "position": 0.8
+      },
+      "anchor": {
+       "cue": "but",
+       "start": 362,
+       "end": 365,
+       "i": 76,
+       "k": 1,
+       "sent": 4
+      }
+     },
+     {
+      "sent": 5,
+      "n_sents": 6,
+      "score": 1.0,
+      "components": {
+       "position": 1.0
+      },
+      "anchor": null
+     }
+    ]
+   },
+   {
+    "question_id": 300013,
+    "label": "ANB-0013",
+    "dataset": "ANB",
+    "text": "Once, there was an accomplished lawyer named Robert. He was highly respected in his field, winning cases with an uncanny ease and expertise. However, he grew tired of the endless lawsuits, the constant debating, and the late-night preparation for trials. He yearned for a drastic change, something that could offer him a chance at a different lifestyle.\r\n\r\nOne day, Robert made a decision that shocked his colleagues. He quit his prestigious job as a lawyer and decided to return to university to obtain an MBA degree. He believed this degree would offer him better job opportunities and a less stressful life. The idea of working within a corporate environment, negotiating deals, and creating business strategies excited him.\r\n\r\nHowever, his aspirations soon met with a harsh reality. After graduating, he found himself lost in an oversaturated job market, struggling to find a place where his new skill set would be valued as much as his old one. He began to realize that every career had its challenges, and it wasn't about chasing what seemed to be better, but rather, finding contentment in what one already has. His journey to become an MBA graduate, although enlightening, did not provide the solution he had hoped for.",
+    "block": "Prior event: \"He began to realize that every career had its challenges, and it wasn't about chasing what seemed to be better\"\nPotential turning point (sentence 11/12): \"rather, finding contentment in what one already has\"",
+    "replacement_text": null,
+    "routing": null,
+    "warnings": [
+     "budget_dropped_lines:1"
+    ],
+    "debug": [
+     {
+      "sent": 0,
+      "n_sents": 12,
+      "score": 0.0,
+      "components": {
+       "position": 0.0
+      },
+      "anchor": null
+     },
+     {
+      "sent": 1,
+      "n_sents": 12,
+      "score": 1.091,
+      "components": {
+       "position": 0.091,
+       "resultative": 1.0
+      },
+      "anchor": null
+     },
+     {
+      "sent": 2,
+      "n_sents": 12,
+      "score": 3.182,
+      "components": {
+       "contrast_marker": 2.0,
+       "position": 0.182,
+       "state_change": 1.0
+      },
+      "anchor": {
+       "cue": "however",
+       "start": 141,
+       "end": 148,
+       "i": 27,
+       "k": 1,
+       "sent": 2
+      }
+     },
+     {
+      "sent": 3,
+      "n_sents": 12,
+      "score": 0.273,
+      "components": {
+       "position": 0.273
+      },
+      "anchor": null
+     },
+     {
+      "sent": 4,
+      "n_sents": 12,
+      "score": 0.864,
+      "components": {
+       "position": 0.364,
+       "temporal_transition": 0.5
+      },
+      "anchor": null
+     },
+     {
+      "sent": 5,
+      "n_sents": 12,
+      "score": 0.455,
+      "components": {
+       "position": 0.455
+      },
+      "anchor": null
+     },
+     {
+      "sent": 6,
+      "n_sents": 12,
+      "score": 0.545,
+      "components": {
+       "position": 0.545
+      },
+      "anchor": null
+     },
+     {
+      "sent": 7,
+      "n_sents": 12,
+      "score": 0.636,
+      "components": {
+       "position": 0.636
+      },
+      "anchor": null
+     },
+     {
+      "sent": 8,
+      "n_sents": 12,
+      "score": 3.227,
+      "components": {
+       "contrast_marker": 2.0,
+       "position": 0.727,
+       "temporal_transition": 0.5
+      },
+      "anchor": {
+       "cue": "however",
+       "start": 731,
+       "end": 738,
+       "i": 138,
+       "k": 1,
+       "sent": 8
+      }
+     },
+     {
+      "sent": 9,
+      "n_sents": 12,
+      "score": 2.818,
+      "components": {
+       "position": 0.818,
+       "resultative": 1.0,
+       "state_change": 1.0
+      },
+      "anchor": null
+     },
+     {
+      "sent": 10,
+      "n_sents": 12,
+      "score": 3.909,
+      "components": {
+       "contrast_marker": 2.0,
+       "position": 0.909,
+       "state_change": 1.0
+      },
+      "anchor": {
+       "cue": "but",
+       "start": 1062,
+       "end": 1065,
+       "i": 205,
+       "k": 1,
+       "sent": 10
+      }
+     },
+     {
+      "sent": 11,
+      "n_sents": 12,
+      "score": 3.0,
+      "components": {
+       "adversative_clause": 1.0,
+       "position": 1.0,
+       "negation_change": 1.0
+      },
+      "anchor": {
+       "cue": "although",
+       "start": 1158,
+       "end": 1166,
+       "i": 224,
+       "k": 1,
+       "sent": 11
+      }
+     }
+    ]
+   },
+   {
+    "question_id": 59,
+    "label": "BB-059",
+    "dataset": "BB",
+    "text": "The crowdsourced micro worker had written the e-book \"One Is A Crowd\" that told the dirty lies behind the crowdsourced micro work industry.  He was sure this would cause the crowdsourced micro work requesters to realize they were wrong and start paying at least a subsistence wage.  But his book did not sell and nothing changed.  He sighed and opened his laptop to resume working on one cent micro work tasks.",
+    "block": "Prior event: \"He was sure this would cause the crowdsourced micro work requesters to realize they were wrong and start paying at least a subsistence wage\"\nPotential turning point (sentence 3/4): \"his book did not sell and nothing changed\"",
+    "replacement_text": null,
+    "routing": null,
+    "warnings": [
+     "budget_dropped_lines:1"
+    ],
+    "debug": [
+     {
+      "sent": 0,
+      "n_sents": 4,
+      "score": 0.0,
+      "components": {
+       "position": 0.0
+      },
+      "anchor": null
+     },
+     {
+      "sent": 1,
+      "n_sents": 4,
+      "score": 1.333,
+      "components": {
+       "position": 0.333,
+       "state_change": 1.0
+      },
+      "anchor": null
+     },
+     {
+      "sent": 2,
+      "n_sents": 4,
+      "score": 3.667,
+      "components": {
+       "contrast_marker": 2.0,
+       "position": 0.667,
+       "negation_change": 1.0
+      },
+      "anchor": {
+       "cue": "but",
+       "start": 283,
+       "end": 286,
+       "i": 55,
+       "k": 1,
+       "sent": 2
+      }
+     },
+     {
+      "sent": 3,
+      "n_sents": 4,
+      "score": 2.0,
+      "components": {
+       "position": 1.0,
+       "negation_change": 1.0
+      },
+      "anchor": null
+     }
+    ]
+   },
+   {
+    "question_id": 100319,
+    "label": "ARN-0319",
+    "dataset": "ARN",
+    "text": "Many countries refused to believe the earth was getting warmer.  They didn't want to dampen their industrial output by reducing greenhouse gas emissions.  But the sea levels kept rising year after year due to melting polar ice caps.  Finally all countries signed an agreement all try to reduce their greenhouse gas emissions to reduce the global warming.",
+    "block": "Prior event: \"They didn't want to dampen their industrial output by reducing greenhouse gas emissions\"\nPotential turning point (sentence 3/4): \"the sea levels kept rising year after year due to melting polar ice caps\"",
+    "replacement_text": null,
+    "routing": null,
+    "warnings": [
+     "budget_dropped_lines:1"
+    ],
+    "debug": [
+     {
+      "sent": 0,
+      "n_sents": 4,
+      "score": 0.0,
+      "components": {
+       "position": 0.0
+      },
+      "anchor": null
+     },
+     {
+      "sent": 1,
+      "n_sents": 4,
+      "score": 1.333,
+      "components": {
+       "position": 0.333,
+       "negation_change": 1.0
+      },
+      "anchor": null
+     },
+     {
+      "sent": 2,
+      "n_sents": 4,
+      "score": 3.667,
+      "components": {
+       "contrast_marker": 2.0,
+       "position": 0.667,
+       "negation_change": 1.0
+      },
+      "anchor": {
+       "cue": "but",
+       "start": 155,
+       "end": 158,
+       "i": 28,
+       "k": 1,
+       "sent": 2
+      }
+     },
+     {
+      "sent": 3,
+      "n_sents": 4,
+      "score": 2.5,
+      "components": {
+       "position": 1.0,
+       "resultative": 1.0,
+       "temporal_transition": 0.5
+      },
+      "anchor": null
+     }
+    ]
+   },
+   {
+    "question_id": 200203,
+    "label": "MOR-0203",
+    "dataset": "MOR",
+    "text": "A bird catcher laid out his net, tying some tame doves to the net as decoys. He then stood off at a distance, waiting to see what would happen. Some wild doves flew up to the tame doves and became entangled in the knots of the net. When the bird catcher ran up and began to grab them, the wild doves got angry at the tame doves, since the tame doves had not warned them about the trap even though they were all members of the same species. The tame doves replied, 'Nevertheless, it is better for us to protect the interests of our masters than to please our relations.'",
+    "block": "Prior event: \"The tame doves replied\"\nPotential turning point (sentence 5/5): \"Nevertheless, it is better for us to protect the interests of our masters than to please our relations\"",
+    "replacement_text": null,
+    "routing": null,
+    "warnings": [],
+    "debug": [
+     {
+      "sent": 0,
+      "n_sents": 5,
+      "score": 0.0,
+      "components": {
+       "position": 0.0
+      },
+      "anchor": null
+     },
+     {
+      "sent": 1,
+      "n_sents": 5,
+      "score": 0.75,
+      "components": {
+       "position": 0.25,
+       "temporal_transition": 0.5
+      },
+      "anchor": null
+     },
+     {
+      "sent": 2,
+      "n_sents": 5,
+      "score": 0.5,
+      "components": {
+       "position": 0.5
+      },
+      "anchor": null
+     },
+     {
+      "sent": 3,
+      "n_sents": 5,
+      "score": 2.75,
+      "components": {
+       "contrast_marker": 2.0,
+       "position": 0.75
+      },
+      "anchor": {
+       "cue": "even though",
+       "start": 385,
+       "end": 396,
+       "i": 85,
+       "k": 2,
+       "sent": 3
+      }
+     },
+     {
+      "sent": 4,
+      "n_sents": 5,
+      "score": 3.0,
+      "components": {
+       "contrast_marker": 2.0,
+       "position": 1.0
+      },
+      "anchor": {
+       "cue": "nevertheless",
+       "start": 465,
+       "end": 477,
+       "i": 102,
+       "k": 1,
+       "sent": 4
+      }
+     }
+    ]
+   },
+   {
+    "question_id": 300035,
+    "label": "ANB-0035",
+    "dataset": "ANB",
+    "text": "I've been cooking for the majority of my life, and over the years, I've accumulated an impressive array of cooking utensils. Some of them are shiny and new, flaunting an array of fancy features. Lately, there's been a new utensil in the market that's been getting quite a buzz; it's sleek, multifunctional, and apparently worth the hefty price tag. Even so, I'm not tempted.\r\n\r\nTo me, nothing can replace my old pan. It's a simple, nondescript thing, with a worn-out handle and the faint traces of countless meals. It's this pan that has been my trusty companion in preparing countless family meals and festive feasts. The new utensil may have the latest features, but it does not have the countless memories attached to it. \r\n\r\nYes, my pan may be old, it may not be the shiniest, or have the latest features, but it's dependable. I would rather use my old pan for cooking than buy the new utensil with fancy features.",
+    "block": "Prior event: \"Yes, my pan may be old, it may not be the shiniest, or have the latest features\"\nPotential turning point (sentence 9/10): \"it's dependable\"",
+    "replacement_text": null,
+    "routing": null,
+    "warnings": [
+     "budget_dropped_lines:1"
+    ],
+    "debug": [
+     {
+      "sent": 0,
+      "n_sents": 10,
+      "score": 0.0,
+      "components": {
+       "position": 0.0
+      },
+      "anchor": null
+     },
+     {
+      "sent": 1,
+      "n_sents": 10,
+      "score": 0.111,
+      "components": {
+       "position": 0.111
+      },
+      "anchor": null
+     },
+     {
+      "sent": 2,
+      "n_sents": 10,
+      "score": 0.222,
+      "components": {
+       "position": 0.222
+      },
+      "anchor": null
+     },
+     {
+      "sent": 3,
+      "n_sents": 10,
+      "score": 2.333,
+      "components": {
+       "position": 0.333,
+       "resultative": 1.0,
+       "negation_change": 1.0
+      },
+      "anchor": null
+     },
+     {
+      "sent": 4,
+      "n_sents": 10,
+      "score": 0.444,
+      "components": {
+       "position": 0.444
+      },
+      "anchor": null
+     },
+     {
+      "sent": 5,
+      "n_sents": 10,
+      "score": 0.556,
+      "components": {
+       "position": 0.556
+      },
+      "anchor": null
+     },
+     {
+      "sent": 6,
+      "n_sents": 10,
+      "score": 0.667,
+      "components": {
+       "position": 0.667
+      },
+      "anchor": null
+     },
+     {
+      "sent": 7,
+      "n_sents": 10,
+      "score": 2.778,
+      "components": {
+       "contrast_marker": 2.0,
+       "position": 0.778
+      },
+      "anchor": {
+       "cue": "but",
+       "start": 665,
+       "end": 668,
+       "i": 143,
+       "k": 1,
+       "sent": 7
+      }
+     },
+     {
+      "sent": 8,
+      "n_sents": 10,
+      "score": 2.889,
+      "components": {
+       "contrast_marker": 2.0,
+       "position": 0.889
+      },
+      "anchor": {
+       "cue": "but",
+       "start": 810,
+       "end": 813,
+       "i": 177,
+       "k": 1,
+       "sent": 8
+      }
+     },
+     {
+      "sent": 9,
+      "n_sents": 10,
+      "score": 1.0,
+      "components": {
+       "position": 1.0
+      },
+      "anchor": null
+     }
+    ]
+   },
+   {
+    "question_id": 66,
+    "label": "BB-066",
+    "dataset": "BB",
+    "text": "Bob and Allan were often competing for the same girlfriend. Although there were many other girls they could have dated, they always went after the same girl to date. Their friends encouraged them both to widen their circle, but they both refused to do so.",
+    "block": "Prior event: \"Their friends encouraged them both to widen their circle\"\nPotential turning point (sentence 3/3): \"they both refused to do so\"",
+    "replacement_text": null,
+    "routing": null,
+    "warnings": [],
+    "debug": [
+     {
+      "sent": 0,
+      "n_sents": 3,
+      "score": 0.0,
+      "components": {
+       "position": 0.0
+      },
+      "anchor": null
+     },
+     {
+      "sent": 1,
+      "n_sents": 3,
+      "score": 1.5,
+      "components": {
+       "adversative_clause": 1.0,
+       "position": 0.5
+      },
+      "anchor": {
+       "cue": "although",
+       "start": 60,
+       "end": 68,
+       "i": 11,
+       "k": 1,
+       "sent": 1
+      }
+     },
+     {
+      "sent": 2,
+      "n_sents": 3,
+      "score": 4.0,
+      "components": {
+       "contrast_marker": 2.0,
+       "position": 1.0,
+       "resultative": 1.0
+      },
+      "anchor": {
+       "cue": "but",
+       "start": 224,
+       "end": 227,
+       "i": 42,
+       "k": 1,
+       "sent": 2
+      }
+     }
+    ]
+   },
+   {
+    "question_id": 100351,
+    "label": "ARN-0351",
+    "dataset": "ARN",
+    "text": "Two old friends decided to invest their savings in the stock market. One wanted to get rich quick and chose a risky stock; while the other was prudent. The one who picked the risky stock lost his savings. Many years ago, both friends had came across the same situation. Like this time, the impetuous one had repeated the same action and picked a risky stock to the same effect. Now that they were doing the same thing, the prudent one was wondering and asking the other one if he wants to change his mind but he was so old to changee any of his traits.",
+    "block": "Prior event: \"Now that they were doing the same thing, the prudent one was wondering and asking the other one if he wants to change his mind\"\nPotential turning point (sentence 6/6): \"he was so old to changee any of his traits\"",
+    "replacement_text": null,
+    "routing": null,
+    "warnings": [],
+    "debug": [
+     {
+      "sent": 0,
+      "n_sents": 6,
+      "score": 0.0,
+      "components": {
+       "position": 0.0
+      },
+      "anchor": null
+     },
+     {
+      "sent": 1,
+      "n_sents": 6,
+      "score": 0.2,
+      "components": {
+       "position": 0.2
+      },
+      "anchor": null
+     },
+     {
+      "sent": 2,
+      "n_sents": 6,
+      "score": 2.4,
+      "components": {
+       "position": 0.4,
+       "resultative": 1.0,
+       "state_change": 1.0
+      },
+      "anchor": null
+     },
+     {
+      "sent": 3,
+      "n_sents": 6,
+      "score": 0.6,
+      "components": {
+       "position": 0.6
+      },
+      "anchor": null
+     },
+     {
+      "sent": 4,
+      "n_sents": 6,
+      "score": 0.8,
+      "components": {
+       "position": 0.8
+      },
+      "anchor": null
+     },
+     {
+      "sent": 5,
+      "n_sents": 6,
+      "score": 3.0,
+      "components": {
+       "contrast_marker": 2.0,
+       "position": 1.0
+      },
+      "anchor": {
+       "cue": "but",
+       "start": 505,
+       "end": 508,
+       "i": 103,
+       "k": 1,
+       "sent": 5
+      }
+     }
+    ]
+   }
+  ],
+  "D20": [
+   {
+    "question_id": 34,
+    "label": "BB-034",
+    "dataset": "BB",
+    "text": "Gary would tell his children to eat their vegetables.  He was strict about what they ate.  Nevermind that Gary himself wouldn't eat right.  He was unhealthy and overweight.  He soon became sickly because of his diet.  If he had joined in with his children eating their veggies he would have been in perfect health.",
+    "block": "Text order: 1. \"He became sickly because of his diet\"; 2. \"he had joined in\"\nTemporal order: 2 → 1",
+    "replacement_text": null,
+    "routing": null,
+    "warnings": [],
+    "debug": null
+   },
+   {
+    "question_id": 100199,
+    "label": "ARN-0199",
+    "dataset": "ARN",
+    "text": "She was applying for a new part-time job with a company culture that was about being a tight-knit family. She loved the ping pong tables in the offices, and all of the other extensive amenities that the opportunity provided. Her boss had really dug into her private life, too, asking about her dog, her roommates, and her family. Part-time turned to full-time, she realized, as the company invested lots of money and effort to encourage their employees to want to work overtime. She quit her job for a position that was less emotionally invested.",
+    "block": "Text order: 1. \"She loved the ping pong tables in the offices\"; 2. \"Her boss had dug into her private life\"\nTemporal order: 2 → 1",
+    "replacement_text": null,
+    "routing": null,
+    "warnings": [],
+    "debug": null
+   },
+   {
+    "question_id": 300047,
+    "label": "ANB-0047",
+    "dataset": "ANB",
+    "text": "Derek, the seasoned poker player, stared intently at the hand he was dealt. His cool, calm, collected exterior masked the thrill rushing through his veins. After hours of mediocre hands, this was the one he'd been waiting for - a straight flush in spades. The corners of his lips tilted upwards in a barely visible smile. \r\n\r\nAcross the table, his opponents, a tough group of poker regulars, continued their tactical bluffing, unaware of Derek's excitement. He matched their bets without hesitation, his confident eyes never wavering. Round after round, he kept calling, his pile of chips dwindling steadily. \r\n\r\nFinally, the last round arrived and with a deep breath, Derek pushed his remaining chips into the center. He had staked all his money, leaving his fate at the mercy of the cards. The room held its breath, waiting for the reveal, intrigued to see whether Derek's confidence was well-founded or misplaced.",
+    "block": "Text order: 1. \"he kept calling his pile of chips dwindling steadily\"; 2. \"Derek pushed his remaining chips into the center\"; 3. \"He had staked all his money\"\nTemporal order (partial): 1 before 2; 3 before 2",
+    "replacement_text": null,
+    "routing": null,
+    "warnings": [],
+    "debug": null
+   },
+   {
+    "question_id": 77,
+    "label": "BB-077",
+    "dataset": "BB",
+    "text": "He started out as a struggling crowdsourced micro worker.  Soon he found some dubious package delivery jobs on the dark web that paid a lot more.  Within a year he started taking on drug-related gang hits and soon became a well-paid experienced assasin.  But still he was very sad.  His wife and children had disowned him due to his chosen career.",
+    "block": "Text order: 1. \"He started out as a struggling crowdsourced micro worker\"; 2. \"he found some dubious jobs\"; 3. \"he was very sad\"; 4. \"His wife and children had disowned him due to his chosen career\"",
+    "replacement_text": null,
+    "routing": null,
+    "warnings": [
+     "budget_dropped_lines:1"
+    ],
+    "debug": null
+   },
+   {
+    "question_id": 100351,
+    "label": "ARN-0351",
+    "dataset": "ARN",
+    "text": "Two old friends decided to invest their savings in the stock market. One wanted to get rich quick and chose a risky stock; while the other was prudent. The one who picked the risky stock lost his savings. Many years ago, both friends had came across the same situation. Like this time, the impetuous one had repeated the same action and picked a risky stock to the same effect. Now that they were doing the same thing, the prudent one was wondering and asking the other one if he wants to change his mind but he was so old to changee any of his traits.",
+    "block": "Text order: 1. \"both friends had came across the same situation\"; 2. \"Like this time the impetuous one had repeated the same action\"\nTemporal order: 2 → 1",
+    "replacement_text": null,
+    "routing": null,
+    "warnings": [],
+    "debug": null
+   },
+   {
+    "question_id": 300080,
+    "label": "ANB-0080",
+    "dataset": "ANB",
+    "text": "James had been smoking for the last fifteen years, ever since he was a young, rebellious teenager. He tried numerous times to quit smoking, but each attempt ended with him lighting another cigarette. But this time was different; James was determined. The process of quitting smoking starts with a desire to quit smoking, and James's desire was stronger than ever before.\r\n\r\nOne day, he looked at his reflection in the mirror and felt a deep distaste for the man he had become; his teeth were yellowing, his breath was constantly foul and his skin was aging prematurely. He saw himself slowly succumbing to the harmful effects of the cigarettes he was so addicted to. It was then he knew he had to make a change. He didn't want his life to be controlled by an addiction anymore.\r\n\r\nJames tossed his pack of cigarettes in the trash and promised himself that it would be his last. It was the first day of a tough journey, filled with withdrawal symptoms and endless cravings, but James was ready. The desire to quit was his driving force, and he was convinced that he would succeed this time. He had started the process and was ready to see it through to the end.",
+    "block": "Text order: 1. \"The desire to quit was his driving force\"; 2. \"He had started the process\"\nTemporal order: 2 → 1",
+    "replacement_text": null,
+    "routing": null,
+    "warnings": [],
+    "debug": null
+   },
+   {
+    "question_id": 81,
+    "label": "BB-081",
+    "dataset": "BB",
+    "text": "The man was arrested for killing his neighbor. He was innocent but was convicted and sent to prison. In the prison, the man kept his head down and stayed out of trouble. He spent a lot of effort controlling his mood and reading. The man got out of prison after being exonerated and collected a large settlement.",
+    "block": "Text order: 1. \"The man got\"; 2. \"being exonerated\"\nTemporal order: 2 → 1",
+    "replacement_text": null,
+    "routing": null,
+    "warnings": [],
+    "debug": null
+   },
+   {
+    "question_id": 300110,
+    "label": "ANB-0110",
+    "dataset": "ANB",
+    "text": "John was in the middle of the semester break, with time stretched out before him like an endless highway. The TV series he'd followed had ended, the books he'd wanted to read were read, and all his friends were out of town. Alone and bored, he began to stray into the territory of the past. His thoughts kept returning to Emily, his ex-girlfriend.\r\n\r\nEmily was his first love, a blond-haired, blue-eyed siren who’d stormed into his life during his sophomore year. Everything about her was captivating - from her passion for Impressionist art to her quirky habit of mismatching socks. Unfortunately, a romantic relationship proved harder to maintain than a shared love for quirky habits, and they eventually broke up.\r\n\r\nDespite having parted ways a year ago, he couldn't forget the sparkle in her eyes and her infectious laughter. He spent his idle hours rummaging through old photos and shared memories, reliving their blissful moments. Was he still in love with her, he pondered, or was he simply a prisoner to nostalgia?\r\n\r\nHis break had turned into an obsession over his previous girlfriend. As the days progressed, he realized he needed to break free from the past and began to look for new hobbies and activities to distract himself. He knew it would take time to move on, but he was determined to make the most of his present without being haunted by his past.",
+    "block": "Text order: 1. \"he pondered\"; 2. \"His break had turned\"\nTemporal order: 2 → 1",
+    "replacement_text": null,
+    "routing": null,
+    "warnings": [],
+    "debug": null
+   },
+   {
+    "question_id": 300274,
+    "label": "ANB-0274",
+    "dataset": "ANB",
+    "text": "We moved gingerly through the open field under the caress of the mid-summer sun. The park, normally a lush green carpet, had turned into a dry, bristling field. Each blade of grass was a bayonet pointed firmly at our bare feet. Every step we took, it felt as though we were walking over a bed of stiff needles. \r\n\r\nThe painful pricking only intensified our resolve to reach the patch of lilies at the far end of the field. We had always marvelled at their vibrancy from afar, but had never approached them before. Today was different. Our determination to experience their beauty close up was stronger than our fear of the prickling grass beneath our feet.\r\n\r\nFinally, when we reached our destination, we were rewarded with a breathtaking view of the flowerbed. The sight was a testament that not all beauty comes without pain, making the journey through the stinging blades of grass worth every step.",
+    "block": "Text order: 1. \"We moved through the open field\"; 2. \"park had turned into a dry, bristling field\"; 3. \"determination was stronger\"; 4. \"we were rewarded\"\nTemporal order (partial): 2 before 1; 3 before 4",
+    "replacement_text": null,
+    "routing": null,
+    "warnings": [],
+    "debug": null
+   },
+   {
+    "question_id": 300318,
+    "label": "ANB-0318",
+    "dataset": "ANB",
+    "text": "After months of grueling hard work, countless rallies, speeches, and debates, a sense of relief enveloped the politician. He had all but secured the election. The numbers were on his side and the public had warmed up to him. \r\n\r\nHe started his campaign as a dark horse. His opponents were well-known figures in politics. They underestimated his power, seeing him as little more than a nuisance. But, his constant perseverance and the distinct integrity he possessed caught the public's attention.\r\n\r\nThe tide began to turn halfway through the campaign. His popularity soared after a powerful speech about the importance of honesty and transparency in politics. He spoke sincerely, without any hidden agenda, making sure his words reached the heart of the common man. \r\n\r\nHis campaign team worked tirelessly to make him a prominent figure in the political landscape. The intense campaigning paid off; it was clear the politician had won over the public. The election night was expected to be a mere formality, marking the beginning of his term in the office. He felt content and hopeful about his future as a leader, grateful that his months of relentless campaigning had not been in vain.",
+    "block": "Text order: 1. \"After months of grueling hard work rallies enveloped the politician\"; 2. \"He had secured the election\"\nTemporal order: 2 → 1",
+    "replacement_text": null,
+    "routing": null,
+    "warnings": [],
+    "debug": null
+   }
+  ],
+  "D21": [
+   {
+    "question_id": 5,
+    "label": "BB-005",
+    "dataset": "BB",
+    "text": "Ruth couldn't wait to start taking classes again at her community college. Though she soon realized it may not be as easy as she once thought. She leaves work every day and heads to her night classes, and does not get home until midnight, only to get back up at five in the morning the next day. Ruth soon becomes easily burned out and does not know what to do.",
+    "block": "Entity: she | KNOWLEDGE: GAIN | action: \"she realized\"",
+    "replacement_text": null,
+    "routing": null,
+    "warnings": [],
+    "debug": null
+   },
+   {
+    "question_id": 100147,
+    "label": "ARN-0147",
+    "dataset": "ARN",
+    "text": "One day a homeowner was performing regular maintenance of his property. He paid attention to every aspect of the place - from the garden to the facade of the house. He maintained it as a sense of pride and personal fastidiousness. On one fine day, he looked up to gaze upon his house wherein the distance he spotted a neighbour's house. He saw with some envy that his neighbour's house appeared more pristine than he could ever hope to attain with his.",
+    "block": "Entity: his neighbour's house | AVAILABILITY: GAIN | action: \"his neighbour's house appeared pristine\"",
+    "replacement_text": null,
+    "routing": null,
+    "warnings": [],
+    "debug": null
+   },
+   {
+    "question_id": 200166,
+    "label": "MOR-0166",
+    "dataset": "MOR",
+    "text": "There was a jackdaw who was bigger than the other jackdaws. Scorning his fellows, he joined the company of the ravens, having decided to spend his life as a member of their flock. The ravens, however, did not recognize the voice of this bird or his appearance, so they attacked him and drove him away. Rejected by the ravens, he went back again to the jackdaws. But the jackdaws were angry about his presumptuous behaviour and refused to accept him. The final result was that the jackdaw had nowhere to go.",
+    "block": "Entity: he | SOCIAL_RELATIONSHIP: BOND | action: \"he joined the company of the ravens\"",
+    "replacement_text": null,
+    "routing": null,
+    "warnings": [],
+    "debug": null
+   },
+   {
+    "question_id": 300013,
+    "label": "ANB-0013",
+    "dataset": "ANB",
+    "text": "Once, there was an accomplished lawyer named Robert. He was highly respected in his field, winning cases with an uncanny ease and expertise. However, he grew tired of the endless lawsuits, the constant debating, and the late-night preparation for trials. He yearned for a drastic change, something that could offer him a chance at a different lifestyle.\r\n\r\nOne day, Robert made a decision that shocked his colleagues. He quit his prestigious job as a lawyer and decided to return to university to obtain an MBA degree. He believed this degree would offer him better job opportunities and a less stressful life. The idea of working within a corporate environment, negotiating deals, and creating business strategies excited him.\r\n\r\nHowever, his aspirations soon met with a harsh reality. After graduating, he found himself lost in an oversaturated job market, struggling to find a place where his new skill set would be valued as much as his old one. He began to realize that every career had its challenges, and it wasn't about chasing what seemed to be better, but rather, finding contentment in what one already has. His journey to become an MBA graduate, although enlightening, did not provide the solution he had hoped for.",
+    "block": "Entity: He | CONDITION: RESPECTED→TIRED | initial: \"He was highly respected in his field\" | final: \"he grew tired of the endless lawsuits\"\nEntity: himself | POSSESSION: LOSS | action: \"himself lost in an oversaturated job market\"",
+    "replacement_text": null,
+    "routing": null,
+    "warnings": [
+     "budget_dropped_lines:1"
+    ],
+    "debug": null
+   },
+   {
+    "question_id": 11,
+    "label": "BB-011",
+    "dataset": "BB",
+    "text": "My friend Amir told me that he went to the casino again last week, he lost everything he had and came back with an empty pocket. This weekend he told me that he's going to go to the casino again. I'm willing to bet that he wouldn't be able to afford groceries by next week.",
+    "block": "Entity: he | POSSESSION: LOSS | action: \"he lost everything he had\"",
+    "replacement_text": null,
+    "routing": null,
+    "warnings": [],
+    "debug": null
+   },
+   {
+    "question_id": 100164,
+    "label": "ARN-0164",
+    "dataset": "ARN",
+    "text": "Tony was cleaning out his pantry, and noticed that he had several boxes of cookies that he wasn't going to eat. He knew his neighbor Joe liked those cookies, so he brought them over to his house and asked if he'd like them. Joe was so excited, and accepted the cookies. The next day, Tony was working in his yard, and was having a great deal of trouble pulling some weeds out of his garden. Joe was outside, and asked Joe if he'd help. Joe felt he was obligated to help, since Tony was nice enough to give him cookies the day before.",
+    "block": "Entity: Tony | KNOWLEDGE: GAIN | action: \"Tony noticed\"",
+    "replacement_text": null,
+    "routing": null,
+    "warnings": [],
+    "debug": null
+   },
+   {
+    "question_id": 200296,
+    "label": "MOR-0296",
+    "dataset": "MOR",
+    "text": "The wolves wanted to make friends with the dogs, so they said, 'Since we have so much in common, why don't you treat us as your brothers and friends? It is merely our attitude that divides us. We wolves all live a life of freedom, while you dogs are the slaves of people who make you wear collars around your necks and who beat you with sticks whenever it pleases them. And that is not your only hardship: you even have to guard their flocks and, what's worse, when they are eating their dinner, they toss you nothing but the bones as your share. If you will agree to our bargain, you can turn everything over to us and we'll eat our fill together.' Right away the dogs agreed, so the wolves attacked the flock and killed the dogs, so that the flock could not call out for help against the wolves.",
+    "block": "Entity: the dogs | PHYSICAL_CONDITION: DECLINE | action: \"the wolves killed the dogs\"",
+    "replacement_text": null,
+    "routing": null,
+    "warnings": [],
+    "debug": null
+   },
+   {
+    "question_id": 300047,
+    "label": "ANB-0047",
+    "dataset": "ANB",
+    "text": "Derek, the seasoned poker player, stared intently at the hand he was dealt. His cool, calm, collected exterior masked the thrill rushing through his veins. After hours of mediocre hands, this was the one he'd been waiting for - a straight flush in spades. The corners of his lips tilted upwards in a barely visible smile. \r\n\r\nAcross the table, his opponents, a tough group of poker regulars, continued their tactical bluffing, unaware of Derek's excitement. He matched their bets without hesitation, his confident eyes never wavering. Round after round, he kept calling, his pile of chips dwindling steadily. \r\n\r\nFinally, the last round arrived and with a deep breath, Derek pushed his remaining chips into the center. He had staked all his money, leaving his fate at the mercy of the cards. The room held its breath, waiting for the reveal, intrigued to see whether Derek's confidence was well-founded or misplaced.",
+    "block": "Entity: the last round | AVAILABILITY: GAIN | action: \"the last round arrived with a deep breath\"",
+    "replacement_text": null,
+    "routing": null,
+    "warnings": [],
+    "debug": null
+   },
+   {
+    "question_id": 23,
+    "label": "BB-023",
+    "dataset": "BB",
+    "text": "A spy needed to smuggle a code book into a foreign country without being caught by the country's custom agents. He interviewed four convicted drug traffickers to find out the techniques they had successfully used to smuggle into the country packages of drugs that were the same size as the code book.",
+    "block": "Entity: He | POSSESSION: GAIN | action: \"to find out the techniques\"",
+    "replacement_text": null,
+    "routing": null,
+    "warnings": [],
+    "debug": null
+   },
+   {
+    "question_id": 100199,
+    "label": "ARN-0199",
+    "dataset": "ARN",
+    "text": "She was applying for a new part-time job with a company culture that was about being a tight-knit family. She loved the ping pong tables in the offices, and all of the other extensive amenities that the opportunity provided. Her boss had really dug into her private life, too, asking about her dog, her roommates, and her family. Part-time turned to full-time, she realized, as the company invested lots of money and effort to encourage their employees to want to work overtime. She quit her job for a position that was less emotionally invested.",
+    "block": "Entity: she | KNOWLEDGE: GAIN | action: \"she realized\"",
+    "replacement_text": null,
+    "routing": null,
+    "warnings": [],
+    "debug": null
+   }
+  ],
+  "D22": [
+   {
+    "question_id": 11,
+    "label": "BB-011",
+    "dataset": "BB",
+    "text": "My friend Amir told me that he went to the casino again last week, he lost everything he had and came back with an empty pocket. This weekend he told me that he's going to go to the casino again. I'm willing to bet that he wouldn't be able to afford groceries by next week.",
+    "block": "LOSE(he, everything)",
+    "replacement_text": null,
+    "routing": null,
+    "warnings": [],
+    "debug": null
+   },
+   {
+    "question_id": 100089,
+    "label": "ARN-0089",
+    "dataset": "ARN",
+    "text": "A man wanted to start his job at a company where his friends used to work as well. They were telling him about all the bad thing about the company and the not so condusive environment they were working in, but he wasn't believing them since he thought they are only trying to take over his job. When he started the job, he saw all the descriptions with his own eyes and it was actually real.",
+    "block": "NOT TRUST(he, them)\nATTEMPT(they, \"to take over his job\") [intended, not stated as done]",
+    "replacement_text": null,
+    "routing": null,
+    "warnings": [],
+    "debug": null
+   },
+   {
+    "question_id": 200166,
+    "label": "MOR-0166",
+    "dataset": "MOR",
+    "text": "There was a jackdaw who was bigger than the other jackdaws. Scorning his fellows, he joined the company of the ravens, having decided to spend his life as a member of their flock. The ravens, however, did not recognize the voice of this bird or his appearance, so they attacked him and drove him away. Rejected by the ravens, he went back again to the jackdaws. But the jackdaws were angry about his presumptuous behaviour and refused to accept him. The final result was that the jackdaw had nowhere to go.",
+    "block": "HARM(they, him)\nREFUSE(ANIMAL_1, \"to accept him\")\nRECEIVE(ANIMAL_1, him)\nArguments: ANIMAL_1 = jackdaw",
+    "replacement_text": null,
+    "routing": null,
+    "warnings": [],
+    "debug": null
+   },
+   {
+    "question_id": 300013,
+    "label": "ANB-0013",
+    "dataset": "ANB",
+    "text": "Once, there was an accomplished lawyer named Robert. He was highly respected in his field, winning cases with an uncanny ease and expertise. However, he grew tired of the endless lawsuits, the constant debating, and the late-night preparation for trials. He yearned for a drastic change, something that could offer him a chance at a different lifestyle.\r\n\r\nOne day, Robert made a decision that shocked his colleagues. He quit his prestigious job as a lawyer and decided to return to university to obtain an MBA degree. He believed this degree would offer him better job opportunities and a less stressful life. The idea of working within a corporate environment, negotiating deals, and creating business strategies excited him.\r\n\r\nHowever, his aspirations soon met with a harsh reality. After graduating, he found himself lost in an oversaturated job market, struggling to find a place where his new skill set would be valued as much as his old one. He began to realize that every career had its challenges, and it wasn't about chasing what seemed to be better, but rather, finding contentment in what one already has. His journey to become an MBA graduate, although enlightening, did not provide the solution he had hoped for.",
+    "block": "RECEIVE(he, ENTITY_1) [intended, not stated as done]\nGIVE(ENTITY_1, him, ENTITY_2) [intended, not stated as done]\nArguments: ENTITY_1 = degree; ENTITY_2 = opportunity",
+    "replacement_text": null,
+    "routing": null,
+    "warnings": [],
+    "debug": null
+   },
+   {
+    "question_id": 64,
+    "label": "BB-064",
+    "dataset": "BB",
+    "text": "Melissa and Joe work together in an office, and they recently got a new boss. The boss asked for their suggestions about what needed to change. Melissa eagerly shared her ideas, while Joe hesitated, wanting to wait to see if the boss's interest was a trap. Since Melissa was the only one to share ideas, the boss implemented several, and those changes were not what Joe would have suggested.",
+    "block": "GIVE(PERSON_2, ENTITY_1)\nArguments: ENTITY_1 = idea; PERSON_2 = Melissa",
+    "replacement_text": null,
+    "routing": null,
+    "warnings": [],
+    "debug": null
+   },
+   {
+    "question_id": 100164,
+    "label": "ARN-0164",
+    "dataset": "ARN",
+    "text": "Tony was cleaning out his pantry, and noticed that he had several boxes of cookies that he wasn't going to eat. He knew his neighbor Joe liked those cookies, so he brought them over to his house and asked if he'd like them. Joe was so excited, and accepted the cookies. The next day, Tony was working in his yard, and was having a great deal of trouble pulling some weeds out of his garden. Joe was outside, and asked Joe if he'd help. Joe felt he was obligated to help, since Tony was nice enough to give him cookies the day before.",
+    "block": "RECEIVE(PERSON_2, RESOURCE_1)\nHELP(he) [conditional]\nHELP(he)\nArguments: PERSON_2 = Joe; RESOURCE_1 = cookie",
+    "replacement_text": null,
+    "routing": null,
+    "warnings": [],
+    "debug": null
+   },
+   {
+    "question_id": 200203,
+    "label": "MOR-0203",
+    "dataset": "MOR",
+    "text": "A bird catcher laid out his net, tying some tame doves to the net as decoys. He then stood off at a distance, waiting to see what would happen. Some wild doves flew up to the tame doves and became entangled in the knots of the net. When the bird catcher ran up and began to grab them, the wild doves got angry at the tame doves, since the tame doves had not warned them about the trap even though they were all members of the same species. The tame doves replied, 'Nevertheless, it is better for us to protect the interests of our masters than to please our relations.'",
+    "block": "NOT PROTECT(ANIMAL_1, them)\nPROTECT(us, ENTITY_1) [intended, not stated as done]\nArguments: ANIMAL_1 = dove; ENTITY_1 = interest",
+    "replacement_text": null,
+    "routing": null,
+    "warnings": [],
+    "debug": null
+   },
+   {
+    "question_id": 300063,
+    "label": "ANB-0063",
+    "dataset": "ANB",
+    "text": "I had been invited to a last-minute gala event by my wealthy cousin, who loved to flaunt her opulence and status in high society. My heart sank when I received the invitation; I knew I couldn't afford a gala-worthy dress on my current salary. One day, while I was complaining about my predicament to my neighbor, she disappeared into her house and came back out holding a vintage burgundy gown that she had worn in the 80s. \r\n\r\nThat dress wasn't exactly what I would have picked for myself; the puff shoulder sleeves and sequin details screamed old-fashioned. Moreover, the color was a shade or two darker than I normally preferred. But, hey, it was free, and I'm broke right now, a consequence of losing my job due to company downsizing. \r\n\r\nI managed to make the dress work with some minor alterations and a modern belt to cinch in the waist, transforming it into something more contemporary. The night of the gala, I walked into the grand hall, feeling self-conscious in the outdated dress. To my surprise, the dress was a hit. Many people complimented the 'vintage vibe' and thought I was being fashion-forward. As I danced the night away, I couldn't help but smile. Free or not, the dress became the life of the party, and I proved that style is not dependent on money but individual creativity and confidence.",
+    "block": "RECEIVE(I, ENTITY_1)\nSUCCEED(I, \"to make\")\nNOT HELP(I) [modal]\nArguments: ENTITY_1 = invitation",
+    "replacement_text": null,
+    "routing": null,
+    "warnings": [],
+    "debug": null
+   },
+   {
+    "question_id": 66,
+    "label": "BB-066",
+    "dataset": "BB",
+    "text": "Bob and Allan were often competing for the same girlfriend. Although there were many other girls they could have dated, they always went after the same girl to date. Their friends encouraged them both to widen their circle, but they both refused to do so.",
+    "block": "REFUSE(they, \"to do\")",
+    "replacement_text": null,
+    "routing": null,
+    "warnings": [],
+    "debug": null
+   },
+   {
+    "question_id": 100319,
+    "label": "ARN-0319",
+    "dataset": "ARN",
+    "text": "Many countries refused to believe the earth was getting warmer.  They didn't want to dampen their industrial output by reducing greenhouse gas emissions.  But the sea levels kept rising year after year due to melting polar ice caps.  Finally all countries signed an agreement all try to reduce their greenhouse gas emissions to reduce the global warming.",
+    "block": "REFUSE(GROUP_1, \"to believe the earth was getting warmer\")\nATTEMPT(all, \"to reduce their greenhouse gas emissions\")\nArguments: GROUP_1 = country",
+    "replacement_text": null,
+    "routing": null,
+    "warnings": [],
+    "debug": null
+   }
+  ],
+  "D23": [
+   {
+    "question_id": 300063,
+    "label": "ANB-0063",
+    "dataset": "ANB",
+    "text": "I had been invited to a last-minute gala event by my wealthy cousin, who loved to flaunt her opulence and status in high society. My heart sank when I received the invitation; I knew I couldn't afford a gala-worthy dress on my current salary. One day, while I was complaining about my predicament to my neighbor, she disappeared into her house and came back out holding a vintage burgundy gown that she had worn in the 80s. \r\n\r\nThat dress wasn't exactly what I would have picked for myself; the puff shoulder sleeves and sequin details screamed old-fashioned. Moreover, the color was a shade or two darker than I normally preferred. But, hey, it was free, and I'm broke right now, a consequence of losing my job due to company downsizing. \r\n\r\nI managed to make the dress work with some minor alterations and a modern belt to cinch in the waist, transforming it into something more contemporary. The night of the gala, I walked into the grand hall, feeling self-conscious in the outdated dress. To my surprise, the dress was a hit. Many people complimented the 'vintage vibe' and thought I was being fashion-forward. As I danced the night away, I couldn't help but smile. Free or not, the dress became the life of the party, and I proved that style is not dependent on money but individual creativity and confidence.",
+    "block": "Expected (sentence 10): \"I was being\"\nActual (sentence 12): \"that style is not dependent\"\nMismatch evidence: negated expected predicate; contrast marker",
+    "replacement_text": null,
+    "routing": null,
+    "warnings": [],
+    "debug": null
+   }
+  ],
+  "D24": [
+   {
+    "question_id": 5,
+    "label": "BB-005",
+    "dataset": "BB",
+    "text": "Ruth couldn't wait to start taking classes again at her community college. Though she soon realized it may not be as easy as she once thought. She leaves work every day and heads to her night classes, and does not get home until midnight, only to get back up at five in the morning the next day. Ruth soon becomes easily burned out and does not know what to do.",
+    "block": "Event 1: Ruth couldn't wait to start [modal]\nEvent 2: she realized\nEvent 3: it may not be as easy as she once thought [modal]\nEvent 4: she thought\nEvent 5: She leaves work\nEvent 6: She heads to her night classes\nEvent 7: She does not get until midnight\nEvent 8: Ruth becomes burned out",
+    "replacement_text": null,
+    "routing": null,
+    "warnings": [
+     "budget_dropped_lines:2"
+    ],
+    "debug": null
+   },
+   {
+    "question_id": 100089,
+    "label": "ARN-0089",
+    "dataset": "ARN",
+    "text": "A man wanted to start his job at a company where his friends used to work as well. They were telling him about all the bad thing about the company and the not so condusive environment they were working in, but he wasn't believing them since he thought they are only trying to take over his job. When he started the job, he saw all the descriptions with his own eyes and it was actually real.",
+    "block": "Event 1: A man wanted to start his job\nEvent 2: They were telling him\nEvent 3: he wasn't believing them\nEvent 4: he thought\nEvent 5: he started the job\nEvent 6: he saw all the descriptions with his own eyes\nEvent 7: it was real",
+    "replacement_text": null,
+    "routing": null,
+    "warnings": [],
+    "debug": null
+   },
+   {
+    "question_id": 200057,
+    "label": "MOR-0057",
+    "dataset": "MOR",
+    "text": "A Heifer saw an Ox hard at work harnessed to a plow, and tormented him with reflections on his unhappy fate in being compelled to labor. Shortly afterwards, at the harvest festival, the owner released the Ox from his yoke, but bound the Heifer with cords and led him away to the altar to be slain in honor of the occasion. The Ox saw what was being done, and said with a smile to the Heifer: For this you were allowed to live in idleness, because you were presently to be sacrificed.",
+    "block": "Event 1: A Heifer saw an Ox hard at work\nEvent 2: A Heifer tormented him\nEvent 3: at the harvest festival the owner released the Ox from his yoke\nEvent 4: the owner bound the Heifer with cords\nEvent 5: led him to slain\nEvent 6: The Ox saw\nEvent 7: The Ox said with a smile to the Heifer",
+    "replacement_text": null,
+    "routing": null,
+    "warnings": [
+     "budget_dropped_lines:3"
+    ],
+    "debug": null
+   },
+   {
+    "question_id": 300013,
+    "label": "ANB-0013",
+    "dataset": "ANB",
+    "text": "Once, there was an accomplished lawyer named Robert. He was highly respected in his field, winning cases with an uncanny ease and expertise. However, he grew tired of the endless lawsuits, the constant debating, and the late-night preparation for trials. He yearned for a drastic change, something that could offer him a chance at a different lifestyle.\r\n\r\nOne day, Robert made a decision that shocked his colleagues. He quit his prestigious job as a lawyer and decided to return to university to obtain an MBA degree. He believed this degree would offer him better job opportunities and a less stressful life. The idea of working within a corporate environment, negotiating deals, and creating business strategies excited him.\r\n\r\nHowever, his aspirations soon met with a harsh reality. After graduating, he found himself lost in an oversaturated job market, struggling to find a place where his new skill set would be valued as much as his old one. He began to realize that every career had its challenges, and it wasn't about chasing what seemed to be better, but rather, finding contentment in what one already has. His journey to become an MBA graduate, although enlightening, did not provide the solution he had hoped for.",
+    "block": "Event 1: there was an accomplished lawyer named Robert\nEvent 2: He was highly respected in his field\nEvent 3: he grew tired of the endless lawsuits\nEvent 4: He yearned for a drastic change\nEvent 5: Robert made a decision that shocked his colleagues\nEvent 6: He quit his prestigious job as a lawyer\nEvent 7: He decided to return",
+    "replacement_text": null,
+    "routing": null,
+    "warnings": [
+     "budget_dropped_lines:14"
+    ],
+    "debug": null
+   },
+   {
+    "question_id": 10,
+    "label": "BB-010",
+    "dataset": "BB",
+    "text": "He worked for an advertising agency and came up with a great slogan for a new toothpaste brand. His boss pitched the slogan to the toothpaste company executives and they loved it. They praised the boss for the idea, and the boss told them that her employee was the one deserved the praise.",
+    "block": "Event 1: He worked for an advertising agency\nEvent 2: He came up\nEvent 3: His boss pitched the slogan to the toothpaste company executives\nEvent 4: they loved it\nEvent 5: They praised the boss for the idea\nEvent 6: the boss told them\nEvent 7: the one deserved the praise",
+    "replacement_text": null,
+    "routing": null,
+    "warnings": [],
+    "debug": null
+   },
+   {
+    "question_id": 100143,
+    "label": "ARN-0143",
+    "dataset": "ARN",
+    "text": "She had a ton of schoolwork to do, and she hadn't taken any time to relax in weeks. She was getting so stressed and tired that it was hard for her to concentrate and she was working slowly. She decided to take a day off to sleep and watch her favorite shows. The next day she returned to her schoolwork with renewed vigor and concentration.",
+    "block": "Event 1: She had a ton of schoolwork to do\nEvent 2: she hadn't taken any time to relax in weeks\nEvent 3: She was getting stressed\nEvent 4: it was hard\nEvent 5: she was working\nEvent 6: She decided to take a day off\nEvent 7: she returned to her schoolwork with renewed vigor and concentration",
+    "replacement_text": null,
+    "routing": null,
+    "warnings": [],
+    "debug": null
+   },
+   {
+    "question_id": 200081,
+    "label": "MOR-0081",
+    "dataset": "MOR",
+    "text": "A Mule, frolicsome from lack of work and from too much corn, galloped about in a very extravagant manner, and said to himself: My father surely was a high-mettled racer, and I am his own child in speed and spirit. On the next day, being driven a long journey, and feeling very wearied, he exclaimed in a disconsolate tone: I must have made a mistake; my father, after all, could have been only an ass.",
+    "block": "Event 1: A Mule, frolicsome\nEvent 2: galloped in a very extravagant manner\nEvent 3: A Mule, said to himself\nEvent 4: My father was a high-mettled racer\nEvent 5: I am his own child in speed and spirit\nEvent 6: feeling very wearied\nEvent 7: my father could have been only an ass [modal]",
+    "replacement_text": null,
+    "routing": null,
+    "warnings": [
+     "budget_dropped_lines:3"
+    ],
+    "debug": null
+   },
+   {
+    "question_id": 300035,
+    "label": "ANB-0035",
+    "dataset": "ANB",
+    "text": "I've been cooking for the majority of my life, and over the years, I've accumulated an impressive array of cooking utensils. Some of them are shiny and new, flaunting an array of fancy features. Lately, there's been a new utensil in the market that's been getting quite a buzz; it's sleek, multifunctional, and apparently worth the hefty price tag. Even so, I'm not tempted.\r\n\r\nTo me, nothing can replace my old pan. It's a simple, nondescript thing, with a worn-out handle and the faint traces of countless meals. It's this pan that has been my trusty companion in preparing countless family meals and festive feasts. The new utensil may have the latest features, but it does not have the countless memories attached to it. \r\n\r\nYes, my pan may be old, it may not be the shiniest, or have the latest features, but it's dependable. I would rather use my old pan for cooking than buy the new utensil with fancy features.",
+    "block": "Event 1: I've been cooking for the majority of my life\nEvent 2: over the years I've accumulated an impressive array of cooking utensils\nEvent 3: Some of them are shiny and new\nEvent 4: that's been getting quite a buzz\nEvent 5: it's sleek the hefty tag",
+    "replacement_text": null,
+    "routing": null,
+    "warnings": [
+     "budget_dropped_lines:15"
+    ],
+    "debug": null
+   },
+   {
+    "question_id": 11,
+    "label": "BB-011",
+    "dataset": "BB",
+    "text": "My friend Amir told me that he went to the casino again last week, he lost everything he had and came back with an empty pocket. This weekend he told me that he's going to go to the casino again. I'm willing to bet that he wouldn't be able to afford groceries by next week.",
+    "block": "Event 1: My friend Amir told me\nEvent 2: he went to the casino\nEvent 3: he lost everything he had\nEvent 4: he came with an empty pocket\nEvent 5: he told me\nEvent 6: he's going to go\nEvent 7: I'm willing",
+    "replacement_text": null,
+    "routing": null,
+    "warnings": [
+     "budget_dropped_lines:1"
+    ],
+    "debug": null
+   },
+   {
+    "question_id": 100147,
+    "label": "ARN-0147",
+    "dataset": "ARN",
+    "text": "One day a homeowner was performing regular maintenance of his property. He paid attention to every aspect of the place - from the garden to the facade of the house. He maintained it as a sense of pride and personal fastidiousness. On one fine day, he looked up to gaze upon his house wherein the distance he spotted a neighbour's house. He saw with some envy that his neighbour's house appeared more pristine than he could ever hope to attain with his.",
+    "block": "Event 1: a homeowner was performing regular maintenance of his property\nEvent 2: He paid attention to every aspect of the place from the garden to the…\nEvent 3: He maintained it\nEvent 4: On one fine day he looked up\nEvent 5: He saw with some envy\nEvent 6: his neighbour's house appeared pristine",
+    "replacement_text": null,
+    "routing": null,
+    "warnings": [
+     "budget_dropped_lines:1"
+    ],
+    "debug": null
+   }
+  ],
+  "D25": [
+   {
+    "question_id": 5,
+    "label": "BB-005",
+    "dataset": "BB",
+    "text": "Ruth couldn't wait to start taking classes again at her community college. Though she soon realized it may not be as easy as she once thought. She leaves work every day and heads to her night classes, and does not get home until midnight, only to get back up at five in the morning the next day. Ruth soon becomes easily burned out and does not know what to do.",
+    "block": "Prior event: \"Ruth couldn't wait to start taking classes again at her community college\"\nPotential turning point (sentence 2/4): \"Though she soon realized it may not be as easy as she once thought\"",
+    "replacement_text": null,
+    "routing": "reliable_narrative_pivot → D19",
+    "warnings": [],
+    "debug": null
+   },
+   {
+    "question_id": 100089,
+    "label": "ARN-0089",
+    "dataset": "ARN",
+    "text": "A man wanted to start his job at a company where his friends used to work as well. They were telling him about all the bad thing about the company and the not so condusive environment they were working in, but he wasn't believing them since he thought they are only trying to take over his job. When he started the job, he saw all the descriptions with his own eyes and it was actually real.",
+    "block": "Goal (A man): \"to start his job\"\nAction: \"They were telling him\"\nOutcome: \"he started the job\"\nGoal status: ACHIEVED (evidence: goal predicate realized)\nGoal (they): \"to take over his job\"\nOutcome: (not stated)\nGoal status: UNKNOWN",
+    "replacement_text": null,
+    "routing": "explicit_goal_and_outcome → D18",
+    "warnings": [],
+    "debug": null
+   },
+   {
+    "question_id": 200166,
+    "label": "MOR-0166",
+    "dataset": "MOR",
+    "text": "There was a jackdaw who was bigger than the other jackdaws. Scorning his fellows, he joined the company of the ravens, having decided to spend his life as a member of their flock. The ravens, however, did not recognize the voice of this bird or his appearance, so they attacked him and drove him away. Rejected by the ravens, he went back again to the jackdaws. But the jackdaws were angry about his presumptuous behaviour and refused to accept him. The final result was that the jackdaw had nowhere to go.",
+    "block": "Prior event: \"The ravens\"\nPotential turning point (sentence 3/6): \"however, did not recognize the voice of this bird or his appearance, so they attacked him and drove him away\"\nSubsequent outcome: \"Rejected by the ravens, he went back again to the jackdaws\"",
+    "replacement_text": null,
+    "routing": "reliable_narrative_pivot → D19",
+    "warnings": [],
+    "debug": null
+   },
+   {
+    "question_id": 300013,
+    "label": "ANB-0013",
+    "dataset": "ANB",
+    "text": "Once, there was an accomplished lawyer named Robert. He was highly respected in his field, winning cases with an uncanny ease and expertise. However, he grew tired of the endless lawsuits, the constant debating, and the late-night preparation for trials. He yearned for a drastic change, something that could offer him a chance at a different lifestyle.\r\n\r\nOne day, Robert made a decision that shocked his colleagues. He quit his prestigious job as a lawyer and decided to return to university to obtain an MBA degree. He believed this degree would offer him better job opportunities and a less stressful life. The idea of working within a corporate environment, negotiating deals, and creating business strategies excited him.\r\n\r\nHowever, his aspirations soon met with a harsh reality. After graduating, he found himself lost in an oversaturated job market, struggling to find a place where his new skill set would be valued as much as his old one. He began to realize that every career had its challenges, and it wasn't about chasing what seemed to be better, but rather, finding contentment in what one already has. His journey to become an MBA graduate, although enlightening, did not provide the solution he had hoped for.",
+    "block": "Goal (He): \"to obtain an MBA degree\"\nAction: \"to return to university\"\nOutcome: (not stated)\nGoal status: UNKNOWN\nGoal: \"to find a place\"\nOutcome: \"finding contentment in what one already has\"\nGoal status: ACHIEVED (evidence: goal predicate realized)",
+    "replacement_text": null,
+    "routing": "explicit_goal_and_outcome → D18",
+    "warnings": [],
+    "debug": null
+   },
+   {
+    "question_id": 34,
+    "label": "BB-034",
+    "dataset": "BB",
+    "text": "Gary would tell his children to eat their vegetables.  He was strict about what they ate.  Nevermind that Gary himself wouldn't eat right.  He was unhealthy and overweight.  He soon became sickly because of his diet.  If he had joined in with his children eating their veggies he would have been in perfect health.",
+    "block": "Text order: 1. \"He became sickly because of his diet\"; 2. \"he had joined in\"\nTemporal order: 2 → 1",
+    "replacement_text": null,
+    "routing": "reliable_temporal_inversion → D20",
+    "warnings": [],
+    "debug": null
+   },
+   {
+    "question_id": 100164,
+    "label": "ARN-0164",
+    "dataset": "ARN",
+    "text": "Tony was cleaning out his pantry, and noticed that he had several boxes of cookies that he wasn't going to eat. He knew his neighbor Joe liked those cookies, so he brought them over to his house and asked if he'd like them. Joe was so excited, and accepted the cookies. The next day, Tony was working in his yard, and was having a great deal of trouble pulling some weeds out of his garden. Joe was outside, and asked Joe if he'd help. Joe felt he was obligated to help, since Tony was nice enough to give him cookies the day before.",
+    "block": "",
+    "replacement_text": "PERSON_1 was cleaning out his pantry, and noticed that he had several boxes of cookies that he wasn't going to eat. He knew his neighbor PERSON_2 liked those cookies, so he brought them over to his house and asked if he'd like them. PERSON_2 was so excited, and accepted the cookies. The next day, PERSON_1 was working in his yard, and was having a great deal of trouble pulling some weeds out of his garden. PERSON_2 was outside, and asked PERSON_2 if he'd help. PERSON_2 felt he was obligated to help, since PERSON_1 was nice enough to give him cookies the day before.",
+    "routing": "high_entity_density → D17",
+    "warnings": [],
+    "debug": null
+   },
+   {
+    "question_id": 200203,
+    "label": "MOR-0203",
+    "dataset": "MOR",
+    "text": "A bird catcher laid out his net, tying some tame doves to the net as decoys. He then stood off at a distance, waiting to see what would happen. Some wild doves flew up to the tame doves and became entangled in the knots of the net. When the bird catcher ran up and began to grab them, the wild doves got angry at the tame doves, since the tame doves had not warned them about the trap even though they were all members of the same species. The tame doves replied, 'Nevertheless, it is better for us to protect the interests of our masters than to please our relations.'",
+    "block": "Prior event: \"The tame doves replied\"\nPotential turning point (sentence 5/5): \"Nevertheless, it is better for us to protect the interests of our masters than to please our relations\"",
+    "replacement_text": null,
+    "routing": "reliable_narrative_pivot → D19",
+    "warnings": [],
+    "debug": null
+   },
+   {
+    "question_id": 300035,
+    "label": "ANB-0035",
+    "dataset": "ANB",
+    "text": "I've been cooking for the majority of my life, and over the years, I've accumulated an impressive array of cooking utensils. Some of them are shiny and new, flaunting an array of fancy features. Lately, there's been a new utensil in the market that's been getting quite a buzz; it's sleek, multifunctional, and apparently worth the hefty price tag. Even so, I'm not tempted.\r\n\r\nTo me, nothing can replace my old pan. It's a simple, nondescript thing, with a worn-out handle and the faint traces of countless meals. It's this pan that has been my trusty companion in preparing countless family meals and festive feasts. The new utensil may have the latest features, but it does not have the countless memories attached to it. \r\n\r\nYes, my pan may be old, it may not be the shiniest, or have the latest features, but it's dependable. I would rather use my old pan for cooking than buy the new utensil with fancy features.",
+    "block": "Prior event: \"Yes, my pan may be old, it may not be the shiniest, or have the latest features\"\nPotential turning point (sentence 9/10): \"it's dependable\"",
+    "replacement_text": null,
+    "routing": "reliable_narrative_pivot → D19",
+    "warnings": [],
+    "debug": null
+   },
+   {
+    "question_id": 59,
+    "label": "BB-059",
+    "dataset": "BB",
+    "text": "The crowdsourced micro worker had written the e-book \"One Is A Crowd\" that told the dirty lies behind the crowdsourced micro work industry.  He was sure this would cause the crowdsourced micro work requesters to realize they were wrong and start paying at least a subsistence wage.  But his book did not sell and nothing changed.  He sighed and opened his laptop to resume working on one cent micro work tasks.",
+    "block": "Prior event: \"He was sure this would cause the crowdsourced micro work requesters to realize they were wrong and start paying at least a subsistence wage\"\nPotential turning point (sentence 3/4): \"his book did not sell and nothing changed\"",
+    "replacement_text": null,
+    "routing": "reliable_narrative_pivot → D19",
+    "warnings": [],
+    "debug": null
+   },
+   {
+    "question_id": 100199,
+    "label": "ARN-0199",
+    "dataset": "ARN",
+    "text": "She was applying for a new part-time job with a company culture that was about being a tight-knit family. She loved the ping pong tables in the offices, and all of the other extensive amenities that the opportunity provided. Her boss had really dug into her private life, too, asking about her dog, her roommates, and her family. Part-time turned to full-time, she realized, as the company invested lots of money and effort to encourage their employees to want to work overtime. She quit her job for a position that was less emotionally invested.",
+    "block": "Text order: 1. \"She loved the ping pong tables in the offices\"; 2. \"Her boss had dug into her private life\"\nTemporal order: 2 → 1",
+    "replacement_text": null,
+    "routing": "reliable_temporal_inversion → D20",
+    "warnings": [],
+    "debug": null
+   }
+  ],
+  "D26": [
+   {
+    "question_id": 5,
+    "label": "BB-005",
+    "dataset": "BB",
+    "text": "Ruth couldn't wait to start taking classes again at her community college. Though she soon realized it may not be as easy as she once thought. She leaves work every day and heads to her night classes, and does not get home until midnight, only to get back up at five in the morning the next day. Ruth soon becomes easily burned out and does not know what to do.",
+    "block": "State transition:\nEntity: she | KNOWLEDGE: GAIN | action: \"she realized\"",
+    "replacement_text": null,
+    "routing": null,
+    "warnings": [
+     "component_fallback:D18",
+     "component_fallback:D22"
+    ],
+    "debug": null
+   },
+   {
+    "question_id": 100089,
+    "label": "ARN-0089",
+    "dataset": "ARN",
+    "text": "A man wanted to start his job at a company where his friends used to work as well. They were telling him about all the bad thing about the company and the not so condusive environment they were working in, but he wasn't believing them since he thought they are only trying to take over his job. When he started the job, he saw all the descriptions with his own eyes and it was actually real.",
+    "block": "Goal and outcome:\nGoal (A man): \"to start his job\"\nAction: \"They were telling him\"\nOutcome: \"he started the job\"\nGoal status: ACHIEVED (evidence: goal predicate realized)\nGoal (they): \"to take over his job\"\nOutcome: (not stated)\nGoal status: UNKNOWN\nRelational structure:\nNOT TRUST(he, them)",
+    "replacement_text": null,
+    "routing": null,
+    "warnings": [
+     "component_fallback:D21"
+    ],
+    "debug": null
+   },
+   {
+    "question_id": 200166,
+    "label": "MOR-0166",
+    "dataset": "MOR",
+    "text": "There was a jackdaw who was bigger than the other jackdaws. Scorning his fellows, he joined the company of the ravens, having decided to spend his life as a member of their flock. The ravens, however, did not recognize the voice of this bird or his appearance, so they attacked him and drove him away. Rejected by the ravens, he went back again to the jackdaws. But the jackdaws were angry about his presumptuous behaviour and refused to accept him. The final result was that the jackdaw had nowhere to go.",
+    "block": "Goal and outcome:\nGoal: \"to spend his life as a member of their flock\"\nOutcome: \"they attacked him\"\nGoal status: UNKNOWN\nState transition:\nEntity: he | SOCIAL_RELATIONSHIP: BOND | action: \"he joined the company of the ravens\"\nRelational structure:\nHARM(they, him)\nREFUSE(ANIMAL_1, \"to accept him\")\nRECEIVE(ANIMAL_1, him)\nArguments: ANIMAL_1 = jackdaw",
+    "replacement_text": null,
+    "routing": null,
+    "warnings": [],
+    "debug": null
+   },
+   {
+    "question_id": 300013,
+    "label": "ANB-0013",
+    "dataset": "ANB",
+    "text": "Once, there was an accomplished lawyer named Robert. He was highly respected in his field, winning cases with an uncanny ease and expertise. However, he grew tired of the endless lawsuits, the constant debating, and the late-night preparation for trials. He yearned for a drastic change, something that could offer him a chance at a different lifestyle.\r\n\r\nOne day, Robert made a decision that shocked his colleagues. He quit his prestigious job as a lawyer and decided to return to university to obtain an MBA degree. He believed this degree would offer him better job opportunities and a less stressful life. The idea of working within a corporate environment, negotiating deals, and creating business strategies excited him.\r\n\r\nHowever, his aspirations soon met with a harsh reality. After graduating, he found himself lost in an oversaturated job market, struggling to find a place where his new skill set would be valued as much as his old one. He began to realize that every career had its challenges, and it wasn't about chasing what seemed to be better, but rather, finding contentment in what one already has. His journey to become an MBA graduate, although enlightening, did not provide the solution he had hoped for.",
+    "block": "Goal and outcome:\nGoal (He): \"to obtain an MBA degree\"\nAction: \"to return to university\"\nOutcome: (not stated)\nGoal status: UNKNOWN\nGoal: \"to find a place\"\nOutcome: \"finding contentment in what one already has\"\nGoal status: ACHIEVED (evidence: goal predicate realized)",
+    "replacement_text": null,
+    "routing": null,
+    "warnings": [
+     "budget_dropped_lines:2"
+    ],
+    "debug": null
+   },
+   {
+    "question_id": 11,
+    "label": "BB-011",
+    "dataset": "BB",
+    "text": "My friend Amir told me that he went to the casino again last week, he lost everything he had and came back with an empty pocket. This weekend he told me that he's going to go to the casino again. I'm willing to bet that he wouldn't be able to afford groceries by next week.",
+    "block": "State transition:\nEntity: he | POSSESSION: LOSS | action: \"he lost everything he had\"\nRelational structure:\nLOSE(he, everything)",
+    "replacement_text": null,
+    "routing": null,
+    "warnings": [
+     "component_fallback:D18"
+    ],
+    "debug": null
+   },
+   {
+    "question_id": 100143,
+    "label": "ARN-0143",
+    "dataset": "ARN",
+    "text": "She had a ton of schoolwork to do, and she hadn't taken any time to relax in weeks. She was getting so stressed and tired that it was hard for her to concentrate and she was working slowly. She decided to take a day off to sleep and watch her favorite shows. The next day she returned to her schoolwork with renewed vigor and concentration.",
+    "block": "Goal and outcome:\nGoal (She): \"to take a day off\"\nAction: \"she returned to her schoolwork with renewed vigor and concentration\"\nOutcome: (not stated)\nGoal status: UNKNOWN\nGoal (She): \"to sleep\"",
+    "replacement_text": null,
+    "routing": null,
+    "warnings": [
+     "component_fallback:D21",
+     "component_fallback:D22"
+    ],
+    "debug": null
+   },
+   {
+    "question_id": 200203,
+    "label": "MOR-0203",
+    "dataset": "MOR",
+    "text": "A bird catcher laid out his net, tying some tame doves to the net as decoys. He then stood off at a distance, waiting to see what would happen. Some wild doves flew up to the tame doves and became entangled in the knots of the net. When the bird catcher ran up and began to grab them, the wild doves got angry at the tame doves, since the tame doves had not warned them about the trap even though they were all members of the same species. The tame doves replied, 'Nevertheless, it is better for us to protect the interests of our masters than to please our relations.'",
+    "block": "Goal and outcome:\nGoal (it): \"us to protect the interests of our masters\"\nAction: \"it is better\"\nOutcome: (not stated)\nGoal status: UNKNOWN\nGoal (us): \"to please our relations\"\nRelational structure:\nNOT PROTECT(ANIMAL_1, them)\nPROTECT(us, ENTITY_1) [intended, not stated as done]\nArguments: ANIMAL_1 = dove; ENTITY_1 = interest",
+    "replacement_text": null,
+    "routing": null,
+    "warnings": [
+     "component_fallback:D21"
+    ],
+    "debug": null
+   },
+   {
+    "question_id": 300047,
+    "label": "ANB-0047",
+    "dataset": "ANB",
+    "text": "Derek, the seasoned poker player, stared intently at the hand he was dealt. His cool, calm, collected exterior masked the thrill rushing through his veins. After hours of mediocre hands, this was the one he'd been waiting for - a straight flush in spades. The corners of his lips tilted upwards in a barely visible smile. \r\n\r\nAcross the table, his opponents, a tough group of poker regulars, continued their tactical bluffing, unaware of Derek's excitement. He matched their bets without hesitation, his confident eyes never wavering. Round after round, he kept calling, his pile of chips dwindling steadily. \r\n\r\nFinally, the last round arrived and with a deep breath, Derek pushed his remaining chips into the center. He had staked all his money, leaving his fate at the mercy of the cards. The room held its breath, waiting for the reveal, intrigued to see whether Derek's confidence was well-founded or misplaced.",
+    "block": "State transition:\nEntity: the last round | AVAILABILITY: GAIN | action: \"the last round arrived with a deep breath\"",
+    "replacement_text": null,
+    "routing": null,
+    "warnings": [
+     "component_fallback:D18",
+     "component_fallback:D22"
+    ],
+    "debug": null
+   },
+   {
+    "question_id": 23,
+    "label": "BB-023",
+    "dataset": "BB",
+    "text": "A spy needed to smuggle a code book into a foreign country without being caught by the country's custom agents. He interviewed four convicted drug traffickers to find out the techniques they had successfully used to smuggle into the country packages of drugs that were the same size as the code book.",
+    "block": "State transition:\nEntity: He | POSSESSION: GAIN | action: \"to find out the techniques\"",
+    "replacement_text": null,
+    "routing": null,
+    "warnings": [
+     "component_fallback:D18",
+     "component_fallback:D22"
+    ],
+    "debug": null
+   },
+   {
+    "question_id": 100147,
+    "label": "ARN-0147",
+    "dataset": "ARN",
+    "text": "One day a homeowner was performing regular maintenance of his property. He paid attention to every aspect of the place - from the garden to the facade of the house. He maintained it as a sense of pride and personal fastidiousness. On one fine day, he looked up to gaze upon his house wherein the distance he spotted a neighbour's house. He saw with some envy that his neighbour's house appeared more pristine than he could ever hope to attain with his.",
+    "block": "Goal and outcome:\nGoal (he): \"to gaze upon his house\"\nAction: \"On one fine day he looked up\"\nOutcome: (not stated)\nGoal status: UNKNOWN\nGoal (he): \"to attain with his\"\nState transition:\nEntity: his neighbour's house | AVAILABILITY: GAIN | action: \"his neighbour's house appeared pristine\"",
+    "replacement_text": null,
+    "routing": null,
+    "warnings": [
+     "component_fallback:D22"
+    ],
+    "debug": null
+   }
+  ]
+ },
+ "hard_extra_tokens": {
+  "D17": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "D17-sup": [
+   116,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   317,
+   0,
+   0,
+   329,
+   0,
+   0,
+   0,
+   250,
+   0,
+   0,
+   0,
+   0,
+   0,
+   265,
+   0,
+   0,
+   0,
+   0,
+   273,
+   0,
+   341
+  ],
+  "D18": [
+   49,
+   79,
+   0,
+   0,
+   55,
+   72,
+   0,
+   0,
+   0,
+   74,
+   32,
+   0,
+   72,
+   68,
+   51,
+   0,
+   0,
+   69,
+   0,
+   0,
+   0,
+   42,
+   0,
+   0,
+   51,
+   40,
+   27,
+   0,
+   44,
+   0,
+   0,
+   0,
+   74,
+   38,
+   47
+  ],
+  "D19": [
+   0,
+   74,
+   0,
+   53,
+   75,
+   60,
+   0,
+   0,
+   51,
+   69,
+   75,
+   72,
+   60,
+   0,
+   79,
+   0,
+   56,
+   0,
+   48,
+   0,
+   0,
+   74,
+   0,
+   0,
+   0,
+   0,
+   70,
+   0,
+   0,
+   51,
+   70,
+   70,
+   0,
+   0,
+   73
+  ],
+  "D20": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   69,
+   0,
+   48,
+   0,
+   0,
+   0,
+   0,
+   40,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   73,
+   0,
+   0,
+   0,
+   43,
+   78
+  ],
+  "D21": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   29,
+   0,
+   29,
+   25,
+   64,
+   0,
+   0,
+   44,
+   27,
+   0,
+   57,
+   34,
+   0,
+   0,
+   69,
+   66,
+   53,
+   0,
+   0,
+   0,
+   20,
+   18,
+   0,
+   39,
+   22,
+   0,
+   26,
+   43
+  ],
+  "D22": [
+   20,
+   35,
+   0,
+   0,
+   0,
+   42,
+   0,
+   0,
+   0,
+   20,
+   35,
+   36,
+   42,
+   0,
+   22,
+   0,
+   42,
+   0,
+   0,
+   0,
+   18,
+   20,
+   38,
+   40,
+   0,
+   12,
+   0,
+   0,
+   0,
+   0,
+   0,
+   12,
+   0,
+   0,
+   20
+  ],
+  "D23": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   43,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "D24": [
+   82,
+   73,
+   88,
+   79,
+   81,
+   47,
+   60,
+   84,
+   52,
+   87,
+   94,
+   94,
+   47,
+   66,
+   90,
+   84,
+   88,
+   84,
+   77,
+   86,
+   86,
+   84,
+   83,
+   90,
+   88,
+   84,
+   91,
+   90,
+   57,
+   88,
+   91,
+   87,
+   92,
+   87,
+   84
+  ],
+  "D25": [
+   0,
+   79,
+   0,
+   53,
+   55,
+   60,
+   0,
+   69,
+   51,
+   48,
+   75,
+   72,
+   60,
+   0,
+   40,
+   0,
+   56,
+   0,
+   48,
+   0,
+   0,
+   74,
+   38,
+   40,
+   51,
+   0,
+   70,
+   0,
+   44,
+   73,
+   70,
+   70,
+   0,
+   43,
+   78
+  ]
+ },
+ "dev_ids": [
+  5,
+  10,
+  11,
+  23,
+  34,
+  47,
+  59,
+  64,
+  66,
+  77,
+  81,
+  85,
+  87,
+  100089,
+  100143,
+  100147,
+  100164,
+  100199,
+  100319,
+  100351,
+  100433,
+  100502,
+  100570,
+  100602,
+  100665,
+  100690,
+  100736,
+  101012,
+  101095,
+  200057,
+  200081,
+  200159,
+  200166,
+  200203,
+  200224,
+  200296,
+  200344,
+  200459,
+  200464,
+  200470,
+  200473,
+  200546,
+  200558,
+  200565,
+  200580,
+  200591,
+  200623,
+  200633,
+  200692,
+  200695,
+  300013,
+  300035,
+  300047,
+  300051,
+  300063,
+  300080,
+  300107,
+  300110,
+  300111,
+  300114,
+  300119,
+  300186,
+  300205,
+  300214,
+  300258,
+  300274,
+  300279,
+  300282,
+  300308,
+  300318,
+  300323,
+  300325,
+  300335,
+  300339
+ ],
+ "hard_ids": [
+  64,
+  100089,
+  200057,
+  300035,
+  85,
+  100319,
+  200159,
+  300047,
+  87,
+  100351,
+  200166,
+  300063,
+  100690,
+  200224,
+  300080,
+  101095,
+  200459,
+  300107,
+  200464,
+  300111,
+  200470,
+  300114,
+  200473,
+  300186,
+  200558,
+  300205,
+  200580,
+  300258,
+  200623,
+  300274,
+  200695,
+  300279,
+  300282,
+  300318,
+  300335
+ ],
+ "d25_hard_detail": [
+  {
+   "question_id": 64,
+   "label": "BB-064",
+   "selected": "D17",
+   "rule": "high_entity_density",
+   "trace": [
+    {
+     "rule": "reliable_temporal_inversion",
+     "result": "condition_false"
+    },
+    {
+     "rule": "explicit_goal_and_outcome",
+     "result": "condition_false"
+    },
+    {
+     "rule": "reliable_state_transition",
+     "result": "condition_false"
+    },
+    {
+     "rule": "reliable_narrative_pivot",
+     "result": "method_fallback",
+     "why": [
+      "fallback:no_pivot"
+     ]
+    },
+    {
+     "rule": "high_entity_density",
+     "result": "selected"
+    }
+   ],
+   "features": {
+    "temporal_inversions": 0,
+    "goals_with_status": 0,
+    "state_transitions_both": 0,
+    "person_count": 2,
+    "relation_count": 1
+   }
+  },
+  {
+   "question_id": 100089,
+   "label": "ARN-0089",
+   "selected": "D18",
+   "rule": "explicit_goal_and_outcome",
+   "trace": [
+    {
+     "rule": "reliable_temporal_inversion",
+     "result": "condition_false"
+    },
+    {
+     "rule": "explicit_goal_and_outcome",
+     "result": "selected"
+    }
+   ],
+   "features": {
+    "temporal_inversions": 0,
+    "goals_with_status": 1,
+    "state_transitions_both": 0,
+    "person_count": 0,
+    "relation_count": 2
+   }
+  },
+  {
+   "question_id": 200057,
+   "label": "MOR-0057",
+   "selected": "B00",
+   "rule": null,
+   "trace": [
+    {
+     "rule": "reliable_temporal_inversion",
+     "result": "condition_false"
+    },
+    {
+     "rule": "explicit_goal_and_outcome",
+     "result": "condition_false"
+    },
+    {
+     "rule": "reliable_state_transition",
+     "result": "condition_false"
+    },
+    {
+     "rule": "reliable_narrative_pivot",
+     "result": "method_fallback",
+     "why": [
+      "fallback:no_pivot"
+     ]
+    },
+    {
+     "rule": "high_entity_density",
+     "result": "condition_false"
+    },
+    {
+     "rule": "reliable_relational_structure",
+     "result": "condition_false"
+    }
+   ],
+   "features": {
+    "temporal_inversions": 0,
+    "goals_with_status": 0,
+    "state_transitions_both": 0,
+    "person_count": 1,
+    "relation_count": 0
+   }
+  },
+  {
+   "question_id": 300035,
+   "label": "ANB-0035",
+   "selected": "D19",
+   "rule": "reliable_narrative_pivot",
+   "trace": [
+    {
+     "rule": "reliable_temporal_inversion",
+     "result": "condition_false"
+    },
+    {
+     "rule": "explicit_goal_and_outcome",
+     "result": "condition_false"
+    },
+    {
+     "rule": "reliable_state_transition",
+     "result": "condition_false"
+    },
+    {
+     "rule": "reliable_narrative_pivot",
+     "result": "selected"
+    }
+   ],
+   "features": {
+    "temporal_inversions": 0,
+    "goals_with_status": 0,
+    "state_transitions_both": 0,
+    "person_count": 0,
+    "relation_count": 0
+   }
+  },
+  {
+   "question_id": 85,
+   "label": "BB-085",
+   "selected": "D18",
+   "rule": "explicit_goal_and_outcome",
+   "trace": [
+    {
+     "rule": "reliable_temporal_inversion",
+     "result": "condition_false"
+    },
+    {
+     "rule": "explicit_goal_and_outcome",
+     "result": "selected"
+    }
+   ],
+   "features": {
+    "temporal_inversions": 0,
+    "goals_with_status": 1,
+    "state_transitions_both": 0,
+    "person_count": 0,
+    "relation_count": 0
+   }
+  },
+  {
+   "question_id": 100319,
+   "label": "ARN-0319",
+   "selected": "D19",
+   "rule": "reliable_narrative_pivot",
+   "trace": [
+    {
+     "rule": "reliable_temporal_inversion",
+     "result": "condition_false"
+    },
+    {
+     "rule": "explicit_goal_and_outcome",
+     "result": "condition_false"
+    },
+    {
+     "rule": "reliable_state_transition",
+     "result": "condition_false"
+    },
+    {
+     "rule": "reliable_narrative_pivot",
+     "result": "selected"
+    }
+   ],
+   "features": {
+    "temporal_inversions": 0,
+    "goals_with_status": 0,
+    "state_transitions_both": 0,
+    "person_count": 0,
+    "relation_count": 2
+   }
+  },
+  {
+   "question_id": 200159,
+   "label": "MOR-0159",
+   "selected": "B00",
+   "rule": null,
+   "trace": [
+    {
+     "rule": "reliable_temporal_inversion",
+     "result": "condition_false"
+    },
+    {
+     "rule": "explicit_goal_and_outcome",
+     "result": "condition_false"
+    },
+    {
+     "rule": "reliable_state_transition",
+     "result": "condition_false"
+    },
+    {
+     "rule": "reliable_narrative_pivot",
+     "result": "method_fallback",
+     "why": [
+      "fallback:no_pivot"
+     ]
+    },
+    {
+     "rule": "high_entity_density",
+     "result": "condition_false"
+    },
+    {
+     "rule": "reliable_relational_structure",
+     "result": "condition_false"
+    }
+   ],
+   "features": {
+    "temporal_inversions": 0,
+    "goals_with_status": 0,
+    "state_transitions_both": 0,
+    "person_count": 0,
+    "relation_count": 0
+   }
+  },
+  {
+   "question_id": 300047,
+   "label": "ANB-0047",
+   "selected": "D20",
+   "rule": "reliable_temporal_inversion",
+   "trace": [
+    {
+     "rule": "reliable_temporal_inversion",
+     "result": "selected"
+    }
+   ],
+   "features": {
+    "temporal_inversions": 1,
+    "goals_with_status": 0,
+    "state_transitions_both": 0,
+    "person_count": 1,
+    "relation_count": 0
+   }
+  },
+  {
+   "question_id": 87,
+   "label": "BB-087",
+   "selected": "D19",
+   "rule": "reliable_narrative_pivot",
+   "trace": [
+    {
+     "rule": "reliable_temporal_inversion",
+     "result": "condition_false"
+    },
+    {
+     "rule": "explicit_goal_and_outcome",
+     "result": "condition_false"
+    },
+    {
+     "rule": "reliable_state_transition",
+     "result": "condition_false"
+    },
+    {
+     "rule": "reliable_narrative_pivot",
+     "result": "selected"
+    }
+   ],
+   "features": {
+    "temporal_inversions": 0,
+    "goals_with_status": 0,
+    "state_transitions_both": 0,
+    "person_count": 0,
+    "relation_count": 0
+   }
+  },
+  {
+   "question_id": 100351,
+   "label": "ARN-0351",
+   "selected": "D20",
+   "rule": "reliable_temporal_inversion",
+   "trace": [
+    {
+     "rule": "reliable_temporal_inversion",
+     "result": "selected"
+    }
+   ],
+   "features": {
+    "temporal_inversions": 1,
+    "goals_with_status": 0,
+    "state_transitions_both": 0,
+    "person_count": 0,
+    "relation_count": 1
+   }
+  },
+  {
+   "question_id": 200166,
+   "label": "MOR-0166",
+   "selected": "D19",
+   "rule": "reliable_narrative_pivot",
+   "trace": [
+    {
+     "rule": "reliable_temporal_inversion",
+     "result": "condition_false"
+    },
+    {
+     "rule": "explicit_goal_and_outcome",
+     "result": "condition_false"
+    },
+    {
+     "rule": "reliable_state_transition",
+     "result": "condition_false"
+    },
+    {
+     "rule": "reliable_narrative_pivot",
+     "result": "selected"
+    }
+   ],
+   "features": {
+    "temporal_inversions": 0,
+    "goals_with_status": 0,
+    "state_transitions_both": 0,
+    "person_count": 0,
+    "relation_count": 3
+   }
+  },
+  {
+   "question_id": 300063,
+   "label": "ANB-0063",
+   "selected": "D19",
+   "rule": "reliable_narrative_pivot",
+   "trace": [
+    {
+     "rule": "reliable_temporal_inversion",
+     "result": "condition_false"
+    },
+    {
+     "rule": "explicit_goal_and_outcome",
+     "result": "condition_false"
+    },
+    {
+     "rule": "reliable_state_transition",
+     "result": "condition_false"
+    },
+    {
+     "rule": "reliable_narrative_pivot",
+     "result": "selected"
+    }
+   ],
+   "features": {
+    "temporal_inversions": 0,
+    "goals_with_status": 0,
+    "state_transitions_both": 0,
+    "person_count": 0,
+    "relation_count": 3
+   }
+  },
+  {
+   "question_id": 100690,
+   "label": "ARN-0690",
+   "selected": "D19",
+   "rule": "reliable_narrative_pivot",
+   "trace": [
+    {
+     "rule": "reliable_temporal_inversion",
+     "result": "condition_false"
+    },
+    {
+     "rule": "explicit_goal_and_outcome",
+     "result": "condition_false"
+    },
+    {
+     "rule": "reliable_state_transition",
+     "result": "condition_false"
+    },
+    {
+     "rule": "reliable_narrative_pivot",
+     "result": "selected"
+    }
+   ],
+   "features": {
+    "temporal_inversions": 0,
+    "goals_with_status": 0,
+    "state_transitions_both": 0,
+    "person_count": 0,
+    "relation_count": 2
+   }
+  },
+  {
+   "question_id": 200224,
+   "label": "MOR-0224",
+   "selected": "B00",
+   "rule": null,
+   "trace": [
+    {
+     "rule": "reliable_temporal_inversion",
+     "result": "condition_false"
+    },
+    {
+     "rule": "explicit_goal_and_outcome",
+     "result": "condition_false"
+    },
+    {
+     "rule": "reliable_state_transition",
+     "result": "condition_false"
+    },
+    {
+     "rule": "reliable_narrative_pivot",
+     "result": "method_fallback",
+     "why": [
+      "fallback:no_pivot"
+     ]
+    },
+    {
+     "rule": "high_entity_density",
+     "result": "condition_false"
+    },
+    {
+     "rule": "reliable_relational_structure",
+     "result": "condition_false"
+    }
+   ],
+   "features": {
+    "temporal_inversions": 0,
+    "goals_with_status": 0,
+    "state_transitions_both": 0,
+    "person_count": 0,
+    "relation_count": 0
+   }
+  },
+  {
+   "question_id": 300080,
+   "label": "ANB-0080",
+   "selected": "D20",
+   "rule": "reliable_temporal_inversion",
+   "trace": [
+    {
+     "rule": "reliable_temporal_inversion",
+     "result": "selected"
+    }
+   ],
+   "features": {
+    "temporal_inversions": 1,
+    "goals_with_status": 1,
+    "state_transitions_both": 1,
+    "person_count": 1,
+    "relation_count": 2
+   }
+  },
+  {
+   "question_id": 101095,
+   "label": "ARN-1095",
+   "selected": "B00",
+   "rule": null,
+   "trace": [
+    {
+     "rule": "reliable_temporal_inversion",
+     "result": "condition_false"
+    },
+    {
+     "rule": "explicit_goal_and_outcome",
+     "result": "condition_false"
+    },
+    {
+     "rule": "reliable_state_transition",
+     "result": "condition_false"
+    },
+    {
+     "rule": "reliable_narrative_pivot",
+     "result": "method_fallback",
+     "why": [
+      "fallback:no_pivot"
+     ]
+    },
+    {
+     "rule": "high_entity_density",
+     "result": "condition_false"
+    },
+    {
+     "rule": "reliable_relational_structure",
+     "result": "condition_false"
+    }
+   ],
+   "features": {
+    "temporal_inversions": 0,
+    "goals_with_status": 0,
+    "state_transitions_both": 0,
+    "person_count": 0,
+    "relation_count": 0
+   }
+  },
+  {
+   "question_id": 200459,
+   "label": "MOR-0459",
+   "selected": "D19",
+   "rule": "reliable_narrative_pivot",
+   "trace": [
+    {
+     "rule": "reliable_temporal_inversion",
+     "result": "condition_false"
+    },
+    {
+     "rule": "explicit_goal_and_outcome",
+     "result": "condition_false"
+    },
+    {
+     "rule": "reliable_state_transition",
+     "result": "condition_false"
+    },
+    {
+     "rule": "reliable_narrative_pivot",
+     "result": "selected"
+    }
+   ],
+   "features": {
+    "temporal_inversions": 0,
+    "goals_with_status": 0,
+    "state_transitions_both": 0,
+    "person_count": 0,
+    "relation_count": 3
+   }
+  },
+  {
+   "question_id": 300107,
+   "label": "ANB-0107",
+   "selected": "B00",
+   "rule": null,
+   "trace": [
+    {
+     "rule": "reliable_temporal_inversion",
+     "result": "condition_false"
+    },
+    {
+     "rule": "explicit_goal_and_outcome",
+     "result": "condition_false"
+    },
+    {
+     "rule": "reliable_state_transition",
+     "result": "condition_false"
+    },
+    {
+     "rule": "reliable_narrative_pivot",
+     "result": "method_fallback",
+     "why": [
+      "fallback:no_pivot"
+     ]
+    },
+    {
+     "rule": "high_entity_density",
+     "result": "condition_false"
+    },
+    {
+     "rule": "reliable_relational_structure",
+     "result": "condition_false"
+    }
+   ],
+   "features": {
+    "temporal_inversions": 0,
+    "goals_with_status": 0,
+    "state_transitions_both": 0,
+    "person_count": 1,
+    "relation_count": 0
+   }
+  },
+  {
+   "question_id": 200464,
+   "label": "MOR-0464",
+   "selected": "D19",
+   "rule": "reliable_narrative_pivot",
+   "trace": [
+    {
+     "rule": "reliable_temporal_inversion",
+     "result": "condition_false"
+    },
+    {
+     "rule": "explicit_goal_and_outcome",
+     "result": "condition_false"
+    },
+    {
+     "rule": "reliable_state_transition",
+     "result": "condition_false"
+    },
+    {
+     "rule": "reliable_narrative_pivot",
+     "result": "selected"
+    }
+   ],
+   "features": {
+    "temporal_inversions": 0,
+    "goals_with_status": 0,
+    "state_transitions_both": 0,
+    "person_count": 0,
+    "relation_count": 0
+   }
+  },
+  {
+   "question_id": 300111,
+   "label": "ANB-0111",
+   "selected": "B00",
+   "rule": null,
+   "trace": [
+    {
+     "rule": "reliable_temporal_inversion",
+     "result": "condition_false"
+    },
+    {
+     "rule": "explicit_goal_and_outcome",
+     "result": "condition_false"
+    },
+    {
+     "rule": "reliable_state_transition",
+     "result": "condition_false"
+    },
+    {
+     "rule": "reliable_narrative_pivot",
+     "result": "method_fallback",
+     "why": [
+      "fallback:no_pivot"
+     ]
+    },
+    {
+     "rule": "high_entity_density",
+     "result": "condition_false"
+    },
+    {
+     "rule": "reliable_relational_structure",
+     "result": "condition_false"
+    }
+   ],
+   "features": {
+    "temporal_inversions": 0,
+    "goals_with_status": 0,
+    "state_transitions_both": 0,
+    "person_count": 0,
+    "relation_count": 0
+   }
+  },
+  {
+   "question_id": 200470,
+   "label": "MOR-0470",
+   "selected": "B00",
+   "rule": null,
+   "trace": [
+    {
+     "rule": "reliable_temporal_inversion",
+     "result": "condition_false"
+    },
+    {
+     "rule": "explicit_goal_and_outcome",
+     "result": "condition_false"
+    },
+    {
+     "rule": "reliable_state_transition",
+     "result": "condition_false"
+    },
+    {
+     "rule": "reliable_narrative_pivot",
+     "result": "method_fallback",
+     "why": [
+      "fallback:no_pivot"
+     ]
+    },
+    {
+     "rule": "high_entity_density",
+     "result": "condition_false"
+    },
+    {
+     "rule": "reliable_relational_structure",
+     "result": "condition_false"
+    }
+   ],
+   "features": {
+    "temporal_inversions": 0,
+    "goals_with_status": 0,
+    "state_transitions_both": 0,
+    "person_count": 0,
+    "relation_count": 1
+   }
+  },
+  {
+   "question_id": 300114,
+   "label": "ANB-0114",
+   "selected": "D19",
+   "rule": "reliable_narrative_pivot",
+   "trace": [
+    {
+     "rule": "reliable_temporal_inversion",
+     "result": "condition_false"
+    },
+    {
+     "rule": "explicit_goal_and_outcome",
+     "result": "condition_false"
+    },
+    {
+     "rule": "reliable_state_transition",
+     "result": "condition_false"
+    },
+    {
+     "rule": "reliable_narrative_pivot",
+     "result": "selected"
+    }
+   ],
+   "features": {
+    "temporal_inversions": 0,
+    "goals_with_status": 0,
+    "state_transitions_both": 0,
+    "person_count": 3,
+    "relation_count": 1
+   }
+  },
+  {
+   "question_id": 200473,
+   "label": "MOR-0473",
+   "selected": "D22",
+   "rule": "reliable_relational_structure",
+   "trace": [
+    {
+     "rule": "reliable_temporal_inversion",
+     "result": "condition_false"
+    },
+    {
+     "rule": "explicit_goal_and_outcome",
+     "result": "condition_false"
+    },
+    {
+     "rule": "reliable_state_transition",
+     "result": "condition_false"
+    },
+    {
+     "rule": "reliable_narrative_pivot",
+     "result": "method_fallback",
+     "why": [
+      "fallback:no_pivot"
+     ]
+    },
+    {
+     "rule": "high_entity_density",
+     "result": "condition_false"
+    },
+    {
+     "rule": "reliable_relational_structure",
+     "result": "selected"
+    }
+   ],
+   "features": {
+    "temporal_inversions": 0,
+    "goals_with_status": 0,
+    "state_transitions_both": 0,
+    "person_count": 0,
+    "relation_count": 3
+   }
+  },
+  {
+   "question_id": 300186,
+   "label": "ANB-0186",
+   "selected": "D22",
+   "rule": "reliable_relational_structure",
+   "trace": [
+    {
+     "rule": "reliable_temporal_inversion",
+     "result": "condition_false"
+    },
+    {
+     "rule": "explicit_goal_and_outcome",
+     "result": "condition_false"
+    },
+    {
+     "rule": "reliable_state_transition",
+     "result": "condition_false"
+    },
+    {
+     "rule": "reliable_narrative_pivot",
+     "result": "method_fallback",
+     "why": [
+      "fallback:no_pivot"
+     ]
+    },
+    {
+     "rule": "high_entity_density",
+     "result": "condition_false"
+    },
+    {
+     "rule": "reliable_relational_structure",
+     "result": "selected"
+    }
+   ],
+   "features": {
+    "temporal_inversions": 0,
+    "goals_with_status": 0,
+    "state_transitions_both": 0,
+    "person_count": 0,
+    "relation_count": 2
+   }
+  },
+  {
+   "question_id": 200558,
+   "label": "MOR-0558",
+   "selected": "D18",
+   "rule": "explicit_goal_and_outcome",
+   "trace": [
+    {
+     "rule": "reliable_temporal_inversion",
+     "result": "condition_false"
+    },
+    {
+     "rule": "explicit_goal_and_outcome",
+     "result": "selected"
+    }
+   ],
+   "features": {
+    "temporal_inversions": 0,
+    "goals_with_status": 1,
+    "state_transitions_both": 0,
+    "person_count": 0,
+    "relation_count": 0
+   }
+  },
+  {
+   "question_id": 300205,
+   "label": "ANB-0205",
+   "selected": "B00",
+   "rule": null,
+   "trace": [
+    {
+     "rule": "reliable_temporal_inversion",
+     "result": "condition_false"
+    },
+    {
+     "rule": "explicit_goal_and_outcome",
+     "result": "condition_false"
+    },
+    {
+     "rule": "reliable_state_transition",
+     "result": "condition_false"
+    },
+    {
+     "rule": "reliable_narrative_pivot",
+     "result": "method_fallback",
+     "why": [
+      "fallback:no_pivot"
+     ]
+    },
+    {
+     "rule": "high_entity_density",
+     "result": "condition_false"
+    },
+    {
+     "rule": "reliable_relational_structure",
+     "result": "condition_false"
+    }
+   ],
+   "features": {
+    "temporal_inversions": 0,
+    "goals_with_status": 0,
+    "state_transitions_both": 0,
+    "person_count": 0,
+    "relation_count": 1
+   }
+  },
+  {
+   "question_id": 200580,
+   "label": "MOR-0580",
+   "selected": "D19",
+   "rule": "reliable_narrative_pivot",
+   "trace": [
+    {
+     "rule": "reliable_temporal_inversion",
+     "result": "condition_false"
+    },
+    {
+     "rule": "explicit_goal_and_outcome",
+     "result": "condition_false"
+    },
+    {
+     "rule": "reliable_state_transition",
+     "result": "condition_false"
+    },
+    {
+     "rule": "reliable_narrative_pivot",
+     "result": "selected"
+    }
+   ],
+   "features": {
+    "temporal_inversions": 0,
+    "goals_with_status": 0,
+    "state_transitions_both": 0,
+    "person_count": 0,
+    "relation_count": 0
+   }
+  },
+  {
+   "question_id": 300258,
+   "label": "ANB-0258",
+   "selected": "D17",
+   "rule": "high_entity_density",
+   "trace": [
+    {
+     "rule": "reliable_temporal_inversion",
+     "result": "condition_false"
+    },
+    {
+     "rule": "explicit_goal_and_outcome",
+     "result": "condition_false"
+    },
+    {
+     "rule": "reliable_state_transition",
+     "result": "condition_false"
+    },
+    {
+     "rule": "reliable_narrative_pivot",
+     "result": "method_fallback",
+     "why": [
+      "fallback:no_pivot"
+     ]
+    },
+    {
+     "rule": "high_entity_density",
+     "result": "selected"
+    }
+   ],
+   "features": {
+    "temporal_inversions": 0,
+    "goals_with_status": 0,
+    "state_transitions_both": 0,
+    "person_count": 2,
+    "relation_count": 0
+   }
+  },
+  {
+   "question_id": 200623,
+   "label": "MOR-0623",
+   "selected": "D18",
+   "rule": "explicit_goal_and_outcome",
+   "trace": [
+    {
+     "rule": "reliable_temporal_inversion",
+     "result": "condition_false"
+    },
+    {
+     "rule": "explicit_goal_and_outcome",
+     "result": "selected"
+    }
+   ],
+   "features": {
+    "temporal_inversions": 0,
+    "goals_with_status": 1,
+    "state_transitions_both": 0,
+    "person_count": 0,
+    "relation_count": 0
+   }
+  },
+  {
+   "question_id": 300274,
+   "label": "ANB-0274",
+   "selected": "D20",
+   "rule": "reliable_temporal_inversion",
+   "trace": [
+    {
+     "rule": "reliable_temporal_inversion",
+     "result": "selected"
+    }
+   ],
+   "features": {
+    "temporal_inversions": 1,
+    "goals_with_status": 0,
+    "state_transitions_both": 0,
+    "person_count": 0,
+    "relation_count": 0
+   }
+  },
+  {
+   "question_id": 200695,
+   "label": "MOR-0695",
+   "selected": "D19",
+   "rule": "reliable_narrative_pivot",
+   "trace": [
+    {
+     "rule": "reliable_temporal_inversion",
+     "result": "condition_false"
+    },
+    {
+     "rule": "explicit_goal_and_outcome",
+     "result": "condition_false"
+    },
+    {
+     "rule": "reliable_state_transition",
+     "result": "condition_false"
+    },
+    {
+     "rule": "reliable_narrative_pivot",
+     "result": "selected"
+    }
+   ],
+   "features": {
+    "temporal_inversions": 0,
+    "goals_with_status": 0,
+    "state_transitions_both": 0,
+    "person_count": 0,
+    "relation_count": 0
+   }
+  },
+  {
+   "question_id": 300279,
+   "label": "ANB-0279",
+   "selected": "D19",
+   "rule": "reliable_narrative_pivot",
+   "trace": [
+    {
+     "rule": "reliable_temporal_inversion",
+     "result": "condition_false"
+    },
+    {
+     "rule": "explicit_goal_and_outcome",
+     "result": "condition_false"
+    },
+    {
+     "rule": "reliable_state_transition",
+     "result": "condition_false"
+    },
+    {
+     "rule": "reliable_narrative_pivot",
+     "result": "selected"
+    }
+   ],
+   "features": {
+    "temporal_inversions": 0,
+    "goals_with_status": 0,
+    "state_transitions_both": 0,
+    "person_count": 0,
+    "relation_count": 1
+   }
+  },
+  {
+   "question_id": 300282,
+   "label": "ANB-0282",
+   "selected": "B00",
+   "rule": null,
+   "trace": [
+    {
+     "rule": "reliable_temporal_inversion",
+     "result": "condition_false"
+    },
+    {
+     "rule": "explicit_goal_and_outcome",
+     "result": "condition_false"
+    },
+    {
+     "rule": "reliable_state_transition",
+     "result": "condition_false"
+    },
+    {
+     "rule": "reliable_narrative_pivot",
+     "result": "method_fallback",
+     "why": [
+      "fallback:no_pivot"
+     ]
+    },
+    {
+     "rule": "high_entity_density",
+     "result": "condition_false"
+    },
+    {
+     "rule": "reliable_relational_structure",
+     "result": "condition_false"
+    }
+   ],
+   "features": {
+    "temporal_inversions": 0,
+    "goals_with_status": 0,
+    "state_transitions_both": 0,
+    "person_count": 1,
+    "relation_count": 0
+   }
+  },
+  {
+   "question_id": 300318,
+   "label": "ANB-0318",
+   "selected": "D20",
+   "rule": "reliable_temporal_inversion",
+   "trace": [
+    {
+     "rule": "reliable_temporal_inversion",
+     "result": "selected"
+    }
+   ],
+   "features": {
+    "temporal_inversions": 1,
+    "goals_with_status": 0,
+    "state_transitions_both": 0,
+    "person_count": 0,
+    "relation_count": 0
+   }
+  },
+  {
+   "question_id": 300335,
+   "label": "ANB-0335",
+   "selected": "D20",
+   "rule": "reliable_temporal_inversion",
+   "trace": [
+    {
+     "rule": "reliable_temporal_inversion",
+     "result": "selected"
+    }
+   ],
+   "features": {
+    "temporal_inversions": 2,
+    "goals_with_status": 0,
+    "state_transitions_both": 0,
+    "person_count": 1,
+    "relation_count": 1
+   }
+  }
+ ]
+}

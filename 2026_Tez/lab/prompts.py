@@ -9,6 +9,9 @@ emoji/markdown süsleri ve gerekçe isteği çıkarılmış). Tüm koşullar ayn
   Dxx  : B00 + GUIDANCE + annotation bölümü + ANNOTATION_NOTE (NLP koşulu)
   CDPE : B00 + yöntemin kendi bölümü ([DISCOURSE RELATION ANALYSIS] … [END …]) — 'SECTION' koşulu;
          rehber cümle ve genel annotation başlığı yok, bölüm boşsa prompt B00 ile birebir aynıdır
+  D17–D26 (Faz G): 'STRUCT' koşulu = B00 + "Additional linguistic structure" bölümü (rehber/yönlendirme cümlesi
+         YOK, annotation notu YOK); bölüm boşsa (fallback) prompt B00 ile birebir aynıdır.
+         D17 'replace': B00 şablonu, anlatı metni yerine anonimleştirilmiş metin (orijinal veri katmanında korunur).
 
 Böylece  Dxx − C01  = NLP annotation etkisi,  C01 − B00 = rehber cümle etkisi.
 Orijinal soru/seçenek metni hiçbir koşulda değiştirilmez.
@@ -65,6 +68,9 @@ ANNOTATION_HEADER = ("Additional linguistic annotations (automatically extracted
 ANNOTATION_NOTE = ("Select the best answer using the original text. "
                    "Treat the annotations as supplementary information.")
 NO_ANNOTATION = "(no annotations found)"
+# Faz G: yalnız olgusal başlık (yöntemin ne olduğu ve hata içerebileceği); yönlendirici talimat içermez
+STRUCT_HEADER = ("Additional linguistic structure (automatically extracted from the {label} by NLP tools; "
+                 "it may contain errors):")
 
 # X01 teşhis koşulu (Faz D): yapılandırılmış düşünce zinciri. Amaç doğruluğu artırmak değil, modelin
 # hangi adımda (öz çıkarımı / seçenek eşleme / karar) hataya düştüğünü görmek.
@@ -134,6 +140,8 @@ def build_prompt(dataset: str, question: str, choices: list, condition: str = "B
         sections.append(ANNOTATION_NOTE)
     if condition == "SECTION" and extra_section:
         sections.append(extra_section)
+    if condition == "STRUCT" and q_block:
+        sections.append(STRUCT_HEADER.format(label=t["text_label"].lower()) + "\n" + q_block)
     if condition == "COT":
         sections.append(COT_INSTRUCTION.format(label=t["text_label"].lower()))
     else:
