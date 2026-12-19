@@ -55,6 +55,8 @@ DEFAULTS = {
         "phase_C1_max_usd": 0.05,             # CDPE pilotu: 10 soru × (B00 + 3 varyant) × 1 ucuz model
         "phase_C3_max_usd": 0.30,             # CDPE nihai: kalan 390 soru × (B00 + seçilen varyant)
         "phase_G1_max_usd": 4.00,             # Faz G tanısal zor küme (35 × 3 model × 7 koşul ≈ $2,6); 2026-12-19 onay
+        "phase_G3_max_usd": 3.90,             # Faz G3 bağımsız D22 doğrulaması (152 soru × 3 model × 2); 2026-12-19 onay
+                                              # (Faz G toplamı ≤ $8: G1 2,36 + G2 1,72 + G3 ≤ 3,90)
         "phase_G2_max_usd": 3.50,             # Faz G doğrulama (43 soru × 3 model × 4 koşul ≈ $1,8) + koşullu adım payı
         "development_total_max_usd": 20.75,   # 2026-12-19 onay: Faz G için +$8 ("8 dolar var, hepsini akademik yaklaşımla yap")
                                               # önceki: 12.75   # 2026-12-06 onay: $5 → $10 (Faz E); 2026-12-07 onay: CDPE B seçeneği için $3'e kadar ("durdurma, sonuç önemli") → $12,75

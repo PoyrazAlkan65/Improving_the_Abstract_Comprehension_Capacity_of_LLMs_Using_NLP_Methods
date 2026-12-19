@@ -47,9 +47,13 @@ class PgStore(Store):
         return Json(x, dumps=lambda o: json.dumps(o, ensure_ascii=False, default=str))
 
     # ── sorular ve mevcut sonuçlar (salt-okunur) ─────────────────────────────
-    def questions(self, dataset=None, ids=None) -> list:
-        sql = ("SELECT question_id, dataset, input, choice_a, choice_b, choice_c, choice_d, choice_e, "
-               "correct_letter, meta, source_id FROM questions WHERE TRUE")
+    def questions(self, dataset=None, ids=None, include_lab=False) -> list:
+        """Ana 400 soru. ids verilirse (manifest/istek çözümü) ya da include_lab=True ise lab_questions (Faz G3,
+        005 migration) de dahil edilir; kimlik verilmeyen listelemeler (örnekleme, G0 analizleri) eskisi gibi
+        yalnız ana soruları görür."""
+        cols = ("question_id, dataset, input, choice_a, choice_b, choice_c, choice_d, choice_e, "
+                "correct_letter, meta, source_id")
+        sql = f"SELECT {cols} FROM questions WHERE TRUE"
         p = []
         if dataset:
             sql += " AND dataset = %s"
@@ -57,8 +61,39 @@ class PgStore(Store):
         if ids is not None:
             sql += " AND question_id = ANY(%s)"
             p.append(list(ids))
-        sql += " ORDER BY question_id"
+        if (ids is not None or include_lab) and self._has_lab_questions():
+            sub = f"SELECT {cols} FROM lab_questions WHERE TRUE"
+            if dataset:
+                sub += " AND dataset = %s"
+                p.append(dataset)
+            if ids is not None:
+                sub += " AND question_id = ANY(%s)"
+                p.append(list(ids))
+            sql = f"{sql} UNION ALL {sub}"
+        sql = f"SELECT * FROM ({sql}) u ORDER BY question_id"
         return [_q_row(r) for r in self._q(sql, p)]
+
+    def _has_lab_questions(self) -> bool:
+        if not hasattr(self, "_lab_q_exists"):
+            self._lab_q_exists = bool(self._q("SELECT to_regclass('public.lab_questions') IS NOT NULL")[0][0])
+        return self._lab_q_exists
+
+    def lab_questions(self, holdout_set: str) -> list:
+        if not self._has_lab_questions():
+            return []
+        return [_q_row(r) for r in self._q(
+            """SELECT question_id, dataset, input, choice_a, choice_b, choice_c, choice_d, choice_e, correct_letter,
+                      meta, source_id FROM lab_questions WHERE holdout_set = %s ORDER BY question_id""", (holdout_set,))]
+
+    def add_lab_questions(self, holdout_set: str, rows: list, source_file: str, selection: dict):
+        """Faz G3 sorularını ekler (yalnız INSERT; tablo tetikleyicisi değişiklik/silmeyi engeller)."""
+        for q in rows:
+            ch = list(q["choices"]) + [None] * (5 - len(q["choices"]))
+            self._q("""INSERT INTO lab_questions (question_id, dataset, input, choice_a, choice_b, choice_c, choice_d,
+                           choice_e, correct_letter, correct_answer, source_id, meta, holdout_set, source_file, selection)
+                       VALUES (%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s)""",
+                    (q["id"], q["dataset"], q["input"], *ch[:5], q["correct_letter"], q["correct_answer"],
+                     q["source_id"], self._j(q["meta"]), holdout_set, source_file, self._j(selection)), fetch=False)
 
     def baseline_accuracy(self) -> dict:
         """
@@ -273,15 +308,19 @@ class PgStore(Store):
 class MemoryStore(Store):
     """Testler için bellek içi uygulama (aynı arayüz)."""
 
-    def __init__(self, questions=None, baseline=None):
+    def __init__(self, questions=None, baseline=None, lab_questions=None):
         self._questions = {q["question_id"]: q for q in (questions or [])}
+        self._lab_questions = {q["question_id"]: q for q in (lab_questions or [])}
         self._baseline = baseline or {}
         self.enrich, self.samples, self.exps, self.prompts = {}, {}, {}, {}
         self.res, self.decisions, self.reports, self.prices, self.methods = {}, [], [], {}, []
         self._lock = threading.Lock()
 
-    def questions(self, dataset=None, ids=None):
-        qs = sorted(self._questions.values(), key=lambda q: q["question_id"])
+    def questions(self, dataset=None, ids=None, include_lab=False):
+        pool = dict(self._questions)
+        if ids is not None or include_lab:
+            pool.update(self._lab_questions)
+        qs = sorted(pool.values(), key=lambda q: q["question_id"])
         if dataset:
             qs = [q for q in qs if q["dataset"] == dataset]
         if ids is not None:
@@ -316,6 +355,10 @@ class MemoryStore(Store):
 
     def manifest(self, manifest_id):
         return [dict(x) for x in self.samples.get(manifest_id, [])]
+
+    def lab_questions(self, holdout_set):
+        return [dict(q) for q in sorted(self._lab_questions.values(), key=lambda q: q["question_id"])
+                if q.get("holdout_set", "G3") == holdout_set]
 
     def save_manifest(self, manifest_id, phase, seed, items):
         if manifest_id in self.samples:

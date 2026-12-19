@@ -200,6 +200,15 @@ def create_manifest(store, phase: str, seed: int = 42) -> dict:
         store.save_manifest(mid, phase, seed, res["items"])
         return {"manifest_id": mid, "items": res["items"], "fallbacks": [], "created": True,
                 "new_items": len(res["items"])}
+    if phase == "G3":                   # bağımsız küme: lab_questions (005 migration) içindeki G3 sorularının tamamı
+        qs = store.lab_questions("G3")
+        if not qs:
+            raise ValueError("G3 soruları yok: önce 005 migration + python -m lab.g3_load")
+        items = [{"question_id": q["question_id"], "dataset": q["dataset"], "position": k, "stratum": "holdout",
+                  "difficulty": None, "info": {"source_id": q["source_id"], "selection": "select_g3.py"}}
+                 for k, q in enumerate(qs)]
+        store.save_manifest(mid, phase, seed, items)
+        return {"manifest_id": mid, "items": items, "fallbacks": [], "created": True, "new_items": len(items)}
     if phase == "G2":                   # dışlayıcı: geliştirmede kullanılmış sorular doğrulamaya girmez
         excl = {p["question_id"] for m in G2_EXCLUDE_MANIFESTS for p in (store.manifest(m) or [])}
         res = select(store.questions(), store.baseline_accuracy(), phase, seed, [], exclude=excl)

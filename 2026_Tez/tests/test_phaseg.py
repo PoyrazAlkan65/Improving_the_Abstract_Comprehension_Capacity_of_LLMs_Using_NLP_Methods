@@ -388,3 +388,54 @@ def test_phaseg_results_compare_counts():
     assert (c["fixed"], c["broken"], c["net_corrected"]) == (2, 1, 1)
     assert c["delta_pp"] == 25.0 and abs(c["cost_per_net_correction_usd"] - 0.4) < 1e-9
     assert compare([]) is None
+
+
+# ── Faz G3: lab_questions (005 migration) — API yok ─────────────────────────
+def _g3_questions():
+    return [{"question_id": 900000 + k, "dataset": "morables", "input": f"The fox gave the crow a gift number {k}.",
+             "choices": ["Moral A", "Moral B", "Moral C", "Moral D", "Moral E"], "correct_letter": "B",
+             "meta": {}, "source_id": str(k), "holdout_set": "G3"} for k in range(4)]
+
+
+def test_g3_questions_hidden_from_listings_but_resolvable(store):
+    from lab.store import MemoryStore
+    st = MemoryStore(store.questions(), store.baseline_accuracy(), lab_questions=_g3_questions())
+    assert not any(q["question_id"] >= 900000 for q in st.questions())          # örnekleme / G0 görmez
+    assert len(st.questions(ids=[900001, 900002])) == 2                          # manifest çözümü görür
+    assert len(st.lab_questions("G3")) == 4
+
+
+def test_g3_manifest_and_plan_dry_run(store, cfg):
+    from lab.store import MemoryStore
+    from lab import sampling
+    from lab.pipeline import plan
+    st = MemoryStore(store.questions(), store.baseline_accuracy(), lab_questions=_g3_questions())
+    st.save_prices([{"model_id": "free/model", "input_per_m": 0.0, "output_per_m": 0.0}])
+    m = sampling.create_manifest(st, "G3")
+    assert [i["question_id"] for i in m["items"]] == [900000, 900001, 900002, 900003]
+    p = plan(st, dict(cfg, phaseg_models=["free/model"]), "G3", methods=["D22"])
+    assert p["conditions"] == ["B00", "D22"] and p["to_run"] == 8 and not st.res
+
+
+def test_g3_selection_file_is_independent():
+    """g3_selected.json: mevcut 300 soruyla kimlik, sorgu/doğru seçenek metni ve gizli ders çakışması yok."""
+    import json as _j
+    import os as _o
+    import re as _re
+    base = _o.path.join(_o.path.dirname(__file__), "..")
+    g3 = _j.load(open(_o.path.join(base, "g3_selected.json"), encoding="utf-8"))["questions"]
+    norm = lambda t: _re.sub(r"\W+", " ", (t or "").lower()).strip()              # noqa: E731
+    key = {"arn": "proverb", "morables": "moral", "analobench": "gist"}
+    for ds, f in (("arn", "arn_selected_100.json"), ("morables", "morables_selected_100.json"),
+                  ("analobench", "analobench_selected_100.json")):
+        ex = _j.load(open(_o.path.join(base, f), encoding="utf-8"))["questions"]
+        new = [q for q in g3 if q["dataset"] == ds]
+        assert new
+        ex_ids = {q["id"] for q in ex}
+        ex_txt = {norm(q["input"]) for q in ex} | {norm(c) for q in ex for c in q["choices"]}
+        ex_les = {norm(q["meta"][key[ds]]) for q in ex}
+        for q in new:
+            assert q["id"] not in ex_ids
+            assert norm(q["input"]) not in ex_txt and norm(q["correct_answer"]) not in ex_txt
+            assert norm(q["meta"][key[ds]]) not in ex_les
+        assert len({norm(q["meta"][key[ds]]) for q in new}) == len(new)

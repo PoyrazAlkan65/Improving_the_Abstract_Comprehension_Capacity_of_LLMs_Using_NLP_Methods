@@ -111,16 +111,21 @@ async function progress(exp) {
 }
 
 async function manifestQuestions(manifestId) {
+  // lab_questions (Faz G3, 005 migration) soruları da gösterilir; ana sorular için davranış aynı
   const r = await pool.query(`SELECT s.question_id, s.dataset, s.position, s.stratum, s.difficulty, s.info,
-                                     LEFT(q.input, 160) AS preview
-                                FROM lab_samples s JOIN questions q USING (question_id)
+                                     LEFT(COALESCE(q.input, lq.input), 160) AS preview
+                                FROM lab_samples s LEFT JOIN questions q USING (question_id)
+                                LEFT JOIN lab_questions lq USING (question_id)
                                WHERE s.manifest_id = $1 ORDER BY s.dataset, s.position`, [manifestId]);
   return r.rows;
 }
 
 async function promptInspector(qid, models) {
   const q = (await pool.query(`SELECT question_id, dataset, input, choice_a, choice_b, choice_c, choice_d, choice_e,
-                                      correct_letter FROM questions WHERE question_id = $1`, [qid])).rows[0];
+                                      correct_letter FROM questions WHERE question_id = $1
+                                UNION ALL
+                                SELECT question_id, dataset, input, choice_a, choice_b, choice_c, choice_d, choice_e,
+                                      correct_letter FROM lab_questions WHERE question_id = $1`, [qid])).rows[0];
   if (!q) return null;
   const prompts = (await pool.query(`SELECT DISTINCT ON (method_id, target) prompt_hash, method_id, target, text,
                                             template_version, created_at
