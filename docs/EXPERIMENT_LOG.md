@@ -181,3 +181,6 @@ Saatler UTC. Her kayıt: ne yapıldı · sonuç · maliyet · onay.
   - Ön kayıt `phaseG3_preregistration_TR.md` (commit `f9f2e8d`). Panel: manifest ve prompt sorguları `lab_questions`'a da bakıyor (yeniden derlendi, /lab 200).
   - `PG3-20261219-012853`: 912 çağrı, 0 hata, $2,060. **H1** +0,4 [−1,5, 2,4] (10/8, Holm 1,0) → doğrulanmadı. **H2** MORABLES 0,0 [−1,9, 2,2] → doğrulanmadı. Cevapların %95'i B00 ile aynı; eşzamanlı aynı prompt tekrarında değişim %3,8. G2 + G3 birleşik (betimsel) +0,9 [−1,0, 2,7]. G2'deki MORABLES +10 tekrarlanmadı (kazananın laneti).
   - Faz G toplamı $6,136; lab toplam $16,904 / $20,75. Testler 478/478.
+
+## 2026-12-20
+- **Genel durum raporu** (kullanıcı: dış değerlendirme için ChatGPT'ye yüklenecek, tüm denemeler + istatistik + harcama + "neden" açıklamaları). `docs/reports/TEZ_GENEL_DURUM_RAPORU_2026-12-20.md`. Yeni deney yok, maliyet $0. Faz bazında harcama `lab_results`'tan yeniden doğrulandı: 4.828 çağrı, $16,904.
