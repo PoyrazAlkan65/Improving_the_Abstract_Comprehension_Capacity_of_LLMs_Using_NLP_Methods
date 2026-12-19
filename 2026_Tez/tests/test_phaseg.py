@@ -369,3 +369,14 @@ def test_d22_wordnet_morphy_and_wh_objects():
     b = _out("D22", "Tony gave the cookies to Joe. Joe accepted the cookies.")["annotation_block"]
     assert "cooky" not in b and "cookie" in b
     assert _out("D22", "They ate what they wanted.")["fallback"]
+
+
+FROZEN_D25_RULES_SHA = "f4cc30699b77cd77"   # ön kayıt 2026-12-19
+
+
+def test_d25_rules_frozen_before_paid_runs():
+    import hashlib, json as _j
+    from lab.nlp import narrative_methods as NM
+    assert NM.AdaptiveRouting.default_config["rules_frozen"] is True
+    h = hashlib.sha256(_j.dumps(NM.DEFAULT_RULES, sort_keys=True, default=str).encode()).hexdigest()[:16]
+    assert h == FROZEN_D25_RULES_SHA, "D25 kuralları ön kayıttan sonra değişti: version artır + yeni değerlendirme kümesi"

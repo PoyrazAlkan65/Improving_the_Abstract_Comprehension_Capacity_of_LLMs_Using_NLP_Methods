@@ -54,9 +54,10 @@ DEFAULTS = {
         "phase_E_max_usd": 6.50,              # bağlaç lab'ı (35 zor soru × 6 model); kullanıcı onayı 2026-12-06 (kalibrasyon ~$5,5)
         "phase_C1_max_usd": 0.05,             # CDPE pilotu: 10 soru × (B00 + 3 varyant) × 1 ucuz model
         "phase_C3_max_usd": 0.30,             # CDPE nihai: kalan 390 soru × (B00 + seçilen varyant)
-        "phase_G1_max_usd": 1.00,             # Faz G tanısal zor küme (35 × 3 model); bütçe artışı DEĞİL, üst sınır
-        "phase_G2_max_usd": 1.00,             # Faz G dengeli doğrulama; geliştirme toplamı ($12,75) yine bağlayıcı
-        "development_total_max_usd": 12.75,   # 2026-12-06 onay: $5 → $10 (Faz E); 2026-12-07 onay: CDPE B seçeneği için $3'e kadar ("durdurma, sonuç önemli") → $12,75
+        "phase_G1_max_usd": 4.00,             # Faz G tanısal zor küme (35 × 3 model × 7 koşul ≈ $2,6); 2026-12-19 onay
+        "phase_G2_max_usd": 3.50,             # Faz G doğrulama (43 soru × 3 model × 4 koşul ≈ $1,8) + koşullu adım payı
+        "development_total_max_usd": 20.75,   # 2026-12-19 onay: Faz G için +$8 ("8 dolar var, hepsini akademik yaklaşımla yap")
+                                              # önceki: 12.75   # 2026-12-06 onay: $5 → $10 (Faz E); 2026-12-07 onay: CDPE B seçeneği için $3'e kadar ("durdurma, sonuç önemli") → $12,75
         "final_requires_approval": True,
         "request_limit_factor": 1.10,          # planlanan istek sayısının en fazla %10 fazlası (retry'lar)
     },

@@ -499,7 +499,9 @@ class AdaptiveRouting(PromptEnrichmentMethod):
     description = ("Deterministik, açıklanabilir kural sırası (zaman ters çevrilmesi→D20, açık amaç+sonuç→D18, iki "
                    "durumlu geçiş→D21, güvenilir kırılma→D19, çok kişi→D17, ilişki yoğunluğu→D22, aksi B00). "
                    "Kurallar config ile değiştirilir; nihai değerlendirmeden önce dondurulur (rules_frozen).")
-    default_config = {"rules": DEFAULT_RULES, "rules_frozen": False, "budget": "standard"}
+    # 2026-12-19: Faz G ücretli koşularından ÖNCE donduruldu (ön kayıt: docs/reports/phaseG_preregistration_TR.md).
+    # Kurallar değişirse version artırılmalı ve yeni (bağımsız) bir değerlendirme kümesi kullanılmalı.
+    default_config = {"rules": DEFAULT_RULES, "rules_frozen": True, "budget": "standard"}
     pairwise = True
     prompt_mode = "route"
     pilot = True
