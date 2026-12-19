@@ -1,0 +1,98 @@
+{
+  "exported_at_utc": "2026-12-19 23:25:08",
+  "files": [
+    {
+      "file": "01_questions.xlsx",
+      "table": "questions",
+      "rows": 400,
+      "columns": 18,
+      "continuation_columns": 0
+    },
+    {
+      "file": "02_model_responses.xlsx",
+      "table": "model_responses",
+      "rows": 12600,
+      "columns": 13,
+      "continuation_columns": 0
+    },
+    {
+      "file": "03_lab_questions.xlsx",
+      "table": "lab_questions",
+      "rows": 152,
+      "columns": 16,
+      "continuation_columns": 0
+    },
+    {
+      "file": "04_lab_experiments.xlsx",
+      "table": "lab_experiments",
+      "rows": 21,
+      "columns": 15,
+      "continuation_columns": 0
+    },
+    {
+      "file": "05_lab_results.xlsx",
+      "table": "lab_results",
+      "rows": 4828,
+      "columns": 30,
+      "continuation_columns": 0
+    },
+    {
+      "file": "06_lab_prompts.xlsx",
+      "table": "lab_prompts",
+      "rows": 1392,
+      "columns": 7,
+      "continuation_columns": 0
+    },
+    {
+      "file": "07_lab_enrichments.xlsx",
+      "table": "lab_enrichments",
+      "rows": 5774,
+      "columns": 12,
+      "continuation_columns": 1
+    },
+    {
+      "file": "08_lab_samples.xlsx",
+      "table": "lab_samples",
+      "rows": 740,
+      "columns": 10,
+      "continuation_columns": 0
+    },
+    {
+      "file": "09_lab_methods.xlsx",
+      "table": "lab_methods",
+      "rows": 12,
+      "columns": 7,
+      "continuation_columns": 0
+    },
+    {
+      "file": "10_lab_models.xlsx",
+      "table": "lab_models",
+      "rows": 13,
+      "columns": 7,
+      "continuation_columns": 0
+    },
+    {
+      "file": "11_lab_model_prices.xlsx",
+      "table": "lab_model_prices",
+      "rows": 13,
+      "columns": 7,
+      "continuation_columns": 0
+    },
+    {
+      "file": "12_lab_reports.xlsx",
+      "table": "lab_reports",
+      "rows": 101,
+      "columns": 6,
+      "continuation_columns": 3
+    },
+    {
+      "file": "13_lab_decisions.xlsx",
+      "table": "lab_decisions",
+      "rows": 0,
+      "columns": 10,
+      "continuation_columns": 0
+    }
+  ],
+  "cells_split_over_32000_chars": 263,
+  "cells_with_illegal_chars_replaced": 0
+}

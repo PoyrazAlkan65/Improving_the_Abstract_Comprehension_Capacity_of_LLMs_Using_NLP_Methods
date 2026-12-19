@@ -184,3 +184,4 @@ Saatler UTC. Her kayıt: ne yapıldı · sonuç · maliyet · onay.
 
 ## 2026-12-20
 - **Genel durum raporu** (kullanıcı: dış değerlendirme için ChatGPT'ye yüklenecek, tüm denemeler + istatistik + harcama + "neden" açıklamaları). `docs/reports/TEZ_GENEL_DURUM_RAPORU_2026-12-20.md`. Yeni deney yok, maliyet $0. Faz bazında harcama `lab_results`'tan yeniden doğrulandı: 4.828 çağrı, $16,904.
+- **Veritabanı Excel dökümü** (kullanıcı isteği): `Data_export/`. 13 tablonun hepsi (questions 400, model_responses 12.600, lab_results 4.828, …) ayrı .xlsx olarak, ayrıca `00_OZET_tablolar.xlsx` (özet/pivot) ve `README_VERI_SOZLUGU.md` (dosya ve sütun sözlüğü). Betik `2026_Tez/lab/export_xlsx.py` (salt-okunur). 32.000 karakteri aşan 263 hücre `__devamN` sütunlarına kayıpsız bölündü. API yok, $0.
