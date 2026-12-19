@@ -153,3 +153,31 @@ Tarihsel B00'a göre (Plan A tarzı; yalnız karşılaştırma, birincil DEĞİL
 | D21 | 93 | %4,3 → %3,2 | **-1,1** [-5,4, 3,2] | 2 / 3 (-1) | 1,000 | — | Negatif ama sonuçsuz | — |
 | D22 | 93 | %4,3 → %3,2 | **-1,1** [-5,4, 3,2] | 2 / 3 (-1) | 1,000 | — | Negatif ama sonuçsuz | — |
 | D24 | 93 | %4,3 → %5,4 | **1,1** [-5,4, 7,5] | 4 / 3 (+1) | 1,000 | — | Pozitif ama sonuçsuz | $0,311 |
+
+## G3 — Bağımsız D22 doğrulaması (ön kayıt: `phaseG3_preregistration_TR.md`)
+
+Deney `PG3-20261219-012853` · 152 yeni soru × 3 model · 912 çağrı · API hatası 0 · harcama **$2,060**.
+
+### Doğrulayıcı hipotezler (Holm, 2 test)
+
+| Hipotez | n | Doğruluk B00 → D22 | Δ puan [%95 GA] | Düzelen / bozulan (net) | McNemar p | Holm p | Ön kayıtlı karar |
+|---|---|---|---|---|---|---|---|
+| H1: G3 tümü | 456 | %75,7 → %76,1 | **0,4** [-1,5, 2,4] | 10 / 8 (+2) | 0,815 | 1,000 | **Pozitif ama sonuçsuz** |
+| H2: MORABLES | 270 | %78,5 → %78,5 | **0,0** [-1,9, 2,2] | 4 / 4 (+0) | 1,000 | 1,000 | **Doğrulanmadı** |
+
+### İkincil / keşifsel (karar vermez)
+
+| Koşul | n | Doğruluk B00 → yöntem | Δ puan [%95 GA] | Düzelen / bozulan (net) | McNemar p | Holm p | Kategori | Net düzeltme başına maliyet |
+|---|---|---|---|---|---|---|---|---|
+| Uygulanan sorular (fallback 70 soru) | 246 | %72,4 → %73,2 | **0,8** [-2,0, 4,1] | 7 / 5 (+2) | 0,774 | — | Pozitif ama sonuçsuz | $0,268 |
+| Fallback soruları (prompt = B00) | 210 | %79,5 → %79,5 | **0,0** [-2,9, 2,4] | 3 / 3 (+0) | 1,000 | — | Sonuçsuz | — |
+| Model: GPT-5.2 | 152 | %80,3 → %80,9 | **0,7** [-2,0, 3,3] | 3 / 2 (+1) | 1,000 | — | Pozitif ama sonuçsuz | $0,127 |
+| Model: Llama-4-Scout | 152 | %69,1 → %69,7 | **0,7** [-3,3, 4,6] | 5 / 4 (+1) | 1,000 | — | Pozitif ama sonuçsuz | $0,026 |
+| Model: R1 | 152 | %77,6 → %77,6 | **0,0** [-2,6, 2,6] | 2 / 2 (+0) | 1,000 | — | Sonuçsuz | — |
+| Benchmark: ANB | 36 | %58,3 → %63,9 | **5,6** [0,0, 16,7] | 2 / 0 (+2) | 0,500 | — | Pozitif ama sonuçsuz | $0,058 |
+| Benchmark: ARN | 150 | %74,7 → %74,7 | **0,0** [-4,7, 4,0] | 4 / 4 (+0) | 1,000 | — | Sonuçsuz | — |
+| Benchmark: MOR | 270 | %78,5 → %78,5 | **0,0** [-1,9, 2,2] | 4 / 4 (+0) | 1,000 | — | Sonuçsuz | — |
+| G2 + G3 birleşik (betimsel) | 585 | %72,0 → %72,8 | **0,9** [-1,0, 2,7] | 19 / 14 (+5) | 0,487 | — | Pozitif ama sonuçsuz | $0,288 |
+| G2 + G3 MORABLES (betimsel) | 300 | %76,3 → %77,3 | **1,0** [-1,0, 3,0] | 8 / 5 (+3) | 0,581 | — | Pozitif ama sonuçsuz | $0,185 |
+
+Eşzamanlı gürültü (fallback soruları): 210 çift, cevap değişimi %3,8 [1,4, 6,7], doğruluk farkı 0,0 puan. D22'de B00 ile aynı cevap: %95,0. Hiçbir modelin çözemediği soru: B00 16 → D22 15 / 152.

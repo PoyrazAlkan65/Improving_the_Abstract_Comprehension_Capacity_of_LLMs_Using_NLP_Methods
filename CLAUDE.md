@@ -6,6 +6,7 @@ Ayrıntılı durum: `docs/CURRENT_STATE.md` · plan: `docs/DEVELOPMENT_PLAN.md` 
 ## Dokunulmazlar
 - `questions` ve `model_responses` tabloları ile içindeki **12.600 mevcut sonuç** değiştirilmez, silinmez. Lab yalnızca `lab_*` tablolarına yazar.
 - `lab_samples` (örneklem manifestleri) değiştirilemez (DB trigger). Yeni örneklem = yeni manifest_id.
+- `lab_questions` (migration 005, 2026-12-19): ana 400 soruya eklenmeyen bağımsız değerlendirme soruları (Faz G3); değiştirilemez/silinemez (trigger). Kullanıcı kararıyla lab_* tablolarının `questions` FK'ları, `questions ∪ lab_questions` denetleyen trigger ile değiştirildi (bilinçli istisna). `store.questions()` kimlik verilmeden çağrılınca yalnız ana soruları döndürür.
 - DB değişikliği yalnızca **ekleme yapan migration** ile yapılır, öncesinde yedek alınır:
   `docker exec tez_postgres pg_dump -U postgres -Fc tez_db > ~/backups/tez/tez_db_ONCESI_<konu>_<ts>.dump`
 - `docker compose down -v` ASLA çalıştırılmaz (pgdata volume).

@@ -37,13 +37,15 @@ Durum: ✅ tamam · ⏳ bekliyor · 🔒 kullanıcı onayı gerekli
 | 31 | Faz G0 tarihsel analiz (uyuşma, literalizm, öznitelik, gürültü, etiket desteği) | ✅ | `lab/phaseg/g0.py`, `docs/reports/phaseG_*_TR.md`, `docs/reports/phaseG/` ($0) |
 | 32 | D17–D26 hedefli anlatı yöntemleri (STRUCT prompt koşulu) | ✅ kod | `lab/nlp/narrative_core.py`, `narrative_methods.py`; testler 473/473 |
 | 33 | G6 kalite + önizleme, G1/G2 tasarımı, A–D maliyet senaryoları | ✅ | `lab/phaseg/quality.py`, `design.py`; `phaseG_preview_TR.md`, `phaseG_cost_estimation_TR.md` |
+| 35 | Faz G3: D22 bağımsız doğrulaması (tam yedek → migration 005 `lab_questions` → 152 yeni soru → ön kayıt → koşu) | ✅ | `PG3-20261219-012853` 912 çağrı, $2,060; D22 doğrulanmadı (+0,4 [−1,5, 2,4]; MORABLES 0,0); `phaseG3_conclusion_TR.md` |
 | 34 | G8 ücretli koşular (kullanıcı onayı +$8): ön kayıt → G1 (735 çağrı) + G2 (516 çağrı) | ✅ | `PG1-20261219-002935` $2,357, `PG2-20261219-002951` $1,719; H1 desteklenmedi (D25 −0,8 [−5,4, 4,7]); 9 değerlendirmenin hepsi "işe yaramadı"; D26 kural gereği çalıştırılmadı; `phaseG_conclusion_TR.md` |
 
 ## Sıradaki adımlar
 0000. **(2026-12-19) Faz G (Tez V3):**
    - ✅ G0, D17–D26, G6 kalite/maliyet, Türkçe raporlar (`docs/reports/phaseG_*_TR.md`). Ücretli çağrı yok.
    - ✅ G8: ön kayıt (`phaseG_preregistration_TR.md`) → G1 + G2 koşuldu ($4,08). Hiçbir yöntem B00'dan ayrışmadı.
-   - 🔒 Kalan Faz G bütçesi ≈ $3,92: D22 için bağımsız G3 doğrulaması (yeni soru migration'ı + yeni ön kayıt) ya da Faz G'nin kapatılması — kullanıcı kararı.
+   - ✅ G3 (kullanıcı: "D22'yi doğrula, her şeyi yedekle"): D22 bağımsız sorularda doğrulanmadı. Faz G toplamı $6,14 / $8.
+   - 🔒 Sonraki: tez yönü kararı (B güçlü desteklendi), insan etiket denetimi, tez yazımı.
    - 🔒 Tez yönü (A/B/C) kararı: `phaseG_research_recommendation_TR.md`.
    - 🔒 Etiket denetimi: kör görünüm `phaseG_label_audit_blind_TR.md`, kararlar yine `phaseD_etiket_denetimi_TR.md` dosyasına.
    - G3 (bağımsız küme) için yeni soru ekleme migration'ı ve ayrı bütçe gerekir.
@@ -79,6 +81,7 @@ Durum: ✅ tamam · ⏳ bekliyor · 🔒 kullanıcı onayı gerekli
 4. Faz 3B / 4 için yeni soru seçimi (`select_*.py` + dışlama listesi + hikâye örtüşme kontrolü) ve power analysis.
 
 ## Açık riskler / kararlar
+- Migration 005: lab_* tablolarının `questions` FK'ları trigger ile değiştirildi (kullanıcı kararı). Geri alma adımları migration başlığında. Yedek: `~/backups/tez/full_20261219_012150/` + yerel `C:\Users\p\backups\tez\`.
 - Gürültü tabanı düzeltmesi: "%20 cevap değişimi" yalnız pilot modellere ait; tez modellerinde %6,0 (zor sorularda %13,5). Görev 22 satırı tarihsel kayıt olarak bırakıldı.
 - D25 en sık D19'u seçiyor (D11'e yakın); kural sırası ücretli koşudan önce dondurulmalı.
 - D07 gerçek SRL değil (D07-rb). Yerel ve uyumlu bir SRL modeli bulunursa ayrı kimlikle eklenebilir.

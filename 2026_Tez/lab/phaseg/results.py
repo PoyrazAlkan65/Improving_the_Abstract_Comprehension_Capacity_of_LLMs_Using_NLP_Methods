@@ -16,6 +16,7 @@ from .data import tr
 
 G1 = "PG1-20261219-002935"
 G2 = "PG2-20261219-002951"
+G3 = "PG3-20261219-012853"
 MODELS = {"openai/gpt-5.2": "GPT-5.2", "meta/llama-4-scout": "Llama-4-Scout", "deepseek/deepseek-r1": "R1"}
 N_BOOT = 10000
 CAT_TR = {"Statistically supported improvement": "İstatistiksel olarak desteklenen iyileşme",
@@ -47,7 +48,7 @@ def _routing(dt, qids):
     """D25 kararı yeniden hesaplanır (deterministik, yalnız metin + seçenek metni)."""
     from ..nlp import registry
     m = registry.get("D25")
-    Q = dt.questions()
+    Q = {q["question_id"]: q for q in dt.st.questions(ids=list(qids))}
     out = {}
     for qid in qids:
         o = m.enrich_pair(Q[qid]["input"], Q[qid]["choices"])
@@ -59,7 +60,7 @@ def analyse(dt, eid, family_label, b00_old=None):
     rows = [r for r in dt.lab_results() if r["experiment_id"] == eid]
     if not rows:
         return None
-    Q = dt.questions()
+    Q = {q["question_id"]: q for q in dt.st.questions(ids=sorted({r["question_id"] for r in rows}))}   # G3: lab_questions
     rep = Counter(r["repeat_id"] for r in rows).most_common(1)[0][0]
     base = {(r["question_id"], r["model"]): r for r in rows if r["method_id"] == "B00"}
     methods = sorted({r["method_id"] for r in rows} - {"B00"}, key=lambda m: (m != "D25", m))
@@ -210,20 +211,85 @@ def report(r1, r2):
     return "\n".join(L)
 
 
+def _pairs(dt, eid, method, dataset=None):
+    rows = [r for r in dt.lab_results() if r["experiment_id"] == eid and r["error_kind"] != "api_error"]
+    Q = {q["question_id"]: q for q in dt.st.questions(ids=sorted({r["question_id"] for r in rows}))}
+    base = {(r["question_id"], r["model"]): r for r in rows if r["method_id"] == "B00"}
+    return [(f"{eid}:{r['question_id']}", bool(base[(r["question_id"], r["model"])]["is_correct"]), bool(r["is_correct"]),
+             r["cost_usd"]) for r in rows if r["method_id"] == method and (r["question_id"], r["model"]) in base
+            and (dataset is None or SHORT[Q[r["question_id"]]["dataset"]] == dataset)]
+
+
+def g3_confirmatory(dt, eid=G3):
+    """Ön kayıt (phaseG3_preregistration_TR.md): H1 tüm G3, H2 MORABLES; Holm (2 test); karar kuralı."""
+    h = {"H1": compare(_pairs(dt, eid, "D22")), "H2": compare(_pairs(dt, eid, "D22", "MOR"))}
+    if not h["H1"]:
+        return None
+    adj = holm({k: v["mcnemar_p"] for k, v in h.items() if v})
+    for k, v in h.items():
+        if not v:
+            continue
+        v["mcnemar_p_holm"] = adj[k]
+        a, b = v["ci"][0] > 0, adj[k] < 0.05
+        v["decision"] = ("Doğrulandı" if a and b else "Kısmi destek" if a else
+                         "Pozitif ama sonuçsuz" if v["delta_pp"] > 0 else "Doğrulanmadı")
+    comb = compare(_pairs(dt, G2, "D22") + _pairs(dt, eid, "D22"))
+    comb_mor = compare(_pairs(dt, G2, "D22", "MOR") + _pairs(dt, eid, "D22", "MOR"))
+    return {"hypotheses": h, "g2_plus_g3_descriptive": comb, "g2_plus_g3_morables_descriptive": comb_mor}
+
+
+def g3_report(r3, conf):
+    L = ["", "## G3 — Bağımsız D22 doğrulaması (ön kayıt: `phaseG3_preregistration_TR.md`)", "",
+         f"Deney `{r3['experiment_id']}` · {r3['n_questions']} yeni soru × 3 model · {r3['calls']} çağrı · API hatası "
+         f"{r3['api_errors']} · harcama **${tr(r3['cost_usd'], 3)}**.", "",
+         "### Doğrulayıcı hipotezler (Holm, 2 test)", "",
+         "| Hipotez | n | Doğruluk B00 → D22 | Δ puan [%95 GA] | Düzelen / bozulan (net) | McNemar p | Holm p | Ön kayıtlı karar |",
+         "|---|---|---|---|---|---|---|---|"]
+    for k, lab in (("H1", "H1: G3 tümü"), ("H2", "H2: MORABLES")):
+        c = conf["hypotheses"][k]
+        L.append(f"| {lab} | {c['n']} | %{tr(c['acc_base_pct'])} → %{tr(c['acc_method_pct'])} | **{tr(c['delta_pp'])}** "
+                 f"[{tr(c['ci'][0])}, {tr(c['ci'][1])}] | {c['fixed']} / {c['broken']} ({c['net_corrected']:+d}) | "
+                 f"{tr(c['mcnemar_p'], 3)} | {tr(c['mcnemar_p_holm'], 3)} | **{c['decision']}** |")
+    m = r3["methods"]["D22"]
+    L += ["", "### İkincil / keşifsel (karar vermez)", "", HDR,
+          _cmp_row(f"Uygulanan sorular (fallback {m['fallback_questions']} soru)", m["applied"], holm_p=False),
+          _cmp_row("Fallback soruları (prompt = B00)", m["fallback"], holm_p=False)]
+    for k, c in m["by_model"].items():
+        L.append(_cmp_row(f"Model: {k}", c, holm_p=False))
+    for k, c in m["by_dataset"].items():
+        L.append(_cmp_row(f"Benchmark: {k}", c, holm_p=False))
+    for k, lab in (("g2_plus_g3_descriptive", "G2 + G3 birleşik (betimsel)"),
+                   ("g2_plus_g3_morables_descriptive", "G2 + G3 MORABLES (betimsel)")):
+        L.append(_cmp_row(lab, conf[k], holm_p=False))
+    nz = r3.get("noise_same_prompt_concurrent")
+    if nz:
+        L += ["", f"Eşzamanlı gürültü (fallback soruları): {nz['n_pairs']} çift, cevap değişimi %{tr(nz['flip_rate_pct'])} "
+                  f"[{tr(nz['flip_ci'][0])}, {tr(nz['flip_ci'][1])}], doğruluk farkı {tr(nz['acc_diff_pp'])} puan. "
+                  f"D22'de B00 ile aynı cevap: %{tr(m['same_answer_as_b00_pct'])}. Hiçbir modelin çözemediği soru: B00 "
+                  f"{r3['unsolved_questions'].get('B00')} → D22 {r3['unsolved_questions'].get('D22')} / {r3['n_questions']}."]
+    return "\n".join(L) + "\n"
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--g1", default=G1)
     ap.add_argument("--g2", default=G2)
+    ap.add_argument("--g3", default=G3)
     a = ap.parse_args(argv)
     dt = D.Data()
     old = {"PE-20261206-182430", "PE-20261206-175100", "PE-20261206-221555"}
     r1 = analyse(dt, a.g1, "G1", b00_old=old)
     r2 = analyse(dt, a.g2, "G2")
+    r3 = analyse(dt, a.g3, "G3")
+    conf = g3_confirmatory(dt, a.g3) if r3 else None
     os.makedirs(D.OUTDIR, exist_ok=True)
     with open(os.path.join(D.OUTDIR, "g8_results.json"), "w", encoding="utf-8") as f:
-        json.dump({"G1": r1, "G2": r2}, f, ensure_ascii=False, indent=1, default=str)
-    print("→", D.write_md("phaseG_results_TR.md", report(r1, r2)))
-    for r in (r1, r2):
+        json.dump({"G1": r1, "G2": r2, "G3": r3, "G3_confirmatory": conf}, f, ensure_ascii=False, indent=1, default=str)
+    txt = report(r1, r2) + (g3_report(r3, conf) if r3 and conf else "")
+    print("→", D.write_md("phaseG_results_TR.md", txt))
+    if conf:
+        print({k: (v["delta_pp"], v["ci"], round(v["mcnemar_p_holm"], 4), v["decision"]) for k, v in conf["hypotheses"].items()})
+    for r in (r1, r2, r3):
         if r:
             print(r["experiment_id"], r["cost_usd"], {m: (v["all"]["delta_pp"], v["all"]["ci"], v["all"]["fixed"], v["all"]["broken"],
                                                        round(v["all"]["mcnemar_p_holm"], 3)) for m, v in r["methods"].items()})

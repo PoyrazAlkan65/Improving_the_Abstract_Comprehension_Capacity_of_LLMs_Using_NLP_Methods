@@ -2304,5 +2304,296 @@
    "D18": 6,
    "D22": 7
   }
+ },
+ "G3": {
+  "experiment_id": "PG3-20261219-012853",
+  "family": "G3",
+  "repeat_id": 0,
+  "n_questions": 152,
+  "calls": 912,
+  "api_errors": 0,
+  "invalid_answers": {},
+  "cost_usd": 2.0597,
+  "methods": {
+   "D22": {
+    "all": {
+     "n": 456,
+     "n_questions": 152,
+     "acc_base_pct": 75.7,
+     "acc_method_pct": 76.1,
+     "delta_pp": 0.4,
+     "ci": [
+      -1.5,
+      2.4
+     ],
+     "fixed": 10,
+     "broken": 8,
+     "net_corrected": 2,
+     "mcnemar_p": 0.8145294189453125,
+     "category": "Inconclusive",
+     "method_cost_usd": 1.0321,
+     "cost_per_net_correction_usd": 0.516,
+     "mcnemar_p_holm": 0.8145294189453125
+    },
+    "applied": {
+     "n": 246,
+     "n_questions": 82,
+     "acc_base_pct": 72.4,
+     "acc_method_pct": 73.2,
+     "delta_pp": 0.8,
+     "ci": [
+      -2.0,
+      4.1
+     ],
+     "fixed": 7,
+     "broken": 5,
+     "net_corrected": 2,
+     "mcnemar_p": 0.7744140625,
+     "category": "Positive but inconclusive",
+     "method_cost_usd": 0.535,
+     "cost_per_net_correction_usd": 0.2675
+    },
+    "fallback": {
+     "n": 210,
+     "n_questions": 70,
+     "acc_base_pct": 79.5,
+     "acc_method_pct": 79.5,
+     "delta_pp": 0.0,
+     "ci": [
+      -2.9,
+      2.4
+     ],
+     "fixed": 3,
+     "broken": 3,
+     "net_corrected": 0,
+     "mcnemar_p": 1.0,
+     "category": "Inconclusive",
+     "method_cost_usd": 0.4971,
+     "cost_per_net_correction_usd": null
+    },
+    "fallback_calls": 210,
+    "fallback_questions": 70,
+    "same_answer_as_b00_pct": 95.0,
+    "by_model": {
+     "GPT-5.2": {
+      "n": 152,
+      "n_questions": 152,
+      "acc_base_pct": 80.3,
+      "acc_method_pct": 80.9,
+      "delta_pp": 0.7,
+      "ci": [
+       -2.0,
+       3.3
+      ],
+      "fixed": 3,
+      "broken": 2,
+      "net_corrected": 1,
+      "mcnemar_p": 1.0,
+      "category": "Positive but inconclusive",
+      "method_cost_usd": 0.1265,
+      "cost_per_net_correction_usd": 0.1265
+     },
+     "Llama-4-Scout": {
+      "n": 152,
+      "n_questions": 152,
+      "acc_base_pct": 69.1,
+      "acc_method_pct": 69.7,
+      "delta_pp": 0.7,
+      "ci": [
+       -3.3,
+       4.6
+      ],
+      "fixed": 5,
+      "broken": 4,
+      "net_corrected": 1,
+      "mcnemar_p": 1.0,
+      "category": "Positive but inconclusive",
+      "method_cost_usd": 0.0261,
+      "cost_per_net_correction_usd": 0.0261
+     },
+     "R1": {
+      "n": 152,
+      "n_questions": 152,
+      "acc_base_pct": 77.6,
+      "acc_method_pct": 77.6,
+      "delta_pp": 0.0,
+      "ci": [
+       -2.6,
+       2.6
+      ],
+      "fixed": 2,
+      "broken": 2,
+      "net_corrected": 0,
+      "mcnemar_p": 1.0,
+      "category": "Inconclusive",
+      "method_cost_usd": 0.8795,
+      "cost_per_net_correction_usd": null
+     }
+    },
+    "by_dataset": {
+     "ANB": {
+      "n": 36,
+      "n_questions": 12,
+      "acc_base_pct": 58.3,
+      "acc_method_pct": 63.9,
+      "delta_pp": 5.6,
+      "ci": [
+       0.0,
+       16.7
+      ],
+      "fixed": 2,
+      "broken": 0,
+      "net_corrected": 2,
+      "mcnemar_p": 0.5,
+      "category": "Positive but inconclusive",
+      "method_cost_usd": 0.1163,
+      "cost_per_net_correction_usd": 0.0581
+     },
+     "ARN": {
+      "n": 150,
+      "n_questions": 50,
+      "acc_base_pct": 74.7,
+      "acc_method_pct": 74.7,
+      "delta_pp": 0.0,
+      "ci": [
+       -4.7,
+       4.0
+      ],
+      "fixed": 4,
+      "broken": 4,
+      "net_corrected": 0,
+      "mcnemar_p": 1.0,
+      "category": "Inconclusive",
+      "method_cost_usd": 0.4178,
+      "cost_per_net_correction_usd": null
+     },
+     "MOR": {
+      "n": 270,
+      "n_questions": 90,
+      "acc_base_pct": 78.5,
+      "acc_method_pct": 78.5,
+      "delta_pp": 0.0,
+      "ci": [
+       -1.9,
+       2.2
+      ],
+      "fixed": 4,
+      "broken": 4,
+      "net_corrected": 0,
+      "mcnemar_p": 1.0,
+      "category": "Inconclusive",
+      "method_cost_usd": 0.498,
+      "cost_per_net_correction_usd": null
+     }
+    },
+    "by_stratum": {},
+    "by_d25_route": {}
+   }
+  },
+  "noise_same_prompt_concurrent": {
+   "n_pairs": 210,
+   "n_questions": 70,
+   "flip_rate_pct": 3.8,
+   "flip_ci": [
+    1.4,
+    6.7
+   ],
+   "correct_to_incorrect": 3,
+   "incorrect_to_correct": 3,
+   "incorrect_to_different_incorrect": 2,
+   "acc_a_pct": 79.5,
+   "acc_b_pct": 79.5,
+   "acc_diff_pp": 0.0,
+   "acc_diff_ci": [
+    -2.9,
+    2.4
+   ],
+   "mcnemar_p": 1.0,
+   "net_flip_share_pct": 0.0
+  },
+  "unsolved_questions": {
+   "B00": 16,
+   "D22": 15
+  }
+ },
+ "G3_confirmatory": {
+  "hypotheses": {
+   "H1": {
+    "n": 456,
+    "n_questions": 152,
+    "acc_base_pct": 75.7,
+    "acc_method_pct": 76.1,
+    "delta_pp": 0.4,
+    "ci": [
+     -1.5,
+     2.4
+    ],
+    "fixed": 10,
+    "broken": 8,
+    "net_corrected": 2,
+    "mcnemar_p": 0.8145294189453125,
+    "category": "Inconclusive",
+    "method_cost_usd": 1.0321,
+    "cost_per_net_correction_usd": 0.516,
+    "mcnemar_p_holm": 1.0,
+    "decision": "Pozitif ama sonuçsuz"
+   },
+   "H2": {
+    "n": 270,
+    "n_questions": 90,
+    "acc_base_pct": 78.5,
+    "acc_method_pct": 78.5,
+    "delta_pp": 0.0,
+    "ci": [
+     -1.9,
+     2.2
+    ],
+    "fixed": 4,
+    "broken": 4,
+    "net_corrected": 0,
+    "mcnemar_p": 1.0,
+    "category": "Inconclusive",
+    "method_cost_usd": 0.498,
+    "cost_per_net_correction_usd": null,
+    "mcnemar_p_holm": 1.0,
+    "decision": "Doğrulanmadı"
+   }
+  },
+  "g2_plus_g3_descriptive": {
+   "n": 585,
+   "n_questions": 195,
+   "acc_base_pct": 72.0,
+   "acc_method_pct": 72.8,
+   "delta_pp": 0.9,
+   "ci": [
+    -1.0,
+    2.7
+   ],
+   "fixed": 19,
+   "broken": 14,
+   "net_corrected": 5,
+   "mcnemar_p": 0.48685024166479707,
+   "category": "Positive but inconclusive",
+   "method_cost_usd": 1.4383,
+   "cost_per_net_correction_usd": 0.2877
+  },
+  "g2_plus_g3_morables_descriptive": {
+   "n": 300,
+   "n_questions": 100,
+   "acc_base_pct": 76.3,
+   "acc_method_pct": 77.3,
+   "delta_pp": 1.0,
+   "ci": [
+    -1.0,
+    3.0
+   ],
+   "fixed": 8,
+   "broken": 5,
+   "net_corrected": 3,
+   "mcnemar_p": 0.5810546875,
+   "category": "Positive but inconclusive",
+   "method_cost_usd": 0.5556,
+   "cost_per_net_correction_usd": 0.1852
+  }
  }
 }

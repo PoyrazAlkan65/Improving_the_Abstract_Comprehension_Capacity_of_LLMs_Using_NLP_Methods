@@ -174,3 +174,10 @@ Saatler UTC. Her kayıt: ne yapıldı · sonuç · maliyet · onay.
   - `lab.verdict` düzeltmesi: repeat ≥ 1 deneylerde ikinci B00 çekilişi repeat 0'dan aranıyor (TypeError'du). Eski kararlar değişmedi. 9 yeni değerlendirmenin hepsi "İŞE YARAMADI".
   - Yeni modül `lab/phaseg/results.py` (ön kayıtlı analiz; yalnız okur). Raporlar: `phaseG_results_TR.md`, `phaseG_conclusion_TR.md`, `phaseG/g8_results.json`.
   - Lab toplam $14,844 / $20,75; Faz G onayından $3,92 kaldı.
+- **Faz G3 — D22 bağımsız doğrulaması** (kullanıcı: "D22'yi doğrula, bu bulgu bile çok büyük ve kıymetli. Tüm her şeyi yedekle ve öyle çalış").
+  - Tam yedek `~/backups/tez/full_20261219_012150/`: DB dump, globals, repo bundle, çalışma ağacı, tez_deploy, SHA256SUMS. DB dump ve tez_deploy kopyası yerelde `C:\Users\p\backups\tez\` (sha eşleşti).
+  - Kural çatışması kullanıcıya soruldu → "Lab FK'larını gevşet". `migrations/005_lab_questions.sql`: `lab_questions` (değiştirilemez) + lab_samples/results/prompts/enrichments FK → `lab_check_question_id` trigger'ı. `questions` 400, `model_responses` 12.600 değişmedi. Korumalar elle denendi: geçersiz kimlik reddedildi, UPDATE reddedildi.
+  - `select_g3.py` (seed 2026): mevcut sorularla aynı kimlik, sorgu/doğru seçenek metni ya da gizli ders paylaşan adaylar dışlandı. Katı "bütün seçenekler" kuralı AnaloBench'te 240/240 adayı elediği için çeldirici tekrarına izin verildi. ARN 50 / MORABLES 90 / AnaloBench 12 = 152 soru (`g3_selected.json`, sha `6ba491e6`), `lab.g3_load` ile yüklendi.
+  - Ön kayıt `phaseG3_preregistration_TR.md` (commit `f9f2e8d`). Panel: manifest ve prompt sorguları `lab_questions`'a da bakıyor (yeniden derlendi, /lab 200).
+  - `PG3-20261219-012853`: 912 çağrı, 0 hata, $2,060. **H1** +0,4 [−1,5, 2,4] (10/8, Holm 1,0) → doğrulanmadı. **H2** MORABLES 0,0 [−1,9, 2,2] → doğrulanmadı. Cevapların %95'i B00 ile aynı; eşzamanlı aynı prompt tekrarında değişim %3,8. G2 + G3 birleşik (betimsel) +0,9 [−1,0, 2,7]. G2'deki MORABLES +10 tekrarlanmadı (kazananın laneti).
+  - Faz G toplamı $6,136; lab toplam $16,904 / $20,75. Testler 478/478.

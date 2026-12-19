@@ -35,6 +35,7 @@ Her (koşu, yöntem) ayrı bir deneydir. Karar: B00'a göre eşleştirilmiş do�
 | PG2-20261219-002951 | D25 | **İŞE YARAMADI** (negatif eğilim) | -0,8 [-5,4, +3,9] | %58,9 → %58,1 | 6 / 7 | 7 → 7 / 43 | %87,6 | %55,0 | +0,0 | +2,3 |
 | PG2-20261219-002951 | D22 | **İŞE YARAMADI** (pozitif eğilim) | +2,3 [-2,3, +7,0] | %58,9 → %61,2 | 9 / 6 | 7 → 7 / 43 | %84,5 | %55,0 | +0,0 | +2,3 |
 | PG2-20261219-002951 | D18 | **İŞE YARAMADI** (fark yok) | +0,0 [-4,7, +4,7] | %58,9 → %58,9 | 6 / 6 | 7 → 6 / 43 | %86,8 | %55,0 | +0,0 | +2,3 |
+| PG3-20261219-012853 | D22 | **İŞE YARAMADI** (pozitif eğilim) | +0,4 [-1,8, +2,6] | %75,7 → %76,1 | 10 / 8 | 16 → 15 / 152 | %95,0 | — | — | — |
 
 ## C01 — P1-20261203-233540 (Faz 1) · **İŞE YARAMADI**
 
@@ -436,3 +437,13 @@ Her (koşu, yöntem) ayrı bir deneydir. Karar: B00'a göre eşleştirilmiş do�
 - Δ 1/4 benchmark'ta ve 2/3 modelde pozitif.
 - Hiçbir modelin çözemediği soru: B00 7/43 → yöntem 6/43 (3 soru en az bir modelde çözüldü, 2 soru hiçbir modelde çözülemez hâle geldi).
 - Dashboard (aynı sorular, aynı modeller): original %55,0, NER %55,0 (+0,0), NER+W2V %57,4 (+2,3). Bu yöntemin lab Δ'sı +0,0.
+
+## D22 — PG3-20261219-012853 (Faz G3) · **İŞE YARAMADI**
+
+- Doğruluk B00 %75,7 → yöntem %76,1 (Δ +0,4 puan, %95 GA [-1,8, +2,6], McNemar p = 0.81).
+- Güven aralığı sıfırı kapsıyor: fark rastlantısal oynamadan ayırt edilemiyor.
+- Cevapların %95,0'i B00 ile aynı şık: eklenen bilgi modelin kararını çoğu soruda değiştirmedi.
+- 10 yanlış cevap düzeldi, 8 doğru cevap bozuldu: değişimler iki yöne de gidiyor (yönsüz oynama).
+- Değişen cevap oranı (%5,0) aynı prompt'un kendi tekrarındaki değişim oranını (%13,0, 185 cevap) aşmıyor: yöntem, B00'ı yeniden çalıştırmaktan daha fazla cevap değiştirmiyor.
+- Δ 1/3 benchmark'ta ve 2/3 modelde pozitif.
+- Hiçbir modelin çözemediği soru: B00 16/152 → yöntem 15/152 (2 soru en az bir modelde çözüldü, 1 soru hiçbir modelde çözülemez hâle geldi).

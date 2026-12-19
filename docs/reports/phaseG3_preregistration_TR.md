@@ -47,3 +47,6 @@ G2'de (önceden kayıtlı ikincil hipotez) D22 için Δ +2,3 [−2,3, +7,0] puan
 - 456 eşleşmiş gözlem. G2'deki standart hatanın ölçeklenmesiyle MDE80 ≈ 3,5 puan (kaba).
 - G2'deki +2,3 puanlık etki gerçekse, bu tasarımın onu saptama gücü yaklaşık %40–50. **Sonuçsuz bir sonuç, "D22 etkisiz" anlamına gelmez**; etkinin ≈ 3,5 puandan küçük olduğu anlamına gelir.
 - MORABLES (270 gözlem) için MDE80 ≈ 4,5 puan.
+
+## Sapmalar (koşu sonrası, 2026-12-19)
+- Yok. Sonuç: `phaseG3_conclusion_TR.md` (H1 pozitif ama sonuçsuz → doğrulanmadı; H2 doğrulanmadı).
