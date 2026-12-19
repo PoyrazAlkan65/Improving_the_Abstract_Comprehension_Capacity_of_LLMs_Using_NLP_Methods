@@ -1,0 +1,2308 @@
+{
+ "G1": {
+  "experiment_id": "PG1-20261219-002935",
+  "family": "G1",
+  "repeat_id": 1,
+  "n_questions": 35,
+  "calls": 735,
+  "api_errors": 0,
+  "invalid_answers": {},
+  "cost_usd": 2.3573,
+  "methods": {
+   "D25": {
+    "all": {
+     "n": 105,
+     "n_questions": 35,
+     "acc_base_pct": 4.8,
+     "acc_method_pct": 5.7,
+     "delta_pp": 1.0,
+     "ci": [
+      -5.7,
+      8.6
+     ],
+     "fixed": 6,
+     "broken": 5,
+     "net_corrected": 1,
+     "mcnemar_p": 1.0,
+     "category": "Positive but inconclusive",
+     "method_cost_usd": 0.3215,
+     "cost_per_net_correction_usd": 0.3215,
+     "mcnemar_p_holm": 1.0
+    },
+    "applied": {
+     "n": 78,
+     "n_questions": 26,
+     "acc_base_pct": 5.1,
+     "acc_method_pct": 7.7,
+     "delta_pp": 2.6,
+     "ci": [
+      -6.4,
+      12.8
+     ],
+     "fixed": 6,
+     "broken": 4,
+     "net_corrected": 2,
+     "mcnemar_p": 0.75390625,
+     "category": "Positive but inconclusive",
+     "method_cost_usd": 0.2233,
+     "cost_per_net_correction_usd": 0.1117
+    },
+    "fallback": {
+     "n": 27,
+     "n_questions": 9,
+     "acc_base_pct": 3.7,
+     "acc_method_pct": 0.0,
+     "delta_pp": -3.7,
+     "ci": [
+      -11.1,
+      0.0
+     ],
+     "fixed": 0,
+     "broken": 1,
+     "net_corrected": -1,
+     "mcnemar_p": 1.0,
+     "category": "Negative but inconclusive",
+     "method_cost_usd": 0.0982,
+     "cost_per_net_correction_usd": null
+    },
+    "fallback_calls": 27,
+    "fallback_questions": 9,
+    "same_answer_as_b00_pct": 84.8,
+    "by_model": {
+     "GPT-5.2": {
+      "n": 35,
+      "n_questions": 35,
+      "acc_base_pct": 2.9,
+      "acc_method_pct": 5.7,
+      "delta_pp": 2.9,
+      "ci": [
+       -5.7,
+       11.4
+      ],
+      "fixed": 2,
+      "broken": 1,
+      "net_corrected": 1,
+      "mcnemar_p": 1.0,
+      "category": "Positive but inconclusive",
+      "method_cost_usd": 0.0434,
+      "cost_per_net_correction_usd": 0.0434
+     },
+     "Llama-4-Scout": {
+      "n": 35,
+      "n_questions": 35,
+      "acc_base_pct": 5.7,
+      "acc_method_pct": 8.6,
+      "delta_pp": 2.9,
+      "ci": [
+       -8.6,
+       14.3
+      ],
+      "fixed": 3,
+      "broken": 2,
+      "net_corrected": 1,
+      "mcnemar_p": 1.0,
+      "category": "Positive but inconclusive",
+      "method_cost_usd": 0.0076,
+      "cost_per_net_correction_usd": 0.0076
+     },
+     "R1": {
+      "n": 35,
+      "n_questions": 35,
+      "acc_base_pct": 5.7,
+      "acc_method_pct": 2.9,
+      "delta_pp": -2.9,
+      "ci": [
+       -14.3,
+       5.7
+      ],
+      "fixed": 1,
+      "broken": 2,
+      "net_corrected": -1,
+      "mcnemar_p": 1.0,
+      "category": "Negative but inconclusive",
+      "method_cost_usd": 0.2705,
+      "cost_per_net_correction_usd": null
+     }
+    },
+    "by_dataset": {
+     "ANB": {
+      "n": 45,
+      "n_questions": 15,
+      "acc_base_pct": 4.4,
+      "acc_method_pct": 11.1,
+      "delta_pp": 6.7,
+      "ci": [
+       -6.7,
+       22.2
+      ],
+      "fixed": 5,
+      "broken": 2,
+      "net_corrected": 3,
+      "mcnemar_p": 0.453125,
+      "category": "Positive but inconclusive",
+      "method_cost_usd": 0.1708,
+      "cost_per_net_correction_usd": 0.0569
+     },
+     "ARN": {
+      "n": 15,
+      "n_questions": 5,
+      "acc_base_pct": 13.3,
+      "acc_method_pct": 0.0,
+      "delta_pp": -13.3,
+      "ci": [
+       -40.0,
+       0.0
+      ],
+      "fixed": 0,
+      "broken": 2,
+      "net_corrected": -2,
+      "mcnemar_p": 0.5,
+      "category": "Negative but inconclusive",
+      "method_cost_usd": 0.073,
+      "cost_per_net_correction_usd": null
+     },
+     "BB": {
+      "n": 9,
+      "n_questions": 3,
+      "acc_base_pct": 0.0,
+      "acc_method_pct": 0.0,
+      "delta_pp": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "fixed": 0,
+      "broken": 0,
+      "net_corrected": 0,
+      "mcnemar_p": 1.0,
+      "category": "Inconclusive",
+      "method_cost_usd": 0.0084,
+      "cost_per_net_correction_usd": null
+     },
+     "MOR": {
+      "n": 36,
+      "n_questions": 12,
+      "acc_base_pct": 2.8,
+      "acc_method_pct": 2.8,
+      "delta_pp": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "fixed": 1,
+      "broken": 1,
+      "net_corrected": 0,
+      "mcnemar_p": 1.0,
+      "category": "Inconclusive",
+      "method_cost_usd": 0.0693,
+      "cost_per_net_correction_usd": null
+     }
+    },
+    "by_stratum": {},
+    "by_d25_route": {
+     "B00": {
+      "n": 27,
+      "n_questions": 9,
+      "acc_base_pct": 3.7,
+      "acc_method_pct": 0.0,
+      "delta_pp": -3.7,
+      "ci": [
+       -11.1,
+       0.0
+      ],
+      "fixed": 0,
+      "broken": 1,
+      "net_corrected": -1,
+      "mcnemar_p": 1.0,
+      "category": "Negative but inconclusive",
+      "method_cost_usd": 0.0982,
+      "cost_per_net_correction_usd": null
+     },
+     "D17": {
+      "n": 6,
+      "n_questions": 2,
+      "acc_base_pct": 0.0,
+      "acc_method_pct": 0.0,
+      "delta_pp": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "fixed": 0,
+      "broken": 0,
+      "net_corrected": 0,
+      "mcnemar_p": 1.0,
+      "category": "Inconclusive",
+      "method_cost_usd": 0.0104,
+      "cost_per_net_correction_usd": null
+     },
+     "D18": {
+      "n": 12,
+      "n_questions": 4,
+      "acc_base_pct": 0.0,
+      "acc_method_pct": 0.0,
+      "delta_pp": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "fixed": 0,
+      "broken": 0,
+      "net_corrected": 0,
+      "mcnemar_p": 1.0,
+      "category": "Inconclusive",
+      "method_cost_usd": 0.0206,
+      "cost_per_net_correction_usd": null
+     },
+     "D19": {
+      "n": 36,
+      "n_questions": 12,
+      "acc_base_pct": 11.1,
+      "acc_method_pct": 13.9,
+      "delta_pp": 2.8,
+      "ci": [
+       -16.7,
+       22.2
+      ],
+      "fixed": 5,
+      "broken": 4,
+      "net_corrected": 1,
+      "mcnemar_p": 1.0,
+      "category": "Positive but inconclusive",
+      "method_cost_usd": 0.1179,
+      "cost_per_net_correction_usd": 0.1179
+     },
+     "D20": {
+      "n": 18,
+      "n_questions": 6,
+      "acc_base_pct": 0.0,
+      "acc_method_pct": 5.6,
+      "delta_pp": 5.6,
+      "ci": [
+       0.0,
+       16.7
+      ],
+      "fixed": 1,
+      "broken": 0,
+      "net_corrected": 1,
+      "mcnemar_p": 1.0,
+      "category": "Positive but inconclusive",
+      "method_cost_usd": 0.0572,
+      "cost_per_net_correction_usd": 0.0572
+     },
+     "D22": {
+      "n": 6,
+      "n_questions": 2,
+      "acc_base_pct": 0.0,
+      "acc_method_pct": 0.0,
+      "delta_pp": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "fixed": 0,
+      "broken": 0,
+      "net_corrected": 0,
+      "mcnemar_p": 1.0,
+      "category": "Inconclusive",
+      "method_cost_usd": 0.0174,
+      "cost_per_net_correction_usd": null
+     }
+    }
+   },
+   "D18": {
+    "all": {
+     "n": 105,
+     "n_questions": 35,
+     "acc_base_pct": 4.8,
+     "acc_method_pct": 4.8,
+     "delta_pp": 0.0,
+     "ci": [
+      -4.8,
+      3.8
+     ],
+     "fixed": 2,
+     "broken": 2,
+     "net_corrected": 0,
+     "mcnemar_p": 1.0,
+     "category": "Inconclusive",
+     "method_cost_usd": 0.3139,
+     "cost_per_net_correction_usd": null,
+     "mcnemar_p_holm": 1.0
+    },
+    "applied": {
+     "n": 54,
+     "n_questions": 18,
+     "acc_base_pct": 5.6,
+     "acc_method_pct": 5.6,
+     "delta_pp": 0.0,
+     "ci": [
+      -9.3,
+      7.4
+     ],
+     "fixed": 2,
+     "broken": 2,
+     "net_corrected": 0,
+     "mcnemar_p": 1.0,
+     "category": "Inconclusive",
+     "method_cost_usd": 0.1711,
+     "cost_per_net_correction_usd": null
+    },
+    "fallback": {
+     "n": 51,
+     "n_questions": 17,
+     "acc_base_pct": 3.9,
+     "acc_method_pct": 3.9,
+     "delta_pp": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "fixed": 0,
+     "broken": 0,
+     "net_corrected": 0,
+     "mcnemar_p": 1.0,
+     "category": "Inconclusive",
+     "method_cost_usd": 0.1427,
+     "cost_per_net_correction_usd": null
+    },
+    "fallback_calls": 51,
+    "fallback_questions": 17,
+    "same_answer_as_b00_pct": 93.3,
+    "by_model": {
+     "GPT-5.2": {
+      "n": 35,
+      "n_questions": 35,
+      "acc_base_pct": 2.9,
+      "acc_method_pct": 2.9,
+      "delta_pp": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "fixed": 0,
+      "broken": 0,
+      "net_corrected": 0,
+      "mcnemar_p": 1.0,
+      "category": "Inconclusive",
+      "method_cost_usd": 0.0443,
+      "cost_per_net_correction_usd": null
+     },
+     "Llama-4-Scout": {
+      "n": 35,
+      "n_questions": 35,
+      "acc_base_pct": 5.7,
+      "acc_method_pct": 5.7,
+      "delta_pp": 0.0,
+      "ci": [
+       -8.6,
+       8.6
+      ],
+      "fixed": 1,
+      "broken": 1,
+      "net_corrected": 0,
+      "mcnemar_p": 1.0,
+      "category": "Inconclusive",
+      "method_cost_usd": 0.0075,
+      "cost_per_net_correction_usd": null
+     },
+     "R1": {
+      "n": 35,
+      "n_questions": 35,
+      "acc_base_pct": 5.7,
+      "acc_method_pct": 5.7,
+      "delta_pp": 0.0,
+      "ci": [
+       -8.6,
+       8.6
+      ],
+      "fixed": 1,
+      "broken": 1,
+      "net_corrected": 0,
+      "mcnemar_p": 1.0,
+      "category": "Inconclusive",
+      "method_cost_usd": 0.262,
+      "cost_per_net_correction_usd": null
+     }
+    },
+    "by_dataset": {
+     "ANB": {
+      "n": 45,
+      "n_questions": 15,
+      "acc_base_pct": 4.4,
+      "acc_method_pct": 6.7,
+      "delta_pp": 2.2,
+      "ci": [
+       0.0,
+       6.7
+      ],
+      "fixed": 1,
+      "broken": 0,
+      "net_corrected": 1,
+      "mcnemar_p": 1.0,
+      "category": "Positive but inconclusive",
+      "method_cost_usd": 0.1766,
+      "cost_per_net_correction_usd": 0.1766
+     },
+     "ARN": {
+      "n": 15,
+      "n_questions": 5,
+      "acc_base_pct": 13.3,
+      "acc_method_pct": 6.7,
+      "delta_pp": -6.7,
+      "ci": [
+       -40.0,
+       20.0
+      ],
+      "fixed": 1,
+      "broken": 2,
+      "net_corrected": -1,
+      "mcnemar_p": 1.0,
+      "category": "Negative but inconclusive",
+      "method_cost_usd": 0.0663,
+      "cost_per_net_correction_usd": null
+     },
+     "BB": {
+      "n": 9,
+      "n_questions": 3,
+      "acc_base_pct": 0.0,
+      "acc_method_pct": 0.0,
+      "delta_pp": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "fixed": 0,
+      "broken": 0,
+      "net_corrected": 0,
+      "mcnemar_p": 1.0,
+      "category": "Inconclusive",
+      "method_cost_usd": 0.009,
+      "cost_per_net_correction_usd": null
+     },
+     "MOR": {
+      "n": 36,
+      "n_questions": 12,
+      "acc_base_pct": 2.8,
+      "acc_method_pct": 2.8,
+      "delta_pp": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "fixed": 0,
+      "broken": 0,
+      "net_corrected": 0,
+      "mcnemar_p": 1.0,
+      "category": "Inconclusive",
+      "method_cost_usd": 0.062,
+      "cost_per_net_correction_usd": null
+     }
+    },
+    "by_stratum": {},
+    "by_d25_route": {}
+   },
+   "D19": {
+    "all": {
+     "n": 105,
+     "n_questions": 35,
+     "acc_base_pct": 4.8,
+     "acc_method_pct": 2.9,
+     "delta_pp": -1.9,
+     "ci": [
+      -7.6,
+      2.9
+     ],
+     "fixed": 3,
+     "broken": 5,
+     "net_corrected": -2,
+     "mcnemar_p": 0.7265625,
+     "category": "Negative but inconclusive",
+     "method_cost_usd": 0.3434,
+     "cost_per_net_correction_usd": null,
+     "mcnemar_p_holm": 1.0
+    },
+    "applied": {
+     "n": 54,
+     "n_questions": 18,
+     "acc_base_pct": 7.4,
+     "acc_method_pct": 3.7,
+     "delta_pp": -3.7,
+     "ci": [
+      -13.0,
+      3.7
+     ],
+     "fixed": 2,
+     "broken": 4,
+     "net_corrected": -2,
+     "mcnemar_p": 0.6875,
+     "category": "Negative but inconclusive",
+     "method_cost_usd": 0.1937,
+     "cost_per_net_correction_usd": null
+    },
+    "fallback": {
+     "n": 51,
+     "n_questions": 17,
+     "acc_base_pct": 2.0,
+     "acc_method_pct": 2.0,
+     "delta_pp": 0.0,
+     "ci": [
+      -5.9,
+      5.9
+     ],
+     "fixed": 1,
+     "broken": 1,
+     "net_corrected": 0,
+     "mcnemar_p": 1.0,
+     "category": "Inconclusive",
+     "method_cost_usd": 0.1497,
+     "cost_per_net_correction_usd": null
+    },
+    "fallback_calls": 51,
+    "fallback_questions": 17,
+    "same_answer_as_b00_pct": 86.7,
+    "by_model": {
+     "GPT-5.2": {
+      "n": 35,
+      "n_questions": 35,
+      "acc_base_pct": 2.9,
+      "acc_method_pct": 2.9,
+      "delta_pp": 0.0,
+      "ci": [
+       -8.6,
+       8.6
+      ],
+      "fixed": 1,
+      "broken": 1,
+      "net_corrected": 0,
+      "mcnemar_p": 1.0,
+      "category": "Inconclusive",
+      "method_cost_usd": 0.0462,
+      "cost_per_net_correction_usd": null
+     },
+     "Llama-4-Scout": {
+      "n": 35,
+      "n_questions": 35,
+      "acc_base_pct": 5.7,
+      "acc_method_pct": 5.7,
+      "delta_pp": 0.0,
+      "ci": [
+       -11.4,
+       11.4
+      ],
+      "fixed": 2,
+      "broken": 2,
+      "net_corrected": 0,
+      "mcnemar_p": 1.0,
+      "category": "Inconclusive",
+      "method_cost_usd": 0.0075,
+      "cost_per_net_correction_usd": null
+     },
+     "R1": {
+      "n": 35,
+      "n_questions": 35,
+      "acc_base_pct": 5.7,
+      "acc_method_pct": 0.0,
+      "delta_pp": -5.7,
+      "ci": [
+       -14.3,
+       0.0
+      ],
+      "fixed": 0,
+      "broken": 2,
+      "net_corrected": -2,
+      "mcnemar_p": 0.5,
+      "category": "Negative but inconclusive",
+      "method_cost_usd": 0.2897,
+      "cost_per_net_correction_usd": null
+     }
+    },
+    "by_dataset": {
+     "ANB": {
+      "n": 45,
+      "n_questions": 15,
+      "acc_base_pct": 4.4,
+      "acc_method_pct": 4.4,
+      "delta_pp": 0.0,
+      "ci": [
+       -8.9,
+       8.9
+      ],
+      "fixed": 2,
+      "broken": 2,
+      "net_corrected": 0,
+      "mcnemar_p": 1.0,
+      "category": "Inconclusive",
+      "method_cost_usd": 0.1761,
+      "cost_per_net_correction_usd": null
+     },
+     "ARN": {
+      "n": 15,
+      "n_questions": 5,
+      "acc_base_pct": 13.3,
+      "acc_method_pct": 0.0,
+      "delta_pp": -13.3,
+      "ci": [
+       -40.0,
+       0.0
+      ],
+      "fixed": 0,
+      "broken": 2,
+      "net_corrected": -2,
+      "mcnemar_p": 0.5,
+      "category": "Negative but inconclusive",
+      "method_cost_usd": 0.0784,
+      "cost_per_net_correction_usd": null
+     },
+     "BB": {
+      "n": 9,
+      "n_questions": 3,
+      "acc_base_pct": 0.0,
+      "acc_method_pct": 0.0,
+      "delta_pp": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "fixed": 0,
+      "broken": 0,
+      "net_corrected": 0,
+      "mcnemar_p": 1.0,
+      "category": "Inconclusive",
+      "method_cost_usd": 0.009,
+      "cost_per_net_correction_usd": null
+     },
+     "MOR": {
+      "n": 36,
+      "n_questions": 12,
+      "acc_base_pct": 2.8,
+      "acc_method_pct": 2.8,
+      "delta_pp": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "fixed": 1,
+      "broken": 1,
+      "net_corrected": 0,
+      "mcnemar_p": 1.0,
+      "category": "Inconclusive",
+      "method_cost_usd": 0.08,
+      "cost_per_net_correction_usd": null
+     }
+    },
+    "by_stratum": {},
+    "by_d25_route": {}
+   },
+   "D21": {
+    "all": {
+     "n": 105,
+     "n_questions": 35,
+     "acc_base_pct": 4.8,
+     "acc_method_pct": 2.9,
+     "delta_pp": -1.9,
+     "ci": [
+      -7.6,
+      2.9
+     ],
+     "fixed": 2,
+     "broken": 4,
+     "net_corrected": -2,
+     "mcnemar_p": 0.6875,
+     "category": "Negative but inconclusive",
+     "method_cost_usd": 0.346,
+     "cost_per_net_correction_usd": null,
+     "mcnemar_p_holm": 1.0
+    },
+    "applied": {
+     "n": 51,
+     "n_questions": 17,
+     "acc_base_pct": 2.0,
+     "acc_method_pct": 3.9,
+     "delta_pp": 2.0,
+     "ci": [
+      -3.9,
+      7.8
+     ],
+     "fixed": 2,
+     "broken": 1,
+     "net_corrected": 1,
+     "mcnemar_p": 1.0,
+     "category": "Positive but inconclusive",
+     "method_cost_usd": 0.1533,
+     "cost_per_net_correction_usd": 0.1533
+    },
+    "fallback": {
+     "n": 54,
+     "n_questions": 18,
+     "acc_base_pct": 7.4,
+     "acc_method_pct": 1.9,
+     "delta_pp": -5.6,
+     "ci": [
+      -14.8,
+      0.0
+     ],
+     "fixed": 0,
+     "broken": 3,
+     "net_corrected": -3,
+     "mcnemar_p": 0.25,
+     "category": "Negative but inconclusive",
+     "method_cost_usd": 0.1927,
+     "cost_per_net_correction_usd": null
+    },
+    "fallback_calls": 54,
+    "fallback_questions": 18,
+    "same_answer_as_b00_pct": 89.5,
+    "by_model": {
+     "GPT-5.2": {
+      "n": 35,
+      "n_questions": 35,
+      "acc_base_pct": 2.9,
+      "acc_method_pct": 0.0,
+      "delta_pp": -2.9,
+      "ci": [
+       -8.6,
+       0.0
+      ],
+      "fixed": 0,
+      "broken": 1,
+      "net_corrected": -1,
+      "mcnemar_p": 1.0,
+      "category": "Negative but inconclusive",
+      "method_cost_usd": 0.0455,
+      "cost_per_net_correction_usd": null
+     },
+     "Llama-4-Scout": {
+      "n": 35,
+      "n_questions": 35,
+      "acc_base_pct": 5.7,
+      "acc_method_pct": 8.6,
+      "delta_pp": 2.9,
+      "ci": [
+       -5.7,
+       11.4
+      ],
+      "fixed": 2,
+      "broken": 1,
+      "net_corrected": 1,
+      "mcnemar_p": 1.0,
+      "category": "Positive but inconclusive",
+      "method_cost_usd": 0.0075,
+      "cost_per_net_correction_usd": 0.0075
+     },
+     "R1": {
+      "n": 35,
+      "n_questions": 35,
+      "acc_base_pct": 5.7,
+      "acc_method_pct": 0.0,
+      "delta_pp": -5.7,
+      "ci": [
+       -14.3,
+       0.0
+      ],
+      "fixed": 0,
+      "broken": 2,
+      "net_corrected": -2,
+      "mcnemar_p": 0.5,
+      "category": "Negative but inconclusive",
+      "method_cost_usd": 0.293,
+      "cost_per_net_correction_usd": null
+     }
+    },
+    "by_dataset": {
+     "ANB": {
+      "n": 45,
+      "n_questions": 15,
+      "acc_base_pct": 4.4,
+      "acc_method_pct": 6.7,
+      "delta_pp": 2.2,
+      "ci": [
+       -4.4,
+       8.9
+      ],
+      "fixed": 2,
+      "broken": 1,
+      "net_corrected": 1,
+      "mcnemar_p": 1.0,
+      "category": "Positive but inconclusive",
+      "method_cost_usd": 0.195,
+      "cost_per_net_correction_usd": 0.195
+     },
+     "ARN": {
+      "n": 15,
+      "n_questions": 5,
+      "acc_base_pct": 13.3,
+      "acc_method_pct": 0.0,
+      "delta_pp": -13.3,
+      "ci": [
+       -40.0,
+       0.0
+      ],
+      "fixed": 0,
+      "broken": 2,
+      "net_corrected": -2,
+      "mcnemar_p": 0.5,
+      "category": "Negative but inconclusive",
+      "method_cost_usd": 0.0751,
+      "cost_per_net_correction_usd": null
+     },
+     "BB": {
+      "n": 9,
+      "n_questions": 3,
+      "acc_base_pct": 0.0,
+      "acc_method_pct": 0.0,
+      "delta_pp": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "fixed": 0,
+      "broken": 0,
+      "net_corrected": 0,
+      "mcnemar_p": 1.0,
+      "category": "Inconclusive",
+      "method_cost_usd": 0.008,
+      "cost_per_net_correction_usd": null
+     },
+     "MOR": {
+      "n": 36,
+      "n_questions": 12,
+      "acc_base_pct": 2.8,
+      "acc_method_pct": 0.0,
+      "delta_pp": -2.8,
+      "ci": [
+       -8.3,
+       0.0
+      ],
+      "fixed": 0,
+      "broken": 1,
+      "net_corrected": -1,
+      "mcnemar_p": 1.0,
+      "category": "Negative but inconclusive",
+      "method_cost_usd": 0.0678,
+      "cost_per_net_correction_usd": null
+     }
+    },
+    "by_stratum": {},
+    "by_d25_route": {}
+   },
+   "D22": {
+    "all": {
+     "n": 105,
+     "n_questions": 35,
+     "acc_base_pct": 4.8,
+     "acc_method_pct": 2.9,
+     "delta_pp": -1.9,
+     "ci": [
+      -7.6,
+      2.9
+     ],
+     "fixed": 2,
+     "broken": 4,
+     "net_corrected": -2,
+     "mcnemar_p": 0.6875,
+     "category": "Negative but inconclusive",
+     "method_cost_usd": 0.3462,
+     "cost_per_net_correction_usd": null,
+     "mcnemar_p_holm": 1.0
+    },
+    "applied": {
+     "n": 48,
+     "n_questions": 16,
+     "acc_base_pct": 6.2,
+     "acc_method_pct": 4.2,
+     "delta_pp": -2.1,
+     "ci": [
+      -14.6,
+      8.3
+     ],
+     "fixed": 2,
+     "broken": 3,
+     "net_corrected": -1,
+     "mcnemar_p": 1.0,
+     "category": "Negative but inconclusive",
+     "method_cost_usd": 0.1808,
+     "cost_per_net_correction_usd": null
+    },
+    "fallback": {
+     "n": 57,
+     "n_questions": 19,
+     "acc_base_pct": 3.5,
+     "acc_method_pct": 1.8,
+     "delta_pp": -1.8,
+     "ci": [
+      -5.3,
+      0.0
+     ],
+     "fixed": 0,
+     "broken": 1,
+     "net_corrected": -1,
+     "mcnemar_p": 1.0,
+     "category": "Negative but inconclusive",
+     "method_cost_usd": 0.1654,
+     "cost_per_net_correction_usd": null
+    },
+    "fallback_calls": 57,
+    "fallback_questions": 19,
+    "same_answer_as_b00_pct": 89.5,
+    "by_model": {
+     "GPT-5.2": {
+      "n": 35,
+      "n_questions": 35,
+      "acc_base_pct": 2.9,
+      "acc_method_pct": 2.9,
+      "delta_pp": 0.0,
+      "ci": [
+       -8.6,
+       8.6
+      ],
+      "fixed": 1,
+      "broken": 1,
+      "net_corrected": 0,
+      "mcnemar_p": 1.0,
+      "category": "Inconclusive",
+      "method_cost_usd": 0.0453,
+      "cost_per_net_correction_usd": null
+     },
+     "Llama-4-Scout": {
+      "n": 35,
+      "n_questions": 35,
+      "acc_base_pct": 5.7,
+      "acc_method_pct": 2.9,
+      "delta_pp": -2.9,
+      "ci": [
+       -11.4,
+       5.7
+      ],
+      "fixed": 1,
+      "broken": 2,
+      "net_corrected": -1,
+      "mcnemar_p": 1.0,
+      "category": "Negative but inconclusive",
+      "method_cost_usd": 0.0075,
+      "cost_per_net_correction_usd": null
+     },
+     "R1": {
+      "n": 35,
+      "n_questions": 35,
+      "acc_base_pct": 5.7,
+      "acc_method_pct": 2.9,
+      "delta_pp": -2.9,
+      "ci": [
+       -8.6,
+       0.0
+      ],
+      "fixed": 0,
+      "broken": 1,
+      "net_corrected": -1,
+      "mcnemar_p": 1.0,
+      "category": "Negative but inconclusive",
+      "method_cost_usd": 0.2934,
+      "cost_per_net_correction_usd": null
+     }
+    },
+    "by_dataset": {
+     "ANB": {
+      "n": 45,
+      "n_questions": 15,
+      "acc_base_pct": 4.4,
+      "acc_method_pct": 2.2,
+      "delta_pp": -2.2,
+      "ci": [
+       -8.9,
+       4.4
+      ],
+      "fixed": 1,
+      "broken": 2,
+      "net_corrected": -1,
+      "mcnemar_p": 1.0,
+      "category": "Negative but inconclusive",
+      "method_cost_usd": 0.1933,
+      "cost_per_net_correction_usd": null
+     },
+     "ARN": {
+      "n": 15,
+      "n_questions": 5,
+      "acc_base_pct": 13.3,
+      "acc_method_pct": 0.0,
+      "delta_pp": -13.3,
+      "ci": [
+       -40.0,
+       0.0
+      ],
+      "fixed": 0,
+      "broken": 2,
+      "net_corrected": -2,
+      "mcnemar_p": 0.5,
+      "category": "Negative but inconclusive",
+      "method_cost_usd": 0.0766,
+      "cost_per_net_correction_usd": null
+     },
+     "BB": {
+      "n": 9,
+      "n_questions": 3,
+      "acc_base_pct": 0.0,
+      "acc_method_pct": 0.0,
+      "delta_pp": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "fixed": 0,
+      "broken": 0,
+      "net_corrected": 0,
+      "mcnemar_p": 1.0,
+      "category": "Inconclusive",
+      "method_cost_usd": 0.0093,
+      "cost_per_net_correction_usd": null
+     },
+     "MOR": {
+      "n": 36,
+      "n_questions": 12,
+      "acc_base_pct": 2.8,
+      "acc_method_pct": 5.6,
+      "delta_pp": 2.8,
+      "ci": [
+       0.0,
+       8.3
+      ],
+      "fixed": 1,
+      "broken": 0,
+      "net_corrected": 1,
+      "mcnemar_p": 1.0,
+      "category": "Positive but inconclusive",
+      "method_cost_usd": 0.0671,
+      "cost_per_net_correction_usd": 0.0671
+     }
+    },
+    "by_stratum": {},
+    "by_d25_route": {}
+   },
+   "D24": {
+    "all": {
+     "n": 105,
+     "n_questions": 35,
+     "acc_base_pct": 4.8,
+     "acc_method_pct": 5.7,
+     "delta_pp": 1.0,
+     "ci": [
+      -5.7,
+      6.7
+     ],
+     "fixed": 4,
+     "broken": 3,
+     "net_corrected": 1,
+     "mcnemar_p": 1.0,
+     "category": "Positive but inconclusive",
+     "method_cost_usd": 0.356,
+     "cost_per_net_correction_usd": 0.356,
+     "mcnemar_p_holm": 1.0
+    },
+    "applied": {
+     "n": 105,
+     "n_questions": 35,
+     "acc_base_pct": 4.8,
+     "acc_method_pct": 5.7,
+     "delta_pp": 1.0,
+     "ci": [
+      -5.7,
+      6.7
+     ],
+     "fixed": 4,
+     "broken": 3,
+     "net_corrected": 1,
+     "mcnemar_p": 1.0,
+     "category": "Positive but inconclusive",
+     "method_cost_usd": 0.356,
+     "cost_per_net_correction_usd": 0.356
+    },
+    "fallback": null,
+    "fallback_calls": 0,
+    "fallback_questions": 0,
+    "same_answer_as_b00_pct": 83.8,
+    "by_model": {
+     "GPT-5.2": {
+      "n": 35,
+      "n_questions": 35,
+      "acc_base_pct": 2.9,
+      "acc_method_pct": 5.7,
+      "delta_pp": 2.9,
+      "ci": [
+       0.0,
+       8.6
+      ],
+      "fixed": 1,
+      "broken": 0,
+      "net_corrected": 1,
+      "mcnemar_p": 1.0,
+      "category": "Positive but inconclusive",
+      "method_cost_usd": 0.0482,
+      "cost_per_net_correction_usd": 0.0482
+     },
+     "Llama-4-Scout": {
+      "n": 35,
+      "n_questions": 35,
+      "acc_base_pct": 5.7,
+      "acc_method_pct": 5.7,
+      "delta_pp": 0.0,
+      "ci": [
+       -11.4,
+       11.4
+      ],
+      "fixed": 2,
+      "broken": 2,
+      "net_corrected": 0,
+      "mcnemar_p": 1.0,
+      "category": "Inconclusive",
+      "method_cost_usd": 0.0079,
+      "cost_per_net_correction_usd": null
+     },
+     "R1": {
+      "n": 35,
+      "n_questions": 35,
+      "acc_base_pct": 5.7,
+      "acc_method_pct": 5.7,
+      "delta_pp": 0.0,
+      "ci": [
+       -8.6,
+       8.6
+      ],
+      "fixed": 1,
+      "broken": 1,
+      "net_corrected": 0,
+      "mcnemar_p": 1.0,
+      "category": "Inconclusive",
+      "method_cost_usd": 0.2998,
+      "cost_per_net_correction_usd": null
+     }
+    },
+    "by_dataset": {
+     "ANB": {
+      "n": 45,
+      "n_questions": 15,
+      "acc_base_pct": 4.4,
+      "acc_method_pct": 8.9,
+      "delta_pp": 4.4,
+      "ci": [
+       -4.4,
+       15.6
+      ],
+      "fixed": 3,
+      "broken": 1,
+      "net_corrected": 2,
+      "mcnemar_p": 0.625,
+      "category": "Positive but inconclusive",
+      "method_cost_usd": 0.2061,
+      "cost_per_net_correction_usd": 0.103
+     },
+     "ARN": {
+      "n": 15,
+      "n_questions": 5,
+      "acc_base_pct": 13.3,
+      "acc_method_pct": 0.0,
+      "delta_pp": -13.3,
+      "ci": [
+       -40.0,
+       0.0
+      ],
+      "fixed": 0,
+      "broken": 2,
+      "net_corrected": -2,
+      "mcnemar_p": 0.5,
+      "category": "Negative but inconclusive",
+      "method_cost_usd": 0.0788,
+      "cost_per_net_correction_usd": null
+     },
+     "BB": {
+      "n": 9,
+      "n_questions": 3,
+      "acc_base_pct": 0.0,
+      "acc_method_pct": 0.0,
+      "delta_pp": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "fixed": 0,
+      "broken": 0,
+      "net_corrected": 0,
+      "mcnemar_p": 1.0,
+      "category": "Inconclusive",
+      "method_cost_usd": 0.0092,
+      "cost_per_net_correction_usd": null
+     },
+     "MOR": {
+      "n": 36,
+      "n_questions": 12,
+      "acc_base_pct": 2.8,
+      "acc_method_pct": 5.6,
+      "delta_pp": 2.8,
+      "ci": [
+       0.0,
+       8.3
+      ],
+      "fixed": 1,
+      "broken": 0,
+      "net_corrected": 1,
+      "mcnemar_p": 1.0,
+      "category": "Positive but inconclusive",
+      "method_cost_usd": 0.0619,
+      "cost_per_net_correction_usd": 0.0619
+     }
+    },
+    "by_stratum": {},
+    "by_d25_route": {}
+   }
+  },
+  "noise_same_prompt_concurrent": {
+   "n_pairs": 240,
+   "n_questions": 30,
+   "flip_rate_pct": 6.7,
+   "flip_ci": [
+    2.9,
+    11.5
+   ],
+   "correct_to_incorrect": 6,
+   "incorrect_to_correct": 1,
+   "incorrect_to_different_incorrect": 9,
+   "acc_a_pct": 4.2,
+   "acc_b_pct": 2.1,
+   "acc_diff_pp": -2.1,
+   "acc_diff_ci": [
+    -5.6,
+    0.4
+   ],
+   "mcnemar_p": 0.125,
+   "net_flip_share_pct": 31.2
+  },
+  "noise_b00_old_vs_new": {
+   "n_pairs": 93,
+   "n_questions": 31,
+   "flip_rate_pct": 6.5,
+   "flip_ci": [
+    2.2,
+    11.8
+   ],
+   "correct_to_incorrect": 1,
+   "incorrect_to_correct": 1,
+   "incorrect_to_different_incorrect": 4,
+   "acc_a_pct": 4.3,
+   "acc_b_pct": 4.3,
+   "acc_diff_pp": 0.0,
+   "acc_diff_ci": [
+    -3.2,
+    3.2
+   ],
+   "mcnemar_p": 1.0,
+   "net_flip_share_pct": 0.0
+  },
+  "vs_historical_b00": {
+   "D25": {
+    "n": 93,
+    "n_questions": 31,
+    "acc_base_pct": 4.3,
+    "acc_method_pct": 5.4,
+    "delta_pp": 1.1,
+    "ci": [
+     -5.4,
+     8.6
+    ],
+    "fixed": 5,
+    "broken": 4,
+    "net_corrected": 1,
+    "mcnemar_p": 1.0,
+    "category": "Positive but inconclusive",
+    "method_cost_usd": 0.2901,
+    "cost_per_net_correction_usd": 0.2901
+   },
+   "D18": {
+    "n": 93,
+    "n_questions": 31,
+    "acc_base_pct": 4.3,
+    "acc_method_pct": 4.3,
+    "delta_pp": 0.0,
+    "ci": [
+     -3.2,
+     3.2
+    ],
+    "fixed": 1,
+    "broken": 1,
+    "net_corrected": 0,
+    "mcnemar_p": 1.0,
+    "category": "Inconclusive",
+    "method_cost_usd": 0.2709,
+    "cost_per_net_correction_usd": null
+   },
+   "D19": {
+    "n": 93,
+    "n_questions": 31,
+    "acc_base_pct": 4.3,
+    "acc_method_pct": 3.2,
+    "delta_pp": -1.1,
+    "ci": [
+     -5.4,
+     3.2
+    ],
+    "fixed": 3,
+    "broken": 4,
+    "net_corrected": -1,
+    "mcnemar_p": 1.0,
+    "category": "Negative but inconclusive",
+    "method_cost_usd": 0.29,
+    "cost_per_net_correction_usd": null
+   },
+   "D21": {
+    "n": 93,
+    "n_questions": 31,
+    "acc_base_pct": 4.3,
+    "acc_method_pct": 3.2,
+    "delta_pp": -1.1,
+    "ci": [
+     -5.4,
+     3.2
+    ],
+    "fixed": 2,
+    "broken": 3,
+    "net_corrected": -1,
+    "mcnemar_p": 1.0,
+    "category": "Negative but inconclusive",
+    "method_cost_usd": 0.3122,
+    "cost_per_net_correction_usd": null
+   },
+   "D22": {
+    "n": 93,
+    "n_questions": 31,
+    "acc_base_pct": 4.3,
+    "acc_method_pct": 3.2,
+    "delta_pp": -1.1,
+    "ci": [
+     -5.4,
+     3.2
+    ],
+    "fixed": 2,
+    "broken": 3,
+    "net_corrected": -1,
+    "mcnemar_p": 1.0,
+    "category": "Negative but inconclusive",
+    "method_cost_usd": 0.3083,
+    "cost_per_net_correction_usd": null
+   },
+   "D24": {
+    "n": 93,
+    "n_questions": 31,
+    "acc_base_pct": 4.3,
+    "acc_method_pct": 5.4,
+    "delta_pp": 1.1,
+    "ci": [
+     -5.4,
+     7.5
+    ],
+    "fixed": 4,
+    "broken": 3,
+    "net_corrected": 1,
+    "mcnemar_p": 1.0,
+    "category": "Positive but inconclusive",
+    "method_cost_usd": 0.3107,
+    "cost_per_net_correction_usd": 0.3107
+   }
+  },
+  "unsolved_questions": {
+   "B00": 31,
+   "D25": 31,
+   "D18": 30,
+   "D19": 32,
+   "D21": 32,
+   "D22": 32,
+   "D24": 30
+  }
+ },
+ "G2": {
+  "experiment_id": "PG2-20261219-002951",
+  "family": "G2",
+  "repeat_id": 0,
+  "n_questions": 43,
+  "calls": 516,
+  "api_errors": 0,
+  "invalid_answers": {},
+  "cost_usd": 1.7187,
+  "methods": {
+   "D25": {
+    "all": {
+     "n": 129,
+     "n_questions": 43,
+     "acc_base_pct": 58.9,
+     "acc_method_pct": 58.1,
+     "delta_pp": -0.8,
+     "ci": [
+      -5.4,
+      4.7
+     ],
+     "fixed": 6,
+     "broken": 7,
+     "net_corrected": -1,
+     "mcnemar_p": 1.0,
+     "category": "Negative but inconclusive",
+     "method_cost_usd": 0.4615,
+     "cost_per_net_correction_usd": null,
+     "mcnemar_p_holm": 1.0
+    },
+    "applied": {
+     "n": 102,
+     "n_questions": 34,
+     "acc_base_pct": 58.8,
+     "acc_method_pct": 56.9,
+     "delta_pp": -2.0,
+     "ci": [
+      -6.9,
+      2.9
+     ],
+     "fixed": 3,
+     "broken": 5,
+     "net_corrected": -2,
+     "mcnemar_p": 0.7265625,
+     "category": "Negative but inconclusive",
+     "method_cost_usd": 0.3793,
+     "cost_per_net_correction_usd": null
+    },
+    "fallback": {
+     "n": 27,
+     "n_questions": 9,
+     "acc_base_pct": 59.3,
+     "acc_method_pct": 63.0,
+     "delta_pp": 3.7,
+     "ci": [
+      -11.1,
+      18.5
+     ],
+     "fixed": 3,
+     "broken": 2,
+     "net_corrected": 1,
+     "mcnemar_p": 1.0,
+     "category": "Positive but inconclusive",
+     "method_cost_usd": 0.0822,
+     "cost_per_net_correction_usd": 0.0822
+    },
+    "fallback_calls": 27,
+    "fallback_questions": 9,
+    "same_answer_as_b00_pct": 87.6,
+    "by_model": {
+     "GPT-5.2": {
+      "n": 43,
+      "n_questions": 43,
+      "acc_base_pct": 69.8,
+      "acc_method_pct": 65.1,
+      "delta_pp": -4.7,
+      "ci": [
+       -14.0,
+       4.7
+      ],
+      "fixed": 1,
+      "broken": 3,
+      "net_corrected": -2,
+      "mcnemar_p": 0.625,
+      "category": "Negative but inconclusive",
+      "method_cost_usd": 0.0498,
+      "cost_per_net_correction_usd": null
+     },
+     "Llama-4-Scout": {
+      "n": 43,
+      "n_questions": 43,
+      "acc_base_pct": 53.5,
+      "acc_method_pct": 55.8,
+      "delta_pp": 2.3,
+      "ci": [
+       -4.7,
+       9.3
+      ],
+      "fixed": 2,
+      "broken": 1,
+      "net_corrected": 1,
+      "mcnemar_p": 1.0,
+      "category": "Positive but inconclusive",
+      "method_cost_usd": 0.0088,
+      "cost_per_net_correction_usd": 0.0088
+     },
+     "R1": {
+      "n": 43,
+      "n_questions": 43,
+      "acc_base_pct": 53.5,
+      "acc_method_pct": 53.5,
+      "delta_pp": 0.0,
+      "ci": [
+       -11.6,
+       11.6
+      ],
+      "fixed": 3,
+      "broken": 3,
+      "net_corrected": 0,
+      "mcnemar_p": 1.0,
+      "category": "Inconclusive",
+      "method_cost_usd": 0.4029,
+      "cost_per_net_correction_usd": null
+     }
+    },
+    "by_dataset": {
+     "ANB": {
+      "n": 36,
+      "n_questions": 12,
+      "acc_base_pct": 52.8,
+      "acc_method_pct": 52.8,
+      "delta_pp": 0.0,
+      "ci": [
+       -11.1,
+       11.1
+      ],
+      "fixed": 2,
+      "broken": 2,
+      "net_corrected": 0,
+      "mcnemar_p": 1.0,
+      "category": "Inconclusive",
+      "method_cost_usd": 0.2233,
+      "cost_per_net_correction_usd": null
+     },
+     "ARN": {
+      "n": 36,
+      "n_questions": 12,
+      "acc_base_pct": 52.8,
+      "acc_method_pct": 50.0,
+      "delta_pp": -2.8,
+      "ci": [
+       -11.1,
+       5.6
+      ],
+      "fixed": 1,
+      "broken": 2,
+      "net_corrected": -1,
+      "mcnemar_p": 1.0,
+      "category": "Negative but inconclusive",
+      "method_cost_usd": 0.1535,
+      "cost_per_net_correction_usd": null
+     },
+     "BB": {
+      "n": 27,
+      "n_questions": 9,
+      "acc_base_pct": 77.8,
+      "acc_method_pct": 77.8,
+      "delta_pp": 0.0,
+      "ci": [
+       -11.1,
+       11.1
+      ],
+      "fixed": 1,
+      "broken": 1,
+      "net_corrected": 0,
+      "mcnemar_p": 1.0,
+      "category": "Inconclusive",
+      "method_cost_usd": 0.032,
+      "cost_per_net_correction_usd": null
+     },
+     "MOR": {
+      "n": 30,
+      "n_questions": 10,
+      "acc_base_pct": 56.7,
+      "acc_method_pct": 56.7,
+      "delta_pp": 0.0,
+      "ci": [
+       -10.0,
+       10.0
+      ],
+      "fixed": 2,
+      "broken": 2,
+      "net_corrected": 0,
+      "mcnemar_p": 1.0,
+      "category": "Inconclusive",
+      "method_cost_usd": 0.0527,
+      "cost_per_net_correction_usd": null
+     }
+    },
+    "by_stratum": {
+     "easy": {
+      "n": 48,
+      "n_questions": 16,
+      "acc_base_pct": 93.8,
+      "acc_method_pct": 95.8,
+      "delta_pp": 2.1,
+      "ci": [
+       0.0,
+       6.2
+      ],
+      "fixed": 1,
+      "broken": 0,
+      "net_corrected": 1,
+      "mcnemar_p": 1.0,
+      "category": "Positive but inconclusive",
+      "method_cost_usd": 0.101,
+      "cost_per_net_correction_usd": 0.101
+     },
+     "hard": {
+      "n": 33,
+      "n_questions": 11,
+      "acc_base_pct": 18.2,
+      "acc_method_pct": 21.2,
+      "delta_pp": 3.0,
+      "ci": [
+       -9.1,
+       15.2
+      ],
+      "fixed": 3,
+      "broken": 2,
+      "net_corrected": 1,
+      "mcnemar_p": 1.0,
+      "category": "Positive but inconclusive",
+      "method_cost_usd": 0.1524,
+      "cost_per_net_correction_usd": 0.1524
+     },
+     "medium": {
+      "n": 48,
+      "n_questions": 16,
+      "acc_base_pct": 52.1,
+      "acc_method_pct": 45.8,
+      "delta_pp": -6.2,
+      "ci": [
+       -14.6,
+       2.1
+      ],
+      "fixed": 2,
+      "broken": 5,
+      "net_corrected": -3,
+      "mcnemar_p": 0.453125,
+      "category": "Negative but inconclusive",
+      "method_cost_usd": 0.2081,
+      "cost_per_net_correction_usd": null
+     }
+    },
+    "by_d25_route": {
+     "B00": {
+      "n": 27,
+      "n_questions": 9,
+      "acc_base_pct": 59.3,
+      "acc_method_pct": 63.0,
+      "delta_pp": 3.7,
+      "ci": [
+       -11.1,
+       18.5
+      ],
+      "fixed": 3,
+      "broken": 2,
+      "net_corrected": 1,
+      "mcnemar_p": 1.0,
+      "category": "Positive but inconclusive",
+      "method_cost_usd": 0.0822,
+      "cost_per_net_correction_usd": 0.0822
+     },
+     "D18": {
+      "n": 15,
+      "n_questions": 5,
+      "acc_base_pct": 66.7,
+      "acc_method_pct": 73.3,
+      "delta_pp": 6.7,
+      "ci": [
+       0.0,
+       20.0
+      ],
+      "fixed": 1,
+      "broken": 0,
+      "net_corrected": 1,
+      "mcnemar_p": 1.0,
+      "category": "Positive but inconclusive",
+      "method_cost_usd": 0.069,
+      "cost_per_net_correction_usd": 0.069
+     },
+     "D19": {
+      "n": 60,
+      "n_questions": 20,
+      "acc_base_pct": 56.7,
+      "acc_method_pct": 55.0,
+      "delta_pp": -1.7,
+      "ci": [
+       -6.7,
+       3.3
+      ],
+      "fixed": 2,
+      "broken": 3,
+      "net_corrected": -1,
+      "mcnemar_p": 1.0,
+      "category": "Negative but inconclusive",
+      "method_cost_usd": 0.2167,
+      "cost_per_net_correction_usd": null
+     },
+     "D20": {
+      "n": 15,
+      "n_questions": 5,
+      "acc_base_pct": 53.3,
+      "acc_method_pct": 46.7,
+      "delta_pp": -6.7,
+      "ci": [
+       -20.0,
+       0.0
+      ],
+      "fixed": 0,
+      "broken": 1,
+      "net_corrected": -1,
+      "mcnemar_p": 1.0,
+      "category": "Negative but inconclusive",
+      "method_cost_usd": 0.0497,
+      "cost_per_net_correction_usd": null
+     },
+     "D21": {
+      "n": 3,
+      "n_questions": 1,
+      "acc_base_pct": 0.0,
+      "acc_method_pct": 0.0,
+      "delta_pp": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "fixed": 0,
+      "broken": 0,
+      "net_corrected": 0,
+      "mcnemar_p": 1.0,
+      "category": "Inconclusive",
+      "method_cost_usd": 0.0212,
+      "cost_per_net_correction_usd": null
+     },
+     "D22": {
+      "n": 9,
+      "n_questions": 3,
+      "acc_base_pct": 88.9,
+      "acc_method_pct": 77.8,
+      "delta_pp": -11.1,
+      "ci": [
+       -33.3,
+       0.0
+      ],
+      "fixed": 0,
+      "broken": 1,
+      "net_corrected": -1,
+      "mcnemar_p": 1.0,
+      "category": "Negative but inconclusive",
+      "method_cost_usd": 0.0228,
+      "cost_per_net_correction_usd": null
+     }
+    }
+   },
+   "D18": {
+    "all": {
+     "n": 129,
+     "n_questions": 43,
+     "acc_base_pct": 58.9,
+     "acc_method_pct": 58.9,
+     "delta_pp": 0.0,
+     "ci": [
+      -4.7,
+      4.7
+     ],
+     "fixed": 6,
+     "broken": 6,
+     "net_corrected": 0,
+     "mcnemar_p": 1.0,
+     "category": "Inconclusive",
+     "method_cost_usd": 0.4234,
+     "cost_per_net_correction_usd": null,
+     "mcnemar_p_holm": 1.0
+    },
+    "applied": {
+     "n": 78,
+     "n_questions": 26,
+     "acc_base_pct": 52.6,
+     "acc_method_pct": 52.6,
+     "delta_pp": 0.0,
+     "ci": [
+      -5.1,
+      5.1
+     ],
+     "fixed": 3,
+     "broken": 3,
+     "net_corrected": 0,
+     "mcnemar_p": 1.0,
+     "category": "Inconclusive",
+     "method_cost_usd": 0.3222,
+     "cost_per_net_correction_usd": null
+    },
+    "fallback": {
+     "n": 51,
+     "n_questions": 17,
+     "acc_base_pct": 68.6,
+     "acc_method_pct": 68.6,
+     "delta_pp": 0.0,
+     "ci": [
+      -9.8,
+      9.8
+     ],
+     "fixed": 3,
+     "broken": 3,
+     "net_corrected": 0,
+     "mcnemar_p": 1.0,
+     "category": "Inconclusive",
+     "method_cost_usd": 0.1013,
+     "cost_per_net_correction_usd": null
+    },
+    "fallback_calls": 51,
+    "fallback_questions": 17,
+    "same_answer_as_b00_pct": 86.8,
+    "by_model": {
+     "GPT-5.2": {
+      "n": 43,
+      "n_questions": 43,
+      "acc_base_pct": 69.8,
+      "acc_method_pct": 72.1,
+      "delta_pp": 2.3,
+      "ci": [
+       -4.7,
+       11.6
+      ],
+      "fixed": 2,
+      "broken": 1,
+      "net_corrected": 1,
+      "mcnemar_p": 1.0,
+      "category": "Positive but inconclusive",
+      "method_cost_usd": 0.0448,
+      "cost_per_net_correction_usd": 0.0448
+     },
+     "Llama-4-Scout": {
+      "n": 43,
+      "n_questions": 43,
+      "acc_base_pct": 53.5,
+      "acc_method_pct": 48.8,
+      "delta_pp": -4.7,
+      "ci": [
+       -11.6,
+       0.0
+      ],
+      "fixed": 0,
+      "broken": 2,
+      "net_corrected": -2,
+      "mcnemar_p": 0.5,
+      "category": "Negative but inconclusive",
+      "method_cost_usd": 0.0085,
+      "cost_per_net_correction_usd": null
+     },
+     "R1": {
+      "n": 43,
+      "n_questions": 43,
+      "acc_base_pct": 53.5,
+      "acc_method_pct": 55.8,
+      "delta_pp": 2.3,
+      "ci": [
+       -9.3,
+       14.0
+      ],
+      "fixed": 4,
+      "broken": 3,
+      "net_corrected": 1,
+      "mcnemar_p": 1.0,
+      "category": "Positive but inconclusive",
+      "method_cost_usd": 0.3701,
+      "cost_per_net_correction_usd": 0.3701
+     }
+    },
+    "by_dataset": {
+     "ANB": {
+      "n": 36,
+      "n_questions": 12,
+      "acc_base_pct": 52.8,
+      "acc_method_pct": 52.8,
+      "delta_pp": 0.0,
+      "ci": [
+       -8.3,
+       8.3
+      ],
+      "fixed": 1,
+      "broken": 1,
+      "net_corrected": 0,
+      "mcnemar_p": 1.0,
+      "category": "Inconclusive",
+      "method_cost_usd": 0.1979,
+      "cost_per_net_correction_usd": null
+     },
+     "ARN": {
+      "n": 36,
+      "n_questions": 12,
+      "acc_base_pct": 52.8,
+      "acc_method_pct": 55.6,
+      "delta_pp": 2.8,
+      "ci": [
+       -5.6,
+       11.1
+      ],
+      "fixed": 3,
+      "broken": 2,
+      "net_corrected": 1,
+      "mcnemar_p": 1.0,
+      "category": "Positive but inconclusive",
+      "method_cost_usd": 0.1192,
+      "cost_per_net_correction_usd": 0.1192
+     },
+     "BB": {
+      "n": 27,
+      "n_questions": 9,
+      "acc_base_pct": 77.8,
+      "acc_method_pct": 77.8,
+      "delta_pp": 0.0,
+      "ci": [
+       -11.1,
+       11.1
+      ],
+      "fixed": 1,
+      "broken": 1,
+      "net_corrected": 0,
+      "mcnemar_p": 1.0,
+      "category": "Inconclusive",
+      "method_cost_usd": 0.0368,
+      "cost_per_net_correction_usd": null
+     },
+     "MOR": {
+      "n": 30,
+      "n_questions": 10,
+      "acc_base_pct": 56.7,
+      "acc_method_pct": 53.3,
+      "delta_pp": -3.3,
+      "ci": [
+       -13.3,
+       6.7
+      ],
+      "fixed": 1,
+      "broken": 2,
+      "net_corrected": -1,
+      "mcnemar_p": 1.0,
+      "category": "Negative but inconclusive",
+      "method_cost_usd": 0.0696,
+      "cost_per_net_correction_usd": null
+     }
+    },
+    "by_stratum": {
+     "easy": {
+      "n": 48,
+      "n_questions": 16,
+      "acc_base_pct": 93.8,
+      "acc_method_pct": 91.7,
+      "delta_pp": -2.1,
+      "ci": [
+       -6.2,
+       0.0
+      ],
+      "fixed": 0,
+      "broken": 1,
+      "net_corrected": -1,
+      "mcnemar_p": 1.0,
+      "category": "Negative but inconclusive",
+      "method_cost_usd": 0.0848,
+      "cost_per_net_correction_usd": null
+     },
+     "hard": {
+      "n": 33,
+      "n_questions": 11,
+      "acc_base_pct": 18.2,
+      "acc_method_pct": 27.3,
+      "delta_pp": 9.1,
+      "ci": [
+       -3.0,
+       21.2
+      ],
+      "fixed": 4,
+      "broken": 1,
+      "net_corrected": 3,
+      "mcnemar_p": 0.375,
+      "category": "Positive but inconclusive",
+      "method_cost_usd": 0.173,
+      "cost_per_net_correction_usd": 0.0577
+     },
+     "medium": {
+      "n": 48,
+      "n_questions": 16,
+      "acc_base_pct": 52.1,
+      "acc_method_pct": 47.9,
+      "delta_pp": -4.2,
+      "ci": [
+       -12.5,
+       4.2
+      ],
+      "fixed": 2,
+      "broken": 4,
+      "net_corrected": -2,
+      "mcnemar_p": 0.6875,
+      "category": "Negative but inconclusive",
+      "method_cost_usd": 0.1656,
+      "cost_per_net_correction_usd": null
+     }
+    },
+    "by_d25_route": {}
+   },
+   "D22": {
+    "all": {
+     "n": 129,
+     "n_questions": 43,
+     "acc_base_pct": 58.9,
+     "acc_method_pct": 61.2,
+     "delta_pp": 2.3,
+     "ci": [
+      -2.3,
+      7.0
+     ],
+     "fixed": 9,
+     "broken": 6,
+     "net_corrected": 3,
+     "mcnemar_p": 0.60723876953125,
+     "category": "Positive but inconclusive",
+     "method_cost_usd": 0.4062,
+     "cost_per_net_correction_usd": 0.1354,
+     "mcnemar_p_holm": 1.0
+    },
+    "applied": {
+     "n": 66,
+     "n_questions": 22,
+     "acc_base_pct": 48.5,
+     "acc_method_pct": 53.0,
+     "delta_pp": 4.5,
+     "ci": [
+      -1.5,
+      10.6
+     ],
+     "fixed": 5,
+     "broken": 2,
+     "net_corrected": 3,
+     "mcnemar_p": 0.453125,
+     "category": "Positive but inconclusive",
+     "method_cost_usd": 0.2553,
+     "cost_per_net_correction_usd": 0.0851
+    },
+    "fallback": {
+     "n": 63,
+     "n_questions": 21,
+     "acc_base_pct": 69.8,
+     "acc_method_pct": 69.8,
+     "delta_pp": 0.0,
+     "ci": [
+      -6.3,
+      6.3
+     ],
+     "fixed": 4,
+     "broken": 4,
+     "net_corrected": 0,
+     "mcnemar_p": 1.0,
+     "category": "Inconclusive",
+     "method_cost_usd": 0.1509,
+     "cost_per_net_correction_usd": null
+    },
+    "fallback_calls": 63,
+    "fallback_questions": 21,
+    "same_answer_as_b00_pct": 84.5,
+    "by_model": {
+     "GPT-5.2": {
+      "n": 43,
+      "n_questions": 43,
+      "acc_base_pct": 69.8,
+      "acc_method_pct": 67.4,
+      "delta_pp": -2.3,
+      "ci": [
+       -9.3,
+       4.7
+      ],
+      "fixed": 1,
+      "broken": 2,
+      "net_corrected": -1,
+      "mcnemar_p": 1.0,
+      "category": "Negative but inconclusive",
+      "method_cost_usd": 0.0456,
+      "cost_per_net_correction_usd": null
+     },
+     "Llama-4-Scout": {
+      "n": 43,
+      "n_questions": 43,
+      "acc_base_pct": 53.5,
+      "acc_method_pct": 55.8,
+      "delta_pp": 2.3,
+      "ci": [
+       -4.7,
+       11.6
+      ],
+      "fixed": 2,
+      "broken": 1,
+      "net_corrected": 1,
+      "mcnemar_p": 1.0,
+      "category": "Positive but inconclusive",
+      "method_cost_usd": 0.0085,
+      "cost_per_net_correction_usd": 0.0085
+     },
+     "R1": {
+      "n": 43,
+      "n_questions": 43,
+      "acc_base_pct": 53.5,
+      "acc_method_pct": 60.5,
+      "delta_pp": 7.0,
+      "ci": [
+       -7.0,
+       20.9
+      ],
+      "fixed": 6,
+      "broken": 3,
+      "net_corrected": 3,
+      "mcnemar_p": 0.5078125,
+      "category": "Positive but inconclusive",
+      "method_cost_usd": 0.3521,
+      "cost_per_net_correction_usd": 0.1174
+     }
+    },
+    "by_dataset": {
+     "ANB": {
+      "n": 36,
+      "n_questions": 12,
+      "acc_base_pct": 52.8,
+      "acc_method_pct": 55.6,
+      "delta_pp": 2.8,
+      "ci": [
+       -5.6,
+       11.1
+      ],
+      "fixed": 2,
+      "broken": 1,
+      "net_corrected": 1,
+      "mcnemar_p": 1.0,
+      "category": "Positive but inconclusive",
+      "method_cost_usd": 0.1735,
+      "cost_per_net_correction_usd": 0.1735
+     },
+     "ARN": {
+      "n": 36,
+      "n_questions": 12,
+      "acc_base_pct": 52.8,
+      "acc_method_pct": 50.0,
+      "delta_pp": -2.8,
+      "ci": [
+       -8.3,
+       0.0
+      ],
+      "fixed": 2,
+      "broken": 3,
+      "net_corrected": -1,
+      "mcnemar_p": 1.0,
+      "category": "Negative but inconclusive",
+      "method_cost_usd": 0.1354,
+      "cost_per_net_correction_usd": null
+     },
+     "BB": {
+      "n": 27,
+      "n_questions": 9,
+      "acc_base_pct": 77.8,
+      "acc_method_pct": 77.8,
+      "delta_pp": 0.0,
+      "ci": [
+       -11.1,
+       11.1
+      ],
+      "fixed": 1,
+      "broken": 1,
+      "net_corrected": 0,
+      "mcnemar_p": 1.0,
+      "category": "Inconclusive",
+      "method_cost_usd": 0.0397,
+      "cost_per_net_correction_usd": null
+     },
+     "MOR": {
+      "n": 30,
+      "n_questions": 10,
+      "acc_base_pct": 56.7,
+      "acc_method_pct": 66.7,
+      "delta_pp": 10.0,
+      "ci": [
+       0.0,
+       20.0
+      ],
+      "fixed": 4,
+      "broken": 1,
+      "net_corrected": 3,
+      "mcnemar_p": 0.375,
+      "category": "Positive but inconclusive",
+      "method_cost_usd": 0.0576,
+      "cost_per_net_correction_usd": 0.0192
+     }
+    },
+    "by_stratum": {
+     "easy": {
+      "n": 48,
+      "n_questions": 16,
+      "acc_base_pct": 93.8,
+      "acc_method_pct": 95.8,
+      "delta_pp": 2.1,
+      "ci": [
+       0.0,
+       6.2
+      ],
+      "fixed": 1,
+      "broken": 0,
+      "net_corrected": 1,
+      "mcnemar_p": 1.0,
+      "category": "Positive but inconclusive",
+      "method_cost_usd": 0.0731,
+      "cost_per_net_correction_usd": 0.0731
+     },
+     "hard": {
+      "n": 33,
+      "n_questions": 11,
+      "acc_base_pct": 18.2,
+      "acc_method_pct": 18.2,
+      "delta_pp": 0.0,
+      "ci": [
+       -9.1,
+       9.1
+      ],
+      "fixed": 1,
+      "broken": 1,
+      "net_corrected": 0,
+      "mcnemar_p": 1.0,
+      "category": "Inconclusive",
+      "method_cost_usd": 0.1307,
+      "cost_per_net_correction_usd": null
+     },
+     "medium": {
+      "n": 48,
+      "n_questions": 16,
+      "acc_base_pct": 52.1,
+      "acc_method_pct": 56.2,
+      "delta_pp": 4.2,
+      "ci": [
+       -6.2,
+       14.6
+      ],
+      "fixed": 7,
+      "broken": 5,
+      "net_corrected": 2,
+      "mcnemar_p": 0.7744140625,
+      "category": "Positive but inconclusive",
+      "method_cost_usd": 0.2024,
+      "cost_per_net_correction_usd": 0.1012
+     }
+    },
+    "by_d25_route": {}
+   }
+  },
+  "noise_same_prompt_concurrent": {
+   "n_pairs": 141,
+   "n_questions": 28,
+   "flip_rate_pct": 16.3,
+   "flip_ci": [
+    7.8,
+    25.2
+   ],
+   "correct_to_incorrect": 9,
+   "incorrect_to_correct": 10,
+   "incorrect_to_different_incorrect": 4,
+   "acc_a_pct": 67.4,
+   "acc_b_pct": 68.1,
+   "acc_diff_pp": 0.7,
+   "acc_diff_ci": [
+    -5.9,
+    7.3
+   ],
+   "mcnemar_p": 1.0,
+   "net_flip_share_pct": 4.3
+  },
+  "unsolved_questions": {
+   "B00": 7,
+   "D25": 7,
+   "D18": 6,
+   "D22": 7
+  }
+ }
+}

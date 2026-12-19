@@ -55,3 +55,8 @@ Bu belge **ücretli koşulardan önce** yazıldı ve commit edildi. Analiz ölç
 ## Güç
 - MDE80: G1'de ≈ 8,4 puan. G2'de (43 × 3 = 129 gözlem, karışık zorluk) ≈ 6–7 puan; G0.4 tüm sorular değeri 35 soruda 6,3 puan.
 - Daha küçük gerçek etkiler "pozitif ama sonuçsuz" görünecek; bu önceden kabul edildi.
+
+## Sapmalar (koşu sonrası eklendi, 2026-12-19)
+- `lab.verdict`, repeat 1 kullanan bir deneyde (G1) ikinci B00 çekilişini yine repeat 1'de arıyordu ve TypeError veriyordu. Düzeltme: deney repeat ≥ 1 ise ikinci çekiliş repeat 0. Kod hatası; analiz ölçütü değişmedi.
+- Koşullu D26 adımı kural gereği yapılmadı: G1'de D18 / D21 / D22 Δ = 0,0 / −1,9 / −1,9.
+- Başka sapma yok. Sonuçlar: `phaseG_results_TR.md`, yorum: `phaseG_conclusion_TR.md`.

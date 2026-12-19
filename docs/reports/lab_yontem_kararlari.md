@@ -26,6 +26,15 @@ Her (koşu, yöntem) ayrı bir deneydir. Karar: B00'a göre eşleştirilmiş do�
 | PE-20261206-221555 | CDPE_V1_MINIMAL | **İŞE YARAMADI** (negatif eğilim) | -1,9 [-6,7, +2,9] | %4,8 → %2,9 | 2 / 4 | 30 → 32 / 35 | %82,9 | %2,9 | +5,7 | +6,7 |
 | PE-20261206-221555 | CDPE_V1_SEMANTIC | **İŞE YARAMADI** (negatif eğilim) | -1,0 [-4,8, +2,9] | %4,8 → %3,8 | 2 / 3 | 30 → 31 / 35 | %87,6 | %2,9 | +5,7 | +6,7 |
 | PE-20261206-221555 | CDPE_V1_EXTENDED | **İŞE YARAMADI** (negatif eğilim) | -1,0 [-4,8, +2,9] | %4,8 → %3,8 | 2 / 3 | 30 → 31 / 35 | %86,7 | %2,9 | +5,7 | +6,7 |
+| PG1-20261219-002935 | D25 | **İŞE YARAMADI** (pozitif eğilim) | +1,0 [-5,7, +8,6] | %4,8 → %5,7 | 6 / 5 | 31 → 31 / 35 | %84,8 | %2,9 | +5,7 | +6,7 |
+| PG1-20261219-002935 | D22 | **İŞE YARAMADI** (negatif eğilim) | -1,9 [-7,6, +2,9] | %4,8 → %2,9 | 2 / 4 | 31 → 32 / 35 | %89,5 | %2,9 | +5,7 | +6,7 |
+| PG1-20261219-002935 | D18 | **İŞE YARAMADI** (fark yok) | +0,0 [-4,8, +4,8] | %4,8 → %4,8 | 2 / 2 | 31 → 30 / 35 | %93,3 | %2,9 | +5,7 | +6,7 |
+| PG1-20261219-002935 | D21 | **İŞE YARAMADI** (negatif eğilim) | -1,9 [-6,7, +2,9] | %4,8 → %2,9 | 2 / 4 | 31 → 32 / 35 | %89,5 | %2,9 | +5,7 | +6,7 |
+| PG1-20261219-002935 | D19 | **İŞE YARAMADI** (negatif eğilim) | -1,9 [-7,6, +2,9] | %4,8 → %2,9 | 3 / 5 | 31 → 32 / 35 | %86,7 | %2,9 | +5,7 | +6,7 |
+| PG1-20261219-002935 | D24 | **İŞE YARAMADI** (pozitif eğilim) | +1,0 [-4,8, +7,6] | %4,8 → %5,7 | 4 / 3 | 31 → 30 / 35 | %83,8 | %2,9 | +5,7 | +6,7 |
+| PG2-20261219-002951 | D25 | **İŞE YARAMADI** (negatif eğilim) | -0,8 [-5,4, +3,9] | %58,9 → %58,1 | 6 / 7 | 7 → 7 / 43 | %87,6 | %55,0 | +0,0 | +2,3 |
+| PG2-20261219-002951 | D22 | **İŞE YARAMADI** (pozitif eğilim) | +2,3 [-2,3, +7,0] | %58,9 → %61,2 | 9 / 6 | 7 → 7 / 43 | %84,5 | %55,0 | +0,0 | +2,3 |
+| PG2-20261219-002951 | D18 | **İŞE YARAMADI** (fark yok) | +0,0 [-4,7, +4,7] | %58,9 → %58,9 | 6 / 6 | 7 → 6 / 43 | %86,8 | %55,0 | +0,0 | +2,3 |
 
 ## C01 — P1-20261203-233540 (Faz 1) · **İŞE YARAMADI**
 
@@ -33,7 +42,6 @@ Her (koşu, yöntem) ayrı bir deneydir. Karar: B00'a göre eşleştirilmiş do�
 - Güven aralığı sıfırı kapsıyor: fark rastlantısal oynamadan ayırt edilemiyor.
 - Cevapların %80,0'i B00 ile aynı şık: eklenen bilgi modelin kararını çoğu soruda değiştirmedi.
 - 5 yanlış cevap düzeldi, 10 doğru cevap bozuldu: değişimler iki yöne de gidiyor (yönsüz oynama).
-- Değişen cevap oranı (%20,0) aynı prompt'un kendi tekrarındaki değişim oranını (%22,5, 80 cevap) aşmıyor: yöntem, B00'ı yeniden çalıştırmaktan daha fazla cevap değiştirmiyor.
 - B00 tekrarına (aynı prompt, 2. çekiliş: %48,8) göre Δ -1,2 [-11,2, +8,8] → İŞE YARAMADI. B00'ın kendisi iki çekiliş arasında -5,0 puan oynadı. Karar iki çekilişte de aynı.
 - Δ 1/4 benchmark'ta ve 0/2 modelde pozitif.
 - Hiçbir modelin çözemediği soru: B00 13/40 → yöntem 16/40 (2 soru en az bir modelde çözüldü, 5 soru hiçbir modelde çözülemez hâle geldi).
@@ -46,7 +54,6 @@ Her (koşu, yöntem) ayrı bir deneydir. Karar: B00'a göre eşleştirilmiş do�
 - Doğruluk B00 %53,8 → yöntem %45,0 (Δ -8,8 puan, %95 GA [-17,5, -1,2], McNemar p = 0.07).
 - Cevapların %83,8'i B00 ile aynı şık: eklenen bilgi modelin kararını çoğu soruda değiştirmedi.
 - 2 yanlış cevap düzeldi, 9 doğru cevap bozuldu: ağırlıkla bozma.
-- Değişen cevap oranı (%16,2) aynı prompt'un kendi tekrarındaki değişim oranını (%22,5, 80 cevap) aşmıyor: yöntem, B00'ı yeniden çalıştırmaktan daha fazla cevap değiştirmiyor.
 - B00 tekrarına (aynı prompt, 2. çekiliş: %48,8) göre Δ -3,8 [-13,8, +6,2] → İŞE YARAMADI. B00'ın kendisi iki çekiliş arasında -5,0 puan oynadı. Karar iki çekilişte farklı: sonuç sağlam değil (sınırda).
 - Δ 1/4 benchmark'ta ve 0/2 modelde pozitif.
 - Hiçbir modelin çözemediği soru: B00 13/40 → yöntem 16/40 (1 soru en az bir modelde çözüldü, 4 soru hiçbir modelde çözülemez hâle geldi).
@@ -60,7 +67,6 @@ Her (koşu, yöntem) ayrı bir deneydir. Karar: B00'a göre eşleştirilmiş do�
 - Güven aralığı sıfırı kapsıyor: fark rastlantısal oynamadan ayırt edilemiyor.
 - Cevapların %80,0'i B00 ile aynı şık: eklenen bilgi modelin kararını çoğu soruda değiştirmedi.
 - 4 yanlış cevap düzeldi, 10 doğru cevap bozuldu: ağırlıkla bozma.
-- Değişen cevap oranı (%20,0) aynı prompt'un kendi tekrarındaki değişim oranını (%22,5, 80 cevap) aşmıyor: yöntem, B00'ı yeniden çalıştırmaktan daha fazla cevap değiştirmiyor.
 - B00 tekrarına (aynı prompt, 2. çekiliş: %48,8) göre Δ -2,5 [-13,8, +8,8] → İŞE YARAMADI. B00'ın kendisi iki çekiliş arasında -5,0 puan oynadı. Karar iki çekilişte de aynı.
 - Δ 1/4 benchmark'ta ve 0/2 modelde pozitif.
 - Hiçbir modelin çözemediği soru: B00 13/40 → yöntem 16/40 (1 soru en az bir modelde çözüldü, 4 soru hiçbir modelde çözülemez hâle geldi).
@@ -74,7 +80,6 @@ Her (koşu, yöntem) ayrı bir deneydir. Karar: B00'a göre eşleştirilmiş do�
 - Güven aralığı sıfırı kapsıyor: fark rastlantısal oynamadan ayırt edilemiyor.
 - Cevapların %78,8'i B00 ile aynı şık: eklenen bilgi modelin kararını çoğu soruda değiştirmedi.
 - 3 yanlış cevap düzeldi, 11 doğru cevap bozuldu: ağırlıkla bozma.
-- Değişen cevap oranı (%21,3) aynı prompt'un kendi tekrarındaki değişim oranını (%22,5, 80 cevap) aşmıyor: yöntem, B00'ı yeniden çalıştırmaktan daha fazla cevap değiştirmiyor.
 - B00 tekrarına (aynı prompt, 2. çekiliş: %48,8) göre Δ -5,0 [-13,8, +3,8] → İŞE YARAMADI. B00'ın kendisi iki çekiliş arasında -5,0 puan oynadı. Karar iki çekilişte de aynı.
 - Δ 1/4 benchmark'ta ve 0/2 modelde pozitif.
 - Hiçbir modelin çözemediği soru: B00 13/40 → yöntem 19/40 (1 soru en az bir modelde çözüldü, 7 soru hiçbir modelde çözülemez hâle geldi).
@@ -88,7 +93,6 @@ Her (koşu, yöntem) ayrı bir deneydir. Karar: B00'a göre eşleştirilmiş do�
 - Güven aralığı sıfırı kapsıyor: fark rastlantısal oynamadan ayırt edilemiyor.
 - Cevapların %83,8'i B00 ile aynı şık: eklenen bilgi modelin kararını çoğu soruda değiştirmedi.
 - 3 yanlış cevap düzeldi, 7 doğru cevap bozuldu: ağırlıkla bozma.
-- Değişen cevap oranı (%16,2) aynı prompt'un kendi tekrarındaki değişim oranını (%22,5, 80 cevap) aşmıyor: yöntem, B00'ı yeniden çalıştırmaktan daha fazla cevap değiştirmiyor.
 - B00 tekrarına (aynı prompt, 2. çekiliş: %48,8) göre Δ +0,0 [-8,8, +10,0] → İŞE YARAMADI. B00'ın kendisi iki çekiliş arasında -5,0 puan oynadı. Karar iki çekilişte de aynı.
 - Δ 1/4 benchmark'ta ve 0/2 modelde pozitif.
 - Hiçbir modelin çözemediği soru: B00 13/40 → yöntem 15/40 (2 soru en az bir modelde çözüldü, 4 soru hiçbir modelde çözülemez hâle geldi).
@@ -102,7 +106,6 @@ Her (koşu, yöntem) ayrı bir deneydir. Karar: B00'a göre eşleştirilmiş do�
 - Güven aralığı sıfırı kapsıyor: fark rastlantısal oynamadan ayırt edilemiyor.
 - Cevapların %78,8'i B00 ile aynı şık: eklenen bilgi modelin kararını çoğu soruda değiştirmedi.
 - 5 yanlış cevap düzeldi, 9 doğru cevap bozuldu: değişimler iki yöne de gidiyor (yönsüz oynama).
-- Değişen cevap oranı (%21,3) aynı prompt'un kendi tekrarındaki değişim oranını (%22,5, 80 cevap) aşmıyor: yöntem, B00'ı yeniden çalıştırmaktan daha fazla cevap değiştirmiyor.
 - B00 tekrarına (aynı prompt, 2. çekiliş: %48,8) göre Δ +0,0 [-10,0, +8,8] → İŞE YARAMADI. B00'ın kendisi iki çekiliş arasında -5,0 puan oynadı. Karar iki çekilişte de aynı.
 - Δ 1/4 benchmark'ta ve 0/2 modelde pozitif.
 - Hiçbir modelin çözemediği soru: B00 13/40 → yöntem 16/40 (2 soru en az bir modelde çözüldü, 5 soru hiçbir modelde çözülemez hâle geldi).
@@ -127,7 +130,6 @@ Her (koşu, yöntem) ayrı bir deneydir. Karar: B00'a göre eşleştirilmiş do�
 - Doğruluk B00 %53,8 → yöntem %41,2 (Δ -12,5 puan, %95 GA [-23,8, -1,2], McNemar p = 0.02).
 - Cevapların %76,2'i B00 ile aynı şık: eklenen bilgi modelin kararını çoğu soruda değiştirmedi.
 - 3 yanlış cevap düzeldi, 13 doğru cevap bozuldu: ağırlıkla bozma.
-- Değişen cevap oranı (%23,8) aynı prompt'un kendi tekrarındaki değişim oranını (%22,5, 80 cevap) aşmıyor: yöntem, B00'ı yeniden çalıştırmaktan daha fazla cevap değiştirmiyor.
 - B00 tekrarına (aynı prompt, 2. çekiliş: %48,8) göre Δ -7,5 [-17,5, +1,2] → İŞE YARAMADI. B00'ın kendisi iki çekiliş arasında -5,0 puan oynadı. Karar iki çekilişte farklı: sonuç sağlam değil (sınırda).
 - Δ 1/4 benchmark'ta ve 0/2 modelde pozitif.
 - Hiçbir modelin çözemediği soru: B00 13/40 → yöntem 17/40 (2 soru en az bir modelde çözüldü, 6 soru hiçbir modelde çözülemez hâle geldi).
@@ -141,7 +143,6 @@ Her (koşu, yöntem) ayrı bir deneydir. Karar: B00'a göre eşleştirilmiş do�
 - Güven aralığı sıfırı kapsıyor: fark rastlantısal oynamadan ayırt edilemiyor.
 - Cevapların %82,5'i B00 ile aynı şık: eklenen bilgi modelin kararını çoğu soruda değiştirmedi.
 - 4 yanlış cevap düzeldi, 8 doğru cevap bozuldu: değişimler iki yöne de gidiyor (yönsüz oynama).
-- Değişen cevap oranı (%17,5) aynı prompt'un kendi tekrarındaki değişim oranını (%22,5, 80 cevap) aşmıyor: yöntem, B00'ı yeniden çalıştırmaktan daha fazla cevap değiştirmiyor.
 - B00 tekrarına (aynı prompt, 2. çekiliş: %48,8) göre Δ +0,0 [-11,2, +11,2] → İŞE YARAMADI. B00'ın kendisi iki çekiliş arasında -5,0 puan oynadı. Karar iki çekilişte de aynı.
 - Δ 1/4 benchmark'ta ve 0/2 modelde pozitif.
 - Hiçbir modelin çözemediği soru: B00 13/40 → yöntem 17/40 (2 soru en az bir modelde çözüldü, 6 soru hiçbir modelde çözülemez hâle geldi).
@@ -155,7 +156,6 @@ Her (koşu, yöntem) ayrı bir deneydir. Karar: B00'a göre eşleştirilmiş do�
 - Güven aralığı sıfırı kapsıyor: fark rastlantısal oynamadan ayırt edilemiyor.
 - Cevapların %82,5'i B00 ile aynı şık: eklenen bilgi modelin kararını çoğu soruda değiştirmedi.
 - 4 yanlış cevap düzeldi, 9 doğru cevap bozuldu: ağırlıkla bozma.
-- Değişen cevap oranı (%17,5) aynı prompt'un kendi tekrarındaki değişim oranını (%22,5, 80 cevap) aşmıyor: yöntem, B00'ı yeniden çalıştırmaktan daha fazla cevap değiştirmiyor.
 - B00 tekrarına (aynı prompt, 2. çekiliş: %48,8) göre Δ -1,2 [-10,0, +8,8] → İŞE YARAMADI. B00'ın kendisi iki çekiliş arasında -5,0 puan oynadı. Karar iki çekilişte de aynı.
 - Δ 1/4 benchmark'ta ve 1/2 modelde pozitif.
 - Hiçbir modelin çözemediği soru: B00 13/40 → yöntem 16/40 (1 soru en az bir modelde çözüldü, 4 soru hiçbir modelde çözülemez hâle geldi).
@@ -168,7 +168,6 @@ Her (koşu, yöntem) ayrı bir deneydir. Karar: B00'a göre eşleştirilmiş do�
 - Doğruluk B00 %53,8 → yöntem %42,5 (Δ -11,2 puan, %95 GA [-18,8, -2,5], McNemar p = 0.02).
 - Cevapların %77,5'i B00 ile aynı şık: eklenen bilgi modelin kararını çoğu soruda değiştirmedi.
 - 2 yanlış cevap düzeldi, 11 doğru cevap bozuldu: ağırlıkla bozma.
-- Değişen cevap oranı (%22,5) aynı prompt'un kendi tekrarındaki değişim oranını (%22,5, 80 cevap) aşmıyor: yöntem, B00'ı yeniden çalıştırmaktan daha fazla cevap değiştirmiyor.
 - B00 tekrarına (aynı prompt, 2. çekiliş: %48,8) göre Δ -6,2 [-15,0, +2,5] → İŞE YARAMADI. B00'ın kendisi iki çekiliş arasında -5,0 puan oynadı. Karar iki çekilişte farklı: sonuç sağlam değil (sınırda).
 - Δ 0/4 benchmark'ta ve 0/2 modelde pozitif.
 - Hiçbir modelin çözemediği soru: B00 13/40 → yöntem 15/40 (1 soru en az bir modelde çözüldü, 3 soru hiçbir modelde çözülemez hâle geldi).
@@ -182,7 +181,6 @@ Her (koşu, yöntem) ayrı bir deneydir. Karar: B00'a göre eşleştirilmiş do�
 - Güven aralığı sıfırı kapsıyor: fark rastlantısal oynamadan ayırt edilemiyor.
 - Cevapların %76,2'i B00 ile aynı şık: eklenen bilgi modelin kararını çoğu soruda değiştirmedi.
 - 5 yanlış cevap düzeldi, 13 doğru cevap bozuldu: ağırlıkla bozma.
-- Değişen cevap oranı (%23,8) aynı prompt'un kendi tekrarındaki değişim oranını (%22,5, 80 cevap) aşmıyor: yöntem, B00'ı yeniden çalıştırmaktan daha fazla cevap değiştirmiyor.
 - B00 tekrarına (aynı prompt, 2. çekiliş: %48,8) göre Δ -5,0 [-15,0, +3,8] → İŞE YARAMADI. B00'ın kendisi iki çekiliş arasında -5,0 puan oynadı. Karar iki çekilişte de aynı.
 - Δ 1/4 benchmark'ta ve 1/2 modelde pozitif.
 - Hiçbir modelin çözemediği soru: B00 13/40 → yöntem 15/40 (2 soru en az bir modelde çözüldü, 4 soru hiçbir modelde çözülemez hâle geldi).
@@ -196,7 +194,7 @@ Her (koşu, yöntem) ayrı bir deneydir. Karar: B00'a göre eşleştirilmiş do�
 - Güven aralığı sıfırı kapsıyor: fark rastlantısal oynamadan ayırt edilemiyor.
 - Cevapların %86,2'i B00 ile aynı şık: eklenen bilgi modelin kararını çoğu soruda değiştirmedi.
 - 2 yanlış cevap düzeldi, 8 doğru cevap bozuldu: ağırlıkla bozma.
-- Değişen cevap oranı (%13,7) aynı prompt'un kendi tekrarındaki değişim oranını (%22,5, 80 cevap) aşmıyor: yöntem, B00'ı yeniden çalıştırmaktan daha fazla cevap değiştirmiyor.
+- Değişen cevap oranı (%13,7) aynı prompt'un kendi tekrarındaki değişim oranını (%13,0, 185 cevap) aşmıyor: yöntem, B00'ı yeniden çalıştırmaktan daha fazla cevap değiştirmiyor.
 - B00 tekrarına (aynı prompt, 2. çekiliş: %48,8) göre Δ -2,5 [-11,2, +5,0] → İŞE YARAMADI. B00'ın kendisi iki çekiliş arasında -5,0 puan oynadı. Karar iki çekilişte de aynı.
 - Δ 0/4 benchmark'ta ve 0/2 modelde pozitif.
 - Hiçbir modelin çözemediği soru: B00 13/40 → yöntem 16/40 (0 soru en az bir modelde çözüldü, 3 soru hiçbir modelde çözülemez hâle geldi).
@@ -210,7 +208,6 @@ Her (koşu, yöntem) ayrı bir deneydir. Karar: B00'a göre eşleştirilmiş do�
 - Güven aralığı sıfırı kapsıyor: fark rastlantısal oynamadan ayırt edilemiyor.
 - Cevapların %81,9'i B00 ile aynı şık: eklenen bilgi modelin kararını çoğu soruda değiştirmedi.
 - 15 yanlış cevap düzeldi, 6 doğru cevap bozuldu: ağırlıkla düzeltme.
-- Değişen cevap oranı (%18,1) aynı prompt'un kendi tekrarındaki değişim oranını (%22,5, 80 cevap) aşmıyor: yöntem, B00'ı yeniden çalıştırmaktan daha fazla cevap değiştirmiyor.
 - Δ 4/4 benchmark'ta ve 3/6 modelde pozitif.
 - Hiçbir modelin çözemediği soru: B00 26/35 → yöntem 20/35 (9 soru en az bir modelde çözüldü, 3 soru hiçbir modelde çözülemez hâle geldi).
 - Taban doğruluk çok düşük (%6,2): zor kümede modeller çoğunlukla ortak bir yanlış şıkta birleşiyor (Faz D); düzeltme alanı dar ve hata sistematik.
@@ -224,7 +221,7 @@ Her (koşu, yöntem) ayrı bir deneydir. Karar: B00'a göre eşleştirilmiş do�
 - Güven aralığı sıfırı kapsıyor: fark rastlantısal oynamadan ayırt edilemiyor.
 - Cevapların %87,4'i B00 ile aynı şık: eklenen bilgi modelin kararını çoğu soruda değiştirmedi.
 - 5 yanlış cevap düzeldi, 6 doğru cevap bozuldu: değişimler iki yöne de gidiyor (yönsüz oynama).
-- Değişen cevap oranı (%12,6) aynı prompt'un kendi tekrarındaki değişim oranını (%22,5, 80 cevap) aşmıyor: yöntem, B00'ı yeniden çalıştırmaktan daha fazla cevap değiştirmiyor.
+- Değişen cevap oranı (%12,6) aynı prompt'un kendi tekrarındaki değişim oranını (%13,0, 185 cevap) aşmıyor: yöntem, B00'ı yeniden çalıştırmaktan daha fazla cevap değiştirmiyor.
 - Δ 1/4 benchmark'ta ve 1/5 modelde pozitif.
 - Hiçbir modelin çözemediği soru: B00 26/35 → yöntem 29/35 (1 soru en az bir modelde çözüldü, 4 soru hiçbir modelde çözülemez hâle geldi).
 - Taban doğruluk çok düşük (%6,3): zor kümede modeller çoğunlukla ortak bir yanlış şıkta birleşiyor (Faz D); düzeltme alanı dar ve hata sistematik.
@@ -238,7 +235,7 @@ Her (koşu, yöntem) ayrı bir deneydir. Karar: B00'a göre eşleştirilmiş do�
 - Güven aralığı sıfırı kapsıyor: fark rastlantısal oynamadan ayırt edilemiyor.
 - Cevapların %87,4'i B00 ile aynı şık: eklenen bilgi modelin kararını çoğu soruda değiştirmedi.
 - 4 yanlış cevap düzeldi, 8 doğru cevap bozuldu: değişimler iki yöne de gidiyor (yönsüz oynama).
-- Değişen cevap oranı (%12,6) aynı prompt'un kendi tekrarındaki değişim oranını (%22,5, 80 cevap) aşmıyor: yöntem, B00'ı yeniden çalıştırmaktan daha fazla cevap değiştirmiyor.
+- Değişen cevap oranı (%12,6) aynı prompt'un kendi tekrarındaki değişim oranını (%13,0, 185 cevap) aşmıyor: yöntem, B00'ı yeniden çalıştırmaktan daha fazla cevap değiştirmiyor.
 - Δ 0/4 benchmark'ta ve 1/5 modelde pozitif.
 - Hiçbir modelin çözemediği soru: B00 26/35 → yöntem 28/35 (3 soru en az bir modelde çözüldü, 5 soru hiçbir modelde çözülemez hâle geldi).
 - Taban doğruluk çok düşük (%6,3): zor kümede modeller çoğunlukla ortak bir yanlış şıkta birleşiyor (Faz D); düzeltme alanı dar ve hata sistematik.
@@ -252,7 +249,7 @@ Her (koşu, yöntem) ayrı bir deneydir. Karar: B00'a göre eşleştirilmiş do�
 - Güven aralığı sıfırı kapsıyor: fark rastlantısal oynamadan ayırt edilemiyor.
 - Cevapların %88,6'i B00 ile aynı şık: eklenen bilgi modelin kararını çoğu soruda değiştirmedi.
 - 5 yanlış cevap düzeldi, 7 doğru cevap bozuldu: değişimler iki yöne de gidiyor (yönsüz oynama).
-- Değişen cevap oranı (%11,4) aynı prompt'un kendi tekrarındaki değişim oranını (%22,5, 80 cevap) aşmıyor: yöntem, B00'ı yeniden çalıştırmaktan daha fazla cevap değiştirmiyor.
+- Değişen cevap oranı (%11,4) aynı prompt'un kendi tekrarındaki değişim oranını (%13,0, 185 cevap) aşmıyor: yöntem, B00'ı yeniden çalıştırmaktan daha fazla cevap değiştirmiyor.
 - Δ 1/4 benchmark'ta ve 1/5 modelde pozitif.
 - Hiçbir modelin çözemediği soru: B00 26/35 → yöntem 27/35 (3 soru en az bir modelde çözüldü, 4 soru hiçbir modelde çözülemez hâle geldi).
 - Taban doğruluk çok düşük (%6,3): zor kümede modeller çoğunlukla ortak bir yanlış şıkta birleşiyor (Faz D); düzeltme alanı dar ve hata sistematik.
@@ -266,7 +263,7 @@ Her (koşu, yöntem) ayrı bir deneydir. Karar: B00'a göre eşleştirilmiş do�
 - Güven aralığı sıfırı kapsıyor: fark rastlantısal oynamadan ayırt edilemiyor.
 - Cevapların %84,8'i B00 ile aynı şık: eklenen bilgi modelin kararını çoğu soruda değiştirmedi.
 - 5 yanlış cevap düzeldi, 3 doğru cevap bozuldu: değişimler iki yöne de gidiyor (yönsüz oynama).
-- Değişen cevap oranı (%15,2) aynı prompt'un kendi tekrarındaki değişim oranını (%22,5, 80 cevap) aşmıyor: yöntem, B00'ı yeniden çalıştırmaktan daha fazla cevap değiştirmiyor.
+- B00 tekrarına (aynı prompt, 2. çekiliş: %4,8) göre Δ +1,9 [-1,9, +5,7] → İŞE YARAMADI. B00'ın kendisi iki çekiliş arasında +0,0 puan oynadı. Karar iki çekilişte de aynı.
 - Δ 1/4 benchmark'ta ve 1/3 modelde pozitif.
 - Hiçbir modelin çözemediği soru: B00 30/35 → yöntem 28/35 (2 soru en az bir modelde çözüldü, 0 soru hiçbir modelde çözülemez hâle geldi).
 - Taban doğruluk çok düşük (%4,8): zor kümede modeller çoğunlukla ortak bir yanlış şıkta birleşiyor (Faz D); düzeltme alanı dar ve hata sistematik.
@@ -280,7 +277,7 @@ Her (koşu, yöntem) ayrı bir deneydir. Karar: B00'a göre eşleştirilmiş do�
 - Güven aralığı sıfırı kapsıyor: fark rastlantısal oynamadan ayırt edilemiyor.
 - Cevapların %82,9'i B00 ile aynı şık: eklenen bilgi modelin kararını çoğu soruda değiştirmedi.
 - 4 yanlış cevap düzeldi, 5 doğru cevap bozuldu: değişimler iki yöne de gidiyor (yönsüz oynama).
-- Değişen cevap oranı (%17,1) aynı prompt'un kendi tekrarındaki değişim oranını (%22,5, 80 cevap) aşmıyor: yöntem, B00'ı yeniden çalıştırmaktan daha fazla cevap değiştirmiyor.
+- B00 tekrarına (aynı prompt, 2. çekiliş: %4,8) göre Δ -1,0 [-7,6, +5,7] → İŞE YARAMADI. B00'ın kendisi iki çekiliş arasında +0,0 puan oynadı. Karar iki çekilişte de aynı.
 - Δ 1/4 benchmark'ta ve 1/3 modelde pozitif.
 - Hiçbir modelin çözemediği soru: B00 30/35 → yöntem 32/35 (3 soru en az bir modelde çözüldü, 5 soru hiçbir modelde çözülemez hâle geldi).
 - Taban doğruluk çok düşük (%4,8): zor kümede modeller çoğunlukla ortak bir yanlış şıkta birleşiyor (Faz D); düzeltme alanı dar ve hata sistematik.
@@ -294,7 +291,7 @@ Her (koşu, yöntem) ayrı bir deneydir. Karar: B00'a göre eşleştirilmiş do�
 - Güven aralığı sıfırı kapsıyor: fark rastlantısal oynamadan ayırt edilemiyor.
 - Cevapların %82,9'i B00 ile aynı şık: eklenen bilgi modelin kararını çoğu soruda değiştirmedi.
 - 2 yanlış cevap düzeldi, 4 doğru cevap bozuldu: değişimler iki yöne de gidiyor (yönsüz oynama).
-- Değişen cevap oranı (%17,1) aynı prompt'un kendi tekrarındaki değişim oranını (%22,5, 80 cevap) aşmıyor: yöntem, B00'ı yeniden çalıştırmaktan daha fazla cevap değiştirmiyor.
+- B00 tekrarına (aynı prompt, 2. çekiliş: %4,8) göre Δ -1,9 [-7,6, +2,9] → İŞE YARAMADI. B00'ın kendisi iki çekiliş arasında +0,0 puan oynadı. Karar iki çekilişte de aynı.
 - Δ 1/4 benchmark'ta ve 0/3 modelde pozitif.
 - Hiçbir modelin çözemediği soru: B00 30/35 → yöntem 32/35 (2 soru en az bir modelde çözüldü, 4 soru hiçbir modelde çözülemez hâle geldi).
 - Taban doğruluk çok düşük (%4,8): zor kümede modeller çoğunlukla ortak bir yanlış şıkta birleşiyor (Faz D); düzeltme alanı dar ve hata sistematik.
@@ -308,7 +305,8 @@ Her (koşu, yöntem) ayrı bir deneydir. Karar: B00'a göre eşleştirilmiş do�
 - Güven aralığı sıfırı kapsıyor: fark rastlantısal oynamadan ayırt edilemiyor.
 - Cevapların %87,6'i B00 ile aynı şık: eklenen bilgi modelin kararını çoğu soruda değiştirmedi.
 - 2 yanlış cevap düzeldi, 3 doğru cevap bozuldu: değişimler iki yöne de gidiyor (yönsüz oynama).
-- Değişen cevap oranı (%12,4) aynı prompt'un kendi tekrarındaki değişim oranını (%22,5, 80 cevap) aşmıyor: yöntem, B00'ı yeniden çalıştırmaktan daha fazla cevap değiştirmiyor.
+- Değişen cevap oranı (%12,4) aynı prompt'un kendi tekrarındaki değişim oranını (%13,0, 185 cevap) aşmıyor: yöntem, B00'ı yeniden çalıştırmaktan daha fazla cevap değiştirmiyor.
+- B00 tekrarına (aynı prompt, 2. çekiliş: %4,8) göre Δ -1,0 [-4,8, +2,9] → İŞE YARAMADI. B00'ın kendisi iki çekiliş arasında +0,0 puan oynadı. Karar iki çekilişte de aynı.
 - Δ 2/4 benchmark'ta ve 0/3 modelde pozitif.
 - Hiçbir modelin çözemediği soru: B00 30/35 → yöntem 31/35 (2 soru en az bir modelde çözüldü, 3 soru hiçbir modelde çözülemez hâle geldi).
 - Taban doğruluk çok düşük (%4,8): zor kümede modeller çoğunlukla ortak bir yanlış şıkta birleşiyor (Faz D); düzeltme alanı dar ve hata sistematik.
@@ -322,10 +320,119 @@ Her (koşu, yöntem) ayrı bir deneydir. Karar: B00'a göre eşleştirilmiş do�
 - Güven aralığı sıfırı kapsıyor: fark rastlantısal oynamadan ayırt edilemiyor.
 - Cevapların %86,7'i B00 ile aynı şık: eklenen bilgi modelin kararını çoğu soruda değiştirmedi.
 - 2 yanlış cevap düzeldi, 3 doğru cevap bozuldu: değişimler iki yöne de gidiyor (yönsüz oynama).
-- Değişen cevap oranı (%13,3) aynı prompt'un kendi tekrarındaki değişim oranını (%22,5, 80 cevap) aşmıyor: yöntem, B00'ı yeniden çalıştırmaktan daha fazla cevap değiştirmiyor.
+- Değişen cevap oranı (%13,3) aynı prompt'un kendi tekrarındaki değişim oranını (%13,0, 185 cevap) aşmıyor: yöntem, B00'ı yeniden çalıştırmaktan daha fazla cevap değiştirmiyor.
+- B00 tekrarına (aynı prompt, 2. çekiliş: %4,8) göre Δ -1,0 [-4,8, +2,9] → İŞE YARAMADI. B00'ın kendisi iki çekiliş arasında +0,0 puan oynadı. Karar iki çekilişte de aynı.
 - Δ 1/4 benchmark'ta ve 0/3 modelde pozitif.
 - Hiçbir modelin çözemediği soru: B00 30/35 → yöntem 31/35 (2 soru en az bir modelde çözüldü, 3 soru hiçbir modelde çözülemez hâle geldi).
 - Taban doğruluk çok düşük (%4,8): zor kümede modeller çoğunlukla ortak bir yanlış şıkta birleşiyor (Faz D); düzeltme alanı dar ve hata sistematik.
 - Dashboard (aynı sorular, aynı modeller): original %2,9, NER %8,6 (+5,7), NER+W2V %9,5 (+6,7). Bu yöntemin lab Δ'sı -1,0. Bu sorular dashboard'daki original doğruluğu düşük (≤ %20) olduğu için seçildi; dashboard NER/NER+W2V farkının pozitif çıkması büyük ölçüde seçim etkisidir (ortalamaya dönüş), NER'in bu sorularda işe yaradığını göstermez. Lab B00 ve yöntem aynı anda yeniden ölçüldüğü için lab Δ bu etkiden arınmıştır.
 - **Bulgu (günlük):** Zor 35 soru × 3 model: −1,0 [−4,8, 2,9]; 2 düzeltme / 3 bozma; ortalama +948 token.
 - **Neden (yorum):** Benzer/karşıt işlevli bağlaçlar ve sentaktik ipuçları eklemek SEMANTIC'e bir şey katmadı; daha uzun prompt daha fazla bozma getirmedi ama düzeltme de getirmedi.
+
+## D25 — PG1-20261219-002935 (Faz G1) · **İŞE YARAMADI**
+
+- Doğruluk B00 %4,8 → yöntem %5,7 (Δ +1,0 puan, %95 GA [-5,7, +8,6], McNemar p = 1.00).
+- Güven aralığı sıfırı kapsıyor: fark rastlantısal oynamadan ayırt edilemiyor.
+- Cevapların %84,8'i B00 ile aynı şık: eklenen bilgi modelin kararını çoğu soruda değiştirmedi.
+- 6 yanlış cevap düzeldi, 5 doğru cevap bozuldu: değişimler iki yöne de gidiyor (yönsüz oynama).
+- B00 tekrarına (aynı prompt, 2. çekiliş: %4,8) göre Δ +1,0 [-5,7, +7,6] → İŞE YARAMADI. B00'ın kendisi iki çekiliş arasında +0,0 puan oynadı. Karar iki çekilişte de aynı.
+- Δ 1/4 benchmark'ta ve 2/3 modelde pozitif.
+- Hiçbir modelin çözemediği soru: B00 31/35 → yöntem 31/35 (3 soru en az bir modelde çözüldü, 3 soru hiçbir modelde çözülemez hâle geldi).
+- Taban doğruluk çok düşük (%4,8): zor kümede modeller çoğunlukla ortak bir yanlış şıkta birleşiyor (Faz D); düzeltme alanı dar ve hata sistematik.
+- Dashboard (aynı sorular, aynı modeller): original %2,9, NER %8,6 (+5,7), NER+W2V %9,5 (+6,7). Bu yöntemin lab Δ'sı +1,0.
+
+## D22 — PG1-20261219-002935 (Faz G1) · **İŞE YARAMADI**
+
+- Doğruluk B00 %4,8 → yöntem %2,9 (Δ -1,9 puan, %95 GA [-7,6, +2,9], McNemar p = 0.69).
+- Güven aralığı sıfırı kapsıyor: fark rastlantısal oynamadan ayırt edilemiyor.
+- Cevapların %89,5'i B00 ile aynı şık: eklenen bilgi modelin kararını çoğu soruda değiştirmedi.
+- 2 yanlış cevap düzeldi, 4 doğru cevap bozuldu: değişimler iki yöne de gidiyor (yönsüz oynama).
+- Değişen cevap oranı (%10,5) aynı prompt'un kendi tekrarındaki değişim oranını (%13,0, 185 cevap) aşmıyor: yöntem, B00'ı yeniden çalıştırmaktan daha fazla cevap değiştirmiyor.
+- B00 tekrarına (aynı prompt, 2. çekiliş: %4,8) göre Δ -1,9 [-6,7, +2,9] → İŞE YARAMADI. B00'ın kendisi iki çekiliş arasında +0,0 puan oynadı. Karar iki çekilişte de aynı.
+- Δ 1/4 benchmark'ta ve 0/3 modelde pozitif.
+- Hiçbir modelin çözemediği soru: B00 31/35 → yöntem 32/35 (2 soru en az bir modelde çözüldü, 3 soru hiçbir modelde çözülemez hâle geldi).
+- Taban doğruluk çok düşük (%4,8): zor kümede modeller çoğunlukla ortak bir yanlış şıkta birleşiyor (Faz D); düzeltme alanı dar ve hata sistematik.
+- Dashboard (aynı sorular, aynı modeller): original %2,9, NER %8,6 (+5,7), NER+W2V %9,5 (+6,7). Bu yöntemin lab Δ'sı -1,9.
+
+## D18 — PG1-20261219-002935 (Faz G1) · **İŞE YARAMADI**
+
+- Doğruluk B00 %4,8 → yöntem %4,8 (Δ +0,0 puan, %95 GA [-4,8, +4,8], McNemar p = 1.00).
+- Güven aralığı sıfırı kapsıyor: fark rastlantısal oynamadan ayırt edilemiyor.
+- Cevapların %93,3'i B00 ile aynı şık: eklenen bilgi modelin kararını çoğu soruda değiştirmedi.
+- 2 yanlış cevap düzeldi, 2 doğru cevap bozuldu: değişimler iki yöne de gidiyor (yönsüz oynama).
+- Değişen cevap oranı (%6,7) aynı prompt'un kendi tekrarındaki değişim oranını (%13,0, 185 cevap) aşmıyor: yöntem, B00'ı yeniden çalıştırmaktan daha fazla cevap değiştirmiyor.
+- B00 tekrarına (aynı prompt, 2. çekiliş: %4,8) göre Δ +0,0 [-2,9, +2,9] → İŞE YARAMADI. B00'ın kendisi iki çekiliş arasında +0,0 puan oynadı. Karar iki çekilişte de aynı.
+- Δ 1/4 benchmark'ta ve 0/3 modelde pozitif.
+- Hiçbir modelin çözemediği soru: B00 31/35 → yöntem 30/35 (2 soru en az bir modelde çözüldü, 1 soru hiçbir modelde çözülemez hâle geldi).
+- Taban doğruluk çok düşük (%4,8): zor kümede modeller çoğunlukla ortak bir yanlış şıkta birleşiyor (Faz D); düzeltme alanı dar ve hata sistematik.
+- Dashboard (aynı sorular, aynı modeller): original %2,9, NER %8,6 (+5,7), NER+W2V %9,5 (+6,7). Bu yöntemin lab Δ'sı +0,0.
+
+## D21 — PG1-20261219-002935 (Faz G1) · **İŞE YARAMADI**
+
+- Doğruluk B00 %4,8 → yöntem %2,9 (Δ -1,9 puan, %95 GA [-6,7, +2,9], McNemar p = 0.69).
+- Güven aralığı sıfırı kapsıyor: fark rastlantısal oynamadan ayırt edilemiyor.
+- Cevapların %89,5'i B00 ile aynı şık: eklenen bilgi modelin kararını çoğu soruda değiştirmedi.
+- 2 yanlış cevap düzeldi, 4 doğru cevap bozuldu: değişimler iki yöne de gidiyor (yönsüz oynama).
+- Değişen cevap oranı (%10,5) aynı prompt'un kendi tekrarındaki değişim oranını (%13,0, 185 cevap) aşmıyor: yöntem, B00'ı yeniden çalıştırmaktan daha fazla cevap değiştirmiyor.
+- B00 tekrarına (aynı prompt, 2. çekiliş: %4,8) göre Δ -1,9 [-6,7, +2,9] → İŞE YARAMADI. B00'ın kendisi iki çekiliş arasında +0,0 puan oynadı. Karar iki çekilişte de aynı.
+- Δ 1/4 benchmark'ta ve 1/3 modelde pozitif.
+- Hiçbir modelin çözemediği soru: B00 31/35 → yöntem 32/35 (2 soru en az bir modelde çözüldü, 3 soru hiçbir modelde çözülemez hâle geldi).
+- Taban doğruluk çok düşük (%4,8): zor kümede modeller çoğunlukla ortak bir yanlış şıkta birleşiyor (Faz D); düzeltme alanı dar ve hata sistematik.
+- Dashboard (aynı sorular, aynı modeller): original %2,9, NER %8,6 (+5,7), NER+W2V %9,5 (+6,7). Bu yöntemin lab Δ'sı -1,9.
+
+## D19 — PG1-20261219-002935 (Faz G1) · **İŞE YARAMADI**
+
+- Doğruluk B00 %4,8 → yöntem %2,9 (Δ -1,9 puan, %95 GA [-7,6, +2,9], McNemar p = 0.73).
+- Güven aralığı sıfırı kapsıyor: fark rastlantısal oynamadan ayırt edilemiyor.
+- Cevapların %86,7'i B00 ile aynı şık: eklenen bilgi modelin kararını çoğu soruda değiştirmedi.
+- 3 yanlış cevap düzeldi, 5 doğru cevap bozuldu: değişimler iki yöne de gidiyor (yönsüz oynama).
+- Değişen cevap oranı (%13,3) aynı prompt'un kendi tekrarındaki değişim oranını (%13,0, 185 cevap) aşmıyor: yöntem, B00'ı yeniden çalıştırmaktan daha fazla cevap değiştirmiyor.
+- B00 tekrarına (aynı prompt, 2. çekiliş: %4,8) göre Δ -1,9 [-6,7, +2,9] → İŞE YARAMADI. B00'ın kendisi iki çekiliş arasında +0,0 puan oynadı. Karar iki çekilişte de aynı.
+- Δ 0/4 benchmark'ta ve 0/3 modelde pozitif.
+- Hiçbir modelin çözemediği soru: B00 31/35 → yöntem 32/35 (2 soru en az bir modelde çözüldü, 3 soru hiçbir modelde çözülemez hâle geldi).
+- Taban doğruluk çok düşük (%4,8): zor kümede modeller çoğunlukla ortak bir yanlış şıkta birleşiyor (Faz D); düzeltme alanı dar ve hata sistematik.
+- Dashboard (aynı sorular, aynı modeller): original %2,9, NER %8,6 (+5,7), NER+W2V %9,5 (+6,7). Bu yöntemin lab Δ'sı -1,9.
+
+## D24 — PG1-20261219-002935 (Faz G1) · **İŞE YARAMADI**
+
+- Doğruluk B00 %4,8 → yöntem %5,7 (Δ +1,0 puan, %95 GA [-4,8, +7,6], McNemar p = 1.00).
+- Güven aralığı sıfırı kapsıyor: fark rastlantısal oynamadan ayırt edilemiyor.
+- Cevapların %83,8'i B00 ile aynı şık: eklenen bilgi modelin kararını çoğu soruda değiştirmedi.
+- 4 yanlış cevap düzeldi, 3 doğru cevap bozuldu: değişimler iki yöne de gidiyor (yönsüz oynama).
+- B00 tekrarına (aynı prompt, 2. çekiliş: %4,8) göre Δ +1,0 [-3,8, +6,7] → İŞE YARAMADI. B00'ın kendisi iki çekiliş arasında +0,0 puan oynadı. Karar iki çekilişte de aynı.
+- Δ 2/4 benchmark'ta ve 1/3 modelde pozitif.
+- Hiçbir modelin çözemediği soru: B00 31/35 → yöntem 30/35 (3 soru en az bir modelde çözüldü, 2 soru hiçbir modelde çözülemez hâle geldi).
+- Taban doğruluk çok düşük (%4,8): zor kümede modeller çoğunlukla ortak bir yanlış şıkta birleşiyor (Faz D); düzeltme alanı dar ve hata sistematik.
+- Dashboard (aynı sorular, aynı modeller): original %2,9, NER %8,6 (+5,7), NER+W2V %9,5 (+6,7). Bu yöntemin lab Δ'sı +1,0.
+
+## D25 — PG2-20261219-002951 (Faz G2) · **İŞE YARAMADI**
+
+- Doğruluk B00 %58,9 → yöntem %58,1 (Δ -0,8 puan, %95 GA [-5,4, +3,9], McNemar p = 1.00).
+- Güven aralığı sıfırı kapsıyor: fark rastlantısal oynamadan ayırt edilemiyor.
+- Cevapların %87,6'i B00 ile aynı şık: eklenen bilgi modelin kararını çoğu soruda değiştirmedi.
+- 6 yanlış cevap düzeldi, 7 doğru cevap bozuldu: değişimler iki yöne de gidiyor (yönsüz oynama).
+- Değişen cevap oranı (%12,4) aynı prompt'un kendi tekrarındaki değişim oranını (%13,0, 185 cevap) aşmıyor: yöntem, B00'ı yeniden çalıştırmaktan daha fazla cevap değiştirmiyor.
+- Δ 0/4 benchmark'ta ve 1/3 modelde pozitif.
+- Hiçbir modelin çözemediği soru: B00 7/43 → yöntem 7/43 (2 soru en az bir modelde çözüldü, 2 soru hiçbir modelde çözülemez hâle geldi).
+- Dashboard (aynı sorular, aynı modeller): original %55,0, NER %55,0 (+0,0), NER+W2V %57,4 (+2,3). Bu yöntemin lab Δ'sı -0,8.
+
+## D22 — PG2-20261219-002951 (Faz G2) · **İŞE YARAMADI**
+
+- Doğruluk B00 %58,9 → yöntem %61,2 (Δ +2,3 puan, %95 GA [-2,3, +7,0], McNemar p = 0.61).
+- Güven aralığı sıfırı kapsıyor: fark rastlantısal oynamadan ayırt edilemiyor.
+- Cevapların %84,5'i B00 ile aynı şık: eklenen bilgi modelin kararını çoğu soruda değiştirmedi.
+- 9 yanlış cevap düzeldi, 6 doğru cevap bozuldu: değişimler iki yöne de gidiyor (yönsüz oynama).
+- Δ 2/4 benchmark'ta ve 2/3 modelde pozitif.
+- Hiçbir modelin çözemediği soru: B00 7/43 → yöntem 7/43 (1 soru en az bir modelde çözüldü, 1 soru hiçbir modelde çözülemez hâle geldi).
+- Dashboard (aynı sorular, aynı modeller): original %55,0, NER %55,0 (+0,0), NER+W2V %57,4 (+2,3). Bu yöntemin lab Δ'sı +2,3.
+
+## D18 — PG2-20261219-002951 (Faz G2) · **İŞE YARAMADI**
+
+- Doğruluk B00 %58,9 → yöntem %58,9 (Δ +0,0 puan, %95 GA [-4,7, +4,7], McNemar p = 1.00).
+- Güven aralığı sıfırı kapsıyor: fark rastlantısal oynamadan ayırt edilemiyor.
+- Cevapların %86,8'i B00 ile aynı şık: eklenen bilgi modelin kararını çoğu soruda değiştirmedi.
+- 6 yanlış cevap düzeldi, 6 doğru cevap bozuldu: değişimler iki yöne de gidiyor (yönsüz oynama).
+- Değişen cevap oranı (%13,2) aynı prompt'un kendi tekrarındaki değişim oranını (%13,0, 185 cevap) aşmıyor: yöntem, B00'ı yeniden çalıştırmaktan daha fazla cevap değiştirmiyor.
+- Δ 1/4 benchmark'ta ve 2/3 modelde pozitif.
+- Hiçbir modelin çözemediği soru: B00 7/43 → yöntem 6/43 (3 soru en az bir modelde çözüldü, 2 soru hiçbir modelde çözülemez hâle geldi).
+- Dashboard (aynı sorular, aynı modeller): original %55,0, NER %55,0 (+0,0), NER+W2V %57,4 (+2,3). Bu yöntemin lab Δ'sı +0,0.

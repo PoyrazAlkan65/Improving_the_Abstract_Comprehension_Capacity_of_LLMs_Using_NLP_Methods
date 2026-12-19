@@ -37,12 +37,13 @@ Durum: ✅ tamam · ⏳ bekliyor · 🔒 kullanıcı onayı gerekli
 | 31 | Faz G0 tarihsel analiz (uyuşma, literalizm, öznitelik, gürültü, etiket desteği) | ✅ | `lab/phaseg/g0.py`, `docs/reports/phaseG_*_TR.md`, `docs/reports/phaseG/` ($0) |
 | 32 | D17–D26 hedefli anlatı yöntemleri (STRUCT prompt koşulu) | ✅ kod | `lab/nlp/narrative_core.py`, `narrative_methods.py`; testler 473/473 |
 | 33 | G6 kalite + önizleme, G1/G2 tasarımı, A–D maliyet senaryoları | ✅ | `lab/phaseg/quality.py`, `design.py`; `phaseG_preview_TR.md`, `phaseG_cost_estimation_TR.md` |
-| 34 | G8 ücretli G1 koşusu (önerilen Plan C: D25 + yeni B00, 210 çağrı, ≈ $0,74, üst $1,85) | 🔒 | onay bekliyor |
+| 34 | G8 ücretli koşular (kullanıcı onayı +$8): ön kayıt → G1 (735 çağrı) + G2 (516 çağrı) | ✅ | `PG1-20261219-002935` $2,357, `PG2-20261219-002951` $1,719; H1 desteklenmedi (D25 −0,8 [−5,4, 4,7]); 9 değerlendirmenin hepsi "işe yaramadı"; D26 kural gereği çalıştırılmadı; `phaseG_conclusion_TR.md` |
 
 ## Sıradaki adımlar
 0000. **(2026-12-19) Faz G (Tez V3):**
    - ✅ G0, D17–D26, G6 kalite/maliyet, Türkçe raporlar (`docs/reports/phaseG_*_TR.md`). Ücretli çağrı yok.
-   - 🔒 G8: Plan C (veya A) onayı → `plan --phase G1 --methods D25 --repeat-id 1` → `run --confirm-paid`. Koşudan önce D25 kuralları dondurulur.
+   - ✅ G8: ön kayıt (`phaseG_preregistration_TR.md`) → G1 + G2 koşuldu ($4,08). Hiçbir yöntem B00'dan ayrışmadı.
+   - 🔒 Kalan Faz G bütçesi ≈ $3,92: D22 için bağımsız G3 doğrulaması (yeni soru migration'ı + yeni ön kayıt) ya da Faz G'nin kapatılması — kullanıcı kararı.
    - 🔒 Tez yönü (A/B/C) kararı: `phaseG_research_recommendation_TR.md`.
    - 🔒 Etiket denetimi: kör görünüm `phaseG_label_audit_blind_TR.md`, kararlar yine `phaseD_etiket_denetimi_TR.md` dosyasına.
    - G3 (bağımsız küme) için yeni soru ekleme migration'ı ve ayrı bütçe gerekir.

@@ -258,8 +258,11 @@ def experiment_entries(store, cfg, exp: dict, noise: dict) -> list:
     ev = evaluate(rows, methods, expected)
     # sağlamlık: aynı sorular × modeller için B00 2. çekilişi (repeat_id=1) varsa ona karşı da değerlendir
     ev_alt = None
-    alt_keys = {r["request_key"] for r in build_requests(store, cfg, items, conf["models"], ["B00"], conf["target"], 1)}
-    alt_b00 = [dict(r, repeat_id=0) for r in store.results(question_ids=qids, models=conf["models"], methods=["B00"])
+    # deney repeat 0 ise 2. çekiliş repeat 1; deney repeat ≥ 1 ise (Faz G1: eşzamanlı yeni B00) 2. çekiliş repeat 0
+    rep = conf.get("repeat_id", 0)
+    alt_rep = 1 if rep == 0 else 0
+    alt_keys = {r["request_key"] for r in build_requests(store, cfg, items, conf["models"], ["B00"], conf["target"], alt_rep)}
+    alt_b00 = [dict(r, repeat_id=rep) for r in store.results(question_ids=qids, models=conf["models"], methods=["B00"])
                if r["request_key"] in alt_keys and r["error_kind"] != "api_error"]
     if len(alt_b00) >= 0.8 * len(expected):
         ev_alt = evaluate([r for r in rows if r["method_id"] != "B00"] + alt_b00, methods, expected)

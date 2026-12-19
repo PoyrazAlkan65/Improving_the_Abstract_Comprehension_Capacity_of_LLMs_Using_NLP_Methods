@@ -166,3 +166,11 @@ Saatler UTC. Her kayıt: ne yapıldı · sonuç · maliyet · onay.
   - **Maliyet senaryoları** (dry-run hesap; kayıt yok): A $0,37 (üst $0,93) · B $0,74 ($1,85) · C $0,74 ($1,85) · D $0,90 ($2,28; bütçeyi aşar).
   - Raporlar: `docs/reports/phaseG_{historical_analysis,literalism_analysis,noise_analysis,nlp_methods,preview,experiment_design,cost_estimation,research_recommendation,label_audit_support,label_audit_blind}_TR.md`, ham veriler `docs/reports/phaseG/` (JSON/CSV/XLSX).
   - 🔒 Bekleyen: G8 ücretli koşu onayı (önerilen Plan C), tez yönü kararı, insan etiket denetimi.
+- **Faz G ücretli koşular** (kullanıcı: "bütçem var hepsini akademik yaklaşıma göre yap, 8 dolar var"). Geliştirme toplam tavanı $12,75 → $20,75; G1 $4, G2 $3,5.
+  - Koşudan **önce** ön kayıt commit edildi (`41b6257`): hipotezler, analiz, koşullu D26 kuralı, D25 kuralları donduruldu (SHA `f4cc30699b77cd77`).
+  - `PG1-20261219-002935` (35 zor soru × GPT-5.2/Llama-4-Scout/R1; B00 repeat 1 + D25, D22, D18, D21, D19, D24): 735 çağrı, 0 hata, $2,357. D25 +1,0 [−5,7, 8,6]; D18 0,0; D19/D21/D22 −1,9; D24 (kontrol) +1,0. Holm p hepsinde 1,0. Eski ↔ yeni B00 değişimi %6,5, Δ 0,0.
+  - `PG2-20261219-002951` (43 dengeli, geliştirmede kullanılmamış soru; B00 + D25, D22, D18): 516 çağrı, 0 hata, $1,719. **H1 desteklenmedi:** D25 −0,8 [−5,4, 4,7]. D22 +2,3 [−2,3, 7,0], D18 0,0. Fallback sorularında aynı prompt'un eşzamanlı tekrarı %16,3 cevap değiştiriyor; yöntemler %12–16.
+  - D26 + ablation, ön kayıt kuralı gereği çalıştırılmadı.
+  - `lab.verdict` düzeltmesi: repeat ≥ 1 deneylerde ikinci B00 çekilişi repeat 0'dan aranıyor (TypeError'du). Eski kararlar değişmedi. 9 yeni değerlendirmenin hepsi "İŞE YARAMADI".
+  - Yeni modül `lab/phaseg/results.py` (ön kayıtlı analiz; yalnız okur). Raporlar: `phaseG_results_TR.md`, `phaseG_conclusion_TR.md`, `phaseG/g8_results.json`.
+  - Lab toplam $14,844 / $20,75; Faz G onayından $3,92 kaldı.

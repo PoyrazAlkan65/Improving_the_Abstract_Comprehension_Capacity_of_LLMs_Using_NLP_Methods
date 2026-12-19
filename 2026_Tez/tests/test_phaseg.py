@@ -380,3 +380,11 @@ def test_d25_rules_frozen_before_paid_runs():
     assert NM.AdaptiveRouting.default_config["rules_frozen"] is True
     h = hashlib.sha256(_j.dumps(NM.DEFAULT_RULES, sort_keys=True, default=str).encode()).hexdigest()[:16]
     assert h == FROZEN_D25_RULES_SHA, "D25 kuralları ön kayıttan sonra değişti: version artır + yeni değerlendirme kümesi"
+
+
+def test_phaseg_results_compare_counts():
+    from lab.phaseg.results import compare
+    c = compare([("q1", True, False, 0.1), ("q2", False, True, 0.1), ("q3", False, True, 0.1), ("q4", True, True, 0.1)])
+    assert (c["fixed"], c["broken"], c["net_corrected"]) == (2, 1, 1)
+    assert c["delta_pp"] == 25.0 and abs(c["cost_per_net_correction_usd"] - 0.4) < 1e-9
+    assert compare([]) is None
