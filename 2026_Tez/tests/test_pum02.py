@@ -137,8 +137,7 @@ def test_neg_imperative_minimal_pair():
 def test_neg_implicative_minimal_pair():
     bad = _cands("Everyone denied lending me money.", "lend")
     good = _cands("Everyone lent me money.", "lend")
-    if bad:
-        assert not _kept(bad) and "neg_implicative_governor" in _reasons(bad)
+    assert bad and not _kept(bad) and "neg_implicative_governor" in _reasons(bad)
     assert "neg_implicative_governor" not in _reasons(good)
 
 
@@ -176,15 +175,15 @@ def test_gather_minimal_pair():
 
 def test_give_recipient_from_pp():
     o = _cands("Ginny shared half her sandwich with Mark.", "share")
-    if o and _kept(o):
-        t = _kept(o)[0]
-        assert t["decision"] == "correct" and len(t["relation"]["args"]) == 3
+    assert o and _kept(o)
+    t = _kept(o)[0]
+    assert t["decision"] == "correct" and len(t["relation"]["args"]) == 3
+    assert not _cands("She shared the bread.", "share")[0]["reasons"]          # alıcı yok → eklenmez
 
 
 def test_passive_participle_direction():
     ts = _cands("In the morning the father saw his son lying dead, killed by a lion.", "kill")
-    if ts and _kept(ts):
-        assert _kept(ts)[0]["relation"]["args"][0] == "lion"
+    assert ts and _kept(ts) and _kept(ts)[0]["relation"]["args"][0] == "lion"
 
 
 def test_dream_context():

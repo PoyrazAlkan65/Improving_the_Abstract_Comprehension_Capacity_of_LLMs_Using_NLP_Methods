@@ -1,0 +1,242 @@
+[
+ {
+  "check": "pum01.manifest_hashes_verified",
+  "detail": "31 dosya",
+  "keys": [],
+  "n_keys": 0,
+  "status": "ok"
+ },
+ {
+  "check": "inputs.excel_sha256 == pum01 manifest",
+  "detail": "",
+  "keys": [],
+  "n_keys": 0,
+  "status": "ok"
+ },
+ {
+  "check": "audit_file_sha256 == pum01 manifest",
+  "detail": "3d184050eeeeb1c290cb0da0d74ec5d56061e4d49a82bdb651263cfd627da69d",
+  "keys": [],
+  "n_keys": 0,
+  "status": "ok"
+ },
+ {
+  "check": "pum01_linking:export.crlf_loss_restored_by_hash",
+  "detail": "Excel dökümünde CR (\\r) kayboluyor; 12 soru ve 20 prompt metni '\\n'→'\\r\\n' ile geri kuruldu ve kayıtlı hash ile birebir doğrulandı",
+  "keys": [],
+  "n_keys": 0,
+  "status": "ok"
+ },
+ {
+  "check": "pum01_linking:results.unique_key(question,model,method,repeat)",
+  "detail": "912 kayıt",
+  "keys": [],
+  "n_keys": 0,
+  "status": "ok"
+ },
+ {
+  "check": "pum01_linking:results.B00.complete(152x3)",
+  "detail": "var 456, beklenen 456",
+  "keys": [],
+  "n_keys": 0,
+  "status": "ok"
+ },
+ {
+  "check": "pum01_linking:results.D22.complete(152x3)",
+  "detail": "var 456, beklenen 456",
+  "keys": [],
+  "n_keys": 0,
+  "status": "ok"
+ },
+ {
+  "check": "pum01_linking:results.experiment_id",
+  "detail": "PG3-20261219-012853",
+  "keys": [],
+  "n_keys": 0,
+  "status": "ok"
+ },
+ {
+  "check": "pum01_linking:results.method_version_repeat_target",
+  "detail": "{('B00', '1.0.0', 0, 'none'): 456, ('D22', '1.0.0', 0, 'question_only'): 456}",
+  "keys": [],
+  "n_keys": 0,
+  "status": "ok"
+ },
+ {
+  "check": "pum01_linking:manifest.questions==lab_questions",
+  "detail": "manifest 152, lab_questions 152",
+  "keys": [],
+  "n_keys": 0,
+  "status": "ok"
+ },
+ {
+  "check": "pum01_linking:results.error_kind==ok",
+  "detail": "0 ok olmayan",
+  "keys": [],
+  "n_keys": 0,
+  "status": "ok"
+ },
+ {
+  "check": "pum01_linking:results.gen_config_hash==sha256(gen_config)",
+  "detail": "",
+  "keys": [],
+  "n_keys": 0,
+  "status": "ok"
+ },
+ {
+  "check": "pum01_linking:results.request_key recompute",
+  "detail": "sha256('req', soru, model, yöntem, sürüm, hedef, prompt_hash, gen_config_hash, tekrar)",
+  "keys": [],
+  "n_keys": 0,
+  "status": "ok"
+ },
+ {
+  "check": "pum01_linking:results.correct_letter==question",
+  "detail": "",
+  "keys": [],
+  "n_keys": 0,
+  "status": "ok"
+ },
+ {
+  "check": "pum01_linking:results.is_correct==(predicted==correct_letter)",
+  "detail": "",
+  "keys": [],
+  "n_keys": 0,
+  "status": "ok"
+ },
+ {
+  "check": "pum01_linking:results.predicted==parse_answer(response)",
+  "detail": "ham yanıt common.parse_answer ile yeniden ayrıştırıldı",
+  "keys": [],
+  "n_keys": 0,
+  "status": "ok"
+ },
+ {
+  "check": "pum01_linking:results.provider/model_version/gen_config uniform per model (B00==D22)",
+  "detail": "openai/gpt-5.2: ('gateway', 'openai/gpt-5.2', '75f2a800df58a61d18dc89f5fd7386fd56dbb1fa8554d18a11bdf62372ec931b'); deepseek/deepseek-r1: ('gateway', 'deepseek/deepseek-r1', '75f2a800df58a61d18dc89f5fd7386fd56dbb1fa8554d18a11bdf62372ec931b'); meta/llama-4-scout: ('gateway', 'meta/llama-4-scout', 'dd0ac22180ba5b345219be8cad2f93b0be0aef594c87481be995ddcb810aec80')",
+  "keys": [],
+  "n_keys": 0,
+  "status": "ok"
+ },
+ {
+  "check": "pum01_linking:prompts.resolved_by_hash",
+  "detail": "912/912",
+  "keys": [],
+  "n_keys": 0,
+  "status": "ok"
+ },
+ {
+  "check": "pum01_linking:prompts.single_text_per_hash",
+  "detail": "",
+  "keys": [],
+  "n_keys": 0,
+  "status": "ok"
+ },
+ {
+  "check": "pum01_linking:prompts.hash==sha256(template_version, text)",
+  "detail": "v2.0",
+  "keys": [],
+  "n_keys": 0,
+  "status": "ok"
+ },
+ {
+  "check": "pum01_linking:enrichments.linked(text_hash,method,version,config,field)",
+  "detail": "152/152",
+  "keys": [],
+  "n_keys": 0,
+  "status": "ok"
+ },
+ {
+  "check": "pum01_linking:enrichments.cross_question_id_reuse",
+  "detail": "aynı metin başka soru kimliğiyle önbelleklenmiş olabilir (beklenen; işaretlendi)",
+  "keys": [
+   "100838: linked_by_text_hash_other_question_id (önbellek question_id [42])"
+  ],
+  "n_keys": 1,
+  "status": "warn"
+ },
+ {
+  "check": "pum01_linking:prompts.rebuilt_from_template+cache == sent_text",
+  "detail": "B00 şablonu + önbellek bloğu ile yeniden kurulan metin gönderilenle birebir",
+  "keys": [],
+  "n_keys": 0,
+  "status": "ok"
+ },
+ {
+  "check": "pum01_linking:fallback: D22 hash==B00 hash ⇔ boş blok (ve metin eşit)",
+  "detail": "",
+  "keys": [],
+  "n_keys": 0,
+  "status": "ok"
+ },
+ {
+  "check": "g3_narrative_sha256 == pum01 questions",
+  "detail": "CR onarımı dahil",
+  "keys": [],
+  "n_keys": 0,
+  "status": "ok"
+ },
+ {
+  "check": "cara11(sal_fix=off, sr_fix=off) == D27 1.0.0 blokları",
+  "detail": "152 soru",
+  "keys": [],
+  "n_keys": 0,
+  "status": "ok"
+ },
+ {
+  "check": "D22/D27 1.0.0 ve ablation blokları PUM 01 önizlemesiyle birebir",
+  "detail": "",
+  "keys": [],
+  "n_keys": 0,
+  "status": "ok"
+ },
+ {
+  "check": "relation_id ↔ D27 aday eşlemesi (fiil karakter aralığı)",
+  "detail": "",
+  "keys": [],
+  "n_keys": 0,
+  "status": "ok"
+ },
+ {
+  "check": "pum_prompt/02 §0 referans denetimleri",
+  "detail": "{}",
+  "keys": [],
+  "n_keys": 0,
+  "status": "ok"
+ },
+ {
+  "check": "eval set == PUM 01 dry-run seçimi (sha)",
+  "detail": "{\"arn\": true, \"morables\": true, \"analobench\": true}",
+  "keys": [],
+  "n_keys": 0,
+  "status": "ok"
+ },
+ {
+  "check": "örtüşme: eval × (ana 400 ∪ G3) her alan ve audit anlatısı × her küme — tam + normalize = 0",
+  "detail": "48 denetim satırı; izinli (raporlanan) eşleşme satırı 12",
+  "keys": [],
+  "n_keys": 0,
+  "status": "ok"
+ },
+ {
+  "check": "kontrol prompt'ları: seçenek sırası/sistem/talimat/cevap biçimi korunuyor, blok yalnız eklenen bölüm",
+  "detail": "1012 prompt",
+  "keys": [],
+  "n_keys": 0,
+  "status": "ok"
+ },
+ {
+  "check": "F01 satır sayısı == D27v11 satır sayısı ve fallback eşitliği",
+  "detail": "",
+  "keys": [],
+  "n_keys": 0,
+  "status": "ok"
+ },
+ {
+  "check": "input_excel_hashes_unchanged(start==end)",
+  "detail": "",
+  "keys": [],
+  "n_keys": 0,
+  "status": "ok"
+ }
+]

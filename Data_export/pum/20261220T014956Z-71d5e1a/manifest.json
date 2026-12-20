@@ -1,0 +1,667 @@
+{
+ "audit_file": {
+  "path": "2026_Tez/lab/pum/annotations/d22_g3_relation_audit_v1.csv",
+  "sha256": "3d184050eeeeb1c290cb0da0d74ec5d56061e4d49a82bdb651263cfd627da69d"
+ },
+ "bootstrap": {
+  "cluster": "question",
+  "n_boot": 10000,
+  "seed": 42
+ },
+ "code_commit": "8c861f9",
+ "config_sha256": {
+  "D22": "72dcdd04058702569221f8a8b84f4162ff8fea60eb30f3238c74e3f5c77df7ea",
+  "D27[s0r0a0]": "83808a9fadbbb635a2bb7979e3d654f64bb66525ed925ece301d8605ef92d507",
+  "D27[s0r0a1]": "a445af0e3b3a3f44051881381c01785a5dc22ae14507868cb903b51b83a0dd70",
+  "D27[s0r1a0]": "9b4b7d39a620c6b5143e4ddb1c288260e0e1948519dfb24af7e22e684b63be91",
+  "D27[s0r1a1]": "63a6b6cea6a3c5681d45fa2a5456031c7f300118a39ce0ea5dda46a7c0d53dc5",
+  "D27[s1r0a0]": "c9c71c2cfb900efaa421fd1013e0a3db0822148607703b3b310492c4b2eb0372",
+  "D27[s1r0a1]": "4d29eeb1d02d5659f7e09db056c17c68df232c7c42e74c8e132bc59b122b22ae",
+  "D27[s1r1a0]": "59ef7d87b5934f1cfc9dbf64194b52475eaa789dd2b228dda83447e3d320d475",
+  "D27[s1r1a1]": "9c219dd8018f5250b31bad97b577459595651cbc88cb168d55770b0d15a81538",
+  "D27v11-sal": "182e34c44eeabf4b359fb9b06cb33c5ca82da5860fe8c9d789e81b4682d8b07e",
+  "D27v11-sr": "87b07fe70a7b2a1bc3cdfe30c680ef37817607baf8f27b18ad71eb9863274ce3",
+  "D27v11[order]": "684ca65982f702e0fda31762e9d63c6a9a29f10ec860fedf6621d41100bd0440",
+  "D27v11[s0r0a0]": "d855f10f5793cad0c4d81708181f2bb01f68303772d5ead7ca43941179b3b2ad",
+  "D27v11[s0r0a1]": "74ebee6319391495d8c7eebc95526a2bec05e4a85372cb4d4312c8ddd4232b8f",
+  "D27v11[s0r1a0]": "a1e473fcda908ecdccc7ed7462aa9e454793e3f46014408cd2e717058fcbbcdb",
+  "D27v11[s0r1a1]": "4bcbcffcc5ec5136620caddbe040a70af9ca75e82cf542375db1a52cb9508db9",
+  "D27v11[s1r0a0]": "a46a492fa8ac8fce1f8fafc93646d9d5adbd6949ce8213b2617f18708a39cbf2",
+  "D27v11[s1r0a1]": "b5d3666ce989b26369cc7f50e8923cca7d1a6d0f24b6d80d91d67fb52f329222",
+  "D27v11[s1r1a0]": "b301e5c99828a0826bc5442ae34940aa582c5bd7c4eeaae4eeaed00e28c7a6cc",
+  "D27v11[s1r1a1]": "08751f929ee61067034ef26fc87276c2108066b0598da335fd883980faab7d75",
+  "F01": "df4dfd35c9e10e8626122707d8de1f010f57265839be34fa0ed3f186258b2944"
+ },
+ "dependencies": {
+  "nltk": "3.9.2",
+  "openpyxl": "3.1.5",
+  "spacy": "3.8.14",
+  "spacy_model": "en_core_web_sm-3.8.0"
+ },
+ "files": {
+  "README.md": {
+   "bytes": 4236,
+   "sha256": "48efad9f16d3f36bc3bd4dc9c93e48ddb7d7622315dba31616e446aa5ab9e09b"
+  },
+  "ablation.csv": {
+   "bytes": 2222,
+   "sha256": "2ba41b8c4c34f8a7f5422b6ab8e821d319a5e512efaec80128b720cdf6ba0daf"
+  },
+  "audit_narratives.part001.jsonl": {
+   "bytes": 47576,
+   "sha256": "af18df2c8c62b3d8405bbb6588bae41e6b650206457058b5a91ffef4d2db53a2"
+  },
+  "blind_review.csv": {
+   "bytes": 39095,
+   "sha256": "958fee364e8185c04547b3427a38cfb29c5d2f98f83954200952bd4742561ae4"
+  },
+  "control_prompts.part001.jsonl": {
+   "bytes": 247933,
+   "sha256": "5804a9782c87f99d8908d55ee83615385dc4312662eef496349da029c92eb576"
+  },
+  "control_prompts.part002.jsonl": {
+   "bytes": 249082,
+   "sha256": "e0e413e024a70ab5c2d2ecc87197039065c1a29659018a46e46820490a83482b"
+  },
+  "control_prompts.part003.jsonl": {
+   "bytes": 249076,
+   "sha256": "a3e58968b04335de60d5dbaf8454a95254347abd327795b47fcbdfa69a3c5374"
+  },
+  "control_prompts.part004.jsonl": {
+   "bytes": 246741,
+   "sha256": "266073f3d64d60cf93ee7e51932f1e51c497e47eb50d6d2e2148ce46eba8da0f"
+  },
+  "control_prompts.part005.jsonl": {
+   "bytes": 249269,
+   "sha256": "2bf3a801baa41484960c23e6bd4bc95030f1aa90a8bee1c7b964f9b0bbe59a14"
+  },
+  "control_prompts.part006.jsonl": {
+   "bytes": 248734,
+   "sha256": "4dd9ca4be481dbcd7f742ffcb85063d55b0b1f3773200f566aeeced4c5d62186"
+  },
+  "control_prompts.part007.jsonl": {
+   "bytes": 249553,
+   "sha256": "aa929a45f5f63af712b0f97ba81337518833f80748fc85d183049e008d697dce"
+  },
+  "control_prompts.part008.jsonl": {
+   "bytes": 249874,
+   "sha256": "e526568400172aa5b809965b0309af1329ad8e9ff3ae24861582015691a22ee1"
+  },
+  "control_prompts.part009.jsonl": {
+   "bytes": 85036,
+   "sha256": "a6946ef5201f15029dd093dfc28fbbfb470cdec7c2b5e689209e40370172dcfe"
+  },
+  "d27_preview.part001.jsonl": {
+   "bytes": 249801,
+   "sha256": "0549fffa00b935a8e2f3031ea2600053dba71447bb00bcc6ad3b067a5331459c"
+  },
+  "d27_preview.part002.jsonl": {
+   "bytes": 69137,
+   "sha256": "7c5555e37e944f632151c33772b36d93b603aedb5776e70b99821822d61e32b5"
+  },
+  "dry_run_plan.json": {
+   "bytes": 3656,
+   "sha256": "3f8020d6c31800608869aa6e443fb08fea945bed2c6308d7914f6717c1ce39b7"
+  },
+  "filter_trace.part001.jsonl": {
+   "bytes": 245357,
+   "sha256": "531457277049eac6b38a4de3a525eaaf4ec480e7ffdb9704b3279410418554f2"
+  },
+  "filter_trace.part002.jsonl": {
+   "bytes": 246539,
+   "sha256": "33cde42d03231c910e7166659f9652b31b20bde3ba9734b96125e1856ae00364"
+  },
+  "filter_trace.part003.jsonl": {
+   "bytes": 183665,
+   "sha256": "e59b3f32ea1a74a2180805b78a53fd0c2ddd7103053646a2c3692c3f03b1d228"
+  },
+  "integrity.json": {
+   "bytes": 6017,
+   "sha256": "9159173748b3a1069b497a3d3c5e377bac3240c4ea58b474111d14114e9f316b"
+  },
+  "next_actions.json": {
+   "bytes": 25476,
+   "sha256": "c58aad3e15a20536ede0446c79c7b5c12e116c86c146c3474ef7842468bfd3d2"
+  },
+  "overfilter_cases.md": {
+   "bytes": 43992,
+   "sha256": "c80d98070ccbee602af09ce783f93e1365c94a6287b88cf76a0e21dca9326a2f"
+  },
+  "overlaps.csv": {
+   "bytes": 3492,
+   "sha256": "bdf09a9873363389a4439a9914cd89db6f4dcb07b4cc4a430102c8d016cc01f7"
+  },
+  "preregistration_draft.md": {
+   "bytes": 3978,
+   "sha256": "37f1d7cee6d700627f659f674e14b1a27a981211912e57df492bb7ce252a135a"
+  },
+  "response_conflicts.csv": {
+   "bytes": 5199,
+   "sha256": "f0b281cf3595555c541b006cacfc1c5c4ac7860f42992a8c9090fa7043d89a73"
+  },
+  "summary.json": {
+   "bytes": 15653,
+   "sha256": "884a984f106e1702d58eace8f4738b7617196f50cafc97d0584ff9ce77fa4d74"
+  },
+  "underfilter_cases.md": {
+   "bytes": 26131,
+   "sha256": "7ae3fafd00cd395ec70b56cb4675fdb7cf754b302fbea61ddf023f4678b00c6e"
+  },
+  "variant_metrics.csv": {
+   "bytes": 2457,
+   "sha256": "93909d54b53540c840f4970ad212763d41910aeafb6fc7435768f69a33e3734c"
+  }
+ },
+ "generated_at_utc": "2026-12-20T01:49:56Z",
+ "inputs": {
+  "dir": "Data_export",
+  "sha256": {
+   "00_OZET_tablolar.xlsx": "b21eb25fbf1a4d121b9300f2d7a806314a9ec8569f844a35164771a6a6b49269",
+   "01_questions.xlsx": "770ade264aea2d944f2be0afffc21e5414b1b7e1f52686bb4e68f3bc514b83f2",
+   "02_model_responses.xlsx": "d48fbe5100f9479a2b4ee3afc6e606f7bc64c0bd07685b5cb842af8b1e3104b6",
+   "03_lab_questions.xlsx": "40bcfb12dfb808c1a7e4ca1788b44eff278fed11e112ba537c7a2021e8f0b599",
+   "04_lab_experiments.xlsx": "77820d58408ef18fde42da3732ee101ec75e1744d8afc688d266a6f04b45c885",
+   "05_lab_results.xlsx": "8afc1bfe85751dca2063a0ea2af169e6da02ebf3e9828c18358a35bb69b0475b",
+   "06_lab_prompts.xlsx": "d3a94fdec278f80ff669c6a1ee7d16d32211ec363ef346ae71177543d4965022",
+   "07_lab_enrichments.xlsx": "29ea98935b26b3f4b52e2a9530470efde9237188da37fa3ee97a39ca16ae0920",
+   "08_lab_samples.xlsx": "eaba0b46353b60ef66dcd01a6d14261ef6d881d9e96c115e54b9dea01b38111c",
+   "09_lab_methods.xlsx": "75ca589a84e41fcc22942c8402c93415efd6fa302c5560104b8ef8afd65fd916",
+   "10_lab_models.xlsx": "e8367187eda0707cd990181916b1c4b73a3fbfc1e38a94c1edf1271945ec435d",
+   "11_lab_model_prices.xlsx": "3b74f09d593030fd5d88399cc61d82b9a3a82b3e25ea6f3fde97af732a1c47f9",
+   "12_lab_reports.xlsx": "a7bec72edc6e4762dd6427cf2a356b9f6015caae2a73d711f5dc857e1fbbdb87",
+   "13_lab_decisions.xlsx": "1e2a0f3d030c2a6699b02306f1ee43cdd1618f3fa9c0443239fea87c56840223",
+   "export_manifest.json": "f8e0be1ecc7982a97986c034562c618d49f0accdf60455fd1805ec12541cf932"
+  },
+  "unchanged_during_run": true
+ },
+ "jsonl_parts": {
+  "audit_narratives": [
+   {
+    "bytes": 47576,
+    "file": "audit_narratives.part001.jsonl",
+    "first_id": 100003,
+    "last_id": 200152,
+    "rows": 62
+   }
+  ],
+  "control_prompts": [
+   {
+    "bytes": 247933,
+    "file": "control_prompts.part001.jsonl",
+    "first_id": "g3_preview-100017-B00",
+    "last_id": "g3_preview-100834-F01",
+    "rows": 119
+   },
+   {
+    "bytes": 249082,
+    "file": "control_prompts.part002.jsonl",
+    "first_id": "g3_preview-100834-D27C",
+    "last_id": "g3_preview-200293-D27C",
+    "rows": 136
+   },
+   {
+    "bytes": 249076,
+    "file": "control_prompts.part003.jsonl",
+    "first_id": "g3_preview-200299-B00",
+    "last_id": "g3_preview-200637-B00",
+    "rows": 145
+   },
+   {
+    "bytes": 246741,
+    "file": "control_prompts.part004.jsonl",
+    "first_id": "g3_preview-200637-F01",
+    "last_id": "g3_preview-300240-F01",
+    "rows": 52
+   },
+   {
+    "bytes": 249269,
+    "file": "control_prompts.part005.jsonl",
+    "first_id": "g3_preview-300240-D27C",
+    "last_id": "eval-100901-B00",
+    "rows": 109
+   },
+   {
+    "bytes": 248734,
+    "file": "control_prompts.part006.jsonl",
+    "first_id": "eval-100901-F01",
+    "last_id": "eval-100767-D22",
+    "rows": 119
+   },
+   {
+    "bytes": 249553,
+    "file": "control_prompts.part007.jsonl",
+    "first_id": "eval-100648-B00",
+    "last_id": "eval-200171-D27C",
+    "rows": 139
+   },
+   {
+    "bytes": 249874,
+    "file": "control_prompts.part008.jsonl",
+    "first_id": "eval-200171-D22",
+    "last_id": "eval-200194-D27C",
+    "rows": 144
+   },
+   {
+    "bytes": 85036,
+    "file": "control_prompts.part009.jsonl",
+    "first_id": "eval-200194-D22",
+    "last_id": "eval-200359-D22",
+    "rows": 49
+   }
+  ],
+  "d27_preview": [
+   {
+    "bytes": 249801,
+    "file": "d27_preview.part001.jsonl",
+    "first_id": 100017,
+    "last_id": 200518,
+    "rows": 119
+   },
+   {
+    "bytes": 69137,
+    "file": "d27_preview.part002.jsonl",
+    "first_id": 200529,
+    "last_id": 300249,
+    "rows": 33
+   }
+  ],
+  "filter_trace": [
+   {
+    "bytes": 245357,
+    "file": "filter_trace.part001.jsonl",
+    "first_id": "G3-100020-R00",
+    "last_id": "G3-200186-R01",
+    "rows": 59
+   },
+   {
+    "bytes": 246539,
+    "file": "filter_trace.part002.jsonl",
+    "first_id": "G3-200186-R02",
+    "last_id": "G3-200472-R01",
+    "rows": 58
+   },
+   {
+    "bytes": 183665,
+    "file": "filter_trace.part003.jsonl",
+    "first_id": "G3-200488-R00",
+    "last_id": "G3-300240-R00",
+    "rows": 43
+   }
+  ]
+ },
+ "note": "manifest.json kendi hash listesinde yer almaz; süre alanları (mean_ms_per_question) deterministik değildir.",
+ "platform": "Linux-5.15.0-204-generic-x86_64-with-glibc2.41",
+ "pum01_run": {
+  "dir": "../20261220T001555Z-6c00905",
+  "manifest_sha256": "79f20e1fbafe52431b98ab69c0ece0bb426a7fff889fa3d2d1e95466261646bd"
+ },
+ "python": "3.11.15",
+ "reference_commit": "0a94afd",
+ "row_counts": {
+  "audit_narratives": 62,
+  "control_prompts": 1012,
+  "d27_preview": 152,
+  "filter_trace": 160
+ },
+ "run_id": "20261220T014956Z-71d5e1a",
+ "schema_version": "pum-1.0.0",
+ "start_commit": "71d5e1a",
+ "tokenizer": "lab.common.approx_tokens (sağlayıcı tokenizer'ı yok → tahmin)",
+ "variants": {
+  "D22": {
+   "config": {
+    "budget": "standard",
+    "legend": true,
+    "max_relations": 6,
+    "min_relations": 1
+   },
+   "method_id": "D22",
+   "version": "1.0.0"
+  },
+  "D27[s0r0a0]": {
+   "config": {
+    "budget": "standard",
+    "legend": true,
+    "max_relations": 6,
+    "min_relations": 1,
+    "min_reliability": "medium",
+    "min_salience": "secondary",
+    "role_check": false,
+    "salience_filter": false,
+    "sense_filter": false,
+    "use_lesk": true
+   },
+   "method_id": "D27",
+   "version": "1.0.0"
+  },
+  "D27[s0r0a1]": {
+   "config": {
+    "budget": "standard",
+    "legend": true,
+    "max_relations": 6,
+    "min_relations": 1,
+    "min_reliability": "medium",
+    "min_salience": "secondary",
+    "role_check": false,
+    "salience_filter": true,
+    "sense_filter": false,
+    "use_lesk": true
+   },
+   "method_id": "D27",
+   "version": "1.0.0"
+  },
+  "D27[s0r1a0]": {
+   "config": {
+    "budget": "standard",
+    "legend": true,
+    "max_relations": 6,
+    "min_relations": 1,
+    "min_reliability": "medium",
+    "min_salience": "secondary",
+    "role_check": true,
+    "salience_filter": false,
+    "sense_filter": false,
+    "use_lesk": true
+   },
+   "method_id": "D27",
+   "version": "1.0.0"
+  },
+  "D27[s0r1a1]": {
+   "config": {
+    "budget": "standard",
+    "legend": true,
+    "max_relations": 6,
+    "min_relations": 1,
+    "min_reliability": "medium",
+    "min_salience": "secondary",
+    "role_check": true,
+    "salience_filter": true,
+    "sense_filter": false,
+    "use_lesk": true
+   },
+   "method_id": "D27",
+   "version": "1.0.0"
+  },
+  "D27[s1r0a0]": {
+   "config": {
+    "budget": "standard",
+    "legend": true,
+    "max_relations": 6,
+    "min_relations": 1,
+    "min_reliability": "medium",
+    "min_salience": "secondary",
+    "role_check": false,
+    "salience_filter": false,
+    "sense_filter": true,
+    "use_lesk": true
+   },
+   "method_id": "D27",
+   "version": "1.0.0"
+  },
+  "D27[s1r0a1]": {
+   "config": {
+    "budget": "standard",
+    "legend": true,
+    "max_relations": 6,
+    "min_relations": 1,
+    "min_reliability": "medium",
+    "min_salience": "secondary",
+    "role_check": false,
+    "salience_filter": true,
+    "sense_filter": true,
+    "use_lesk": true
+   },
+   "method_id": "D27",
+   "version": "1.0.0"
+  },
+  "D27[s1r1a0]": {
+   "config": {
+    "budget": "standard",
+    "legend": true,
+    "max_relations": 6,
+    "min_relations": 1,
+    "min_reliability": "medium",
+    "min_salience": "secondary",
+    "role_check": true,
+    "salience_filter": false,
+    "sense_filter": true,
+    "use_lesk": true
+   },
+   "method_id": "D27",
+   "version": "1.0.0"
+  },
+  "D27[s1r1a1]": {
+   "config": {
+    "budget": "standard",
+    "legend": true,
+    "max_relations": 6,
+    "min_relations": 1,
+    "min_reliability": "medium",
+    "min_salience": "secondary",
+    "role_check": true,
+    "salience_filter": true,
+    "sense_filter": true,
+    "use_lesk": true
+   },
+   "method_id": "D27",
+   "version": "1.0.0"
+  },
+  "D27v11-sal": {
+   "config": {
+    "budget": "standard",
+    "legend": true,
+    "max_relations": 6,
+    "min_relations": 1,
+    "min_reliability": "medium",
+    "min_salience": "secondary",
+    "peripheral_policy": "backfill",
+    "role_check": true,
+    "sal_fix": true,
+    "salience_filter": true,
+    "sense_filter": true,
+    "sr_fix": false,
+    "use_lesk": true
+   },
+   "method_id": "D27v11-sal",
+   "version": "1.1.0"
+  },
+  "D27v11-sr": {
+   "config": {
+    "budget": "standard",
+    "legend": true,
+    "max_relations": 6,
+    "min_relations": 1,
+    "min_reliability": "medium",
+    "min_salience": "secondary",
+    "peripheral_policy": "backfill",
+    "role_check": true,
+    "sal_fix": false,
+    "salience_filter": true,
+    "sense_filter": true,
+    "sr_fix": true,
+    "use_lesk": true
+   },
+   "method_id": "D27v11-sr",
+   "version": "1.1.0"
+  },
+  "D27v11[order]": {
+   "config": {
+    "budget": "standard",
+    "legend": true,
+    "max_relations": 6,
+    "min_relations": 1,
+    "min_reliability": "medium",
+    "min_salience": "secondary",
+    "peripheral_policy": "order",
+    "role_check": true,
+    "sal_fix": true,
+    "salience_filter": true,
+    "sense_filter": true,
+    "sr_fix": true,
+    "use_lesk": true
+   },
+   "method_id": "D27v11",
+   "version": "1.1.0"
+  },
+  "D27v11[s0r0a0]": {
+   "config": {
+    "budget": "standard",
+    "legend": true,
+    "max_relations": 6,
+    "min_relations": 1,
+    "min_reliability": "medium",
+    "min_salience": "secondary",
+    "peripheral_policy": "backfill",
+    "role_check": false,
+    "sal_fix": true,
+    "salience_filter": false,
+    "sense_filter": false,
+    "sr_fix": true,
+    "use_lesk": true
+   },
+   "method_id": "D27v11",
+   "version": "1.1.0"
+  },
+  "D27v11[s0r0a1]": {
+   "config": {
+    "budget": "standard",
+    "legend": true,
+    "max_relations": 6,
+    "min_relations": 1,
+    "min_reliability": "medium",
+    "min_salience": "secondary",
+    "peripheral_policy": "backfill",
+    "role_check": false,
+    "sal_fix": true,
+    "salience_filter": true,
+    "sense_filter": false,
+    "sr_fix": true,
+    "use_lesk": true
+   },
+   "method_id": "D27v11",
+   "version": "1.1.0"
+  },
+  "D27v11[s0r1a0]": {
+   "config": {
+    "budget": "standard",
+    "legend": true,
+    "max_relations": 6,
+    "min_relations": 1,
+    "min_reliability": "medium",
+    "min_salience": "secondary",
+    "peripheral_policy": "backfill",
+    "role_check": true,
+    "sal_fix": true,
+    "salience_filter": false,
+    "sense_filter": false,
+    "sr_fix": true,
+    "use_lesk": true
+   },
+   "method_id": "D27v11",
+   "version": "1.1.0"
+  },
+  "D27v11[s0r1a1]": {
+   "config": {
+    "budget": "standard",
+    "legend": true,
+    "max_relations": 6,
+    "min_relations": 1,
+    "min_reliability": "medium",
+    "min_salience": "secondary",
+    "peripheral_policy": "backfill",
+    "role_check": true,
+    "sal_fix": true,
+    "salience_filter": true,
+    "sense_filter": false,
+    "sr_fix": true,
+    "use_lesk": true
+   },
+   "method_id": "D27v11",
+   "version": "1.1.0"
+  },
+  "D27v11[s1r0a0]": {
+   "config": {
+    "budget": "standard",
+    "legend": true,
+    "max_relations": 6,
+    "min_relations": 1,
+    "min_reliability": "medium",
+    "min_salience": "secondary",
+    "peripheral_policy": "backfill",
+    "role_check": false,
+    "sal_fix": true,
+    "salience_filter": false,
+    "sense_filter": true,
+    "sr_fix": true,
+    "use_lesk": true
+   },
+   "method_id": "D27v11",
+   "version": "1.1.0"
+  },
+  "D27v11[s1r0a1]": {
+   "config": {
+    "budget": "standard",
+    "legend": true,
+    "max_relations": 6,
+    "min_relations": 1,
+    "min_reliability": "medium",
+    "min_salience": "secondary",
+    "peripheral_policy": "backfill",
+    "role_check": false,
+    "sal_fix": true,
+    "salience_filter": true,
+    "sense_filter": true,
+    "sr_fix": true,
+    "use_lesk": true
+   },
+   "method_id": "D27v11",
+   "version": "1.1.0"
+  },
+  "D27v11[s1r1a0]": {
+   "config": {
+    "budget": "standard",
+    "legend": true,
+    "max_relations": 6,
+    "min_relations": 1,
+    "min_reliability": "medium",
+    "min_salience": "secondary",
+    "peripheral_policy": "backfill",
+    "role_check": true,
+    "sal_fix": true,
+    "salience_filter": false,
+    "sense_filter": true,
+    "sr_fix": true,
+    "use_lesk": true
+   },
+   "method_id": "D27v11",
+   "version": "1.1.0"
+  },
+  "D27v11[s1r1a1]": {
+   "config": {
+    "budget": "standard",
+    "legend": true,
+    "max_relations": 6,
+    "min_relations": 1,
+    "min_reliability": "medium",
+    "min_salience": "secondary",
+    "peripheral_policy": "backfill",
+    "role_check": true,
+    "sal_fix": true,
+    "salience_filter": true,
+    "sense_filter": true,
+    "sr_fix": true,
+    "use_lesk": true
+   },
+   "method_id": "D27v11",
+   "version": "1.1.0"
+  },
+  "F01": {
+   "config": {
+    "placeholder": "____",
+    "source": "D27v11"
+   },
+   "method_id": "F01",
+   "version": "1.0.0"
+  }
+ }
+}

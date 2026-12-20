@@ -3,5 +3,6 @@ A Study on Improving the Abstract Comprehension Capacity of Large Language Model
 
 ## Veri ve analiz çıktıları
 
-- [`Data_export/LATEST.md`](Data_export/LATEST.md): güncel türetilmiş koşu (PUM), sonuç tablosu, değişen vakalar, D27 önizlemesi, sıradaki işler.
+- [`Data_export/LATEST.md`](Data_export/LATEST.md): güncel türetilmiş koşu (PUM 02: D27 filtre denetimi, 1.1.0 adayları, F01 biçim kontrolü; PUM 01: D22 denetimi), vaka kartları, açık sorunlar, yeniden üretim komutu.
+- [`docs/reports/PUM_02_D27_FILTRE_PROMPT_KONTROLU_RAPORU_2026-12-20.md`](docs/reports/PUM_02_D27_FILTRE_PROMPT_KONTROLU_RAPORU_2026-12-20.md): PUM 02 raporu.
 - [`Data_export/README.md`](Data_export/README.md): ham Excel dökümü ile türetilmiş çıktıların düzeni ve yeniden üretme.

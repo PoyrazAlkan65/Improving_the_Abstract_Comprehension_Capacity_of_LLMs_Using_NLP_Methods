@@ -1,0 +1,49 @@
+set,field,against,match_type,n_matches,n_questions,examples
+eval,query,main400,exact,0,0,[]
+eval,query,main400,normalized,0,0,[]
+eval,query,G3,exact,0,0,[]
+eval,query,G3,normalized,0,0,[]
+eval,query,audit,exact,0,0,[]
+eval,query,audit,normalized,0,0,[]
+eval,query,eval(self),exact,0,0,[]
+eval,query,eval(self),normalized,0,0,[]
+eval,choice,main400,exact,0,0,[]
+eval,choice,main400,normalized,0,0,[]
+eval,choice,G3,exact,0,0,[]
+eval,choice,G3,normalized,0,0,[]
+eval,choice,audit,exact,105,43,"[[100573, 100003, ""choice""], [100573, 100003, ""gold""], [200209, 200231, ""choice""], [200530, 200524, ""choice""], [200530, 200524, ""gold""]]"
+eval,choice,audit,normalized,107,43,"[[100573, 100003, ""choice""], [100573, 100003, ""gold""], [200209, 200231, ""choice""], [200530, 200524, ""choice""], [200530, 200524, ""gold""]]"
+eval,choice,eval(self),exact,0,0,[]
+eval,choice,eval(self),normalized,0,0,[]
+eval,gold,main400,exact,0,0,[]
+eval,gold,main400,normalized,0,0,[]
+eval,gold,G3,exact,0,0,[]
+eval,gold,G3,normalized,0,0,[]
+eval,gold,audit,exact,25,20,"[[100573, 100003, ""choice""], [100573, 100003, ""gold""], [200201, 200343, ""choice""], [200460, 200335, ""choice""], [200460, 200417, ""choice""]]"
+eval,gold,audit,normalized,27,21,"[[100573, 100003, ""choice""], [100573, 100003, ""gold""], [200530, 200330, ""choice""], [200530, 200356, ""choice""], [200201, 200343, ""choice""]]"
+eval,gold,eval(self),exact,0,0,[]
+eval,gold,eval(self),normalized,0,0,[]
+audit,query,main400,exact,0,0,[]
+audit,query,main400,normalized,0,0,[]
+audit,query,G3,exact,0,0,[]
+audit,query,G3,normalized,0,0,[]
+audit,query,eval,exact,0,0,[]
+audit,query,eval,normalized,0,0,[]
+audit,query,audit(self),exact,0,0,[]
+audit,query,audit(self),normalized,0,0,[]
+audit,choice,main400,exact,0,0,[]
+audit,choice,main400,normalized,0,0,[]
+audit,choice,G3,exact,0,0,[]
+audit,choice,G3,normalized,0,0,[]
+audit,choice,eval,exact,102,59,"[[100003, 100573, ""choice""], [100003, 100573, ""gold""], [200247, 200337, ""choice""], [200247, 200337, ""choice""], [200247, 200337, ""gold""]]"
+audit,choice,eval,normalized,106,61,"[[100003, 100573, ""choice""], [100003, 100573, ""gold""], [200247, 200337, ""choice""], [200247, 200337, ""choice""], [200247, 200337, ""gold""]]"
+audit,choice,audit(self),exact,75,39,"[[200135, 200612, ""choice""], [200135, 200277, ""choice""], [200135, 200277, ""gold""], [200077, 200017, ""choice""], [200107, 200108, ""choice""]]"
+audit,choice,audit(self),normalized,75,39,"[[200135, 200612, ""choice""], [200135, 200277, ""choice""], [200135, 200277, ""gold""], [200077, 200017, ""choice""], [200107, 200108, ""choice""]]"
+audit,gold,main400,exact,0,0,[]
+audit,gold,main400,normalized,0,0,[]
+audit,gold,G3,exact,0,0,[]
+audit,gold,G3,normalized,0,0,[]
+audit,gold,eval,exact,28,26,"[[100003, 100573, ""choice""], [100003, 100573, ""gold""], [200247, 200337, ""choice""], [200439, 200440, ""choice""], [200092, 200245, ""choice""]]"
+audit,gold,eval,normalized,28,26,"[[100003, 100573, ""choice""], [100003, 100573, ""gold""], [200247, 200337, ""choice""], [200439, 200440, ""choice""], [200092, 200245, ""choice""]]"
+audit,gold,audit(self),exact,13,10,"[[200607, 200390, ""choice""], [200353, 200354, ""choice""], [200542, 200204, ""choice""], [200456, 200396, ""choice""], [200587, 200684, ""choice""]]"
+audit,gold,audit(self),normalized,13,10,"[[200607, 200390, ""choice""], [200353, 200354, ""choice""], [200542, 200204, ""choice""], [200456, 200396, ""choice""], [200587, 200684, ""choice""]]"

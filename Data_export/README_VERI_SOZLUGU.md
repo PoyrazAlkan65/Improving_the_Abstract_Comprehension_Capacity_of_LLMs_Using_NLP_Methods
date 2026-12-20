@@ -243,3 +243,20 @@ Bu dökümde hücrelerdeki `\r\n` dizisi `\n`'e dönüştü (XML satır sonu nor
 | `sensitivity.csv` · `quality_by_group.csv` · `leave_one_out.csv` | analiz tabloları (paydalar dahil) | `summary.json` |
 | `next_actions.json` | kalıcı `issue_id` sorun listesi | önceki koşuya göre `delta_vs_previous_run` |
 | `manifest.json` | girdi/çıktı SHA-256, kod commit'i, config, seed, satır sayıları, JSONL parça sırası ve kimlik aralıkları | kendini içermez |
+
+### PUM 02 (`run02`) ek dosyaları
+
+Koşu `pum/20261220T014956Z-71d5e1a/`. Etiketler PUM 01 kör denetiminin **ön etiketleridir** (`qual_*`, tek LLM denetçisi). İnsan kararı `human_*` sütunlarında ve `pum/human_decisions/` altında.
+
+| Dosya | Birim / anahtar | Bağlantılar ve alanlar |
+|---|---|---|
+| `filter_trace.partNNN.jsonl` | G3 aday ilişki (160), `relation_id` | `pre_label` (ön etiket), `v100_triggered_all` (ilk elemeden sonra da bütün tetiklenen kurallar), `v100_checks` (anlam / rol / güvenilirlik / hepsi sağken önem), `decisions.<varyant>` = karar, ilk neden, son durum (`sent`, `rejected`, `not_sent_duplicate`, `not_sent_max_relations`, `not_sent_budget`), satır, `eval_status` (`pending_review` = düzeltilmiş satır, eski etiket aktarılmaz) |
+| `variant_metrics.csv` | varyant (D22, D27, D27v11-sal, D27v11-sr, D27v11, D27v11[order], F01) | ham sayılar ve paydalar; `cc_*` = doğru+merkezi; `*_ci95` soru kümeli bootstrap; `vs_D27_*` kurtarılan / yeni tutulan; `accuracy` = null (`not_run`); `independent_acceptance` = null; `mean_ms_per_question` deterministik değil |
+| `ablation.csv` | 16 satır: sürüm (1.0.0 / 1.1.0) × anlam / rol / önem açık-kapalı | `rejected_by_first_reason` (her ilişki tek kez); birden çok kural kategorisine takılanlar ayrı sütunda |
+| `overfilter_cases.md` / `underfilter_cases.md` | vaka kartları | kaynak, önce/sonra, karar gerekçesi, kod yolu, regresyon testi |
+| `d27_preview.partNNN.jsonl` | G3 sorusu | `variants.<ad>` = blok, fallback, ek token, `prompt_hash`, `equals_b00` |
+| `blind_review.csv` | `item_id` = `AUD2-<soru>-R<sıra>[-C<n>]` (G3 dışı) ya da `G3-<soru>-R<sıra>-C<n>` (düzeltilmiş G3 satırı) | `set` ∈ independent_audit, g3_dev_pending_review; anlatı `audit_narratives` içinde; insan kararları `human_decisions/d27_relations_v1.csv` (kalıcı, dolu değer korunur) |
+| `overlaps.csv` | set × alan (sorgu / seçenek / altın) × karşı küme × eşleşme (tam / normalize) | `n_matches`, `examples` |
+| `response_conflicts.csv` | G1, G2 ve G3 ham yanıtında işaretlenen satır, `result_id` | `kind`: parse_mismatch (resmi şık ≠ son açık cevap) / reasoning_final_conflict (sezgisel); `official_answer_changed` = False |
+| `control_prompts.partNNN.jsonl` | `prompt_id` = `<set>-<soru>-<kol>` | kol ∈ B00, F01, D27C, D22; `prompt_text` birebir, `prompt_hash`, `equals_b00` |
+| `preregistration_draft.md`, `dry_run_plan.json` | deney taslağı | çağrı ve maliyet (fiyat snapshot'ı × G3 token ortalaması), MDE, çağrı sırası; doğruluk / fark / p / GA = null |

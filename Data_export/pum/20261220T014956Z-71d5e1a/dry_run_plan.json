@@ -1,0 +1,131 @@
+{
+ "accuracy": null,
+ "call_order": {
+  "rule": "model başına sorular karıştırılır, kol sırası soru başına döngüsel",
+  "seed": 2028
+ },
+ "calls": {
+  "per_arm": {
+   "B00": 417,
+   "B00-repeat(noise, optional)": 417,
+   "D22(optional)": 234,
+   "D27C": 195,
+   "F01": 195
+  },
+  "primary_total": 807,
+  "rule": "fallback sorularında F01 = D27C = B00 metni → ayrı çağrı yok (B00 yanıtı kullanılır)"
+ },
+ "ci95": null,
+ "cost_usd": {
+  "basis": "11_lab_model_prices (son snapshot) × G3 gözlenen ortalama token; blok tokenı approx × G3'te ölçülen gerçek/approx oranı (tahmin)",
+  "per_arm": {
+   "B00": 0.961,
+   "B00-repeat(noise, optional)": 0.961,
+   "D22(optional)": 0.548,
+   "D27C": 0.457,
+   "F01": 0.457
+  },
+  "primary_total": 1.875,
+  "with_optional": 3.384
+ },
+ "delta": null,
+ "eval_set": {
+  "applicable_d27v11": 65,
+  "by_dataset": {
+   "arn": 60,
+   "morables": 79
+  },
+  "d22_applied": 78,
+  "questions": 139,
+  "selection": {
+   "analobench": {
+    "audit_selected": 0,
+    "eligible": 0,
+    "eval_ids_sha256": "c124efeb8d5edb82fb87c455298a254564c153997eb3fecc8f231616711c763e",
+    "eval_selected": 0,
+    "excluded": {
+     "any_text_seen_in_400_or_G3(cross_benchmark)": 228,
+     "same_question_id": 112
+    },
+    "pool": 340
+   },
+   "arn": {
+    "audit_selected": 2,
+    "eligible": 147,
+    "eval_ids_sha256": "b6212312d044dffde65ac2417498df7ce7c020d2484c9e29a7b5f5de432daaff",
+    "eval_selected": 60,
+    "excluded": {
+     "any_text_seen_in_400_or_G3(cross_benchmark)": 633,
+     "dup_within_new_set": 72,
+     "same_hidden_lesson": 165,
+     "same_question_id": 150
+    },
+    "pool": 1095
+   },
+   "morables": {
+    "audit_selected": 60,
+    "eligible": 164,
+    "eval_ids_sha256": "2eea3c729515ca8c70620e89a4bfbbb48daca4e67e0663899d1cd7d0c0f09556",
+    "eval_selected": 79,
+    "excluded": {
+     "any_text_seen_in_400_or_G3(cross_benchmark)": 355,
+     "dup_within_new_set": 85,
+     "same_question_id": 190
+    },
+    "pool": 709
+   }
+  }
+ },
+ "mean_extra_tokens_approx": {
+  "D27C": 24.0,
+  "F01": 24.0,
+  "header_approx": 12
+ },
+ "model_versions_observed_g3": [
+  "deepseek/deepseek-r1=deepseek/deepseek-r1",
+  "meta/llama-4-scout=meta/llama-4-scout",
+  "openai/gpt-5.2=openai/gpt-5.2"
+ ],
+ "models": [
+  "deepseek/deepseek-r1",
+  "meta/llama-4-scout",
+  "openai/gpt-5.2"
+ ],
+ "p": null,
+ "power": {
+  "mde_pp_applicable(n pairs)": 4.4,
+  "mde_pp_total(n pairs)": 3.0,
+  "note": "kümelenme yok sayıldı (iyimser). G3'te gözlenen etkiler (~0–2 puan) bu MDE'nin altında → örnek büyük olasılıkla YETERSİZ; sonuç 'sonuçsuz' çıkabilir.",
+  "p_discordant_g3_applied_b00_vs_d22": 0.0488
+ },
+ "status": "dry_run_only: API çağrısı yok, DB yazımı yok, onay gerekli",
+ "token_basis": {
+  "deepseek/deepseek-r1": {
+   "input_b00_mean": 396.5855263157895,
+   "observed_cost_per_call": 0.0057974906249999925,
+   "output_mean": 970.8815789473684,
+   "price_fetched_at": "2026-12-03 23:20:55",
+   "price_input_per_m": 1.35,
+   "price_output_per_m": 5.4,
+   "real_per_approx_token": 1.002
+  },
+  "meta/llama-4-scout": {
+   "input_b00_mean": 401.5986842105263,
+   "observed_cost_per_call": 0.00016959703947368426,
+   "output_mean": 426.85855263157896,
+   "price_fetched_at": "2026-12-03 23:20:55",
+   "price_input_per_m": 0.17,
+   "price_output_per_m": 0.66,
+   "real_per_approx_token": 0.965
+  },
+  "openai/gpt-5.2": {
+   "input_b00_mean": 392.07894736842104,
+   "observed_cost_per_call": 0.0008082754934210532,
+   "output_mean": 7.0,
+   "price_fetched_at": "2026-12-03 23:20:55",
+   "price_input_per_m": 1.75,
+   "price_output_per_m": 14,
+   "real_per_approx_token": 0.964
+  }
+ }
+}
