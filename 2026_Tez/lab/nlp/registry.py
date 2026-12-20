@@ -33,6 +33,9 @@ Yeni koşullar:
           cümle yok; çıkarım güvenilir değilse bölüm boş → prompt B00 ile birebir aynı (fallback kaydı).
   D27     Context-Aware Relational Abstraction (CARA, 2026-12-20): D22 adayları + anlam / rol-kip / önem süzgeçleri,
           aday başına karar izi; ablation D27-xsense / -xrole / -xsal. Yalnız önizleme: ücretli koşu YAPILMADI.
+  D27v11  D27 1.1.0 adayı (PUM 02): önem yumuşatma + anlam/rol düzeltmesi; -sal / -sr tek bileşenli adaylar.
+  F01     Biçim kontrolü (PUM 02): D27v11 bloğunun yalnız biçimi (başlık, satır sayısı, yaklaşık token) — içerik
+          yok, numaralı boş alanlar. D27v11 fallback ise F01 de boş → B00.
   X01     Teşhis (Faz D): B00 + yapılandırılmış düşünce zinciri (öz → seçenek analizi → karar)
   Dxx-ng  Aynı yöntem, rehber cümle (GUIDANCE) OLMADAN: B00 + annotation bölümü + not.
           Faz 1 bulgusu (C01 < B00) üzerine eklendi; annotation etkisini rehber cümleden ayırır.
@@ -41,6 +44,8 @@ from ..common import approx_tokens
 from .base import PromptEnrichmentMethod
 from .cdpe import CDPEExtended, CDPEMinimal, CDPESemantic
 from .cara import CARAAblation, ContextAwareRelationalAbstraction
+from .cara11 import CARA11
+from .format_control import FormatControl
 from .connective import ConnectiveScopedNER, ConnectiveScopedNERW2V
 from .connective_syn import ConnectiveMatch, ConnectiveSynonyms
 from .dependency import DependencyRelations
@@ -122,6 +127,8 @@ METHODS = {m.method_id: m for m in (
     StateTransition(), RelationalAbstraction(), CounterExpectation(), StructuralCompression(), AdaptiveRouting(),
     HybridRelational(), HybridAblation("D18"), HybridAblation("D21"), HybridAblation("D22"),
     ContextAwareRelationalAbstraction(), CARAAblation("xsense"), CARAAblation("xrole"), CARAAblation("xsal"),
+    CARA11("D27v11", True, True), CARA11("D27v11-sal", True, False), CARA11("D27v11-sr", False, True),
+    FormatControl(),
 )}
 for _b in ("D04", "D05", "D07-rb", "D06", "D08", "D09", "D10", "D11", "D12", "D13", "D14", "D15", "D16"):
     _v = NoGuidance(METHODS[_b])
@@ -139,6 +146,9 @@ PHASEG_METHODS = ["D17", "D17-sup", "D18", "D19", "D20", "D21", "D22", "D23", "D
 PHASEG_HYBRID = ["D26", "D26-x18", "D26-x21", "D26-x22"]
 PHASEG_PILOT = [m for m in PHASEG_METHODS]
 PHASEG_CARA = ["D27", "D27-xsense", "D27-xrole", "D27-xsal"]   # önizleme; ücretli koşu yok (pum 01)
+# PUM 02: D27 1.1.0 adayları (ayrı kimlik; 1.0.0 değişmedi) ve F01 biçim kontrolü. Üretim varsayılanı DEĞİŞMEDİ.
+PHASEG_CARA11 = ["D27v11", "D27v11-sal", "D27v11-sr"]
+FORMAT_CONTROLS = ["F01"]
 DIAGNOSTICS = ["X01"]
 
 

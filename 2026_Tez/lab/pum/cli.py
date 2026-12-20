@@ -2,6 +2,7 @@
 
     cd 2026_Tez
     python -m lab.pum.cli blind --input ../Data_export --out /tmp/pum_blind
+    python -m lab.pum.cli run02 --input ../Data_export --pum-root ../Data_export/pum --start-sha <SHA> --code-sha <SHA>
     python -m lab.pum.cli run   --input ../Data_export --pum-root ../Data_export/pum \
                                 --start-sha <kısa SHA> --code-sha <kısa SHA> [--run-id <id>] [--sources-root ..]
 
@@ -689,7 +690,22 @@ def main(argv=None):
     r.add_argument("--sources-root", default="..")
     r.add_argument("--repo-root", default="..")
     r.add_argument("--tests-status", default="not_recorded")
+    r2 = sp.add_parser("run02", help="PUM 02: D27 filtre denetimi, 1.1.0 adayları, F01, deney hazırlığı")
+    r2.add_argument("--input", required=True)
+    r2.add_argument("--pum-root", required=True)
+    r2.add_argument("--start-sha", required=True)
+    r2.add_argument("--code-sha", required=True)
+    r2.add_argument("--ref-sha", default="0a94afd")
+    r2.add_argument("--pum01", default="20261220T001555Z-6c00905")
+    r2.add_argument("--run-id", default=None)
+    r2.add_argument("--audit", default=AUDIT_DEFAULT)
+    r2.add_argument("--sources-root", default="..")
+    r2.add_argument("--repo-root", default="..")
+    r2.add_argument("--tests-status", default="not_recorded")
     a = ap.parse_args(argv)
+    if a.cmd == "run02":
+        from .pum02 import cmd_run02
+        return cmd_run02(a)
     {"blind": cmd_blind, "run": cmd_run}[a.cmd](a)
 
 

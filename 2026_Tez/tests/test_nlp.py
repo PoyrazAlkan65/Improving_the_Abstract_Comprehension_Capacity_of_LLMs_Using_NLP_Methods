@@ -373,3 +373,18 @@ def test_d27_cara_registered_and_falls_back_to_b00():
         o = m.enrich("The sky was blue.")
         assert o["annotation_block"] == "" and o["fallback"]
     assert registry.get("D22").version == "1.0.0"
+
+
+def test_d27v11_candidates_and_f01_registered():
+    """PUM 02: D27 1.1.0 adayları (ayrı kimlik) ve F01 biçim kontrolü; ayrıntılı testler tests/test_pum02.py."""
+    from lab.nlp import registry
+    for mid in registry.PHASEG_CARA11:
+        m = registry.get(mid)
+        assert m.version == "1.1.0" and not m.pilot
+        o = m.enrich("The sky was blue.")
+        assert o["annotation_block"] == "" and o["fallback"]
+    f = registry.get("F01")
+    assert f.method_id in registry.FORMAT_CONTROLS and f.config()["source"] == "D27v11"
+    o = f.enrich("The sky was blue.")
+    assert o["annotation_block"] == "" and o["fallback"]
+    assert registry.get("D27").version == "1.0.0"
