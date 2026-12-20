@@ -1,0 +1,3 @@
+# PUM: üretilen veri ve denetim kayıtları bayt-bayt korunur (SHA-256 manifest kararlılığı)
+2026_Tez/lab/pum/annotations/** -text
+Data_export/pum/** -text

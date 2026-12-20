@@ -362,3 +362,14 @@ def test_cdpe_method_schema(mid):
     assert out["analysis"]["source"]["n_hits"] >= 2 and out["analysis"]["options"][1]["n_hits"] == 0
     assert out["analysis"]["comparisons"][0]["shared"] == ["concession"]
     assert m.enrich(TEXTS[2])["warnings"] == ["pairwise_method_needs_choices"]
+
+
+def test_d27_cara_registered_and_falls_back_to_b00():
+    """D27 (CARA) kaydı; ayrıntılı testler tests/test_pum.py."""
+    from lab.nlp import registry
+    for mid in registry.PHASEG_CARA:
+        m = registry.get(mid)
+        assert m.version == "1.0.0"
+        o = m.enrich("The sky was blue.")
+        assert o["annotation_block"] == "" and o["fallback"]
+    assert registry.get("D22").version == "1.0.0"

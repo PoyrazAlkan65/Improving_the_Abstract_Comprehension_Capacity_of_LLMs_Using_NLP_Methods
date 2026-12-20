@@ -8,6 +8,9 @@ Kullanım (sunucu):
   `<sütun>__devam1`, `__devam2` … sütunlarına bölünür (birleştirince özgün metin).
 - jsonb → JSON metni; zaman damgaları UTC, 'YYYY-MM-DD HH:MM:SS' metni.
 - Excel'in kabul etmediği kontrol karakterleri boşlukla değiştirilir (sayısı rapora yazılır).
+- CR ('\r'): XML satır sonu normalizasyonu '\r\n'i okurken '\n'e çevirir (7a0e5c3 dökümünde CR kayboldu;
+  bkz. docs/reports/pum_D22_D27_*). 2026-12-20'den itibaren CR, OOXML kaçışı `_x000D_` olarak yazılır
+  (Excel bunu satır sonu gösterir); lab.pum.xlsx_io manifestteki `cr_escape` alanını görünce geri çevirir.
 - Ayrıca 00_OZET_tablolar.xlsx: hazır özet/pivot tablolar.
 """
 from __future__ import annotations
@@ -101,9 +104,13 @@ def conn():
     )
 
 
+CR_ESCAPE = "_x000D_"
+
+
 class Stats:
     illegal = 0
     split_cells = 0
+    cr_cells = 0
 
 
 def norm(v):
@@ -122,6 +129,9 @@ def norm(v):
     elif isinstance(v, memoryview):
         v = v.hex()
     if isinstance(v, str):
+        if "\r" in v:
+            v = v.replace("\r", CR_ESCAPE)
+            Stats.cr_cells += 1
         cleaned = ILLEGAL_CHARACTERS_RE.sub(" ", v)
         if cleaned != v:
             Stats.illegal += 1
@@ -167,6 +177,7 @@ def write_sheet(ws, cols, rows):
 
 
 def main(outdir):
+    Stats.illegal = Stats.split_cells = Stats.cr_cells = 0
     os.makedirs(outdir, exist_ok=True)
     c = conn()
     c.set_session(readonly=True)
@@ -208,6 +219,8 @@ def main(outdir):
                       for a, b, n, k, e in manifest],
             "cells_split_over_32000_chars": Stats.split_cells,
             "cells_with_illegal_chars_replaced": Stats.illegal,
+            "cr_escape": CR_ESCAPE,
+            "cells_with_cr_escaped": Stats.cr_cells,
         }, f, ensure_ascii=False, indent=2)
     print(f"bölünen hücre {Stats.split_cells}, kontrol karakteri temizlenen hücre {Stats.illegal}")
     c.close()

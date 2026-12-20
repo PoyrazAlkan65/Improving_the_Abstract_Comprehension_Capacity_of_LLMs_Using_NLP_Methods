@@ -1,0 +1,86 @@
+{
+  "_meta": {
+    "purpose": "G3'te şıkkı değişen ve D22'nin uygulandığı çiftler için nitel mekanizma notları (araştırma amaçlı).",
+    "blind": false,
+    "written_after_seeing": ["model cevapları", "doğru etiket", "geçiş yönü", "kör denetim etiketleri"],
+    "human_verified": false,
+    "author": "Claude (PUM 01 oturumu), 2026-12-20",
+    "rule": "Gözlem / olası açıklama / karşı kanıt ayrı tutulur. Not, nedensellik iddiası değildir: her çift tek çekiliştir ve G3 fallback çiftlerinde birebir aynı prompt ile şık değişim oranı 8/210 = %3,8'dir.",
+    "fallback_pairs": "Fallback çiftlerine not yazılmadı; prompt B00 ile birebir aynı olduğundan değişim yöntemden değil örnekleme değişkenliğinden gelir (changed_cases.md otomatik metni)."
+  },
+  "G3-100373-R1": {
+    "mechanism": "Gözlem: D22 'managing her own funds' ifadesini SUCCEED(she, RESOURCE_1) yazdı (kör denetim: yanlış, çok anlamlı fiil — 'manage' burada 'yönetmek', 'başarmak' değil). İkinci satır RECEIVE(she, ENTITY_1) (evlilik teklifi) doğru. R1 doğru A'dan (küçük değişiklik → büyük etki) B'ye (evlilik/hayal kırıklığı hikâyesi) geçti. Olası açıklama: RECEIVE(evlilik teklifi) ve SUCCEED satırları, anlatının yüzeysel 'evlilik' içeriğini öne çıkarıp evlilik geçen B seçeneğine yüzey benzerliğini artırmış olabilir.",
+    "uncertainty": "R1 yanıtı yalnız 'Answer: X' satırını içeriyor (akıl yürütme izi yok); hangi satırın etkili olduğu gözlenemez.",
+    "alt_hypotheses": "Karşı kanıt: GPT ve Llama aynı blokla değişmedi. Yanlış satır (SUCCEED) yerine doğru satırın (RECEIVE) yüzey içeriği etkili olmuş olabilir; o durumda kayıp 'yanlış NLP' değil 'doğru ama ikincil NLP' kaynaklıdır."
+  },
+  "G3-100769-LLAMA": {
+    "mechanism": "Gözlem: tek satır SUCCEED(I, some) ('I achieved some of my dreams'), kör denetim: doğru, merkezi. Llama yanlış A'dan doğru B'ye geçti. Olası açıklama: merkezi başarı/olay vurgusu atasözü seçiminde ilgili kavramı öne çıkarmış olabilir.",
+    "uncertainty": "Tek çekiliş; argüman 'some' bilgi taşımıyor (eksik argüman).",
+    "alt_hypotheses": "100769 G3 dışı bir sorunun seçeneğinde geçiyor (overlaps.csv: story_appears_as_choice). Değişim gürültü düzeyinde."
+  },
+  "G3-101083-GPT": {
+    "mechanism": "Gözlem: iki GIVE satırı; ikincisi GIVE(ENTITY_2, ENTITY_1) [modal] rol/yön hatalı (kör denetim: yanlış, merkezi). GPT yanlış B'den doğru A'ya geçti. Olası açıklama: 'bilet verme' vaadinin [modal] etiketiyle vurgulanması, gerçekleşmemiş vaat temasını belirginleştirmiş olabilir.",
+    "uncertainty": "Kazanımda yanlış satır var: 'yanlış NLP ile kazanım' örneği. Hangi satırın etkili olduğu bilinemez.",
+    "alt_hypotheses": "İlk satır doğru ve aynı bilgiyi taşıyor; yanlış satır etkisiz olabilir. Gürültü (%3,8 taban) dışlanamaz."
+  },
+  "G3-200068-R1": {
+    "mechanism": "Gözlem: tek satır HARM(they) — nesnesiz, kör denetim: doğru, ikincil. R1 yanlış B'den doğru E'ye geçti. Olası açıklama: blok içerik açısından çok zayıf (tek argüman); mekanizmadan çok prompt biçim değişikliğinin (STRUCT başlığı) tetiklediği yeniden akıl yürütme olası.",
+    "uncertainty": "Bilgi içeriği neredeyse sıfır bir blokla değişim → biçim/yeniden örnekleme etkisi açıklaması daha güçlü.",
+    "alt_hypotheses": "Saf örnekleme değişkenliği."
+  },
+  "G3-200118-LLAMA": {
+    "mechanism": "Gözlem: D22 'something black lying on the snow' ifadesini DECEIVE(something, ENTITY_1) yazdı — 'lie' fiilinin 'uzanmak' anlamı 'yalan söylemek' sanıldı (kör denetim: yanlış, çok anlamlı fiil). Llama doğru C'den ('kötüden şükran beklenmez') B'ye ('şefkat gizli tehlikeleri açığa çıkarır') geçti. D22 yanıtı açıkça 'gizli tehlike / gerçek doğasını gösterme' temasına kaydı. Olası açıklama: sahte DECEIVE satırı aldatma/gizlilik temasını anlatıya enjekte etti; A ('merak aldatmacayı ortaya çıkarır') ve B ('gizli tehlike') bu temaya yakın.",
+    "uncertainty": "Llama B00 yanıtında da B ve C'yi tartıştı; D22 yanıtı 'C de güçlü aday' diyor — sınırda bir karar.",
+    "alt_hypotheses": "Diğer iki model aynı blokla doğru kaldı. Seçim B/C arasında kararsız bir modelde gürültüyle de devrilebilirdi. Yine de anlamca yanlış ve temaya yön veren tek satırın varlığı 'yanlış NLP ile kayıp' açıklamasını destekleyen en net vakadır."
+  },
+  "G3-200266-GPT": {
+    "mechanism": "Gözlem: D22 'he found a lion' ifadesini GAIN(he, ANIMAL_1) yazdı — 'find' burada 'rastlamak', 'edinmek' değil (kör denetim: yanlış, çok anlamlı fiil); ikinci satır HARM(ANIMAL_2, him) (timsah onu yuttu) doğru ve merkezi. GPT doğru C'den ('ağır suç işleyen adaletten kaçamaz') E'ye ('korkudan kaçarken daha büyük tehlikeye düşmek') geçti. Olası açıklama: blok suç/kovalanma (cinayet) bilgisini içermiyor, yalnız aslan ve timsah olaylarını öne çıkarıyor; bu, anlatıyı 'tehlikeden tehlikeye düşme' olarak çerçeveleyip E'yi güçlendiriyor. Hata salt anlam hatası değil, önem seçimi hatası: merkezi olay (cinayet → kaçış → ceza) blokta yok.",
+    "uncertainty": "GPT yanıtı yalnız 'Answer: X'. E seçeneği anlatının yüzeyiyle de güçlü örtüşüyor (çeldirici kuvvetli).",
+    "alt_hypotheses": "Doğru HARM satırı tek başına da E'yi destekler; yani kayıp 'doğru ama seçici NLP' ile de açıklanabilir. Llama ve R1 değişmedi."
+  },
+  "G3-200311-LLAMA": {
+    "mechanism": "Gözlem: tek satır GAIN(ENTITY_1) ('the food that others earn'), özne eksik, kör denetim: doğru, ikincil. Llama doğru D'den ('başkalarını yetiştirilme koşulları için suçlama') E'ye ('sorumluluk ihmalden üstündür') geçti. D22 yanıtı sorumluluk/emek temasına kaydı. Olası açıklama: 'kazanmak' satırı emek-kazanç karşıtlığını öne çıkarıp sorumluluk temasını (E) güçlendirmiş olabilir; anlatının ana noktası (suçu efendiye atma) blokta yok.",
+    "uncertainty": "Doğru ama ikincil ve eksik argümanlı tek satır: 'doğru NLP ile kayıp' örneği.",
+    "alt_hypotheses": "Llama B00 yanıtında da sorumluluk temasını tartışıyor; D ve E arasında sınırda. Gürültü dışlanamaz."
+  },
+  "G3-200422-R1": {
+    "mechanism": "Gözlem: iki satır da kör denetimde yanlış: DECEIVE(PERSON_1, ENTITY_1) 'who lay lurking' ('lie' = pusuda yatmak, aldatmak değil) ve TRUST(he) 'too much like a Wolf to be trusted' (olumsuzluk kapsamı kaçmış: güvenilmez → TRUST). R1 yanlış D'den doğru E'ye ('ikiyüzlü genellikle ortaya çıkar') geçti. Olası açıklama: anlam olarak yanlış DECEIVE satırı, anlatının gerçek teması olan aldatmaya (kurt keçinin sesini taklit ediyor) TESADÜFEN uyuyor; bu, 'yanlış NLP ile kazanım' olgusunun net örneğidir.",
+    "uncertainty": "R1 yanıtı yalnız 'Answer: X'. Kazanç tek çekiliş.",
+    "alt_hypotheses": "Anlatı zaten aldatma içeriyor; GPT ve Llama B00'da zaten E'yi (doğru) seçmişti; blok olmadan da E'ye ulaşılabiliyor. Kazanç, yöntemin doğruluğuyla değil tesadüfi tema örtüşmesiyle ilgili: güvenilir bir mekanizma değildir."
+  },
+  "G3-200447-LLAMA": {
+    "mechanism": "Gözlem: dört satırın hepsi kör denetimde doğru ve merkezi (saldırı, para çalınması, servet kaybı, 'hiçbir şey kaybetmedim'). Llama doğru C'den ('yoksul olmakta risk azdır, zenginlik başa dert açar') B'ye ('kibir yaralanmadan önce gelir') geçti; D22 yanıtı 'gururlu katır sonunda zarar gördü' dedi. Olası açıklama: blok kayıp/zarar olaylarını yoğun biçimde vurguluyor; 'kibir → zarar' zinciri (anlatıda gururlu katır baş kaldırıyor) bu vurgu ile daha belirgin hale geliyor ve B çeldiricisini güçlendiriyor.",
+    "uncertainty": "Bu 'doğru NLP ile kayıp' örneği: ilişki çıkarımı doğru, ama hangi olayların vurgulandığı (zarar) ders seçimini çeldiriciye kaydırıyor. Sorun anlam değil, önem/çerçeve.",
+    "alt_hypotheses": "Llama D22 yanıtında C'yi de güçlü aday olarak andı (sınırda karar). GPT ve R1 değişmedi."
+  },
+  "G3-200488-LLAMA": {
+    "mechanism": "Gözlem: LOSE(ENTITY_1, ENTITY_2) 'the donkey lost his footing' — deyim ('ayağı kaydı'), mal kaybı değil (kör denetim: yanlış, deyim). Llama yanlış E'den doğru A'ya geçti. Olası açıklama: yanlış satırın taşıdığı 'kayıp' teması dersle tesadüfen uyumlu olabilir; ya da biçim etkisi.",
+    "uncertainty": "'Yanlış NLP ile kazanım' örneği.",
+    "alt_hypotheses": "Gürültü (%3,8 taban)."
+  },
+  "G3-200626-R1": {
+    "mechanism": "Gözlem: iki satır da doğru (biri merkezi). R1 yanlış C'den yine yanlış D'ye geçti (doğru A). Olası açıklama yok; yanlış kalan çift içinde şık değişimi.",
+    "uncertainty": "Doğruluk etkisi yok.",
+    "alt_hypotheses": "Gürültü."
+  },
+  "G3-300007-LLAMA": {
+    "mechanism": "Gözlem: tek satır DECEIVE(OBJECT_1, you) 'Don't let his clothes fool you' — olumsuz emir kipi kaçmış, gerçekleşmiş aldatma gibi sunulmuş (kör denetim: yanlış, kip/inanç). Llama C'den doğru A'ya geçti. ÖNEMLİ: Llama'nın B00 yanıtı akıl yürütmede 'Candidate story A similarly looks beyond the glamour…' diyerek A'yı gerekçelendirip son satırda 'The best answer is C.' yazıyor; yani B00 hatası bir son-satır tutarsızlığıdır (akıl yürütme A'yı seçmiş). D22 yanıtı tutarlı biçimde A diyor.",
+    "uncertainty": "Bu vakada kazanç büyük olasılıkla bloktan değil, B00 çekilişindeki cevap-satırı tutarsızlığından geliyor. Ayrıştırıcı doğru çalışıyor (son satırı okuyor).",
+    "alt_hypotheses": "Görünüş/aldatma teması, yanlış kipte bile, anlatının ana temasıyla örtüşüyor. 300007 ayrıca başka bir AnaloBench sorusunun (300035) seçeneği olarak ana kümede geçiyor (overlaps.csv)."
+  },
+  "G3-300007-GPT": {
+    "mechanism": "Gözlem: aynı yanlış kipli DECEIVE satırı. GPT C'den doğru A'ya geçti. Olası açıklama: 'görünüş aldatır' teması bu yanlış kipli satırla da öne çıkıyor; tema anlatının asıl dersiyle uyumlu olduğundan yanlış satır tesadüfen yardım ediyor olabilir.",
+    "uncertainty": "GPT yanıtı yalnız 'Answer: X'. R1 iki koşulda da C (yanlış) seçti. 300007 tek başına H1 farkını +0,4'ten 0,0'a indiriyor (leave_one_out.csv): toplam etki tek bir soruya bağlı.",
+    "alt_hypotheses": "Uzun AnaloBench seçeneklerinde (A ve C görünüş/gerçeklik temalı) model zaten sınırda; gürültü dışlanamaz. CR geri kurulumu bu soruda doğrulandı (prompt hash eşleşiyor)."
+  },
+  "G3-300163-R1": {
+    "mechanism": "Gözlem: PREVENT(PERSON_1, ENTITY_1) [intended, not stated as done] 'to stop the fight' (kör denetim: belirsiz). R1 yanlış B'den yanlış A'ya geçti (doğru D).",
+    "uncertainty": "Doğruluk etkisi yok.",
+    "alt_hypotheses": "Gürültü."
+  },
+  "G3-300163-LLAMA": {
+    "mechanism": "Gözlem: aynı blok; Llama yanlış A'dan yanlış B'ye geçti (doğru D).",
+    "uncertainty": "Doğruluk etkisi yok.",
+    "alt_hypotheses": "Gürültü."
+  }
+}

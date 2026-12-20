@@ -31,6 +31,8 @@ Yeni koşullar:
   D26     Hybrid Relational Abstraction (D18+D21+D22; ablation D26-x18/-x21/-x22) — pilotta KAPALI
           Faz G yöntemleri 'STRUCT' koşulunu kullanır: B00 + "Additional linguistic structure" bölümü, rehber
           cümle yok; çıkarım güvenilir değilse bölüm boş → prompt B00 ile birebir aynı (fallback kaydı).
+  D27     Context-Aware Relational Abstraction (CARA, 2026-12-20): D22 adayları + anlam / rol-kip / önem süzgeçleri,
+          aday başına karar izi; ablation D27-xsense / -xrole / -xsal. Yalnız önizleme: ücretli koşu YAPILMADI.
   X01     Teşhis (Faz D): B00 + yapılandırılmış düşünce zinciri (öz → seçenek analizi → karar)
   Dxx-ng  Aynı yöntem, rehber cümle (GUIDANCE) OLMADAN: B00 + annotation bölümü + not.
           Faz 1 bulgusu (C01 < B00) üzerine eklendi; annotation etkisini rehber cümleden ayırır.
@@ -38,6 +40,7 @@ Yeni koşullar:
 from ..common import approx_tokens
 from .base import PromptEnrichmentMethod
 from .cdpe import CDPEExtended, CDPEMinimal, CDPESemantic
+from .cara import CARAAblation, ContextAwareRelationalAbstraction
 from .connective import ConnectiveScopedNER, ConnectiveScopedNERW2V
 from .connective_syn import ConnectiveMatch, ConnectiveSynonyms
 from .dependency import DependencyRelations
@@ -118,6 +121,7 @@ METHODS = {m.method_id: m for m in (
     Delexicalization(), DelexicalizationSupplementary(), GoalOutcome(), NarrativePivot(), TemporalReconstruction(),
     StateTransition(), RelationalAbstraction(), CounterExpectation(), StructuralCompression(), AdaptiveRouting(),
     HybridRelational(), HybridAblation("D18"), HybridAblation("D21"), HybridAblation("D22"),
+    ContextAwareRelationalAbstraction(), CARAAblation("xsense"), CARAAblation("xrole"), CARAAblation("xsal"),
 )}
 for _b in ("D04", "D05", "D07-rb", "D06", "D08", "D09", "D10", "D11", "D12", "D13", "D14", "D15", "D16"):
     _v = NoGuidance(METHODS[_b])
@@ -134,6 +138,7 @@ CONTROLS = ["B00", "C01"]
 PHASEG_METHODS = ["D17", "D17-sup", "D18", "D19", "D20", "D21", "D22", "D23", "D24", "D25"]
 PHASEG_HYBRID = ["D26", "D26-x18", "D26-x21", "D26-x22"]
 PHASEG_PILOT = [m for m in PHASEG_METHODS]
+PHASEG_CARA = ["D27", "D27-xsense", "D27-xrole", "D27-xsal"]   # önizleme; ücretli koşu yok (pum 01)
 DIAGNOSTICS = ["X01"]
 
 
