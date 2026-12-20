@@ -1,0 +1,155 @@
+main_question_id,main_dataset,main_role,g3_question_id,g3_dataset,g3_role,kind,exact_match,normalized_match,main_role_is_gold,g3_role_is_gold,text_sha256,text_preview
+86,bigbench_abstract_narrative,input,100418,arn,input,same_story_different_task,True,True,False,False,706858159b17d6b3,Several people have reported being unhappy with the service and quality of food at a certain restaurant. All of them lef
+76,bigbench_abstract_narrative,input,100599,arn,input,same_story_different_task,True,True,False,False,6c3ed80d0cebb753,"When the crowdsourced micro worker saw his pay for the past month, he was deliriously happy.  His had finally earned eno"
+42,bigbench_abstract_narrative,input,100838,arn,input,same_story_different_task,True,True,False,False,8b1420383d5f5fc2,The company tried to save money by avoiding hiring a lawyer to interpret the new legislation. They paid a hefty fine for
+101045,arn,choice_a,100272,arn,choice_b,shared_choice_text,True,True,False,False,1e1447c18388351c,"Phil was having a bad day at work. Mark, his boss, came around to hand everyone their paychecks for the week and when Ph"
+101085,arn,choice_a,100347,arn,choice_a,shared_choice_text,True,True,False,False,b6337bd7deeabab8,"The man had been in the job for ten years and had never had a payrise, despite his diligent hard work. One day he plucke"
+100062,arn,choice_b,100782,arn,choice_b,shared_choice_text,True,True,False,False,79905838225bb99e,The girl had heard the rumors that were circulating around the school about her best friend. She always chose not to bel
+100549,arn,choice_a,100782,arn,choice_b,shared_choice_text,True,True,False,False,79905838225bb99e,The girl had heard the rumors that were circulating around the school about her best friend. She always chose not to bel
+200046,morables,choice_d,200000,morables,choice_a,shared_choice_text,True,True,False,False,700c1034dd4dfa27,Never trust a known deceiver.
+200067,morables,choice_c,200000,morables,choice_a,shared_choice_text,True,True,False,False,700c1034dd4dfa27,Never trust a known deceiver.
+200071,morables,choice_b,200000,morables,choice_a,shared_choice_text,True,True,False,False,700c1034dd4dfa27,Never trust a known deceiver.
+200228,morables,choice_a,200000,morables,choice_a,shared_choice_text,True,True,False,False,700c1034dd4dfa27,Never trust a known deceiver.
+200281,morables,choice_d,200000,morables,choice_a,shared_choice_text,True,True,False,False,700c1034dd4dfa27,Never trust a known deceiver.
+200370,morables,choice_b,200041,morables,choice_d,shared_choice_text,True,True,False,False,7bb189f2cd3eec10,A false friend is the worst kind of enemy.
+200695,morables,choice_a,200041,morables,choice_d,shared_choice_text,True,True,True,False,7bb189f2cd3eec10,A false friend is the worst kind of enemy.
+200549,morables,choice_d,200076,morables,choice_d,shared_choice_text,True,True,False,False,c1828cacda6fb599,Do not always stick to the same course.
+200089,morables,choice_b,200090,morables,choice_d,shared_choice_text,True,True,False,False,9222c53250585fc3,Those who adapt to the times will emerge unscathed.
+200274,morables,choice_c,200101,morables,choice_d,shared_choice_text,True,True,False,False,522cb44d20edaad2,Tricksters can outsmart the strong.
+200250,morables,choice_d,200110,morables,choice_a,shared_choice_text,True,True,False,False,03a00cf559be9b5e,"True worth should be measured by character and deeds, not by outward appearances."
+200574,morables,choice_d,200113,morables,choice_c,shared_choice_text,True,True,False,False,988a03eb26eb64c7,Beauty is in the eyes of the beholder.
+200030,morables,choice_a,200130,morables,choice_e,shared_choice_text,True,True,False,False,171e6fc2392f97eb,Each stage of life has its own gifts.
+200558,morables,choice_e,200130,morables,choice_e,shared_choice_text,True,True,False,False,171e6fc2392f97eb,Each stage of life has its own gifts.
+200570,morables,choice_b,200130,morables,choice_e,shared_choice_text,True,True,True,False,171e6fc2392f97eb,Each stage of life has its own gifts.
+200217,morables,choice_a,200132,morables,choice_b,shared_choice_text,True,True,False,False,8b5ecdfbba6d37b8,He who claims any good for himself takes away from the source of all the good he enjoys.
+200623,morables,choice_c,200132,morables,choice_b,shared_choice_text,True,True,False,False,8b5ecdfbba6d37b8,He who claims any good for himself takes away from the source of all the good he enjoys.
+200127,morables,choice_c,200172,morables,choice_a,shared_choice_text,True,True,False,False,816064f626ac359c,Kindness is never wasted.
+200276,morables,choice_b,200172,morables,choice_c,shared_choice_text,True,True,False,False,606041347b4de923,"A bad man can come to ruin, but he is able to harm many other people first."
+200464,morables,choice_b,200172,morables,choice_a,shared_choice_text,True,True,False,False,816064f626ac359c,Kindness is never wasted.
+200099,morables,choice_c,200182,morables,choice_c,shared_choice_text,True,True,False,False,2961d715eb2a2f29,There is nothing more valuable than liberty.
+200296,morables,choice_c,200182,morables,choice_c,shared_choice_text,True,True,False,False,2961d715eb2a2f29,There is nothing more valuable than liberty.
+200691,morables,choice_e,200198,morables,choice_d,shared_choice_text,True,True,True,False,8fab41aff35025c8,Be content with your lot.
+200696,morables,choice_a,200198,morables,choice_d,shared_choice_text,True,True,True,False,8fab41aff35025c8,Be content with your lot.
+200546,morables,choice_d,200251,morables,choice_b,shared_choice_text,True,True,False,False,3322e0e78dd50392,Do not neglect the loyalty of old friends to please new acquaintances.
+200270,morables,choice_b,200271,morables,choice_e,shared_choice_text,True,True,True,False,249ab5bc0d3a92ad,Be content with your lot; one cannot be first in everything.
+200094,morables,choice_e,200293,morables,choice_c,shared_choice_text,True,True,False,False,05e4379adf17bbcb,"When people won't listen to reason through kind means, they must be made to understand through harsh ones."
+200114,morables,choice_d,200293,morables,choice_c,shared_choice_text,True,True,False,False,05e4379adf17bbcb,"When people won't listen to reason through kind means, they must be made to understand through harsh ones."
+200300,morables,choice_c,200293,morables,choice_c,shared_choice_text,True,True,False,False,05e4379adf17bbcb,"When people won't listen to reason through kind means, they must be made to understand through harsh ones."
+200459,morables,choice_e,200293,morables,choice_c,shared_choice_text,True,True,False,False,05e4379adf17bbcb,"When people won't listen to reason through kind means, they must be made to understand through harsh ones."
+200473,morables,choice_b,200293,morables,choice_c,shared_choice_text,True,True,False,False,05e4379adf17bbcb,"When people won't listen to reason through kind means, they must be made to understand through harsh ones."
+200692,morables,choice_d,200293,morables,choice_c,shared_choice_text,True,True,True,False,05e4379adf17bbcb,"When people won't listen to reason through kind means, they must be made to understand through harsh ones."
+200094,morables,choice_e,200302,morables,choice_a,shared_choice_text,True,True,False,False,05e4379adf17bbcb,"When people won't listen to reason through kind means, they must be made to understand through harsh ones."
+200114,morables,choice_d,200302,morables,choice_a,shared_choice_text,True,True,False,False,05e4379adf17bbcb,"When people won't listen to reason through kind means, they must be made to understand through harsh ones."
+200300,morables,choice_c,200302,morables,choice_a,shared_choice_text,True,True,False,False,05e4379adf17bbcb,"When people won't listen to reason through kind means, they must be made to understand through harsh ones."
+200459,morables,choice_e,200302,morables,choice_a,shared_choice_text,True,True,False,False,05e4379adf17bbcb,"When people won't listen to reason through kind means, they must be made to understand through harsh ones."
+200473,morables,choice_b,200302,morables,choice_a,shared_choice_text,True,True,False,False,05e4379adf17bbcb,"When people won't listen to reason through kind means, they must be made to understand through harsh ones."
+200692,morables,choice_d,200302,morables,choice_a,shared_choice_text,True,True,True,False,05e4379adf17bbcb,"When people won't listen to reason through kind means, they must be made to understand through harsh ones."
+200099,morables,choice_c,200307,morables,choice_b,shared_choice_text,True,True,False,False,2961d715eb2a2f29,There is nothing more valuable than liberty.
+200296,morables,choice_c,200307,morables,choice_b,shared_choice_text,True,True,False,False,2961d715eb2a2f29,There is nothing more valuable than liberty.
+200216,morables,choice_c,200350,morables,choice_a,shared_choice_text,True,True,False,False,ad68e9c456b1f073,"hen a man has both an interest and an inclination to betray us, there's no trusting him."
+200081,morables,choice_a,200368,morables,choice_a,shared_choice_text,True,True,False,False,e32116803368c13e,Easy life and seeming good fortune of others conceal a threat to their welfare.
+200691,morables,choice_e,200376,morables,choice_d,shared_choice_text,True,True,True,False,8fab41aff35025c8,Be content with your lot.
+200696,morables,choice_a,200376,morables,choice_d,shared_choice_text,True,True,True,False,8fab41aff35025c8,Be content with your lot.
+200046,morables,choice_d,200383,morables,choice_c,shared_choice_text,True,True,False,False,700c1034dd4dfa27,Never trust a known deceiver.
+200067,morables,choice_c,200383,morables,choice_c,shared_choice_text,True,True,False,False,700c1034dd4dfa27,Never trust a known deceiver.
+200071,morables,choice_b,200383,morables,choice_c,shared_choice_text,True,True,False,False,700c1034dd4dfa27,Never trust a known deceiver.
+200228,morables,choice_a,200383,morables,choice_c,shared_choice_text,True,True,False,False,700c1034dd4dfa27,Never trust a known deceiver.
+200281,morables,choice_d,200383,morables,choice_c,shared_choice_text,True,True,False,False,700c1034dd4dfa27,Never trust a known deceiver.
+2,bigbench_abstract_narrative,choice_e,200393,morables,choice_c,shared_choice_text,False,True,False,True,b522d715bb6c4b0b,Look before you leap
+5,bigbench_abstract_narrative,choice_c,200393,morables,choice_c,shared_choice_text,False,True,False,True,b522d715bb6c4b0b,Look before you leap
+19,bigbench_abstract_narrative,choice_e,200393,morables,choice_c,shared_choice_text,False,True,False,True,b522d715bb6c4b0b,Look before you leap
+39,bigbench_abstract_narrative,choice_a,200393,morables,choice_c,shared_choice_text,False,True,True,True,b522d715bb6c4b0b,Look before you leap
+48,bigbench_abstract_narrative,choice_c,200393,morables,choice_c,shared_choice_text,False,True,False,True,b522d715bb6c4b0b,Look before you leap
+58,bigbench_abstract_narrative,choice_e,200393,morables,choice_c,shared_choice_text,False,True,True,True,b522d715bb6c4b0b,Look before you leap
+200388,morables,choice_b,200393,morables,choice_a,shared_choice_text,True,True,False,False,b1c0636f5e6b4620,Watch the actions of your enemy.
+200696,morables,choice_e,200409,morables,choice_d,shared_choice_text,True,True,False,False,8cf591b539074bc3,A life of greed and hoarding wealth leads to misery.
+200104,morables,choice_e,200422,morables,choice_a,shared_choice_text,True,True,False,False,77d02d8d911fb98e,"Many pretend to be concerned about some people's demise, when however what they want is for it to come quickly."
+200574,morables,choice_d,200442,morables,choice_e,shared_choice_text,True,True,False,False,988a03eb26eb64c7,Beauty is in the eyes of the beholder.
+200387,morables,choice_e,200448,morables,choice_d,shared_choice_text,True,True,False,False,5f4d7f179a9db3a6,People adjust their beliefs based on what is profitable for them.
+200094,morables,choice_c,200454,morables,choice_d,shared_choice_text,True,True,True,False,c892153c794d5ad2,"There is no believing a liar, even when he speaks the truth."
+200094,morables,choice_e,200472,morables,choice_b,shared_choice_text,True,True,False,False,05e4379adf17bbcb,"When people won't listen to reason through kind means, they must be made to understand through harsh ones."
+200114,morables,choice_d,200472,morables,choice_b,shared_choice_text,True,True,False,False,05e4379adf17bbcb,"When people won't listen to reason through kind means, they must be made to understand through harsh ones."
+200300,morables,choice_c,200472,morables,choice_b,shared_choice_text,True,True,False,False,05e4379adf17bbcb,"When people won't listen to reason through kind means, they must be made to understand through harsh ones."
+200459,morables,choice_e,200472,morables,choice_b,shared_choice_text,True,True,False,False,05e4379adf17bbcb,"When people won't listen to reason through kind means, they must be made to understand through harsh ones."
+200473,morables,choice_b,200472,morables,choice_b,shared_choice_text,True,True,False,False,05e4379adf17bbcb,"When people won't listen to reason through kind means, they must be made to understand through harsh ones."
+200692,morables,choice_d,200472,morables,choice_b,shared_choice_text,True,True,True,False,05e4379adf17bbcb,"When people won't listen to reason through kind means, they must be made to understand through harsh ones."
+200691,morables,choice_c,200488,morables,choice_c,shared_choice_text,True,True,False,False,36933abbe5ad5d00,"Value is what others think of you, not what you think of yourself."
+200691,morables,choice_e,200493,morables,choice_c,shared_choice_text,True,True,True,False,8fab41aff35025c8,Be content with your lot.
+200696,morables,choice_a,200493,morables,choice_c,shared_choice_text,True,True,True,False,8fab41aff35025c8,Be content with your lot.
+200603,morables,choice_e,200499,morables,choice_b,shared_choice_text,True,True,False,False,9c30ed07d05dfa43,"Fine clothes may disguise, but silly words will disclose a fool."
+200142,morables,choice_c,200509,morables,choice_b,shared_choice_text,True,True,False,False,13b1cf36dabab1ae,It is better to be loved than feared.
+200027,morables,choice_c,200518,morables,choice_c,shared_choice_text,True,True,False,False,a98d44693bb6aee8,Those who won't learn from advice must be taught by experience.
+200073,morables,choice_e,200518,morables,choice_c,shared_choice_text,True,True,False,False,a98d44693bb6aee8,Those who won't learn from advice must be taught by experience.
+200470,morables,choice_c,200518,morables,choice_c,shared_choice_text,True,True,False,False,a98d44693bb6aee8,Those who won't learn from advice must be taught by experience.
+200030,morables,choice_a,200548,morables,choice_e,shared_choice_text,True,True,False,False,171e6fc2392f97eb,Each stage of life has its own gifts.
+200558,morables,choice_e,200548,morables,choice_e,shared_choice_text,True,True,False,False,171e6fc2392f97eb,Each stage of life has its own gifts.
+200570,morables,choice_b,200548,morables,choice_e,shared_choice_text,True,True,True,False,171e6fc2392f97eb,Each stage of life has its own gifts.
+200696,morables,choice_e,200550,morables,choice_b,shared_choice_text,True,True,False,False,8cf591b539074bc3,A life of greed and hoarding wealth leads to misery.
+200081,morables,choice_a,200554,morables,choice_e,shared_choice_text,True,True,False,False,e32116803368c13e,Easy life and seeming good fortune of others conceal a threat to their welfare.
+200217,morables,choice_a,200566,morables,choice_e,shared_choice_text,True,True,False,False,8b5ecdfbba6d37b8,He who claims any good for himself takes away from the source of all the good he enjoys.
+200623,morables,choice_c,200566,morables,choice_e,shared_choice_text,True,True,False,False,8b5ecdfbba6d37b8,He who claims any good for himself takes away from the source of all the good he enjoys.
+200370,morables,choice_b,200571,morables,choice_b,shared_choice_text,True,True,False,False,7bb189f2cd3eec10,A false friend is the worst kind of enemy.
+200695,morables,choice_a,200571,morables,choice_b,shared_choice_text,True,True,True,False,7bb189f2cd3eec10,A false friend is the worst kind of enemy.
+200142,morables,choice_c,200606,morables,choice_d,shared_choice_text,True,True,False,False,13b1cf36dabab1ae,It is better to be loved than feared.
+200323,morables,choice_e,200638,morables,choice_b,shared_choice_text,True,True,False,False,575673b501f82798,"We must help one another, for if a neighbor falls, their burden will fall on you."
+200704,morables,choice_e,200641,morables,choice_e,shared_choice_text,True,True,True,False,79c7b5d2225e17e6,No one is so contemptible that he cannot be of use to us in some way.
+200591,morables,choice_e,200663,morables,choice_b,shared_choice_text,True,True,False,False,11765c66302a7d56,"Everyone should be satisfied with their own lot in life, given that disaster awaits us on every side."
+200704,morables,choice_e,200690,morables,choice_c,shared_choice_text,True,True,True,False,79c7b5d2225e17e6,No one is so contemptible that he cannot be of use to us in some way.
+300016,analobench,choice_d,300007,analobench,choice_c,shared_choice_text,True,True,False,False,e534f14f24031a19,"I've been cooking for the majority of my life, and over the years, I've accumulated an impressive array of cooking utens"
+300119,analobench,choice_c,300007,analobench,choice_c,shared_choice_text,True,True,False,False,e534f14f24031a19,"I've been cooking for the majority of my life, and over the years, I've accumulated an impressive array of cooking utens"
+300235,analobench,choice_d,300007,analobench,choice_d,shared_choice_text,True,True,False,False,b95db0da85a2c011,"Dr. Smith, the chemistry professor at Northwood University, sat quietly in his office preparing to deliver some unfortun"
+300003,analobench,choice_d,300060,analobench,choice_c,shared_choice_text,True,True,False,False,b3d3950a67b57274,"The presentation was such a mess, it was painfully obvious to everyone in the room. The presenters, two bright-eyed inte"
+300023,analobench,choice_c,300060,analobench,choice_a,shared_choice_text,True,True,False,False,8845379ac37ae4db,"As the first rays of dawn painted the sky, Andy got up from his bed, rubbing his eyes sleepily. He walked over to the wi"
+300205,analobench,choice_b,300060,analobench,choice_d,shared_choice_text,True,True,True,False,d2a06630809a790d,"Alex had always been a hard worker. He had spent most of his adult life working low-paying jobs, scrimping and saving ev"
+300234,analobench,choice_d,300060,analobench,choice_c,shared_choice_text,True,True,False,False,b3d3950a67b57274,"The presentation was such a mess, it was painfully obvious to everyone in the room. The presenters, two bright-eyed inte"
+300301,analobench,choice_c,300060,analobench,choice_c,shared_choice_text,True,True,False,False,b3d3950a67b57274,"The presentation was such a mess, it was painfully obvious to everyone in the room. The presenters, two bright-eyed inte"
+300312,analobench,choice_c,300060,analobench,choice_a,shared_choice_text,True,True,False,False,8845379ac37ae4db,"As the first rays of dawn painted the sky, Andy got up from his bed, rubbing his eyes sleepily. He walked over to the wi"
+300236,analobench,choice_d,300065,analobench,choice_b,shared_choice_text,True,True,True,False,41167295e8fefbb2,"Ramos was a well-established author known for his profound and thought-provoking novels. Over the past months, he had be"
+300260,analobench,choice_b,300065,analobench,choice_d,shared_choice_text,True,True,False,False,ae13c9b805fcfc80,"Ever since childhood, the darkness has always held a certain ominous quality for me, eliciting a gripping fear deep with"
+300291,analobench,choice_b,300065,analobench,choice_d,shared_choice_text,True,True,False,False,ae13c9b805fcfc80,"Ever since childhood, the darkness has always held a certain ominous quality for me, eliciting a gripping fear deep with"
+300317,analobench,choice_c,300065,analobench,choice_d,shared_choice_text,True,True,False,False,ae13c9b805fcfc80,"Ever since childhood, the darkness has always held a certain ominous quality for me, eliciting a gripping fear deep with"
+300112,analobench,choice_a,300092,analobench,choice_b,shared_choice_text,True,True,False,False,27425462c418a0fc,"David was an IT specialist working in a fast-paced tech firm. Lately, he had been falling behind on his workload, his us"
+300047,analobench,choice_d,300096,analobench,choice_b,shared_choice_text,True,True,True,False,81600d457b6862d5,Sally had always been a strong-willed woman who stood firm in her beliefs. She belonged to a faith that was not widely a
+300054,analobench,choice_a,300096,analobench,choice_b,shared_choice_text,True,True,True,False,81600d457b6862d5,Sally had always been a strong-willed woman who stood firm in her beliefs. She belonged to a faith that was not widely a
+300140,analobench,choice_d,300096,analobench,choice_a,shared_choice_text,True,True,False,False,d4dc505827704a2a,"Ralph has always been a detail-oriented person, but this current project of ours seemed to magnify this trait to an anno"
+300307,analobench,choice_a,300096,analobench,choice_b,shared_choice_text,True,True,False,False,81600d457b6862d5,Sally had always been a strong-willed woman who stood firm in her beliefs. She belonged to a faith that was not widely a
+300036,analobench,choice_a,300120,analobench,choice_a,shared_choice_text,True,True,False,False,1f1d8e5138d23d1a,"James leaned back in his chair, gently gesturing toward Mike, who sat across the room, nursing a cup of coffee. ""Let Mik"
+300135,analobench,choice_d,300120,analobench,choice_c,shared_choice_text,True,True,True,False,0a3955119537c79c,"Clark and Cece had known each other since their first day at college, becoming friends and eventually falling deeply in "
+300193,analobench,choice_d,300120,analobench,choice_d,shared_choice_text,True,True,False,False,a7bbf7e300072f95,"Ever since he was a child, Jacob had dreamed of owning a big house and a stylish car. He imagined himself living in luxu"
+300194,analobench,choice_a,300120,analobench,choice_a,shared_choice_text,True,True,False,False,1f1d8e5138d23d1a,"James leaned back in his chair, gently gesturing toward Mike, who sat across the room, nursing a cup of coffee. ""Let Mik"
+300079,analobench,choice_b,300155,analobench,choice_a,shared_choice_text,True,True,True,False,80163fb2bac07f7f,"Once upon a time, in the bustling city of London, lived a middle-aged man named George. George was known as a dreamer in"
+300112,analobench,choice_b,300155,analobench,choice_c,shared_choice_text,True,True,False,False,74d83db7144b4512,"Listen, losing weight is a goal that many strive for but it's easier said than done. You often hear people make New Year"
+300135,analobench,choice_d,300155,analobench,choice_b,shared_choice_text,True,True,True,False,0a3955119537c79c,"Clark and Cece had known each other since their first day at college, becoming friends and eventually falling deeply in "
+300194,analobench,choice_b,300155,analobench,choice_c,shared_choice_text,True,True,True,False,74d83db7144b4512,"Listen, losing weight is a goal that many strive for but it's easier said than done. You often hear people make New Year"
+300299,analobench,choice_a,300155,analobench,choice_c,shared_choice_text,True,True,False,False,74d83db7144b4512,"Listen, losing weight is a goal that many strive for but it's easier said than done. You often hear people make New Year"
+300166,analobench,choice_b,300157,analobench,choice_c,shared_choice_text,True,True,False,False,0bc65530fbfc8c49,"Every time I open the book in an attempt to glean knowledge from its pages, my mind wanders. The way the book is written"
+300183,analobench,choice_c,300157,analobench,choice_c,shared_choice_text,True,True,False,False,0bc65530fbfc8c49,"Every time I open the book in an attempt to glean knowledge from its pages, my mind wanders. The way the book is written"
+300216,analobench,choice_b,300157,analobench,choice_c,shared_choice_text,True,True,True,False,0bc65530fbfc8c49,"Every time I open the book in an attempt to glean knowledge from its pages, my mind wanders. The way the book is written"
+300186,analobench,choice_c,300163,analobench,choice_b,shared_choice_text,True,True,False,False,af55bc640ff6b28b,"After a harsh and unforgiving defeat in the last season, the Panthers were left heartbroken. Team morale hit an all-time"
+300033,analobench,choice_c,300180,analobench,choice_c,shared_choice_text,True,True,False,False,04154166b2e41728,"Many people often cringe when they hear about the color combination of orange and green. They claim it's too bold, too l"
+300142,analobench,choice_b,300180,analobench,choice_c,shared_choice_text,True,True,False,False,04154166b2e41728,"Many people often cringe when they hear about the color combination of orange and green. They claim it's too bold, too l"
+300233,analobench,choice_d,300180,analobench,choice_b,shared_choice_text,True,True,False,False,1336be2c11bd1553,"John had always been the type to ignore minor problems, allowing them to fester until they became significant issues. On"
+300282,analobench,choice_c,300180,analobench,choice_d,shared_choice_text,True,True,False,False,7c6a491faf3ccabc,"After a seemingly endless week of turbulent storms, the weather finally became pleasant. The gray, heavy clouds that had"
+300012,analobench,choice_c,300240,analobench,choice_c,shared_choice_text,True,True,True,False,c75e3d7443223681,"When some people see my Instagram feed, the beautiful snapshots of foreign landscapes and exotic food, they always say, "
+300323,analobench,choice_d,300240,analobench,choice_c,shared_choice_text,True,True,False,False,c75e3d7443223681,"When some people see my Instagram feed, the beautiful snapshots of foreign landscapes and exotic food, they always say, "
+300022,analobench,choice_a,300249,analobench,choice_a,shared_choice_text,True,True,False,False,2890193d408d6cc0,"Our friend group had a long-standing tradition of watching newly released movies every Friday. However, last Friday was "
+300035,analobench,choice_d,300249,analobench,choice_b,shared_choice_text,True,True,False,False,bbae3a20b7727c8a,"John and his wife, Liza, had long awaited the arrival of a little one. Even before they embarked on their adoption journ"
+300107,analobench,choice_b,300249,analobench,choice_d,shared_choice_text,True,True,False,False,1168fd025d2c4dae,"Dr. Stevenson, a renowned neurosurgeon, had an important surgery scheduled the next day, a complex brain procedure that "
+300233,analobench,choice_a,300249,analobench,choice_d,shared_choice_text,True,True,True,False,1168fd025d2c4dae,"Dr. Stevenson, a renowned neurosurgeon, had an important surgery scheduled the next day, a complex brain procedure that "
+100179,arn,input,100122,arn,choice_a,story_appears_as_choice,True,True,False,False,4d0e800bc7c5b3cd,Bill always prided himself on his intelligence and entrepreneurial spirit. His big dream was to build a company that was
+100162,arn,input,100289,arn,choice_a,story_appears_as_choice,True,True,False,False,22cc343343ffb527,Years of eating fast food caught up with Mike when he suffered a stroke one morning before work. He survived and vowed t
+100062,arn,input,100315,arn,choice_b,story_appears_as_choice,True,True,False,False,ed6992d7a3de57ef,"She was the artistic type. Throughout her school years, most of the friends she made were in her art classes. Even once "
+100879,arn,input,100315,arn,choice_b,story_appears_as_choice,True,True,False,False,ed6992d7a3de57ef,"She was the artistic type. Throughout her school years, most of the friends she made were in her art classes. Even once "
+100097,arn,input,100769,arn,choice_a,story_appears_as_choice,True,True,False,False,cddbc0ddc9920f96,"Somehow I thought that having turned fourty a few weeks back, I was past correction. Most of my ideas and views had crys"
+100601,arn,input,100769,arn,choice_a,story_appears_as_choice,True,True,False,False,cddbc0ddc9920f96,"Somehow I thought that having turned fourty a few weeks back, I was past correction. Most of my ideas and views had crys"
+69,bigbench_abstract_narrative,input,100891,arn,choice_a,story_appears_as_choice,True,True,False,True,8e61d4ad3e9d07a7,"When we began our charlity organization at Mathare slums, which was aiming at finding the young people who had gone into"
+300035,analobench,input,300007,analobench,choice_c,story_appears_as_choice,True,True,False,False,e534f14f24031a19,"I've been cooking for the majority of my life, and over the years, I've accumulated an impressive array of cooking utens"
+300234,analobench,input,300065,analobench,choice_b,story_appears_as_choice,True,True,False,False,41167295e8fefbb2,"Ramos was a well-established author known for his profound and thought-provoking novels. Over the past months, he had be"
+300216,analobench,input,300096,analobench,choice_a,story_appears_as_choice,True,True,False,False,d4dc505827704a2a,"Ralph has always been a detail-oriented person, but this current project of ours seemed to magnify this trait to an anno"
+300335,analobench,input,300120,analobench,choice_d,story_appears_as_choice,True,True,False,False,a7bbf7e300072f95,"Ever since he was a child, Jacob had dreamed of owning a big house and a stylish car. He imagined himself living in luxu"
+300287,analobench,input,300157,analobench,choice_a,story_appears_as_choice,True,True,False,False,a0f87d87e249ce16,"Once upon a time, in a beautiful forest adorned with lush green trees, there stood a magnificent oak tree, the oldest an"
+300054,analobench,input,300163,analobench,choice_c,story_appears_as_choice,True,True,False,False,99f7e77edace49df,"From the moment the idea was first introduced, I was completely against nationalization. I found it difficult to believe"
+300112,analobench,input,300180,analobench,choice_b,story_appears_as_choice,True,True,False,False,1336be2c11bd1553,"John had always been the type to ignore minor problems, allowing them to fester until they became significant issues. On"
+300127,analobench,input,300180,analobench,choice_c,story_appears_as_choice,True,True,False,False,04154166b2e41728,"Many people often cringe when they hear about the color combination of orange and green. They claim it's too bold, too l"
+300015,analobench,input,300240,analobench,choice_c,story_appears_as_choice,True,True,False,False,c75e3d7443223681,"When some people see my Instagram feed, the beautiful snapshots of foreign landscapes and exotic food, they always say, "
+300235,analobench,input,300249,analobench,choice_d,story_appears_as_choice,True,True,False,False,1168fd025d2c4dae,"Dr. Stevenson, a renowned neurosurgeon, had an important surgery scheduled the next day, a complex brain procedure that "

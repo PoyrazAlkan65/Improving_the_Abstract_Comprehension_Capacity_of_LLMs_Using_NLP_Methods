@@ -1,0 +1,817 @@
+{
+ "audit": {
+  "auto_flags_sent": {
+   "ARG:generic_type": 50,
+   "ARG:give_incomplete": 14,
+   "ARG:missing_object": 25,
+   "LESK:abstain": 109,
+   "LESK:lexname_mismatch": 15,
+   "MOD:belief_context_as_fact": 1,
+   "MOD:conditional": 3,
+   "MOD:modal": 15,
+   "MOD:reported": 13,
+   "MOD:unrealized_goal": 11,
+   "NEG:negated": 14,
+   "NEG:scope_risk": 10,
+   "POLYSEMY_RISK:chase": 1,
+   "POLYSEMY_RISK:drop": 1,
+   "POLYSEMY_RISK:find": 5,
+   "POLYSEMY_RISK:ignore": 2,
+   "POLYSEMY_RISK:lose": 6,
+   "POLYSEMY_RISK:manage": 1,
+   "POLYSEMY_RISK:save": 3,
+   "POLYSEMY_RISK:serve": 3,
+   "PRONOUN:multiple_candidates": 39,
+   "PRONOUN:unresolved": 107,
+   "ROLE:passive_voice": 9,
+   "SENSE:find_encounter_or_judge": 4,
+   "SENSE:lie_posture": 5,
+   "SENSE:lose_idiom": 1,
+   "SENSE:manage_administer": 1,
+   "SENSE:save_economize": 1
+  },
+  "auto_vs_qual": {
+   "flagged|belirsiz": 4,
+   "flagged|doğru": 13,
+   "flagged|yanlış": 26,
+   "not_flagged|belirsiz": 10,
+   "not_flagged|doğru": 62,
+   "not_flagged|yanlış": 39
+  },
+  "error_code": {
+   "deyim": 6,
+   "eksik_argüman": 4,
+   "kapsam_olumsuzluk": 6,
+   "kip_inanç": 14,
+   "rol_yön": 19,
+   "çok_anlamlı_fiil": 30
+  },
+  "file": "2026_Tez/lab/pum/annotations/d22_g3_relation_audit_v1.csv",
+  "human_decisions": {
+   "filled": 0,
+   "orphans": [],
+   "rows": 160
+  },
+  "importance": {
+   "ikincil": 73,
+   "ilgisiz": 4,
+   "merkezi": 77
+  },
+  "not_sent": {
+   "doğru": 5,
+   "yanlış": 1
+  },
+  "semantic": {
+   "belirsiz": 14,
+   "doğru": 75,
+   "yanlış": 65
+  },
+  "semantic_x_importance": {
+   "belirsiz|ikincil": 5,
+   "belirsiz|ilgisiz": 2,
+   "belirsiz|merkezi": 7,
+   "doğru|ikincil": 32,
+   "doğru|merkezi": 43,
+   "yanlış|ikincil": 36,
+   "yanlış|ilgisiz": 2,
+   "yanlış|merkezi": 27
+  },
+  "sha256": "3d184050eeeeb1c290cb0da0d74ec5d56061e4d49a82bdb651263cfd627da69d"
+ },
+ "confirmatory_reproduction": {
+  "H1": {
+   "acc_b00_pct": 75.7,
+   "acc_d22_pct": 76.1,
+   "answer_changed": 23,
+   "b00_correct": 345,
+   "b00_wrong": 111,
+   "break_rate_among_b00_correct": 0.0232,
+   "broken": 8,
+   "ci95": [
+    -1.5,
+    2.4
+   ],
+   "decision": "Pozitif ama sonuçsuz",
+   "delta_pp": 0.4,
+   "fix_rate_among_b00_wrong": 0.0901,
+   "fixed": 10,
+   "mcnemar_p": 0.8145,
+   "mcnemar_p_holm": 1.0,
+   "n_pairs": 456,
+   "n_questions": 152,
+   "net": 2,
+   "questions_broken": 7,
+   "questions_changed": 20,
+   "questions_fixed": 9,
+   "wrong_both_changed": 5
+  },
+  "H2": {
+   "acc_b00_pct": 78.5,
+   "acc_d22_pct": 78.5,
+   "answer_changed": 11,
+   "b00_correct": 212,
+   "b00_wrong": 58,
+   "break_rate_among_b00_correct": 0.0189,
+   "broken": 4,
+   "ci95": [
+    -1.9,
+    2.2
+   ],
+   "decision": "Doğrulanmadı",
+   "delta_pp": 0.0,
+   "fix_rate_among_b00_wrong": 0.069,
+   "fixed": 4,
+   "mcnemar_p": 1.0,
+   "mcnemar_p_holm": 1.0,
+   "n_pairs": 270,
+   "n_questions": 90,
+   "net": 0,
+   "questions_broken": 4,
+   "questions_changed": 11,
+   "questions_fixed": 4,
+   "wrong_both_changed": 3
+  }
+ },
+ "counts": {
+  "applied_broken": 5,
+  "applied_fixed": 7,
+  "applied_pairs": 246,
+  "applied_questions": 82,
+  "broken": 8,
+  "calls": 912,
+  "correct_both": 337,
+  "fallback_broken": 3,
+  "fallback_fixed": 3,
+  "fallback_pairs": 210,
+  "fallback_questions": 70,
+  "fixed": 10,
+  "pairs": 456,
+  "wrong_both": 101
+ },
+ "crlf_restoration": {
+  "prompts": 20,
+  "questions": 12,
+  "unresolved": 0
+ },
+ "d27": {
+  "accuracy": null,
+  "error_examples_count": {
+   "n_kept_but_audit_wrong": 20,
+   "n_rejected_but_audit_correct_central": 23
+  },
+  "gain_loss": null,
+  "status": "not_run",
+  "variants": [
+   {
+    "accuracy": null,
+    "applied": 82,
+    "coverage_pct": 53.9,
+    "fallback": 70,
+    "fallback_reasons": {
+     "no_relation": 70
+    },
+    "max_extra_tokens": 74,
+    "mean_extra_tokens_applied": 27.9,
+    "questions": 152,
+    "status": "not_run",
+    "variant": "D22"
+   },
+   {
+    "accuracy": null,
+    "applied": 45,
+    "coverage_pct": 29.6,
+    "fallback": 107,
+    "fallback_reasons": {
+     "no_relation": 70,
+     "no_reliable_relation": 37
+    },
+    "max_extra_tokens": 51,
+    "mean_extra_tokens_applied": 24.2,
+    "questions": 152,
+    "status": "not_run",
+    "variant": "D27"
+   },
+   {
+    "accuracy": null,
+    "applied": 49,
+    "coverage_pct": 32.2,
+    "fallback": 103,
+    "fallback_reasons": {
+     "no_relation": 70,
+     "no_reliable_relation": 33
+    },
+    "max_extra_tokens": 53,
+    "mean_extra_tokens_applied": 26.5,
+    "questions": 152,
+    "status": "not_run",
+    "variant": "D27-xsense"
+   },
+   {
+    "accuracy": null,
+    "applied": 54,
+    "coverage_pct": 35.5,
+    "fallback": 98,
+    "fallback_reasons": {
+     "no_relation": 70,
+     "no_reliable_relation": 28
+    },
+    "max_extra_tokens": 57,
+    "mean_extra_tokens_applied": 24.8,
+    "questions": 152,
+    "status": "not_run",
+    "variant": "D27-xrole"
+   },
+   {
+    "accuracy": null,
+    "applied": 65,
+    "coverage_pct": 42.8,
+    "fallback": 87,
+    "fallback_reasons": {
+     "no_relation": 70,
+     "no_reliable_relation": 17
+    },
+    "max_extra_tokens": 69,
+    "mean_extra_tokens_applied": 26.0,
+    "questions": 152,
+    "status": "not_run",
+    "variant": "D27-xsal"
+   }
+  ],
+  "vs_audit_dev_only": {
+   "correct_kept_share": 0.48,
+   "first_reject_reason": {
+    "role:ambiguous_pronoun:he": 6,
+    "role:ambiguous_pronoun:her": 1,
+    "role:ambiguous_pronoun:him": 6,
+    "role:ambiguous_pronoun:she": 6,
+    "role:ambiguous_pronoun:them": 1,
+    "role:ambiguous_pronoun:they": 2,
+    "role:missing_object": 8,
+    "role:passive: 'Hercules' is the patient; agent not stated": 1,
+    "role:passive: 'Joyce' is the patient; agent not stated": 1,
+    "role:passive: 'car' is the patient; agent not stated": 1,
+    "role:passive: 'monkey' is the patient; agent not stated": 1,
+    "role:passive: 'person' is the patient; agent not stated": 1,
+    "role:passive: 'who' is the patient; agent not stated": 1,
+    "role:passive: 'you' is the patient; agent not stated": 1,
+    "role:reported/quoted → tagged [reported, not asserted]": 9,
+    "salience:peripheral": 24,
+    "sense:chase:pursue": 1,
+    "sense:find:encounter": 3,
+    "sense:lesk:lexname verb.body ∉ GIVE": 1,
+    "sense:lesk:lexname verb.change ∉ GAIN": 1,
+    "sense:lesk:lexname verb.change ∉ HELP": 1,
+    "sense:lesk:lexname verb.change ∉ LOSE": 1,
+    "sense:lesk:lexname verb.competition ∉ HELP": 1,
+    "sense:lesk:lexname verb.consumption ∉ ATTEMPT": 1,
+    "sense:lesk:lexname verb.emotion ∉ ATTEMPT": 1,
+    "sense:lesk:lexname verb.motion ∉ GIVE": 1,
+    "sense:lesk:lexname verb.possession ∉ REFUSE": 1,
+    "sense:lesk:lexname verb.stative ∉ HELP": 1,
+    "sense:lesk:lexname verb.stative ∉ PREVENT": 1,
+    "sense:lie:posture": 5,
+    "sense:lose:idiom": 1,
+    "sense:manage:+object=administer": 1,
+    "sense:save:economize": 1
+   },
+   "note": "G3 geliştirme verisidir; bu oranlar D27 kurallarının G3'e uyumunu gösterir, genelleme kanıtı değildir.",
+   "table": [
+    {
+     "audit_semantic": "doğru",
+     "d27_kept": 36,
+     "d27_rejected": 39
+    },
+    {
+     "audit_semantic": "yanlış",
+     "d27_kept": 20,
+     "d27_rejected": 45
+    },
+    {
+     "audit_semantic": "belirsiz",
+     "d27_kept": 5,
+     "d27_rejected": 9
+    }
+   ],
+   "wrong_rejected_share": 0.692
+  }
+ },
+ "db_access": "none (Excel dökümü)",
+ "dry_run_plan": {
+  "calls": 834,
+  "cost_point_usd": 1.88,
+  "questions": 139,
+  "status": "dry_run_only: API çağrısı yok, lab_experiments/lab_samples'a yazılmadı, onay gerekli"
+ },
+ "enrichment_link": {
+  "linked_by_text_hash_other_question_id": 1,
+  "ok": 151
+ },
+ "expected_counts_mismatch": {},
+ "experiment_id": "PG3-20261219-012853",
+ "focus_cases": [
+  300007,
+  100373,
+  200118,
+  200266,
+  200311,
+  200447,
+  200422
+ ],
+ "g1_g2_exploratory": {
+  "PG1-20261219-002935": {
+   "all": {
+    "acc_b00_pct": 4.8,
+    "acc_d22_pct": 2.9,
+    "answer_changed": 11,
+    "b00_correct": 5,
+    "b00_wrong": 100,
+    "break_rate_among_b00_correct": 0.8,
+    "broken": 4,
+    "ci95": [
+     -7.6,
+     2.9
+    ],
+    "delta_pp": -1.9,
+    "fix_rate_among_b00_wrong": 0.02,
+    "fixed": 2,
+    "mcnemar_p": 0.6875,
+    "n_pairs": 105,
+    "n_questions": 35,
+    "net": -2,
+    "questions_broken": 3,
+    "questions_changed": 9,
+    "questions_fixed": 2,
+    "wrong_both_changed": 5
+   },
+   "applied": {
+    "acc_b00_pct": 6.2,
+    "acc_d22_pct": 4.2,
+    "answer_changed": 9,
+    "b00_correct": 3,
+    "b00_wrong": 45,
+    "break_rate_among_b00_correct": 1.0,
+    "broken": 3,
+    "ci95": [
+     -14.6,
+     8.3
+    ],
+    "delta_pp": -2.1,
+    "fix_rate_among_b00_wrong": 0.0444,
+    "fixed": 2,
+    "mcnemar_p": 1.0,
+    "n_pairs": 48,
+    "n_questions": 16,
+    "net": -1,
+    "questions_broken": 2,
+    "questions_changed": 7,
+    "questions_fixed": 2,
+    "wrong_both_changed": 4
+   },
+   "b00_repeat_ids": [
+    1
+   ],
+   "fallback": {
+    "acc_b00_pct": 3.5,
+    "acc_d22_pct": 1.8,
+    "answer_changed": 2,
+    "b00_correct": 2,
+    "b00_wrong": 55,
+    "break_rate_among_b00_correct": 0.5,
+    "broken": 1,
+    "ci95": [
+     -5.3,
+     0.0
+    ],
+    "delta_pp": -1.8,
+    "fix_rate_among_b00_wrong": 0.0,
+    "fixed": 0,
+    "mcnemar_p": 1.0,
+    "n_pairs": 57,
+    "n_questions": 19,
+    "net": -1,
+    "questions_broken": 1,
+    "questions_changed": 2,
+    "questions_fixed": 0,
+    "wrong_both_changed": 1
+   },
+   "note": "keşifsel karşılaştırma; G1 zor 35 (yeniden kullanılmış), G2 43 dengeli",
+   "transitions": {
+    "broken": 4,
+    "correct_both": 1,
+    "fixed": 2,
+    "wrong_both_changed": 5,
+    "wrong_both_same": 93
+   }
+  },
+  "PG2-20261219-002951": {
+   "all": {
+    "acc_b00_pct": 58.9,
+    "acc_d22_pct": 61.2,
+    "answer_changed": 20,
+    "b00_correct": 76,
+    "b00_wrong": 53,
+    "break_rate_among_b00_correct": 0.0789,
+    "broken": 6,
+    "ci95": [
+     -2.3,
+     7.0
+    ],
+    "delta_pp": 2.3,
+    "fix_rate_among_b00_wrong": 0.1698,
+    "fixed": 9,
+    "mcnemar_p": 0.6072,
+    "n_pairs": 129,
+    "n_questions": 43,
+    "net": 3,
+    "questions_broken": 6,
+    "questions_changed": 14,
+    "questions_fixed": 9,
+    "wrong_both_changed": 5
+   },
+   "applied": {
+    "acc_b00_pct": 48.5,
+    "acc_d22_pct": 53.0,
+    "answer_changed": 9,
+    "b00_correct": 32,
+    "b00_wrong": 34,
+    "break_rate_among_b00_correct": 0.0625,
+    "broken": 2,
+    "ci95": [
+     -1.5,
+     10.6
+    ],
+    "delta_pp": 4.5,
+    "fix_rate_among_b00_wrong": 0.1471,
+    "fixed": 5,
+    "mcnemar_p": 0.4531,
+    "n_pairs": 66,
+    "n_questions": 22,
+    "net": 3,
+    "questions_broken": 2,
+    "questions_changed": 8,
+    "questions_fixed": 5,
+    "wrong_both_changed": 2
+   },
+   "b00_repeat_ids": [
+    0
+   ],
+   "fallback": {
+    "acc_b00_pct": 69.8,
+    "acc_d22_pct": 69.8,
+    "answer_changed": 11,
+    "b00_correct": 44,
+    "b00_wrong": 19,
+    "break_rate_among_b00_correct": 0.0909,
+    "broken": 4,
+    "ci95": [
+     -6.3,
+     6.3
+    ],
+    "delta_pp": 0.0,
+    "fix_rate_among_b00_wrong": 0.2105,
+    "fixed": 4,
+    "mcnemar_p": 1.0,
+    "n_pairs": 63,
+    "n_questions": 21,
+    "net": 0,
+    "questions_broken": 4,
+    "questions_changed": 6,
+    "questions_fixed": 4,
+    "wrong_both_changed": 3
+   },
+   "note": "keşifsel karşılaştırma; G1 zor 35 (yeniden kullanılmış), G2 43 dengeli",
+   "transitions": {
+    "broken": 6,
+    "correct_both": 70,
+    "fixed": 9,
+    "wrong_both_changed": 5,
+    "wrong_both_same": 39
+   }
+  }
+ },
+ "integrity": {
+  "fail": 0,
+  "ok": 23,
+  "warn": 1
+ },
+ "inventory": {
+  "applied": 82,
+  "block_recomputed_mismatch": [],
+  "fallback": 70,
+  "fallback_reasons": {
+   "no_relation": 70
+  },
+  "questions": 152,
+  "questions_legend_not_sent": [
+   100769,
+   200068,
+   200083,
+   200110,
+   200124,
+   200182,
+   200198,
+   200261,
+   200293,
+   200302,
+   200551,
+   200566,
+   200620,
+   200637,
+   300065,
+   300180
+  ],
+  "questions_with_budget_drop": [
+   200261,
+   200551
+  ],
+  "relations_in_applied": 160,
+  "relations_total": 160,
+  "send_status": {
+   "not_sent_duplicate_of_R01": 1,
+   "not_sent_max_relations": 5,
+   "sent": 154
+  }
+ },
+ "leave_one_out": {
+  "delta_max": 0.88,
+  "delta_min": 0.0,
+  "sign_flips": [
+   300007
+  ]
+ },
+ "new_model_calls": 0,
+ "overlaps": {
+  "by_kind": {
+   "same_story_different_task": 3,
+   "shared_choice_text": 134,
+   "story_appears_as_choice": 17
+  },
+  "g3_any_input_overlap": [
+   100122,
+   100289,
+   100315,
+   100418,
+   100599,
+   100769,
+   100838,
+   100891,
+   300007,
+   300065,
+   300096,
+   300120,
+   300157,
+   300163,
+   300180,
+   300240,
+   300249
+  ],
+  "g3_any_overlap": 66,
+  "same_story_different_task": [
+   100418,
+   100599,
+   100838
+  ]
+ },
+ "paid_runs": 0,
+ "run_id": "20261220T001555Z-6c00905",
+ "schema_version": "pum-1.0.0",
+ "subsets": {
+  "applied": {
+   "acc_b00_pct": 72.4,
+   "acc_d22_pct": 73.2,
+   "answer_changed": 15,
+   "b00_correct": 178,
+   "b00_wrong": 68,
+   "break_rate_among_b00_correct": 0.0281,
+   "broken": 5,
+   "ci95": [
+    -2.0,
+    4.1
+   ],
+   "delta_pp": 0.8,
+   "fix_rate_among_b00_wrong": 0.1029,
+   "fixed": 7,
+   "mcnemar_p": 0.7744,
+   "n_pairs": 246,
+   "n_questions": 82,
+   "net": 2,
+   "questions_broken": 5,
+   "questions_changed": 13,
+   "questions_fixed": 6,
+   "wrong_both_changed": 3
+  },
+  "fallback": {
+   "acc_b00_pct": 79.5,
+   "acc_d22_pct": 79.5,
+   "answer_changed": 8,
+   "b00_correct": 167,
+   "b00_wrong": 43,
+   "break_rate_among_b00_correct": 0.018,
+   "broken": 3,
+   "ci95": [
+    -2.9,
+    2.4
+   ],
+   "delta_pp": 0.0,
+   "fix_rate_among_b00_wrong": 0.0698,
+   "fixed": 3,
+   "mcnemar_p": 1.0,
+   "n_pairs": 210,
+   "n_questions": 70,
+   "net": 0,
+   "questions_broken": 2,
+   "questions_changed": 7,
+   "questions_fixed": 3,
+   "wrong_both_changed": 2
+  }
+ },
+ "tests": "501 passed (python -m pytest -q tests, tez_lab imajı, ağsız; kod 207aa23)",
+ "transitions": {
+  "broken": 8,
+  "correct_both": 337,
+  "fixed": 10,
+  "wrong_both_changed": 5,
+  "wrong_both_same": 96
+ },
+ "wrong_nlp_in_gains_correct_in_losses": {
+  "baseline_applied_questions_by_error_class": {
+   "all_correct": 32,
+   "all_wrong": 18,
+   "mixed": 32
+  },
+  "broken": {
+   "all_relations_correct": 2,
+   "any_wrong_relation": 3,
+   "pairs": 5
+  },
+  "fixed": {
+   "all_relations_correct": 2,
+   "any_wrong_relation": 5,
+   "pairs": 7
+  },
+  "note": "Uygulanan sorularda düzelen/bozulan çiftlerin gönderilen ilişkilerinin kör denetim etiketi. Paydalar küçük (7/5); aynı sorunun birden çok modeli bağımlıdır; yalnız betimsel.",
+  "pairs_detail": [
+   {
+    "all_correct": false,
+    "any_central_correct": false,
+    "any_wrong": true,
+    "error_codes": [
+     "çok_anlamlı_fiil"
+    ],
+    "n_correct": 1,
+    "n_sent": 2,
+    "n_uncertain": 0,
+    "n_wrong": 1,
+    "pair_id": "G3-100373-R1",
+    "transition": "broken"
+   },
+   {
+    "all_correct": true,
+    "any_central_correct": true,
+    "any_wrong": false,
+    "error_codes": [],
+    "n_correct": 1,
+    "n_sent": 1,
+    "n_uncertain": 0,
+    "n_wrong": 0,
+    "pair_id": "G3-100769-LLAMA",
+    "transition": "fixed"
+   },
+   {
+    "all_correct": false,
+    "any_central_correct": false,
+    "any_wrong": true,
+    "error_codes": [
+     "rol_yön"
+    ],
+    "n_correct": 1,
+    "n_sent": 2,
+    "n_uncertain": 0,
+    "n_wrong": 1,
+    "pair_id": "G3-101083-GPT",
+    "transition": "fixed"
+   },
+   {
+    "all_correct": true,
+    "any_central_correct": false,
+    "any_wrong": false,
+    "error_codes": [],
+    "n_correct": 1,
+    "n_sent": 1,
+    "n_uncertain": 0,
+    "n_wrong": 0,
+    "pair_id": "G3-200068-R1",
+    "transition": "fixed"
+   },
+   {
+    "all_correct": false,
+    "any_central_correct": false,
+    "any_wrong": true,
+    "error_codes": [
+     "çok_anlamlı_fiil"
+    ],
+    "n_correct": 0,
+    "n_sent": 1,
+    "n_uncertain": 0,
+    "n_wrong": 1,
+    "pair_id": "G3-200118-LLAMA",
+    "transition": "broken"
+   },
+   {
+    "all_correct": false,
+    "any_central_correct": true,
+    "any_wrong": true,
+    "error_codes": [
+     "çok_anlamlı_fiil"
+    ],
+    "n_correct": 1,
+    "n_sent": 2,
+    "n_uncertain": 0,
+    "n_wrong": 1,
+    "pair_id": "G3-200266-GPT",
+    "transition": "broken"
+   },
+   {
+    "all_correct": true,
+    "any_central_correct": false,
+    "any_wrong": false,
+    "error_codes": [],
+    "n_correct": 1,
+    "n_sent": 1,
+    "n_uncertain": 0,
+    "n_wrong": 0,
+    "pair_id": "G3-200311-LLAMA",
+    "transition": "broken"
+   },
+   {
+    "all_correct": false,
+    "any_central_correct": false,
+    "any_wrong": true,
+    "error_codes": [
+     "kapsam_olumsuzluk",
+     "çok_anlamlı_fiil"
+    ],
+    "n_correct": 0,
+    "n_sent": 2,
+    "n_uncertain": 0,
+    "n_wrong": 2,
+    "pair_id": "G3-200422-R1",
+    "transition": "fixed"
+   },
+   {
+    "all_correct": true,
+    "any_central_correct": true,
+    "any_wrong": false,
+    "error_codes": [],
+    "n_correct": 4,
+    "n_sent": 4,
+    "n_uncertain": 0,
+    "n_wrong": 0,
+    "pair_id": "G3-200447-LLAMA",
+    "transition": "broken"
+   },
+   {
+    "all_correct": false,
+    "any_central_correct": false,
+    "any_wrong": true,
+    "error_codes": [
+     "deyim"
+    ],
+    "n_correct": 0,
+    "n_sent": 1,
+    "n_uncertain": 0,
+    "n_wrong": 1,
+    "pair_id": "G3-200488-LLAMA",
+    "transition": "fixed"
+   },
+   {
+    "all_correct": false,
+    "any_central_correct": false,
+    "any_wrong": true,
+    "error_codes": [
+     "kip_inanç"
+    ],
+    "n_correct": 0,
+    "n_sent": 1,
+    "n_uncertain": 0,
+    "n_wrong": 1,
+    "pair_id": "G3-300007-LLAMA",
+    "transition": "fixed"
+   },
+   {
+    "all_correct": false,
+    "any_central_correct": false,
+    "any_wrong": true,
+    "error_codes": [
+     "kip_inanç"
+    ],
+    "n_correct": 0,
+    "n_sent": 1,
+    "n_uncertain": 0,
+    "n_wrong": 1,
+    "pair_id": "G3-300007-GPT",
+    "transition": "fixed"
+   }
+  ]
+ }
+}

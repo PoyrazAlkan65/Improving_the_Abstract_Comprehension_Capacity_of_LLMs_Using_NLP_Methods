@@ -1,0 +1,15 @@
+analysis,hypothesis,note,n_pairs,n_questions,acc_b00_pct,acc_d22_pct,delta_pp,ci95,fixed,broken,mcnemar_p
+original (ön kayıtlı),H1,resmi analiz; değiştirilmedi,456,152,75.7,76.1,0.4,"[-1.5, 2.4]",10,8,0.8145
+original (ön kayıtlı),H2,resmi analiz; değiştirilmedi,270,90,78.5,78.5,0.0,"[-1.9, 2.2]",4,4,1.0
+excl same_story_different_task,H1,"BB anlatısı = G3 ARN sorgusu: [100418, 100599, 100838]",447,149,75.8,76.3,0.4,"[-1.6, 2.5]",10,8,0.8145
+excl same_story_different_task,H2,"BB anlatısı = G3 ARN sorgusu: [100418, 100599, 100838]",270,90,78.5,78.5,0.0,"[-1.9, 2.2]",4,4,1.0
+excl any input-level overlap,H1,aynı hikâye + hikâyenin şık olarak geçtiği G3 soruları (17),405,135,78.0,77.8,-0.2,"[-2.2, 1.7]",7,8,1.0
+excl any input-level overlap,H2,aynı hikâye + hikâyenin şık olarak geçtiği G3 soruları (17),270,90,78.5,78.5,0.0,"[-1.9, 2.2]",4,4,1.0
+excl all overlaps incl. shared distractor texts,H1,66 G3 sorusu,258,86,75.6,74.0,-1.6,"[-4.7, 1.2]",4,8,0.3877
+excl all overlaps incl. shared distractor texts,H2,66 G3 sorusu,141,47,74.5,73.0,-1.4,"[-5.0, 2.1]",2,4,0.6875
+excl 300007,H1,pum_prompt: 300007 hariç,453,151,76.2,76.2,0.0,"[-2.0, 1.8]",8,8,1.0
+excl 300007,H2,pum_prompt: 300007 hariç,270,90,78.5,78.5,0.0,"[-1.9, 2.2]",4,4,1.0
+applied only (82 soru),H1,betimsel; seçim yanlılığı,246,82,72.4,73.2,0.8,"[-2.0, 4.1]",7,5,0.7744
+applied only (82 soru),H2,betimsel; seçim yanlılığı,156,52,74.4,73.7,-0.6,"[-3.8, 2.6]",3,4,1.0
+excl questions with any audit-wrong sent relation,H1,keşifsel; etiket LLM yargısı,306,102,79.1,79.1,0.0,"[-2.3, 2.0]",5,5,1.0
+excl questions with any audit-wrong sent relation,H2,keşifsel; etiket LLM yargısı,174,58,81.6,81.6,0.0,"[-2.3, 2.3]",2,2,1.0

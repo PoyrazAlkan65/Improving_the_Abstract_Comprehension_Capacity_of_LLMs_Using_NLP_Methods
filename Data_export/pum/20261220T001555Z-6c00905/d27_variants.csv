@@ -1,0 +1,6 @@
+variant,questions,applied,fallback,coverage_pct,fallback_reasons,mean_extra_tokens_applied,max_extra_tokens,accuracy,status
+D22,152,82,70,53.9,"{""no_relation"": 70}",27.9,74,,not_run
+D27,152,45,107,29.6,"{""no_relation"": 70, ""no_reliable_relation"": 37}",24.2,51,,not_run
+D27-xsense,152,49,103,32.2,"{""no_relation"": 70, ""no_reliable_relation"": 33}",26.5,53,,not_run
+D27-xrole,152,54,98,35.5,"{""no_relation"": 70, ""no_reliable_relation"": 28}",24.8,57,,not_run
+D27-xsal,152,65,87,42.8,"{""no_relation"": 70, ""no_reliable_relation"": 17}",26.0,69,,not_run

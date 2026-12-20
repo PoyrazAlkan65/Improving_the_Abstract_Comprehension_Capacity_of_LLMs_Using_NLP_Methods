@@ -1,0 +1,359 @@
+{
+ "audit_file": {
+  "path": "2026_Tez/lab/pum/annotations/d22_g3_relation_audit_v1.csv",
+  "sha256": "3d184050eeeeb1c290cb0da0d74ec5d56061e4d49a82bdb651263cfd627da69d"
+ },
+ "code_commit": "207aa23",
+ "config": {
+  "bootstrap": {
+   "cluster": "question",
+   "n_boot": 10000,
+   "seed": 42
+  },
+  "d22": {
+   "budget": "standard",
+   "legend": true,
+   "max_relations": 6,
+   "min_relations": 1
+  },
+  "d27": {
+   "budget": "standard",
+   "legend": true,
+   "max_relations": 6,
+   "min_relations": 1,
+   "min_reliability": "medium",
+   "min_salience": "secondary",
+   "role_check": true,
+   "salience_filter": true,
+   "sense_filter": true,
+   "use_lesk": true
+  },
+  "holm_family": [
+   "H1",
+   "H2"
+  ]
+ },
+ "dependencies": {
+  "nltk": "3.9.2",
+  "openpyxl": "3.1.5",
+  "spacy": "3.8.14",
+  "spacy_model": "en_core_web_sm-3.8.0"
+ },
+ "files": {
+  "README.md": {
+   "bytes": 6041,
+   "sha256": "255f48d1ecca8bc236079898ebe7a8104534df907f961bbc41775fd2b255bccb"
+  },
+  "blind_review.csv": {
+   "bytes": 125827,
+   "sha256": "ef4f3b74712677a00887fefd195b3ca1c36f4ec4dcb6e8e6ee91d7af859d513e"
+  },
+  "changed_cases.md": {
+   "bytes": 82421,
+   "sha256": "8d694131ee28b57ac36ae8c71aeadc238e2fde3344c4de3bba29e021b789ebc9"
+  },
+  "d27_preview.part001.jsonl": {
+   "bytes": 247809,
+   "sha256": "febbafcca86408c6936150e29267873e11082ff3202968b7459ca2d8a1cd5d0e"
+  },
+  "d27_preview.part002.jsonl": {
+   "bytes": 181081,
+   "sha256": "2bf2b697bbb40e1e6a6d61b38a369fd4a7cbad12014e6b7d15b42d2f9e5ae52f"
+  },
+  "d27_variants.csv": {
+   "bytes": 564,
+   "sha256": "f9858463f3b7383799830bed5417fbbcde9f1a96a000948c3fae482e800192cf"
+  },
+  "dry_run_plan.json": {
+   "bytes": 2751,
+   "sha256": "3e7564b59b8262eeff827c211311041a15412608b86e34e578711fa1ae1c0a42"
+  },
+  "integrity.json": {
+   "bytes": 4058,
+   "sha256": "a921eae7f877664497597dcc715f1aec65206d4a0c4c08ef12b5764c5914768f"
+  },
+  "labels.part001.jsonl": {
+   "bytes": 72387,
+   "sha256": "07cbecfa5c1385693158a076343a308f9e9c28c20b220a152b9c77264da26aad"
+  },
+  "leave_one_out.csv": {
+   "bytes": 6291,
+   "sha256": "b2d30f73f4cc4ab6abde806425567690f27a35f639996831d4d28f50b3481c8e"
+  },
+  "next_actions.json": {
+   "bytes": 19101,
+   "sha256": "c88fe2608058a7ab471a5cb8dbdc05cb0ce16d4c749c243b12f13c38029f322a"
+  },
+  "overlaps.csv": {
+   "bytes": 30413,
+   "sha256": "41966f65b09a1cba1e14938e28697201554e76a45053378a2c7803c2fa31e894"
+  },
+  "pairs.part001.jsonl": {
+   "bytes": 248693,
+   "sha256": "171b5e05bd450a7711834321c610769b29ff2aa978e7528fe1ec2b6644870ff2"
+  },
+  "pairs.part002.jsonl": {
+   "bytes": 248777,
+   "sha256": "64611e2e3c8c92012bce73d1558584e0c3c60fb83ea3133224251fd46063357e"
+  },
+  "pairs.part003.jsonl": {
+   "bytes": 249344,
+   "sha256": "d153fedb1afbde2a1ec332dd6c0e75eb1f413255da922551d808e127df696e20"
+  },
+  "pairs.part004.jsonl": {
+   "bytes": 164090,
+   "sha256": "a91517aa22973df9612dc63ed087f70c5794549d09f65d30eb421ab0d97f1207"
+  },
+  "prompts.part001.jsonl": {
+   "bytes": 248437,
+   "sha256": "3772ff39762bf0458fecfc5b356365c9735dbf4298bb2762805dc21b4c2b2b7a"
+  },
+  "prompts.part002.jsonl": {
+   "bytes": 249670,
+   "sha256": "6653bb6119917233cced54b848421d26f698c9d6822713350168f6ef767c5dae"
+  },
+  "prompts.part003.jsonl": {
+   "bytes": 51273,
+   "sha256": "26625b0dd97a3287a673c6c796fcccb83a5e00a4b1e8b30dbb94694707d75a2c"
+  },
+  "quality_by_group.csv": {
+   "bytes": 2621,
+   "sha256": "556e0c249fd386e4bb651b9fac49c4dea7d61a32d2aea6c125af94146f01507c"
+  },
+  "questions.part001.jsonl": {
+   "bytes": 246093,
+   "sha256": "c461c21d8da53f05c5ba8c471f5240f99bc7b230af3244bbe801530caaecc874"
+  },
+  "questions.part002.jsonl": {
+   "bytes": 24221,
+   "sha256": "64c8abcb5c25e7ebbbd0947031e9917c4cea02a6c4d94b46d1ab49c11793cdb5"
+  },
+  "relations.part001.jsonl": {
+   "bytes": 233489,
+   "sha256": "90087611d577d1355264b45fc17106255f1685341170e88f175a1f4bfdf21ee1"
+  },
+  "responses.part001.jsonl": {
+   "bytes": 249885,
+   "sha256": "08d61c0a19d73a4a8d0340c7e74a9d274b6179c6bb980b4cb396fbbe4ab2ffa9"
+  },
+  "responses.part002.jsonl": {
+   "bytes": 247102,
+   "sha256": "03ae67412fbbb958b1e7394cb4d1df7d4c426218a95c01b8d58d66c4f0527ea1"
+  },
+  "responses.part003.jsonl": {
+   "bytes": 248999,
+   "sha256": "8120b29682e661550d830814038d83e738d6e1b2e5f81facc249b6bb77f97964"
+  },
+  "responses.part004.jsonl": {
+   "bytes": 249972,
+   "sha256": "82d03f2dd70907b263bff3e2e3d0423589cbbbc8fbb60bdf3ea16f8a863d4bbc"
+  },
+  "responses.part005.jsonl": {
+   "bytes": 248292,
+   "sha256": "0fbdb2a7ff723c9beaa0fa5799083a40ae298ac54f4b26cb827297b4366146d6"
+  },
+  "responses.part006.jsonl": {
+   "bytes": 112226,
+   "sha256": "04abb152d3885f9264fb7bc717779fed6a1fb3fb857a0238cc0c5b83159a181f"
+  },
+  "sensitivity.csv": {
+   "bytes": 1732,
+   "sha256": "03e9268b08f37a1e8468a49ff016367041aa5b6822bda49e9a138c54a2e8e5c0"
+  },
+  "summary.json": {
+   "bytes": 17809,
+   "sha256": "4050b4c3adf06ec243788532aadb2009ff30d30834161bb23b80e98afaa6c300"
+  }
+ },
+ "generated_at_utc": "2026-12-20T00:15:55Z",
+ "inputs": {
+  "dir": "Data_export",
+  "sha256": {
+   "00_OZET_tablolar.xlsx": "b21eb25fbf1a4d121b9300f2d7a806314a9ec8569f844a35164771a6a6b49269",
+   "01_questions.xlsx": "770ade264aea2d944f2be0afffc21e5414b1b7e1f52686bb4e68f3bc514b83f2",
+   "02_model_responses.xlsx": "d48fbe5100f9479a2b4ee3afc6e606f7bc64c0bd07685b5cb842af8b1e3104b6",
+   "03_lab_questions.xlsx": "40bcfb12dfb808c1a7e4ca1788b44eff278fed11e112ba537c7a2021e8f0b599",
+   "04_lab_experiments.xlsx": "77820d58408ef18fde42da3732ee101ec75e1744d8afc688d266a6f04b45c885",
+   "05_lab_results.xlsx": "8afc1bfe85751dca2063a0ea2af169e6da02ebf3e9828c18358a35bb69b0475b",
+   "06_lab_prompts.xlsx": "d3a94fdec278f80ff669c6a1ee7d16d32211ec363ef346ae71177543d4965022",
+   "07_lab_enrichments.xlsx": "29ea98935b26b3f4b52e2a9530470efde9237188da37fa3ee97a39ca16ae0920",
+   "08_lab_samples.xlsx": "eaba0b46353b60ef66dcd01a6d14261ef6d881d9e96c115e54b9dea01b38111c",
+   "09_lab_methods.xlsx": "75ca589a84e41fcc22942c8402c93415efd6fa302c5560104b8ef8afd65fd916",
+   "10_lab_models.xlsx": "e8367187eda0707cd990181916b1c4b73a3fbfc1e38a94c1edf1271945ec435d",
+   "11_lab_model_prices.xlsx": "3b74f09d593030fd5d88399cc61d82b9a3a82b3e25ea6f3fde97af732a1c47f9",
+   "12_lab_reports.xlsx": "a7bec72edc6e4762dd6427cf2a356b9f6015caae2a73d711f5dc857e1fbbdb87",
+   "13_lab_decisions.xlsx": "1e2a0f3d030c2a6699b02306f1ee43cdd1618f3fa9c0443239fea87c56840223",
+   "export_manifest.json": "f8e0be1ecc7982a97986c034562c618d49f0accdf60455fd1805ec12541cf932"
+  },
+  "unchanged_during_run": true
+ },
+ "jsonl_parts": {
+  "d27_preview": [
+   {
+    "bytes": 247809,
+    "file": "d27_preview.part001.jsonl",
+    "first_id": 100017,
+    "last_id": 200341,
+    "rows": 93
+   },
+   {
+    "bytes": 181081,
+    "file": "d27_preview.part002.jsonl",
+    "first_id": 200347,
+    "last_id": 300249,
+    "rows": 59
+   }
+  ],
+  "labels": [
+   {
+    "bytes": 72387,
+    "file": "labels.part001.jsonl",
+    "first_id": 100017,
+    "last_id": 300249,
+    "rows": 152
+   }
+  ],
+  "pairs": [
+   {
+    "bytes": 248693,
+    "file": "pairs.part001.jsonl",
+    "first_id": "G3-100017-R1",
+    "last_id": "G3-100673-R1",
+    "rows": 103
+   },
+   {
+    "bytes": 248777,
+    "file": "pairs.part002.jsonl",
+    "first_id": "G3-100673-LLAMA",
+    "last_id": "G3-200266-LLAMA",
+    "rows": 145
+   },
+   {
+    "bytes": 249344,
+    "file": "pairs.part003.jsonl",
+    "first_id": "G3-200266-GPT",
+    "last_id": "G3-300007-R1",
+    "rows": 173
+   },
+   {
+    "bytes": 164090,
+    "file": "pairs.part004.jsonl",
+    "first_id": "G3-300007-LLAMA",
+    "last_id": "G3-300249-GPT",
+    "rows": 35
+   }
+  ],
+  "prompts": [
+   {
+    "bytes": 248437,
+    "file": "prompts.part001.jsonl",
+    "first_id": "00c7bd7e3a96c4407007bddc2f8b75f338a426ee492e2994ea4e22fabbc0c4e6",
+    "last_id": "717d85e353d0a2b41c4aca8adc3f5395e93c5898532e0e3e3150a676dd3c2bb9",
+    "rows": 107
+   },
+   {
+    "bytes": 249670,
+    "file": "prompts.part002.jsonl",
+    "first_id": "735afba0330210058d5d43143a48f5bcd1d9c14c70740c7da77c2ade1891fc85",
+    "last_id": "ee9105a03e892e23a8bb4635e5d9be011dc7913641be54ebb45503db9af322cd",
+    "rows": 106
+   },
+   {
+    "bytes": 51273,
+    "file": "prompts.part003.jsonl",
+    "first_id": "eede0486eb61475e1166de95ebf8b1006ca7a02e3dbc58e207c95d5b6df7ee28",
+    "last_id": "ff3d30e0e0ce5ec9602c65738fb1ee8a57eed2441152cb1497431a3a431df242",
+    "rows": 21
+   }
+  ],
+  "questions": [
+   {
+    "bytes": 246093,
+    "file": "questions.part001.jsonl",
+    "first_id": 100017,
+    "last_id": 300157,
+    "rows": 148
+   },
+   {
+    "bytes": 24221,
+    "file": "questions.part002.jsonl",
+    "first_id": 300163,
+    "last_id": 300249,
+    "rows": 4
+   }
+  ],
+  "relations": [
+   {
+    "bytes": 233489,
+    "file": "relations.part001.jsonl",
+    "first_id": "G3-100020-R00",
+    "last_id": "G3-300240-R00",
+    "rows": 160
+   }
+  ],
+  "responses": [
+   {
+    "bytes": 249885,
+    "file": "responses.part001.jsonl",
+    "first_id": 3917,
+    "last_id": 4074,
+    "rows": 158
+   },
+   {
+    "bytes": 247102,
+    "file": "responses.part002.jsonl",
+    "first_id": 4075,
+    "last_id": 4230,
+    "rows": 156
+   },
+   {
+    "bytes": 248999,
+    "file": "responses.part003.jsonl",
+    "first_id": 4231,
+    "last_id": 4399,
+    "rows": 169
+   },
+   {
+    "bytes": 249972,
+    "file": "responses.part004.jsonl",
+    "first_id": 4400,
+    "last_id": 4570,
+    "rows": 171
+   },
+   {
+    "bytes": 248292,
+    "file": "responses.part005.jsonl",
+    "first_id": 4571,
+    "last_id": 4754,
+    "rows": 184
+   },
+   {
+    "bytes": 112226,
+    "file": "responses.part006.jsonl",
+    "first_id": 4755,
+    "last_id": 4828,
+    "rows": 74
+   }
+  ]
+ },
+ "note": "manifest.json kendi hash listesinde yer almaz.",
+ "notes_file": {
+  "path": "2026_Tez/lab/pum/annotations/g3_changed_case_notes_v1.json",
+  "sha256": "33a79270e35025ec83d4846650dafcec32d74a562679aba9da4fc92abed3245c"
+ },
+ "platform": "Linux-5.15.0-204-generic-x86_64-with-glibc2.41",
+ "python": "3.11.15",
+ "reference_export_commit": "7a0e5c3",
+ "row_counts": {
+  "d27_preview": 152,
+  "labels": 152,
+  "pairs": 456,
+  "prompts": 234,
+  "questions": 152,
+  "relations": 160,
+  "responses": 912
+ },
+ "run_id": "20261220T001555Z-6c00905",
+ "schema_version": "pum-1.0.0",
+ "start_commit": "6c00905"
+}

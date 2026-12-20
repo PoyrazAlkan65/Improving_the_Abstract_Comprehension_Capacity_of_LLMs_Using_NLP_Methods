@@ -1,0 +1,172 @@
+[
+ {
+  "check": "export.crlf_loss_restored_by_hash",
+  "detail": "Excel dökümünde CR (\\r) kayboluyor; 12 soru ve 20 prompt metni '\\n'→'\\r\\n' ile geri kuruldu ve kayıtlı hash ile birebir doğrulandı",
+  "keys": [],
+  "n_keys": 0,
+  "status": "ok"
+ },
+ {
+  "check": "results.unique_key(question,model,method,repeat)",
+  "detail": "912 kayıt",
+  "keys": [],
+  "n_keys": 0,
+  "status": "ok"
+ },
+ {
+  "check": "results.B00.complete(152x3)",
+  "detail": "var 456, beklenen 456",
+  "keys": [],
+  "n_keys": 0,
+  "status": "ok"
+ },
+ {
+  "check": "results.D22.complete(152x3)",
+  "detail": "var 456, beklenen 456",
+  "keys": [],
+  "n_keys": 0,
+  "status": "ok"
+ },
+ {
+  "check": "results.experiment_id",
+  "detail": "PG3-20261219-012853",
+  "keys": [],
+  "n_keys": 0,
+  "status": "ok"
+ },
+ {
+  "check": "results.method_version_repeat_target",
+  "detail": "{('B00', '1.0.0', 0, 'none'): 456, ('D22', '1.0.0', 0, 'question_only'): 456}",
+  "keys": [],
+  "n_keys": 0,
+  "status": "ok"
+ },
+ {
+  "check": "manifest.questions==lab_questions",
+  "detail": "manifest 152, lab_questions 152",
+  "keys": [],
+  "n_keys": 0,
+  "status": "ok"
+ },
+ {
+  "check": "results.error_kind==ok",
+  "detail": "0 ok olmayan",
+  "keys": [],
+  "n_keys": 0,
+  "status": "ok"
+ },
+ {
+  "check": "results.gen_config_hash==sha256(gen_config)",
+  "detail": "",
+  "keys": [],
+  "n_keys": 0,
+  "status": "ok"
+ },
+ {
+  "check": "results.request_key recompute",
+  "detail": "sha256('req', soru, model, yöntem, sürüm, hedef, prompt_hash, gen_config_hash, tekrar)",
+  "keys": [],
+  "n_keys": 0,
+  "status": "ok"
+ },
+ {
+  "check": "results.correct_letter==question",
+  "detail": "",
+  "keys": [],
+  "n_keys": 0,
+  "status": "ok"
+ },
+ {
+  "check": "results.is_correct==(predicted==correct_letter)",
+  "detail": "",
+  "keys": [],
+  "n_keys": 0,
+  "status": "ok"
+ },
+ {
+  "check": "results.predicted==parse_answer(response)",
+  "detail": "ham yanıt common.parse_answer ile yeniden ayrıştırıldı",
+  "keys": [],
+  "n_keys": 0,
+  "status": "ok"
+ },
+ {
+  "check": "results.provider/model_version/gen_config uniform per model (B00==D22)",
+  "detail": "openai/gpt-5.2: ('gateway', 'openai/gpt-5.2', '75f2a800df58a61d18dc89f5fd7386fd56dbb1fa8554d18a11bdf62372ec931b'); deepseek/deepseek-r1: ('gateway', 'deepseek/deepseek-r1', '75f2a800df58a61d18dc89f5fd7386fd56dbb1fa8554d18a11bdf62372ec931b'); meta/llama-4-scout: ('gateway', 'meta/llama-4-scout', 'dd0ac22180ba5b345219be8cad2f93b0be0aef594c87481be995ddcb810aec80')",
+  "keys": [],
+  "n_keys": 0,
+  "status": "ok"
+ },
+ {
+  "check": "prompts.resolved_by_hash",
+  "detail": "912/912",
+  "keys": [],
+  "n_keys": 0,
+  "status": "ok"
+ },
+ {
+  "check": "prompts.single_text_per_hash",
+  "detail": "",
+  "keys": [],
+  "n_keys": 0,
+  "status": "ok"
+ },
+ {
+  "check": "prompts.hash==sha256(template_version, text)",
+  "detail": "v2.0",
+  "keys": [],
+  "n_keys": 0,
+  "status": "ok"
+ },
+ {
+  "check": "enrichments.linked(text_hash,method,version,config,field)",
+  "detail": "152/152",
+  "keys": [],
+  "n_keys": 0,
+  "status": "ok"
+ },
+ {
+  "check": "enrichments.cross_question_id_reuse",
+  "detail": "aynı metin başka soru kimliğiyle önbelleklenmiş olabilir (beklenen; işaretlendi)",
+  "keys": [
+   "100838: linked_by_text_hash_other_question_id (önbellek question_id [42])"
+  ],
+  "n_keys": 1,
+  "status": "warn"
+ },
+ {
+  "check": "prompts.rebuilt_from_template+cache == sent_text",
+  "detail": "B00 şablonu + önbellek bloğu ile yeniden kurulan metin gönderilenle birebir",
+  "keys": [],
+  "n_keys": 0,
+  "status": "ok"
+ },
+ {
+  "check": "fallback: D22 hash==B00 hash ⇔ boş blok (ve metin eşit)",
+  "detail": "",
+  "keys": [],
+  "n_keys": 0,
+  "status": "ok"
+ },
+ {
+  "check": "audit.covers_all_sent_relations",
+  "detail": "160 etiket",
+  "keys": [],
+  "n_keys": 0,
+  "status": "ok"
+ },
+ {
+  "check": "counts == pum_prompt beklenen sayılar",
+  "detail": "{}",
+  "keys": [],
+  "n_keys": 0,
+  "status": "ok"
+ },
+ {
+  "check": "input_excel_hashes_unchanged(start==end)",
+  "detail": "",
+  "keys": [],
+  "n_keys": 0,
+  "status": "ok"
+ }
+]

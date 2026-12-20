@@ -221,3 +221,25 @@ Yöntemlerin ayrıntısı ve sonuçları: `docs/reports/TEZ_GENEL_DURUM_RAPORU_2
 5. **Doğruluk hesabında** `predicted = '?'`, `error_kind <> 'ok'` satırları yanlış sayılır (raporlarla tutarlı).
 6. **Etiketler denetlenmedi.** Zor 35 sorunun 19'unda altın etiket LLM kodlayıcıya göre şüpheli (`docs/reports/phaseD_etiket_denetimi_TR.md`). `correct_letter` veri setinin orijinal etiketidir.
 7. **Benchmark lisansları:** soru metinleri BIG-bench, ARN, MORABLES ve AnaloBench veri setlerinden alınmıştır. Yeniden dağıtım ilgili veri setinin lisansına tabidir. BIG-bench, test verisinin web'de yayımlanmasının sonraki modellerin eğitim verisine sızabileceği konusunda uyarır.
+
+## 6. Bilinen döküm hatası: `\r` kaybı (7a0e5c3)
+
+Bu dökümde hücrelerdeki `\r\n` dizisi `\n`'e dönüştü (XML satır sonu normalizasyonu). CR içeren DB satırları: `questions` 100 (AnaloBench), `model_responses` 3.588, `lab_prompts` 401. Bu metinlerin SHA-256'sı DB'deki `prompt_hash` / `text_hash` ile tutmaz. `lab/pum` kayıtlı hash ile doğrulayarak geri kurar (`d22_audit.restore_crlf`). `lab/export_xlsx.py` artık `\r` karakterini `_x000D_` olarak yazıyor (`export_manifest.json → cr_escape`), `lab/pum/xlsx_io.read_table` geri çeviriyor. Taze döküm alınana kadar ham dosyalar olduğu gibi bırakıldı.
+
+## PUM türetilmiş çıktılar
+
+`pum/<run_id>/` (`run_id` = `<UTC>Z-<başlangıç kısa SHA>`) ham dökümden türetilir. Ham dosyaları değiştirmez, eski koşuları silmez. Güncel koşu ve sonuçlar: [`LATEST.md`](LATEST.md). Düzen ve yenileme: [`README.md`](README.md).
+
+| Dosya | Birim / anahtar | Bağlantılar |
+|---|---|---|
+| `questions.partNNN.jsonl` | 152 G3 sorusu, `question_id`; anlatı ve seçenekler, **etiketsiz** | `labels.partNNN.jsonl` (doğru cevap, gizli ders) aynı anahtarla |
+| `relations.partNNN.jsonl` | D22 aday ilişkisi, `relation_id` = `G3-<soru>-R<sıra>` | `question_id`; kaynak/cümle/fiil karakter aralıkları özgün (CR'li) anlatıya göre; `auto_flags` (kural) · `qual_*` (kör LLM denetimi) · `human_*` (insan) ayrı sütunlar |
+| `blind_review.csv` | `relations` ile aynı, sonuç ve etiket içermez | `human_decisions/d22_g3_relations.csv` insan kararları (kalıcı) |
+| `pairs.partNNN.jsonl` | (soru, model) çifti, `pair_id` = `G3-<soru>-<GPT\|LLAMA\|R1>`; 456 | `b00_result_id` / `d22_result_id` → `responses.result_id` (= `05_lab_results.id`); `*_prompt_hash` → `prompts.prompt_hash` |
+| `prompts.partNNN.jsonl` | benzersiz prompt (234) | `used_by_result_ids`; `crlf_restored_from_export` |
+| `responses.partNNN.jsonl` | 912 sonuç satırı | tekrarlı yanıt metni bir kez, diğerleri `response_ref_result_id` ile |
+| `d27_preview.partNNN.jsonl` | soru başına D22 / D27 / 3 ablation bloğu ve D27 aday izi | `relation_changes[].relation_id`; `d27_accuracy` = null, `d27_status` = not_run |
+| `overlaps.csv` | ana 400 ↔ G3 metin örtüşmesi | `kind`, `exact_match`, `normalized_match`, `*_role_is_gold` |
+| `sensitivity.csv` · `quality_by_group.csv` · `leave_one_out.csv` | analiz tabloları (paydalar dahil) | `summary.json` |
+| `next_actions.json` | kalıcı `issue_id` sorun listesi | önceki koşuya göre `delta_vs_previous_run` |
+| `manifest.json` | girdi/çıktı SHA-256, kod commit'i, config, seed, satır sayıları, JSONL parça sırası ve kimlik aralıkları | kendini içermez |

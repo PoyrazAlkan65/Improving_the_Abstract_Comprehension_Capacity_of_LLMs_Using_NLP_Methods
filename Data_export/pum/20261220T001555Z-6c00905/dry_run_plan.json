@@ -1,0 +1,121 @@
+{
+ "bigbench": "BIG-bench task.json repoda yok → aday üretilemez; mevcut 100 BB metni dışlama kümesinde.",
+ "cost_estimate_usd": {
+  "basis": "PG3-20261219-012853 gözlenen çağrı başı ortalama maliyet (B00 + D22)",
+  "mean_cost_per_call_g3": {
+   "deepseek/deepseek-r1": 0.0058,
+   "meta/llama-4-scout": 0.00017,
+   "openai/gpt-5.2": 0.00081
+  },
+  "point": 1.88,
+  "upper_x1.5": 2.83
+ },
+ "datasets": {
+  "analobench": {
+   "eligible": 0,
+   "excluded": {
+    "any_text_seen_in_400_or_G3(cross_benchmark)": 228,
+    "same_question_id": 112
+   },
+   "pool": 340,
+   "selectable": 0,
+   "selected_ids_preview": [],
+   "selected_ids_sha256": "c124efeb8d5edb82fb87c455298a254564c153997eb3fecc8f231616711c763e",
+   "target": 40
+  },
+  "arn": {
+   "eligible": 147,
+   "excluded": {
+    "any_text_seen_in_400_or_G3(cross_benchmark)": 633,
+    "dup_within_new_set": 72,
+    "same_hidden_lesson": 165,
+    "same_question_id": 150
+   },
+   "pool": 1095,
+   "selectable": 60,
+   "selected_ids_preview": [
+    100026,
+    100060,
+    100077,
+    100102,
+    100109,
+    100139,
+    100155,
+    100173,
+    100174,
+    100216,
+    100217,
+    100249,
+    100273,
+    100291,
+    100310,
+    100318,
+    100431,
+    100439,
+    100447,
+    100468
+   ],
+   "selected_ids_sha256": "b6212312d044dffde65ac2417498df7ce7c020d2484c9e29a7b5f5de432daaff",
+   "target": 60
+  },
+  "morables": {
+   "eligible": 164,
+   "excluded": {
+    "any_text_seen_in_400_or_G3(cross_benchmark)": 355,
+    "dup_within_new_set": 85,
+    "same_question_id": 190
+   },
+   "pool": 709,
+   "selectable": 79,
+   "selected_ids_preview": [
+    200001,
+    200029,
+    200047,
+    200049,
+    200052,
+    200053,
+    200062,
+    200063,
+    200072,
+    200075,
+    200079,
+    200086,
+    200087,
+    200112,
+    200123,
+    200134,
+    200140,
+    200143,
+    200144,
+    200145
+   ],
+   "selected_ids_sha256": "2eea3c729515ca8c70620e89a4bfbbb48daca4e67e0663899d1cd7d0c0f09556",
+   "target": 120
+  }
+ },
+ "design": {
+  "calls_total": 834,
+  "conditions": [
+   "B00",
+   "D27"
+  ],
+  "d27_coverage_on_g3_pct": 29.6,
+  "models": [
+   "deepseek/deepseek-r1",
+   "meta/llama-4-scout",
+   "openai/gpt-5.2"
+  ],
+  "note": "D27 fallback sorularında prompt = B00; bu çağrılar yine yapılır (eşzamanlı gürültü ölçüsü).",
+  "questions": 139
+ },
+ "preregistration_needed": [
+  "D27 kurallarını dondur (sürüm 1.0.0 SHA)",
+  "H1: D27 > B00 (tümü)",
+  "H2: anlam süzgecinin katkısı (D27 vs D27-xsense) — ayrı onay",
+  "MDE hesabı ve Holm ailesi",
+  "insan etiket denetimi sonucu"
+ ],
+ "seed": 2027,
+ "sources_root": "repo kökü (ARN/, morables/MCQA/, AnaloBench/)",
+ "status": "dry_run_only: API çağrısı yok, lab_experiments/lab_samples'a yazılmadı, onay gerekli"
+}

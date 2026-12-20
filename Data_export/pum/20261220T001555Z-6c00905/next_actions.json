@@ -1,0 +1,684 @@
+{
+ "issues": [
+  {
+   "acceptance_criteria": "Taze dökümde export_manifest.cr_escape var; restore_crlf hiçbir kaydı onarmak zorunda kalmıyor; integrity 'export.crlf_loss_restored_by_hash' sayıları 0.",
+   "affected": {
+    "question_ids": [
+     300007,
+     300060,
+     300065,
+     300092,
+     300096,
+     300120,
+     300155,
+     300157,
+     300163,
+     300180,
+     300240,
+     300249
+    ]
+   },
+   "delta_vs_previous_run": "first_run",
+   "evidence": {
+    "db_rows_with_cr_at_export_time": {
+     "lab_prompts": 401,
+     "model_responses": 3588,
+     "questions": 100
+    },
+    "prompts_restored": 20,
+    "questions_restored": [
+     300007,
+     300060,
+     300065,
+     300092,
+     300096,
+     300120,
+     300155,
+     300157,
+     300163,
+     300180,
+     300240,
+     300249
+    ]
+   },
+   "files_functions": [
+    "2026_Tez/lab/export_xlsx.py:norm",
+    "2026_Tez/lab/pum/xlsx_io.py:read_table",
+    "2026_Tez/lab/pum/d22_audit.py:restore_crlf"
+   ],
+   "issue_id": "DATA-EXPORT-CRLF",
+   "priority": "P1",
+   "proposed_fix": "export_xlsx CR'yi _x000D_ olarak yazıyor (kodda düzeltildi); taze döküm alınmalı. Bu koşuda metinler kayıtlı hash ile doğrulanarak geri kuruldu.",
+   "regression_test": "tests/test_pum.py::test_export_cr_escape_roundtrip",
+   "status": "fixed_in_code_pending_reexport",
+   "title": "Excel dökümü CR (\\r) karakterini kaybediyor",
+   "uncertainty": "Model yanıtlarındaki CR geri kurulamaz (hash yok); 02_model_responses 3.588 satır etkilenmiş olabilir."
+  },
+  {
+   "acceptance_criteria": "Yeni bağımsız kümede overlaps.csv 'same_story_different_task' ve 'story_appears_as_choice' = 0.",
+   "affected": {
+    "g3_question_ids": [
+     100418,
+     100599,
+     100838
+    ]
+   },
+   "delta_vs_previous_run": "first_run",
+   "evidence": {
+    "pairs": [
+     [
+      86,
+      100418
+     ],
+     [
+      76,
+      100599
+     ],
+     [
+      42,
+      100838
+     ]
+    ]
+   },
+   "files_functions": [
+    "2026_Tez/select_g3.py:select (dışlama yalnız aynı veri setine bakıyordu)"
+   ],
+   "issue_id": "DATA-OVERLAP-BB-ARN",
+   "priority": "P1",
+   "proposed_fix": "Seçimde bütün benchmark'ların anlatı + seçenek metinlerini dışla (d27_preview.dry_run_plan bunu yapıyor).",
+   "regression_test": "tests/test_pum.py::test_overlaps_detects_cross_benchmark",
+   "status": "open",
+   "title": "G3 ARN sorgu anlatıları ana BIG-bench anlatılarıyla aynı",
+   "uncertainty": "Görev farklı (atasözü vs analoji); etki büyük olasılıkla küçük — sensitivity.csv'de dışlamalı analiz var."
+  },
+  {
+   "acceptance_criteria": "sensitivity.csv 'excl any input-level overlap' satırı raporlandı; yeni kümede 0.",
+   "affected": {
+    "g3_question_ids": [
+     100122,
+     100289,
+     100315,
+     100769,
+     100891,
+     300007,
+     300065,
+     300096,
+     300120,
+     300157,
+     300163,
+     300180,
+     300240,
+     300249
+    ]
+   },
+   "delta_vs_previous_run": "first_run",
+   "evidence": {
+    "examples": [
+     [
+      100179,
+      100122,
+      "choice_a",
+      false
+     ],
+     [
+      100162,
+      100289,
+      "choice_a",
+      false
+     ],
+     [
+      100062,
+      100315,
+      "choice_b",
+      false
+     ],
+     [
+      100879,
+      100315,
+      "choice_b",
+      false
+     ],
+     [
+      100097,
+      100769,
+      "choice_a",
+      false
+     ],
+     [
+      100601,
+      100769,
+      "choice_a",
+      false
+     ],
+     [
+      69,
+      100891,
+      "choice_a",
+      true
+     ],
+     [
+      300035,
+      300007,
+      "choice_c",
+      false
+     ],
+     [
+      300234,
+      300065,
+      "choice_b",
+      false
+     ],
+     [
+      300216,
+      300096,
+      "choice_a",
+      false
+     ]
+    ],
+    "n": 17
+   },
+   "files_functions": [
+    "2026_Tez/select_g3.py:select (çeldirici tekrarına izin)"
+   ],
+   "issue_id": "DATA-OVERLAP-STORY-AS-CHOICE",
+   "priority": "P2",
+   "proposed_fix": "Ön kayıtta belirtilmişti (çeldirici tekrarı); duyarlılık analizinde dışla, yeni kümede yasakla.",
+   "regression_test": "tests/test_pum.py::test_overlaps_detects_cross_benchmark",
+   "status": "open",
+   "title": "Ana küme sorgu anlatıları G3 seçeneklerinde geçiyor",
+   "uncertainty": "Gold rolünde tekrar var mı: overlaps.csv g3_role_is_gold sütunu."
+  },
+  {
+   "acceptance_criteria": "Yeni bağımsız kümede insan denetimiyle bu koddaki yanlış oranı D22'ye göre düşük; D27 önizlemesinde bu ilişkiler eleniyor/düzeltiliyor (d27_preview).",
+   "affected": {
+    "question_ids": [
+     100373,
+     100838,
+     101071,
+     200064,
+     200090,
+     200113,
+     200118,
+     200150,
+     200186,
+     200251,
+     200266,
+     200302,
+     200357,
+     200409,
+     200415,
+     200422,
+     200548,
+     200551,
+     200690,
+     300096,
+     300240
+    ]
+   },
+   "delta_vs_previous_run": "first_run",
+   "evidence": {
+    "audit_wrong_sent_relations": 24,
+    "relation_ids": [
+     "G3-100373-R00",
+     "G3-100838-R01",
+     "G3-101071-R00",
+     "G3-200064-R00",
+     "G3-200090-R00",
+     "G3-200113-R00",
+     "G3-200118-R00",
+     "G3-200150-R02",
+     "G3-200186-R01",
+     "G3-200251-R01",
+     "G3-200266-R00",
+     "G3-200302-R01",
+     "G3-200357-R00",
+     "G3-200409-R02",
+     "G3-200415-R00",
+     "G3-200422-R00",
+     "G3-200548-R01",
+     "G3-200551-R02",
+     "G3-200551-R05",
+     "G3-200690-R01",
+     "G3-300096-R02",
+     "G3-300096-R03",
+     "G3-300096-R04",
+     "G3-300240-R00"
+    ]
+   },
+   "files_functions": [
+    "2026_Tez/lab/nlp/narrative_core.py:relations",
+    "2026_Tez/lab/nlp/cara.py"
+   ],
+   "issue_id": "D22-SENSE-POLYSEMY",
+   "priority": "P1",
+   "proposed_fix": "D27 sense_check (bağımlılık örüntüsü + Lesk sınıf uyumu)",
+   "regression_test": "tests/test_pum.py::test_d27_sense_contrasts",
+   "status": "addressed_in_D27_preview_not_validated",
+   "title": "Çok anlamlı fiil yanlış ilişkiye eşleniyor",
+   "uncertainty": "Etiketler tek kör LLM denetçisinin yargısı; insan doğrulaması yok."
+  },
+  {
+   "acceptance_criteria": "Yeni bağımsız kümede insan denetimiyle bu koddaki yanlış oranı D22'ye göre düşük; D27 önizlemesinde bu ilişkiler eleniyor/düzeltiliyor (d27_preview).",
+   "affected": {
+    "question_ids": [
+     100039,
+     100834,
+     200308,
+     200341,
+     200488,
+     300092
+    ]
+   },
+   "delta_vs_previous_run": "first_run",
+   "evidence": {
+    "audit_wrong_sent_relations": 6,
+    "relation_ids": [
+     "G3-100039-R00",
+     "G3-100834-R00",
+     "G3-200308-R00",
+     "G3-200341-R00",
+     "G3-200488-R00",
+     "G3-300092-R00"
+    ]
+   },
+   "files_functions": [
+    "2026_Tez/lab/nlp/narrative_core.py:relations",
+    "2026_Tez/lab/nlp/cara.py"
+   ],
+   "issue_id": "D22-IDIOM",
+   "priority": "P2",
+   "proposed_fix": "D27 LOSE_IDIOMS ve deyim kuralları",
+   "regression_test": "tests/test_pum.py::test_d27_sense_contrasts",
+   "status": "addressed_in_D27_preview_not_validated",
+   "title": "Deyim / parçacıklı kullanım ilişki sayılıyor",
+   "uncertainty": "Etiketler tek kör LLM denetçisinin yargısı; insan doğrulaması yok."
+  },
+  {
+   "acceptance_criteria": "Yeni bağımsız kümede insan denetimiyle bu koddaki yanlış oranı D22'ye göre düşük; D27 önizlemesinde bu ilişkiler eleniyor/düzeltiliyor (d27_preview).",
+   "affected": {
+    "question_ids": [
+     100188,
+     100771,
+     100972,
+     101083,
+     200066,
+     200251,
+     200261,
+     200302,
+     200308,
+     200357,
+     200368,
+     200551,
+     200554,
+     200670,
+     200690,
+     300096
+    ]
+   },
+   "delta_vs_previous_run": "first_run",
+   "evidence": {
+    "audit_wrong_sent_relations": 19,
+    "relation_ids": [
+     "G3-100188-R00",
+     "G3-100771-R00",
+     "G3-100972-R00",
+     "G3-101083-R01",
+     "G3-200066-R00",
+     "G3-200066-R01",
+     "G3-200251-R02",
+     "G3-200261-R02",
+     "G3-200261-R06",
+     "G3-200302-R00",
+     "G3-200308-R02",
+     "G3-200357-R01",
+     "G3-200368-R00",
+     "G3-200551-R00",
+     "G3-200551-R03",
+     "G3-200554-R02",
+     "G3-200670-R00",
+     "G3-200690-R02",
+     "G3-300096-R01"
+    ]
+   },
+   "files_functions": [
+    "2026_Tez/lab/nlp/narrative_core.py:relations",
+    "2026_Tez/lab/nlp/cara.py"
+   ],
+   "issue_id": "D22-ROLE-DIRECTION",
+   "priority": "P1",
+   "proposed_fix": "D27 role_check (edilgen yön düzeltmesi)",
+   "regression_test": "tests/test_pum.py::test_d27_passive_and_modality",
+   "status": "addressed_in_D27_preview_not_validated",
+   "title": "Rol / yön hatası (edilgen, özne-nesne)",
+   "uncertainty": "Etiketler tek kör LLM denetçisinin yargısı; insan doğrulaması yok."
+  },
+  {
+   "acceptance_criteria": "Yeni bağımsız kümede insan denetimiyle bu koddaki yanlış oranı D22'ye göre düşük; D27 önizlemesinde bu ilişkiler eleniyor/düzeltiliyor (d27_preview).",
+   "affected": {
+    "question_ids": [
+     200148,
+     200150,
+     200261,
+     200383,
+     300007
+    ]
+   },
+   "delta_vs_previous_run": "first_run",
+   "evidence": {
+    "audit_wrong_sent_relations": 7,
+    "relation_ids": [
+     "G3-200148-R00",
+     "G3-200150-R00",
+     "G3-200261-R00",
+     "G3-200261-R01",
+     "G3-200261-R05",
+     "G3-200383-R00",
+     "G3-300007-R00"
+    ]
+   },
+   "files_functions": [
+    "2026_Tez/lab/nlp/narrative_core.py:relations",
+    "2026_Tez/lab/nlp/cara.py"
+   ],
+   "issue_id": "D22-MODALITY-BELIEF",
+   "priority": "P2",
+   "proposed_fix": "D27 role_check (reported / belief etiketi, olumsuz niyet eleme)",
+   "regression_test": "tests/test_pum.py::test_d27_passive_and_modality",
+   "status": "addressed_in_D27_preview_not_validated",
+   "title": "İnanç / alıntı / niyet gerçekleşmiş olay gibi sunuluyor",
+   "uncertainty": "Etiketler tek kör LLM denetçisinin yargısı; insan doğrulaması yok."
+  },
+  {
+   "acceptance_criteria": "Yeni bağımsız kümede insan denetimiyle bu koddaki yanlış oranı D22'ye göre düşük; D27 önizlemesinde bu ilişkiler eleniyor/düzeltiliyor (d27_preview).",
+   "affected": {
+    "question_ids": [
+     100460,
+     200066,
+     200422,
+     200499,
+     200637,
+     200670
+    ]
+   },
+   "delta_vs_previous_run": "first_run",
+   "evidence": {
+    "audit_wrong_sent_relations": 6,
+    "relation_ids": [
+     "G3-100460-R01",
+     "G3-200066-R02",
+     "G3-200422-R01",
+     "G3-200499-R00",
+     "G3-200637-R00",
+     "G3-200670-R02"
+    ]
+   },
+   "files_functions": [
+    "2026_Tez/lab/nlp/narrative_core.py:relations",
+    "2026_Tez/lab/nlp/cara.py"
+   ],
+   "issue_id": "D22-NEG-SCOPE",
+   "priority": "P2",
+   "proposed_fix": "D27 olumsuz niyet kuralı; kapsam için yeni kural gerekli",
+   "regression_test": "tests/test_pum.py::test_d27_passive_and_modality",
+   "status": "addressed_in_D27_preview_not_validated",
+   "title": "Olumsuzluk kapsamı hatası",
+   "uncertainty": "Etiketler tek kör LLM denetçisinin yargısı; insan doğrulaması yok."
+  },
+  {
+   "acceptance_criteria": "Yeni bağımsız kümede insan denetimiyle bu koddaki yanlış oranı D22'ye göre düşük; D27 önizlemesinde bu ilişkiler eleniyor/düzeltiliyor (d27_preview).",
+   "affected": {
+    "question_ids": [
+     100782,
+     200409,
+     200472
+    ]
+   },
+   "delta_vs_previous_run": "first_run",
+   "evidence": {
+    "audit_wrong_sent_relations": 3,
+    "relation_ids": [
+     "G3-100782-R01",
+     "G3-200409-R01",
+     "G3-200472-R00"
+    ]
+   },
+   "files_functions": [
+    "2026_Tez/lab/nlp/narrative_core.py:relations",
+    "2026_Tez/lab/nlp/cara.py"
+   ],
+   "issue_id": "D22-MISSING-ARG",
+   "priority": "P2",
+   "proposed_fix": "D27 zorunlu nesne cezası",
+   "regression_test": "tests/test_pum.py::test_d27_passive_and_modality",
+   "status": "addressed_in_D27_preview_not_validated",
+   "title": "Eksik argüman yanıltıcı ilişki üretiyor",
+   "uncertainty": "Etiketler tek kör LLM denetçisinin yargısı; insan doğrulaması yok."
+  },
+  {
+   "acceptance_criteria": "D27 önizlemesinde ikincil/ilgisiz gönderim oranı düşük, doğru+merkezi eleme oranı düşük.",
+   "affected": {
+    "relation_ids": [
+     "G3-100039-R00",
+     "G3-200341-R00",
+     "G3-200551-R06",
+     "G3-200690-R00",
+     "G3-100213-R00",
+     "G3-100373-R00",
+     "G3-100373-R01",
+     "G3-100460-R01",
+     "G3-100485-R00",
+     "G3-100599-R01",
+     "G3-100604-R00",
+     "G3-100604-R01",
+     "G3-100673-R00",
+     "G3-100771-R01",
+     "G3-100782-R00",
+     "G3-101071-R00",
+     "G3-101083-R00",
+     "G3-200041-R01",
+     "G3-200064-R00",
+     "G3-200064-R01",
+     "G3-200066-R00",
+     "G3-200066-R01",
+     "G3-200068-R00",
+     "G3-200110-R00"
+    ]
+   },
+   "delta_vs_previous_run": "first_run",
+   "evidence": {
+    "irrelevant": 4,
+    "secondary": 73
+   },
+   "files_functions": [
+    "2026_Tez/lab/nlp/narrative_methods.py:RelationalAbstraction._lines",
+    "2026_Tez/lab/nlp/cara.py:salience"
+   ],
+   "issue_id": "D22-SALIENCE",
+   "priority": "P2",
+   "proposed_fix": "D27 önem süzgeci (açıklanabilir bileşenler).",
+   "regression_test": "tests/test_pum.py::test_d27_salience_not_position_only",
+   "status": "addressed_in_D27_preview_not_validated",
+   "title": "D22 önem ayrımı yapmıyor (ikincil/ilgisiz ilişkiler gönderiliyor)",
+   "uncertainty": "Önem etiketleri LLM yargısı; D27 önem puanı kalibre edilmemiştir."
+  },
+  {
+   "acceptance_criteria": "Bağımsız (G3 dışı) geliştirme örneğinde doğru+merkezi tutma oranı ≥ 0,8 (insan etiketiyle).",
+   "affected": {},
+   "delta_vs_previous_run": "first_run",
+   "evidence": {
+    "correct_kept_share": 0.48,
+    "examples": [
+     "G3-100203-R00",
+     "G3-100347-R00",
+     "G3-100460-R00",
+     "G3-100485-R01",
+     "G3-100838-R00",
+     "G3-200016-R00",
+     "G3-200041-R00",
+     "G3-200083-R00",
+     "G3-200090-R01",
+     "G3-200157-R00",
+     "G3-200186-R00",
+     "G3-200251-R00"
+    ],
+    "n": 23
+   },
+   "files_functions": [
+    "2026_Tez/lab/nlp/cara.py:salience",
+    "2026_Tez/lab/nlp/cara.py:role_check"
+   ],
+   "issue_id": "D27-OVERFILTER",
+   "priority": "P1",
+   "proposed_fix": "Önem eşiği / zamir cezası gözden geçirilmeli; ablation (D27-xsal, D27-xrole) karşılaştırması d27_variants.csv.",
+   "regression_test": "tests/test_pum.py::test_d27_salience_not_position_only",
+   "status": "open",
+   "title": "D27 doğru ve merkezi ilişkileri de eliyor",
+   "uncertainty": "G3 geliştirme verisi oldu; burada ayar yapılırsa yeni bağımsız test zorunlu."
+  },
+  {
+   "acceptance_criteria": "Bağımsız örnekte yanlış ilişki eleme oranı ≥ 0,7 (insan etiketiyle).",
+   "affected": {},
+   "delta_vs_previous_run": "first_run",
+   "evidence": {
+    "examples": [
+     "G3-100039-R00",
+     "G3-100460-R01",
+     "G3-100771-R00",
+     "G3-100782-R01",
+     "G3-101071-R00",
+     "G3-200261-R00",
+     "G3-200261-R01",
+     "G3-200261-R05",
+     "G3-200308-R00",
+     "G3-200308-R02",
+     "G3-200357-R01",
+     "G3-200409-R01"
+    ],
+    "n": 20,
+    "wrong_rejected_share": 0.692
+   },
+   "files_functions": [
+    "2026_Tez/lab/nlp/cara.py:sense_check",
+    "2026_Tez/lab/nlp/cara.py:role_check"
+   ],
+   "issue_id": "D27-UNDERFILTER",
+   "priority": "P2",
+   "proposed_fix": "Hata kodlarına göre yeni kurallar (bkz. relations.jsonl qual_error_code).",
+   "regression_test": "tests/test_pum.py",
+   "status": "open",
+   "title": "D27 denetimde yanlış bulunan bazı ilişkileri tutuyor",
+   "uncertainty": "Aynı."
+  },
+  {
+   "acceptance_criteria": "pum integrity 'enrichments.linked' 152/152 ve çapraz bağlantılar işaretli.",
+   "affected": {
+    "question_ids": [
+     100838
+    ]
+   },
+   "delta_vs_previous_run": "first_run",
+   "evidence": {
+    "100838": [
+     42
+    ]
+   },
+   "files_functions": [
+    "2026_Tez/lab/enrich.py:Enricher.enrich_text",
+    "2026_Tez/lab/store.py:put_enrichment"
+   ],
+   "issue_id": "CACHE-CROSS-QUESTION-ID",
+   "priority": "P3",
+   "proposed_fix": "Önbellek kaydında question_id tek değer; ilk kullanan soru yazılıyor. Bağlantı text_hash + yöntem + sürüm + config ile yapılmalı (pum bunu yapıyor).",
+   "regression_test": "tests/test_pum.py::test_link_by_text_hash",
+   "status": "mitigated_in_pum",
+   "title": "Zenginleştirme önbelleği metin hash'iyle başka soru kimliğine bağlı",
+   "uncertainty": "Davranış doğru; yalnız raporlama/izlenebilirlik sorunu."
+  },
+  {
+   "acceptance_criteria": "Gönderilen her kimliğin açıklaması blokta.",
+   "affected": {
+    "question_ids": [
+     200261,
+     200551
+    ]
+   },
+   "delta_vs_previous_run": "first_run",
+   "evidence": {
+    "question_ids": [
+     200261,
+     200551
+    ]
+   },
+   "files_functions": [
+    "2026_Tez/lab/nlp/narrative_methods.py:fit_lines"
+   ],
+   "issue_id": "D22-LEGEND-DROPPED",
+   "priority": "P3",
+   "proposed_fix": "Açıklama satırına bütçe önceliği ver ya da kimlik kullanma.",
+   "regression_test": "tests/test_pum.py",
+   "status": "open",
+   "title": "Bazı bloklarda kimlik (PERSON_1…) var ama 'Arguments' açıklaması gönderilmemiş",
+   "uncertainty": "Etkisi bilinmiyor."
+  },
+  {
+   "acceptance_criteria": "≥ 1 bağımsız insan tüm gönderilen ilişkileri etiketledi; Cohen κ (insan × qual) raporlandı.",
+   "affected": {},
+   "delta_vs_previous_run": "first_run",
+   "evidence": {
+    "filled": 0,
+    "orphans": [],
+    "rows": 160
+   },
+   "files_functions": [
+    "Data_export/pum/human_decisions/d22_g3_relations.csv"
+   ],
+   "issue_id": "AUDIT-HUMAN-PENDING",
+   "priority": "P1",
+   "proposed_fix": "Tez yazarı/danışman human_* sütunlarını doldurmalı; sonraki koşu otomatik birleştirir.",
+   "regression_test": "tests/test_pum.py::test_human_decisions_preserved",
+   "status": "open",
+   "title": "İnsan doğrulaması yapılmadı",
+   "uncertainty": "—"
+  },
+  {
+   "acceptance_criteria": "κ ≥ 0,6 ya da uyuşmazlıklar insan kararıyla çözülmüş.",
+   "affected": {},
+   "delta_vs_previous_run": "first_run",
+   "evidence": {
+    "annotators": 3,
+    "overlap": 0
+   },
+   "files_functions": [
+    "2026_Tez/lab/pum/annotations/d22_g3_relation_audit_v1.csv"
+   ],
+   "issue_id": "AUDIT-SINGLE-ANNOTATOR",
+   "priority": "P2",
+   "proposed_fix": "Rastgele %25 alt kümeyi ikinci bir denetçiye ver, κ hesapla.",
+   "regression_test": "—",
+   "status": "open",
+   "title": "Her ilişkiyi tek kör LLM denetçisi etiketledi (uyum ölçülmedi)",
+   "uncertainty": "—"
+  },
+  {
+   "acceptance_criteria": "Ön kayıtlı H1 sonucu raporlandı.",
+   "affected": {},
+   "delta_vs_previous_run": "first_run",
+   "evidence": {
+    "preview_only": true
+   },
+   "files_functions": [
+    "Data_export/pum/<run>/dry_run_plan.json"
+   ],
+   "issue_id": "D27-NOT-RUN",
+   "priority": "P1",
+   "proposed_fix": "Önce D27 kurallarını dondur + ön kayıt; sonra bağımsız, benchmark'lar arası tekrarsız kümede B00 vs D27 (ücretli, onay gerekli).",
+   "regression_test": "—",
+   "status": "open",
+   "title": "D27'nin doğruluk etkisi bilinmiyor (yeni deney yapılmadı)",
+   "uncertainty": "—"
+  }
+ ],
+ "previous_run": null,
+ "resolved_since_previous": [],
+ "run_id": "20261220T001555Z-6c00905"
+}

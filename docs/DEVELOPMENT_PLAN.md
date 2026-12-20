@@ -38,9 +38,14 @@ Durum: ✅ tamam · ⏳ bekliyor · 🔒 kullanıcı onayı gerekli
 | 32 | D17–D26 hedefli anlatı yöntemleri (STRUCT prompt koşulu) | ✅ kod | `lab/nlp/narrative_core.py`, `narrative_methods.py`; testler 473/473 |
 | 33 | G6 kalite + önizleme, G1/G2 tasarımı, A–D maliyet senaryoları | ✅ | `lab/phaseg/quality.py`, `design.py`; `phaseG_preview_TR.md`, `phaseG_cost_estimation_TR.md` |
 | 35 | Faz G3: D22 bağımsız doğrulaması (tam yedek → migration 005 `lab_questions` → 152 yeni soru → ön kayıt → koşu) | ✅ | `PG3-20261219-012853` 912 çağrı, $2,060; D22 doğrulanmadı (+0,4 [−1,5, 2,4]; MORABLES 0,0); `phaseG3_conclusion_TR.md` |
+| 36 | PUM 01 (`pum_prompt/01_D22_D27.md`): D22 G3 ilişki denetimi (kör, kayıtlı), kazanım/kayıp yeniden analizi, örtüşme ve duyarlılık, D27 CARA 1.0.0 (önizleme + ablation), maliyetsiz dry-run planı, `Data_export/pum/` | ✅ | Koşu `20261220T001555Z-6c00905`; `Data_export/LATEST.md`; `docs/reports/PUM_01_D22_D27_RAPORU_2026-12-20.md`; yeni model çağrısı 0; testler 501/501 |
 | 34 | G8 ücretli koşular (kullanıcı onayı +$8): ön kayıt → G1 (735 çağrı) + G2 (516 çağrı) | ✅ | `PG1-20261219-002935` $2,357, `PG2-20261219-002951` $1,719; H1 desteklenmedi (D25 −0,8 [−5,4, 4,7]); 9 değerlendirmenin hepsi "işe yaramadı"; D26 kural gereği çalıştırılmadı; `phaseG_conclusion_TR.md` |
 
 ## Sıradaki adımlar
+00000. **(2026-12-20) PUM 01:**
+   - ✅ D22 denetimi: gönderilen 154 ilişkinin 65'i kör denetimde yanlış. H1'in +0,4'ü tamamen 300007'ye bağlı. Kazanımlar ağırlıkla yanlış ilişkili sorularda.
+   - ✅ D27 (CARA) kod, testler ve önizleme hazır. Doğruluk not_run. G3 artık D27 geliştirme verisi.
+   - 🔒 İnsan denetimi (`Data_export/pum/human_decisions/d22_g3_relations.csv`), D27 aşırı süzme düzeltmesi, taze Excel dökümü (CR), D27 ön kaydı ve bağımsız test onayı (dry-run: 139 soru, 834 çağrı, ≈ $1,88). Ayrıntı: `next_actions.json`.
 0000. **(2026-12-19) Faz G (Tez V3):**
    - ✅ G0, D17–D26, G6 kalite/maliyet, Türkçe raporlar (`docs/reports/phaseG_*_TR.md`). Ücretli çağrı yok.
    - ✅ G8: ön kayıt (`phaseG_preregistration_TR.md`) → G1 + G2 koşuldu ($4,08). Hiçbir yöntem B00'dan ayrışmadı.
