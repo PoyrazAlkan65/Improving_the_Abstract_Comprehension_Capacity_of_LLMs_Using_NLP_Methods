@@ -86,9 +86,158 @@ def load_refs():
 
 
 REFS = load_refs()
-# kaynaklar.yaml'da yayın yeri eksik olan bildiriler
-REFS["reimers2019"]["dergi"] = "Proceedings of EMNLP-IJCNLP 2019"
-REFS["carbonell1998"]["dergi"] = "Proceedings of SIGIR 1998"
+
+# ---------------------------------------------------------------- doğrulanmış künyeler (2026-12-22)
+# Her kaynak yayıncı/ACL Anthology/NeurIPS/JMLR/PMLR/AAAI/OpenReview/arXiv API/Crossref kayıtlarıyla
+# karşılaştırıldı; ayrıntı: docs/tez/03_KAYNAKCA_DOGRULAMA.md. Yazarlar tam listedir; 20'den çok yazarlı
+# eserlerde APA 7 gereği ilk 19 yazar, "..." ve son yazar yazılır (son_yazar alanı).
+EMNLP19 = ("Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th "
+           "International Joint Conference on Natural Language Processing (EMNLP-IJCNLP)")
+NAACL19 = ("Proceedings of the 2019 Conference of the North American Chapter of the Association for Computational "
+           "Linguistics: Human Language Technologies, Volume 1 (Long and Short Papers)")
+
+
+def _au(s):
+    return [(a.split(", ", 1)[1], a.split(", ", 1)[0]) for a in s.split("; ")]
+
+
+DOGRULANMIS = {
+    "akhtar2026": dict(tur="makale", yazarlar=_au(
+        "Akhtar, M.; Reuel, A.; Soni, P.; Ahuja, S.; Ammanamanchi, P. S.; Rawal, R.; Zouhar, V.; Yadav, S.; Whitehouse, C.; "
+        "Ki, D.; Mickel, J.; Choshen, L.; Šuppa, M.; Batzner, J.; Chim, J.; Sania, J.; Long, Y.; Rahmani, H. A.; Knight, C."),
+        son_yazar=("I.", "Solaiman"), dergi="Proceedings of the 43rd International Conference on Machine Learning (ICML 2026), PMLR",
+        cilt=306, sayfa="1602-1629", url="https://proceedings.mlr.press/v306/akhtar26a.html"),
+    "bahdanau2015": dict(dergi="3rd International Conference on Learning Representations (ICLR 2015)",
+                         url="https://arxiv.org/abs/1409.0473"),
+    "barnett2005": dict(doi="10.1093/ije/dyh299"),
+    "bender2021": dict(yazarlar=_au("Bender, E. M.; Gebru, T.; McMillan-Major, A.; Shmitchell, S."),
+                       dergi="Proceedings of the 2021 ACM Conference on Fairness, Accountability, and Transparency (FAccT '21)",
+                       doi="10.1145/3442188.3445922"),
+    "bengio2003": dict(yazarlar=_au("Bengio, Y.; Ducharme, R.; Vincent, P.; Jauvin, C."),
+                       url="https://jmlr.org/papers/v3/bengio03a.html"),
+    "bird2009": dict(eser="Natural Language Processing with Python: Analyzing Text with the Natural Language Toolkit"),
+    "bommasani2021": dict(yazarlar=_au(
+        "Bommasani, R.; Hudson, D. A.; Adeli, E.; Altman, R.; Arora, S.; von Arx, S.; Bernstein, M. S.; Bohg, J.; Bosselut, A.; "
+        "Brunskill, E.; Brynjolfsson, E.; Buch, S.; Card, D.; Castellon, R.; Chatterji, N.; Chen, A.; Creel, K.; Davis, J. Q.; Demszky, D."),
+        son_yazar=("P.", "Liang")),
+    "brown2020": dict(yazarlar=_au(
+        "Brown, T. B.; Mann, B.; Ryder, N.; Subbiah, M.; Kaplan, J.; Dhariwal, P.; Neelakantan, A.; Shyam, P.; Sastry, G.; "
+        "Askell, A.; Agarwal, S.; Herbert-Voss, A.; Krueger, G.; Henighan, T.; Child, R.; Ramesh, A.; Ziegler, D. M.; Wu, J.; Winter, C."),
+        son_yazar=("D.", "Amodei"), eser="Language Models are Few-Shot Learners",
+        url="https://proceedings.neurips.cc/paper/2020/hash/1457c0d6bfcb4967418bfb8ac142f64a-Abstract.html"),
+    "button2013": dict(yazarlar=_au("Button, K. S.; Ioannidis, J. P. A.; Mokrysz, C.; Nosek, B. A.; Flint, J.; Robinson, E. S. J.; Munafò, M. R."),
+                       doi="10.1038/nrn3475"),
+    "carbonell1998": dict(dergi="Proceedings of the 21st Annual International ACM SIGIR Conference on Research and Development in "
+                                "Information Retrieval (SIGIR '98)", doi="10.1145/290941.291025"),
+    "collobert2008": dict(dergi="Proceedings of the 25th International Conference on Machine Learning (ICML '08)",
+                          doi="10.1145/1390156.1390177"),
+    "devlin2019": dict(yazarlar=_au("Devlin, J.; Chang, M.-W.; Lee, K.; Toutanova, K."), dergi=NAACL19, doi="10.18653/v1/N19-1423"),
+    "efron1979": dict(doi="10.1214/aos/1176344552"),
+    "fleiss1971": dict(doi="10.1037/h0031619"),
+    "gentner1983": dict(doi="10.1207/s15516709cog0702_3"),
+    "gildea2002": dict(eser="Automatic Labeling of Semantic Roles", doi="10.1162/089120102760275983"),
+    "hoffmann2022": dict(yazarlar=_au(
+        "Hoffmann, J.; Borgeaud, S.; Mensch, A.; Buchatskaya, E.; Cai, T.; Rutherford, E.; de Las Casas, D.; Hendricks, L. A.; "
+        "Welbl, J.; Clark, A.; Hennigan, T.; Noland, E.; Millican, K.; van den Driessche, G.; Damoc, B.; Guy, A.; Osindero, S.; "
+        "Simonyan, K.; Elsen, E."), son_yazar=("L.", "Sifre")),
+    "holm1979": dict(eser="A Simple Sequentially Rejective Multiple Test Procedure", url="https://www.jstor.org/stable/4615733"),
+    "honnibal2020": dict(eser="spaCy: Industrial-strength Natural Language Processing in Python"),
+    "ichien2024": dict(doi="10.1080/10926488.2024.2380348"),
+    "ioannidis2005": dict(eser="Why Most Published Research Findings Are False", doi="10.1371/journal.pmed.0020124"),
+    "johnson2021": dict(doi="10.1109/TBDATA.2019.2921572"),
+    "kaplan2020": dict(yazarlar=_au("Kaplan, J.; McCandlish, S.; Henighan, T.; Brown, T. B.; Chess, B.; Child, R.; Gray, S.; "
+                                    "Radford, A.; Wu, J.; Amodei, D.")),
+    "kojima2022": dict(yazarlar=_au("Kojima, T.; Gu, S. S.; Reid, M.; Matsuo, Y.; Iwasawa, Y."), eser="Large Language Models are Zero-Shot Reasoners",
+                       url="https://proceedings.neurips.cc/paper/2022/hash/8bb0d291acd4acf06ef112099c16f326-Abstract-Conference.html"),
+    "lesk1986": dict(doi="10.1145/318723.318728"),
+    "levesque2012": dict(yazarlar=_au("Levesque, H. J.; Davis, E.; Morgenstern, L."),
+                         dergi="Principles of Knowledge Representation and Reasoning: Proceedings of the Thirteenth International "
+                               "Conference (KR 2012)", url="https://www.aaai.org/ocs/index.php/KR/KR12/paper/view/4492"),
+    "liuy2019": dict(yazarlar=_au("Liu, Y.; Ott, M.; Goyal, N.; Du, J.; Joshi, M.; Chen, D.; Levy, O.; Lewis, M.; Zettlemoyer, L.; Stoyanov, V.")),
+    "malkov2020": dict(doi="10.1109/TPAMI.2018.2889473"),
+    "manning2014": dict(yazarlar=_au("Manning, C. D.; Surdeanu, M.; Bauer, J.; Finkel, J.; Bethard, S.; McClosky, D."),
+                        dergi="Proceedings of 52nd Annual Meeting of the Association for Computational Linguistics: System Demonstrations",
+                        doi="10.3115/v1/P14-5010"),
+    "marcuzzo2025": dict(eser="Morables: A Benchmark for Assessing Abstract Moral Reasoning in LLMs with Fables",
+                         dergi="Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing",
+                         doi="10.18653/v1/2025.emnlp-main.1411"),
+    "mcnemar1947": dict(eser="Note on the Sampling Error of the Difference Between Correlated Proportions or Percentages",
+                        doi="10.1007/BF02295996"),
+    "mikolov2013": dict(yazarlar=_au("Mikolov, T.; Chen, K.; Corrado, G.; Dean, J.")),
+    "miller1995": dict(doi="10.1145/219717.219748"),
+    "mostafazadeh2016": dict(yazarlar=_au("Mostafazadeh, N.; Chambers, N.; He, X.; Parikh, D.; Batra, D.; Vanderwende, L.; Kohli, P.; Allen, J."),
+                             dergi="Proceedings of the 2016 Conference of the North American Chapter of the Association for "
+                                   "Computational Linguistics: Human Language Technologies", doi="10.18653/v1/N16-1098"),
+    "nosek2018": dict(doi="10.1073/pnas.1708274114"),
+    "pennington2014": dict(dergi="Proceedings of the 2014 Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+                           doi="10.3115/v1/D14-1162"),
+    "prasad2008": dict(dergi="Proceedings of the Sixth International Conference on Language Resources and Evaluation (LREC'08)",
+                       url="https://aclanthology.org/L08-1093/"),
+    "raffel2020": dict(yazarlar=_au("Raffel, C.; Shazeer, N.; Roberts, A.; Lee, K.; Narang, S.; Matena, M.; Zhou, Y.; Li, W.; Liu, P. J."),
+                       url="https://jmlr.org/papers/v21/20-074.html"),
+    "reimers2019": dict(eser="Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks", dergi=EMNLP19,
+                        doi="10.18653/v1/D19-1410"),
+    "sap2019": dict(yazarlar=_au("Sap, M.; Rashkin, H.; Chen, D.; Le Bras, R.; Choi, Y."),
+                    eser="Social IQa: Commonsense Reasoning about Social Interactions", dergi=EMNLP19, doi="10.18653/v1/D19-1454"),
+    "sclar2024": dict(eser="Quantifying Language Models' Sensitivity to Spurious Features in Prompt Design or: How I learned to "
+                           "start worrying about prompt formatting",
+                      dergi="The Twelfth International Conference on Learning Representations (ICLR 2024)",
+                      url="https://openreview.net/forum?id=RIu5lyNXjT"),
+    "shutova2010": dict(dergi="Proceedings of the 48th Annual Meeting of the Association for Computational Linguistics",
+                        url="https://aclanthology.org/P10-1071/"),
+    "sourati2024": dict(eser="ARN: Analogical Reasoning on Narratives", doi="10.1162/tacl_a_00688"),
+    "srivastava2023": dict(yazarlar=_au(
+        "Srivastava, A.; Rastogi, A.; Rao, A.; Shoeb, A. A. M.; Abid, A.; Fisch, A.; Brown, A. R.; Santoro, A.; Gupta, A.; "
+        "Garriga-Alonso, A.; Kluska, A.; Lewkowycz, A.; Agarwal, A.; Power, A.; Ray, A.; Warstadt, A.; Kocurek, A. W.; Safaya, A.; Tazarv, A."),
+        son_yazar=("Z.", "Wu"),
+        eser="Beyond the Imitation Game: Quantifying and extrapolating the capabilities of language models"),
+    "sutskever2014": dict(url="https://proceedings.neurips.cc/paper_files/paper/2014/hash/5a18e133cbf9f257297f410bb7eca942-Abstract.html"),
+    "suzgun2023": dict(yazarlar=_au("Suzgun, M.; Scales, N.; Schärli, N.; Gehrmann, S.; Tay, Y.; Chung, H. W.; Chowdhery, A.; "
+                                    "Le, Q.; Chi, E.; Zhou, D.; Wei, J."),
+                       dergi="Findings of the Association for Computational Linguistics: ACL 2023",
+                       doi="10.18653/v1/2023.findings-acl.824"),
+    "talmor2019": dict(yazarlar=_au("Talmor, A.; Herzig, J.; Lourie, N.; Berant, J."), dergi=NAACL19, doi="10.18653/v1/N19-1421"),
+    "toutanova2003": dict(yazarlar=_au("Toutanova, K.; Klein, D.; Manning, C. D.; Singer, Y."),
+                          dergi="Proceedings of the 2003 Human Language Technology Conference of the North American Chapter of "
+                                "the Association for Computational Linguistics", url="https://aclanthology.org/N03-1033/"),
+    "vaswani2017": dict(yazarlar=_au("Vaswani, A.; Shazeer, N.; Parmar, N.; Uszkoreit, J.; Jones, L.; Gomez, A. N.; Kaiser, Ł.; Polosukhin, I."),
+                        eser="Attention is All you Need",
+                        url="https://proceedings.neurips.cc/paper_files/paper/2017/hash/3f5ee243547dee91fbd053c1c4a845aa-Abstract.html"),
+    "wang2023": dict(yazarlar=_au("Wang, X.; Wei, J.; Schuurmans, D.; Le, Q. V.; Chi, E. H.; Narang, S.; Chowdhery, A.; Zhou, D."),
+                     dergi="The Eleventh International Conference on Learning Representations (ICLR 2023)",
+                     url="https://openreview.net/forum?id=1PL1NIMMrw"),
+    "wei2022a": dict(tur="makale", yazarlar=_au(
+        "Wei, J.; Tay, Y.; Bommasani, R.; Raffel, C.; Zoph, B.; Borgeaud, S.; Yogatama, D.; Bosma, M.; Zhou, D.; Metzler, D.; "
+        "Chi, E. H.; Hashimoto, T.; Vinyals, O.; Liang, P.; Dean, J.; Fedus, W."),
+        dergi="Transactions on Machine Learning Research", url="https://openreview.net/forum?id=yzkSU5zdwD"),
+    "wei2022b": dict(yazarlar=_au("Wei, J.; Wang, X.; Schuurmans, D.; Bosma, M.; Ichter, B.; Xia, F.; Chi, E.; Le, Q. V.; Zhou, D."),
+                     doi="10.52202/068431-1800"),
+    "yao2023": dict(yazarlar=_au("Yao, S.; Zhao, J.; Yu, D.; Du, N.; Shafran, I.; Narasimhan, K.; Cao, Y."),
+                    dergi="The Eleventh International Conference on Learning Representations (ICLR 2023)",
+                    url="https://openreview.net/forum?id=WE_vluYUL-X"),
+    "ye2024": dict(yazarlar=_au("Ye, X.; Wang, A.; Choi, J.; Lu, Y.; Sharma, S.; Shen, L.; Tiyyala, V. M.; Andrews, N.; Khashabi, D."),
+                   eser="AnaloBench: Benchmarking the Identification of Abstract and Long-context Analogies",
+                   dergi="Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing",
+                   doi="10.18653/v1/2024.emnlp-main.725"),
+    "zellers2019": dict(yazarlar=_au("Zellers, R.; Holtzman, A.; Bisk, Y.; Farhadi, A.; Choi, Y."),
+                        dergi="Proceedings of the 57th Annual Meeting of the Association for Computational Linguistics",
+                        doi="10.18653/v1/P19-1472"),
+    "zhou2025": dict(tur="makale", yil=2026, yazarlar=_au(
+        "Zhou, H.; Huang, H.; Zhao, Z.; Han, L.; Wang, H.; Chen, K.; Yang, M.; Bao, W.; Dong, J.; Xu, B.; Zhu, C.; Cao, H.; Zhao, T.")),
+    "zhu2023": dict(yazarlar=_au("Zhu, L.; Zhao, R.; Gui, L.; He, Y."),
+                    eser="Are NLP Models Good at Tracing Thoughts: An Overview of Narrative Understanding",
+                    dergi="Findings of the Association for Computational Linguistics: EMNLP 2023",
+                    doi="10.18653/v1/2023.findings-emnlp.677"),
+}
+DOGRULANMIS["zhou2025"].update(dergi="Proceedings of the AAAI Conference on Artificial Intelligence", cilt=40, sayi=41,
+                               sayfa="35085-35093", doi="10.1609/aaai.v40i41.40814")
+for _k, _v in DOGRULANMIS.items():
+    REFS[_k].update(_v)
+    if _v.get("tur") == "makale":
+        REFS[_k].pop("url", None) if "url" not in _v else None
+        REFS[_k].pop("erisim", None)
+for _k in REFS:
+    REFS[_k]["tam"] = True  # bütün yazar listeleri doğrulandı
 CITED = set()
 
 
@@ -117,6 +266,8 @@ def cn(k):
 
 
 def _initials(ad):
+    if all(len(t) <= 2 and t.endswith(".") for t in ad.replace("-", " ").split()):
+        return ad  # doğrulanmış listede baş harfler hazır verilmiştir (ör. "M.-W.")
     return " ".join(p[0] + "." for p in ad.replace("-", " ").split())
 
 
@@ -124,7 +275,11 @@ def ref_text(k):
     r = REFS[k]
     names = [f"{s}, {_initials(a)}" for a, s in r["yazarlar"]]
     au = ", ".join(names) + ("" if r["tam"] else " vd.")
-    t = f"{au} ({r['yil']}). {r['eser']}."
+    if r.get("son_yazar"):
+        a, s = r["son_yazar"]
+        au += f", ... {s}, {_initials(a)}"
+    eser = r["eser"]
+    t = f"{au} ({r['yil']}). {eser}" + ("" if eser[-1] in "?!." else ".")
     tur = r["tur"]
     pg = str(r.get("sayfa") or "").replace("-", "–")
     if tur == "kitap":
@@ -144,7 +299,9 @@ def ref_text(k):
             src += f", {pg}" if src else f"s. {pg}"
         if src:
             t += f" {src}."
-        if r.get("url"):
+        if r.get("doi"):
+            t += f" https://doi.org/{r['doi']}"
+        elif r.get("url"):
             t += f" {r['url']}"
     return t
 

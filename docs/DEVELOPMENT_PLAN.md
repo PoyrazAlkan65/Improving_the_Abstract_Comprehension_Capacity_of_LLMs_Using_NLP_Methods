@@ -49,6 +49,7 @@ Durum: ✅ tamam · ⏳ bekliyor · 🔒 kullanıcı onayı gerekli
    - 🔒 İnsan denetimi: `Data_export/pum/human_decisions/d27_relations_v1.csv` (80 bağımsız + 29 G3 maddesi) → kabul ölçütleri (≥ %80 / ≥ %70) → D27C'yi dondur → ön kaydı kesinleştir → kullanıcı onayı → B00/F01/D27C koşusu. Ayrıntı: `next_actions.json`.
 000000. **(2026-12-22) Tez taslağı, bütün bölümler:** `docs/tez/Tez_Taslak.docx` (65 sayfa, Van YYÜ FBE şablonu).
    - ✅ Giriş (araştırma soruları AS1–AS4), Kaynak Bildirişleri (genelden özele, 7 alt bölüm), Materyal ve Yöntem (Şekil 3.1 akış, Çizelge 3.1 veri setleri, Çizelge 3.2 yöntemler), Bulgular (13 şekil), Tartışma ve Sonuç (literatürle karşılaştırma eklendi, sonuç AS1–AS4'e göre). Özet/Abstract, simgeler ve kısaltmalar, Ek 1 (B00/D22 istem örneği), Ek 2 (veri ve kod), KAYNAKLAR (58 kaynak). Betikler `docs/tez/scripts/` (`tez_metin.py`, `tez_docx.py`, `sekiller.py`). API yok, $0.
+   - ✅ Kaynakça doğrulandı (2026-12-22): 58/58 kaynak birincil kayıtlarla eşleşti; tam yazar listeleri, DOI/URL; düzeltmeler `docs/tez/03_KAYNAKCA_DOGRULAMA.md`.
    - 🔒 Danışman okuması; başlık ("konuşma"/"anlatı"); Teşekkür, Öz Geçmiş, jüri bilgileri; etik kurul sayfasının çıkarılması; Word'de alanların güncellenmesi (F9); insan etiket denetimi.
 00000. **(2026-12-20) PUM 01:**
    - ✅ D22 denetimi: gönderilen 154 ilişkinin 65'i kör denetimde yanlış. H1'in +0,4'ü tamamen 300007'ye bağlı. Kazanımlar ağırlıkla yanlış ilişkili sorularda.

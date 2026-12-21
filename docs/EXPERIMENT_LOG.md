@@ -207,3 +207,8 @@ Saatler UTC. Her kayıt: ne yapıldı · sonuç · maliyet · onay.
   - Giriş, Kaynak Bildirişleri, Materyal ve Yöntem, Özet/Abstract, Simgeler ve Kısaltmalar, Ek 1 (B00/D22 istem örneği), Ek 2 (veri ve kod) yazıldı. Tartışma'ya literatürle karşılaştırma eklendi; Sonuç araştırma sorularına göre yeniden yazıldı.
   - Kaynakça 58 kaynak: makalenin `kaynaklar.yaml` dosyasından 40 kaynak ve 18 ek kaynak. Veri seti makaleleri (ARN TACL 2024, AnaloBench EMNLP 2024, MORABLES EMNLP 2025) ve akhtar2026 web aramasıyla doğrulandı. `liub2021` (ACM TIST başlığı) doğrulanamadığı için kullanılmadı.
   - Özgün istem doğrulukları için iki farklı toplama var: genel durum raporunun §2.3 çizelgesi ve Data_export'tan yeniden hesaplanan 7 koşu × 700 cevap (tezde ikincisi kullanıldı).
+- **(2026-12-22) Kaynakça doğrulaması** (kullanıcı: "tüm kaynakçaları bul ve doğrula"). Yeni model çağrısı 0.
+  - 58 kaynak yayıncı/birincil dizin kayıtlarıyla karşılaştırıldı (ACL Anthology, NeurIPS, JMLR, PMLR, AAAI, OpenReview, arXiv API, Crossref). Bulunamayan kaynak yok.
+  - İçerik düzeltmeleri: akhtar2026 → ICML 2026 (PMLR 306); zhou2025 → AAAI 2026 (metin içi yıl 2026); wei2022a → TMLR; zhu2023 başlığı ("Tracing Thoughts:"); sap2019 ("Social IQa"); Brown/Kojima/Vaswani/Reimers başlık yazımı; Levesque H. J.
+  - Yazar listeleri tamamlandı ("vd." kaldırıldı; 20'den çok yazarda APA 7: ilk 19 + … + son). DOI/URL eklendi. Belge 68 sayfa.
+  - Ayrıntı ve düşük güvenli alanlar: `docs/tez/03_KAYNAKCA_DOGRULAMA.md`; künyeler `tez_metin.py` `DOGRULANMIS`.
