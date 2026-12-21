@@ -199,3 +199,7 @@ Saatler UTC. Her kayıt: ne yapıldı · sonuç · maliyet · onay.
   - F01 (`lab/nlp/format_control.py`) ve `lab/pum/format_experiment.py`. Değerlendirme seti 139 soru (PUM 01 dry-run seçimi; sha doğrulandı; örtüşme 0). Birincil kollar 807 çağrı, ≈ $1,88. MDE ≈ 3,0 / 4,4 puan, örnek büyük olasılıkla yetersiz. Bağımsız denetim formu: 62 soru, 80 madde.
   - Yanıt taraması: 100782-Llama-D22 resmi şık B, son açık cevap "Answer: A" (doğru). 10 Llama yanıtında gerekçe ile son şık çelişiyor (300007-B00 dahil). Resmi şıklar değiştirilmedi.
   - Commit'ler: `8c861f9` (kod + testler, 540/540), ardından veri ve belgeler. Çıktı `Data_export/pum/20261220T014956Z-71d5e1a`. Rapor `docs/reports/PUM_02_D27_FILTRE_PROMPT_KONTROLU_RAPORU_2026-12-20.md`.
+- **(2026-12-21) Tez taslağı: BULGULAR ve TARTIŞMA VE SONUÇ** (kullanıcı: "yaptığımız tüm deneyleri sonuçlarını grafik olarak, değerlendirme olarak, karşılaştırma olarak yazalım"; biçim: Word, şablonla; kapsam: hepsi). Yeni model çağrısı 0.
+  - Çıktı `docs/tez/Tez_Taslak_Bulgular_Tartisma.docx`, Van YYÜ FBE şablonundan üretildi (stiller, bölüm sonları, STYLEREF/SEQ numaralandırma korundu). LibreOffice ile 51 sayfa olarak işlendi ve sayfa sayfa kontrol edildi.
+  - 14 şekil (`docs/tez/sekiller/`, 300 dpi): `docs/tez/scripts/sekiller.py`. Belge: `docs/tez/scripts/tez_docx.py <şablon> <çıktı>`.
+  - Sayılar raporlardan (`TEZ_GENEL_DURUM_RAPORU_2026-12-20.md`, PUM 01/02, `variant_metrics.csv`) ve `Data_export/02_model_responses.xlsx`'ten alındı. Model × istem doğrulukları xlsx'ten yeniden hesaplandı (7 koşu, 700 cevap).
