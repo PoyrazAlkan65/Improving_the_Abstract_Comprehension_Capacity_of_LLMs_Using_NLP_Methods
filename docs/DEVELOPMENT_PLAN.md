@@ -47,6 +47,9 @@ Durum: ✅ tamam · ⏳ bekliyor · 🔒 kullanıcı onayı gerekli
    - ✅ D27v11 (G3 geliştirme, ön etiket): doğru-merkezi koruma 0,42 → 0,79; değişmeden tutulan yanlış 17 → 7; yanlış eleme 0,69 (değişmedi); `pending_review` 24. Bağımsız kanıt değil.
    - ✅ F01 + ön kayıt taslağı + dry-run (139 soru, 807 çağrı, ≈ $1,88). Doğruluk not_run.
    - 🔒 İnsan denetimi: `Data_export/pum/human_decisions/d27_relations_v1.csv` (80 bağımsız + 29 G3 maddesi) → kabul ölçütleri (≥ %80 / ≥ %70) → D27C'yi dondur → ön kaydı kesinleştir → kullanıcı onayı → B00/F01/D27C koşusu. Ayrıntı: `next_actions.json`.
+000000. **(2026-12-21) Tez yazımı: BULGULAR + TARTIŞMA VE SONUÇ taslağı:**
+   - ✅ `docs/tez/Tez_Taslak_Bulgular_Tartisma.docx` (Van YYÜ FBE şablonu; kapak/künye dolduruldu). Bölüm 4'te 13 şekil ve 5 çizelge, bölüm 5'te 1 şekil ve 1 çizelge. Bütün deneyler (ana veri, Faz 1, gürültü, Faz D, bağlaç, G0–G3, PUM 01–02) ve 32 değerlendirmenin toplu karşılaştırması. Üretim betikleri `docs/tez/scripts/sekiller.py` ve `tez_docx.py`. API yok, $0.
+   - 🔒 Giriş, Kaynak Bildirişleri, Materyal ve Yöntem, Özet/Abstract, simgeler listesi, etik kurul sayfasının çıkarılması; Word'de alanların güncellenmesi (F9).
 00000. **(2026-12-20) PUM 01:**
    - ✅ D22 denetimi: gönderilen 154 ilişkinin 65'i kör denetimde yanlış. H1'in +0,4'ü tamamen 300007'ye bağlı. Kazanımlar ağırlıkla yanlış ilişkili sorularda.
    - ✅ D27 (CARA) kod, testler ve önizleme hazır. Doğruluk not_run. G3 artık D27 geliştirme verisi.
