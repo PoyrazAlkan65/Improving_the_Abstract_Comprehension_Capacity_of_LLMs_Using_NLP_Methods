@@ -1,18 +1,20 @@
-# Tez ana hattı ve bölüm planı (taslak, 2026-12-21)
+# Tez ana hattı ve bölüm planı (taslak, 2026-12-21; şablona uyarlandı)
 
 **Başlık (kullanıcı):** *Büyük Dil Modellerinin Soyut Konuşma Anlama Yeteneğinin Doğal Dil İşleme Yöntemleri ile İyileştirilmesi*
 **Dil:** Türkçe ana metin + Türkçe Özet + İngilizce Abstract
-**Biçim:** enstitü şablonu (dosya bekleniyor). Bu plan şablondan bağımsızdır; bölüm adları ve sırası şablona uydurulacak.
+**Kurum:** Van Yüzüncü Yıl Üniversitesi, Fen Bilimleri Enstitüsü, Yapay Zeka ve Robotik ABD · Danışman: Dr. Öğr. Üyesi Taner UÇKAN (tez önerisi sunumuna göre)
+**Biçim:** enstitü şablonu `Van_YYU_FBE_Tez_Sablonu_30_10_25(5).docx`. Kurallar: [`02_YAZIM_KURALLARI_OZETI.md`](02_YAZIM_KURALLARI_OZETI.md). Bilgisayardaki ilgili dosyalar: [`01_KAYNAK_ENVANTERI.md`](01_KAYNAK_ENVANTERI.md).
+**Bölüm yapısı (şablon):** GİRİŞ · KAYNAK BİLDİRİŞLERİ · MATERYAL VE YÖNTEM · BULGULAR · TARTIŞMA VE SONUÇ · KAYNAKLAR · EKLER · ÖZ GEÇMİŞ. Tablolar "Çizelge" adıyla verilir; ondalık ayırıcı nokta; anlatım edilgen; atıf soyadı–yıl ("vd.").
 **Durum:** onay bekliyor. Onaylandıktan sonra bölüm bölüm yazıma geçilecek.
 
 > **Karar bekleyen iki nokta**
-> 1. **"Konuşma" mı, "anlatı" mı?** Bütün veri setleri anlatı (hikâye, fabl, analoji) metni. Diyalog ya da konuşma verisi yok. İngilizce çalışma başlığı da *abstract (narrative) comprehension*. Başlık "Soyut **Anlatı** Anlama" olursa içerikle birebir örtüşür. "Konuşma" kalırsa jüri, konuşma/diyalog verisi bekleyebilir.
+> 1. **"Konuşma" mı, "anlatı" mı?** Resmî öneride başlık "Soyut Konuşma", makalede "Soyut Anlatı". Danışmanla karar verilene kadar resmî başlıkla devam edilir; Giriş'te kavram, anlatı metinlerini kapsayacak biçimde tanımlanır. Bütün veri setleri anlatı (hikâye, fabl, analoji) metni. Diyalog ya da konuşma verisi yok. İngilizce çalışma başlığı da *abstract (narrative) comprehension*. Başlık "Soyut **Anlatı** Anlama" olursa içerikle birebir örtüşür. "Konuşma" kalırsa jüri, konuşma/diyalog verisi bekleyebilir.
 > 2. **Başlık "iyileştirilmesi" diyor, ana bulgu ise olumsuz.** 32 değerlendirmenin hiçbiri B00'ı anlamlı biçimde geçmedi. Başlık korunabilir: tez, iyileştirmenin *mümkün olup olmadığını* sistematik olarak sınar. Ancak özet, giriş ve sonuç bölümleri bulguyu açıkça söylemeli. Önerilen ana iddia (Yön B): *"Kural tabanlı NLP yapı bilgisinin prompt'a eklenmesi, güçlü LLM'lerin soyut anlatı anlama doğruluğunu ölçülebilir biçimde değiştirmiyor; hatalar sistematik ve yüzey dil özellikleriyle açıklanmıyor."* Bu, "NLP hiçbir koşulda işe yaramaz" iddiası değildir.
 
 ---
 
 ## Ön kısım
-Kapak · iç kapak · onay sayfası · etik beyan · önsöz/teşekkür · içindekiler · **Özet** (TR, ~250–300 kelime) · **Abstract** (EN) · simgeler ve kısaltmalar (B00, Dxx, MDE, GA, McNemar, Holm…) · şekiller listesi · tablolar listesi.
+Kapak · iç kapak · kabul ve onay · etik beyan · **ÖZET** · **ABSTRACT** (en az 3 anahtar kelime, alfabetik) · TEŞEKKÜR · İÇİNDEKİLER · ÇİZELGELER LİSTESİ · ŞEKİLLER LİSTESİ · SİMGELER VE KISALTMALAR (alfabetik; B00, Dxx, GA, MDE, McNemar, Holm…) · EKLER DİZİNİ. Etik kurul sayfası çıkarılır (insan katılımcı yok).
 *Özet ve Abstract en son yazılacak.*
 
 ---
@@ -27,7 +29,8 @@ Kapak · iç kapak · onay sayfası · etik beyan · önsöz/teşekkür · için
 | 1.5 Kapsam ve sınırlar | Yalnız İngilizce, çoktan seçmeli; üretken LLM, RAG ve ince ayar yok | CLAUDE.md kuralları |
 | 1.6 Tezin düzeni | Bölüm özetleri | — |
 
-## 2. KURAMSAL ÇERÇEVE VE İLGİLİ ÇALIŞMALAR *(literatür taraması gerekiyor, repoda kaynakça yok)*
+## 2. KAYNAK BİLDİRİŞLERİ
+*Danışman kuralı: genelden özele; en az 40 atıf, atıfların çoğu burada. Çekirdek: makalenin `kaynaklar.yaml` dosyasındaki 41 kaynak (bkz. envanter §B), eksikler eklenecek.*
 - 2.1 Soyut anlatı anlama: anlatı kavrayışı, ahlaki ders ve atasözü, analojik akıl yürütme; yapı eşleme kuramı (Gentner)
 - 2.2 Benchmark'lar: BIG-bench abstract_narrative_understanding, ARN, MORABLES, AnaloBench; bilinen zayıflıklar ve etiket belirsizliği
 - 2.3 Büyük dil modelleri ve prompt mühendisliği: sıfır-örnek, düşünce zinciri, yapılandırılmış prompt
@@ -49,6 +52,7 @@ Kapak · iç kapak · onay sayfası · etik beyan · önsöz/teşekkür · için
 | 3.9 Kalite denetimi | NLP çıktı kalitesi, ilişki denetimi (PUM 01), filtre denetimi (PUM 02) | `phase0_validation.md`, PUM raporları |
 
 ## 4. BULGULAR
+*Danışman kuralı: yalnız bulgular; yorum ve çıkarım Tartışma'ya.*
 | Alt bölüm | İçerik | Ana tablo/şekil |
 |---|---|---|
 | 4.1 Temel ölçüm | 6 model × 4 benchmark original / NER / NER+W2V | Tablo: model × prompt; şekil: benchmark bazında doğruluk |
@@ -62,7 +66,9 @@ Kapak · iç kapak · onay sayfası · etik beyan · önsöz/teşekkür · için
 | 4.9 Mekanizma analizi (PUM 01–02) | 154 ilişkinin 65'i yanlış; kazanç 300007'ye bağlı; D27 filtre denetimi; ayrıştırma ve gerekçe çelişkileri | Tablo: ilişki doğruluğu × geçiş |
 | 4.10 Toplu özet | 32 değerlendirme, 0 anlamlı | Tek orman grafiği (bütün yöntemler) |
 
-## 5. TARTIŞMA
+## 5. TARTIŞMA VE SONUÇ
+*Şablonda tek bölüm. 5.1–5.6 tartışma; 5.7 sonuç (≤ 1 sayfa, özelden genele).*
+
 - 5.1 Neden hiçbir yöntem işe yaramadı: güçlü modeller bilgiyi zaten çıkarıyor; hatalar yorum düzeyinde; bilgi vermek akıl yürütmeyi değiştirmiyor (`TEZ_GENEL_DURUM` §6.3)
 - 5.2 Yanıltıcı "kazançlar": ortalamaya dönüş, taban/tavan asimetrisi, kazananın laneti (§6.1–6.2)
 - 5.3 Etiket belirsizliği ve benchmark kalitesi (Yön C alt bölümü; insan denetimi tamamlanırsa güçlenir)
@@ -70,10 +76,9 @@ Kapak · iç kapak · onay sayfası · etik beyan · önsöz/teşekkür · için
 - 5.5 Geçerlilik tehditleri ve sınırlılıklar (§8): 3 model, spaCy küçük model, zor 35 yeniden kullanımı, tek denetçi, model sürümü kaydı yok
 - 5.6 Yöntemsel dersler: LLM değerlendirmesinde gürültü tabanı ve ön kaydın gerekliliği
 
-## 6. SONUÇ VE ÖNERİLER
-Araştırma sorularına tek tek cevap; katkılar; gelecek çalışmalar (öğrenilmiş çözümleyiciler, açık uçlu görevler, insan etiketli benchmark, B00/F01/D27C biçim kontrol deneyi).
+- 5.7 Sonuç ve öneriler: araştırma sorularına tek tek cevap; katkılar; gelecek çalışmalar (öğrenilmiş çözümleyiciler, açık uçlu görevler, insan etiketli benchmark, B00/F01/D27C biçim kontrol deneyi).
 
-## KAYNAKLAR · EKLER
+## KAYNAKLAR · EKLER · ÖZ GEÇMİŞ
 - Ek A: Bütün yöntemlerin prompt örnekleri
 - Ek B: Ön kayıt belgeleri (SHA ile)
 - Ek C: Faz bazında çağrı ve maliyet tablosu ($16,90 / 4.828 çağrı)
@@ -85,7 +90,7 @@ Araştırma sorularına tek tek cevap; katkılar; gelecek çalışmalar (öğren
 ## Yazımdan önce/sırasında eksik kanıt
 | Eksik | Etkilediği bölüm | Maliyet | Gerekli mi? |
 |---|---|---|---|
-| Literatür taraması ve kaynakça | 2, 5.4 | Zaman | **Evet** |
+| Literatür: 41 kaynak hazır (makale), eksikler (veri setleri, Gentner, PDTB, SRL, WordNet, Holm, LLM gürültüsü) | 2, 5.4 | Zaman | **Evet** |
 | İnsan etiket denetimi (zor 35; `phaseD_etiket_denetimi_TR.md`) | 4.6, 5.3 | Zaman (kullanıcı) | Yön C alt bölümü için evet |
 | İnsan ilişki denetimi (`d27_relations_v1.csv`, `d22_g3_relations.csv`) | 4.9 | Zaman (kullanıcı) | Hayır; şimdilik "LLM ön etiketi" diye raporlanır |
 | B00/F01/D27C deneyi (≈ $1,88, onay gerekli) | 4.9, 6 | Ücretli | Hayır; gelecek çalışma olarak yazılabilir |
@@ -97,5 +102,5 @@ Araştırma sorularına tek tek cevap; katkılar; gelecek çalışmalar (öğren
 2. Bölüm 4 (Bulgular) + şekiller
 3. Bölüm 2 (Literatür), literatür taramasıyla birlikte
 4. Bölüm 5 (Tartışma)
-5. Bölüm 1 (Giriş) ve 6 (Sonuç)
+5. Bölüm 1 (Giriş) ve 5.7 (Sonuç)
 6. Özet, Abstract, ön kısım, ekler
