@@ -9,6 +9,8 @@ import os
 import sys
 
 import docx
+import tez_metin as T
+from tez_metin import c
 from docx.enum.text import WD_ALIGN_PARAGRAPH
 from docx.oxml import OxmlElement
 from docx.oxml.ns import qn
@@ -95,7 +97,7 @@ class Builder:
         self.p("")
         return f"Şekil {self.chap}.{self.nfig}"
 
-    def table(self, caption, header, rows, widths=None, font=10):
+    def table(self, caption, header, rows, widths=None, font=10, left_cols=(0,)):
         self.ntab += 1
         self.p("")
         cap = self._caption("Çizelge", caption)
@@ -111,7 +113,7 @@ class Builder:
                 run = par.add_run(str(val))
                 run.font.size = Pt(font)
                 run.bold = i == 0
-                par.alignment = WD_ALIGN_PARAGRAPH.LEFT if j == 0 else WD_ALIGN_PARAGRAPH.CENTER
+                par.alignment = WD_ALIGN_PARAGRAPH.LEFT if j in left_cols else WD_ALIGN_PARAGRAPH.CENTER
                 par.paragraph_format.space_before = Pt(1)
                 par.paragraph_format.space_after = Pt(1)
                 if widths:
@@ -195,8 +197,8 @@ class Builder:
                 self._set(el, "[Proje desteği varsa bu satır doldurulacak, yoksa silinecek.]")
         # Özet / Abstract gövde metni → yer tutucu (künye satırları korunur)
         kunye = ("ALKAN, Poyraz", "Yüksek Lisans Tezi", "M.Sc. Thesis", "Danışman:", "Supervisor:", "Ay Yıl", "Month Year")
-        for start, ph, kw in (("ÖZET", "[Özet, bütün bölümler tamamlandıktan sonra yazılacaktır.]", "Anahtar kelimeler: [yazılacak]"),
-                              ("ABSTRACT", "[The abstract will be written after all chapters are completed.]", "Keywords: [to be written]")):
+        for start, ph, kw in (("ÖZET", T.OZET, T.OZET_KW),
+                              ("ABSTRACT", T.ABSTRACT, T.ABSTRACT_KW)):
             hp = next(e for e in self.body().iter(qn("w:p")) if self._ptext(e).strip() == start)
             el, first = hp.getnext(), True
             while el is not None:
@@ -208,7 +210,23 @@ class Builder:
                 txt = self._ptext(el).strip()
                 if sid == "zetMetin" and txt and not txt.startswith(kunye):
                     if txt.startswith(("Anahtar", "Keywords")):
-                        self._set(el, kw)
+                        ts = list(el.iter(qn("w:t")))
+                        lab, rest = kw.split(": ", 1)
+                        for t in ts:
+                            t.text = ""
+                        ts[0].text = lab + ": "
+                        for rr in el.iter(qn("w:r")):
+                            rp = rr.find(qn("w:rPr"))
+                            if rp is not None and rp.find(qn("w:color")) is not None:
+                                rp.remove(rp.find(qn("w:color")))
+                        if len(ts) > 1:
+                            ts[-1].text = rest
+                            r = ts[-1].getparent()
+                            rpr = r.find(qn("w:rPr"))
+                            if rpr is not None and rpr.find(qn("w:b")) is not None:
+                                rpr.remove(rpr.find(qn("w:b")))
+                        else:
+                            ts[0].text = kw
                     elif first:
                         self._set(el, ph)
                         first = False
@@ -233,11 +251,11 @@ def build(tpl, out):
     b.front_matter()
 
     # ---------------- yer tutucu bölümler
-    for title, new in (("GİRİŞ", None), ("KAYNAK BİLDİRİŞLERİ", None), ("MATERYAL VE YÖNTEM", "MATERYAL VE YÖNTEM")):
+    for i, (title, new, fn) in enumerate((("GİRİŞ", None, T.giris), ("KAYNAK BİLDİRİŞLERİ", None, T.kaynak_bildirisleri),
+                                          ("MATERYAL VE YÖNTEM", "MATERYAL VE YÖNTEM", T.yontem)), 1):
         b.clear_chapter(title, new)
-        b.chap += 1
-        b.p("[Bu bölüm yazım planına göre daha sonra yazılacaktır (docs/tez/00_ANA_HAT_VE_BOLUM_PLANI.md). "
-            "Bu taslakta yalnız BULGULAR ile TARTIŞMA VE SONUÇ bölümleri yer almaktadır.]", italic=True)
+        b.chap = i
+        fn(b)
 
     # =====================================================================  4. BULGULAR
     b.clear_chapter("BULGULAR")
@@ -250,9 +268,9 @@ def build(tpl, out):
     b.p("Her yöntem, aynı soru ve model çiftlerinde temel istemle (B00) karşılaştırılmıştır. B00; hikâye, seçenekler ve "
         "cevabın harfle verilmesi talimatından oluşur ve ek bilgi içermez. Yöntemler (Dxx), B00'a kural tabanlı doğal dil "
         "işleme (DDİ) araçlarıyla üretilen ayrı bir bilgi bloğu ekler. Etki, eşleştirilmiş doğruluk farkı (Δ, yüzde puanı) "
-        "olarak raporlanmıştır. Güven aralıkları (GA) soru kümeli bootstrap ile 10000 yeniden örneklemeyle (Efron, 1979), "
-        "anlamlılık eşleştirilmiş McNemar testiyle (McNemar, 1947) hesaplanmış, çoklu karşılaştırmalar için Holm düzeltmesi "
-        "(Holm, 1979) uygulanmıştır. B00'da yanlış olup yöntemde doğru olan çiftler \"düzelen\", tersi \"bozulan\" olarak adlandırılmıştır.")
+        "olarak raporlanmıştır. Güven aralıkları (GA) soru kümeli bootstrap ile 10000 yeniden örneklemeyle " + c("efron1979") + ", "
+        "anlamlılık eşleştirilmiş McNemar testiyle " + c("mcnemar1947") + " hesaplanmış, çoklu karşılaştırmalar için Holm düzeltmesi "
+        + c("holm1979") + " uygulanmıştır. B00'da yanlış olup yöntemde doğru olan çiftler \"düzelen\", tersi \"bozulan\" olarak adlandırılmıştır.")
     b.p("03.12.2026 ile 19.12.2026 arasında 13 deney adımında toplam 4828 ücretli çağrı yapılmış, 16.90 ABD doları harcanmış "
         "ve 32 (koşu × yöntem) değerlendirmesi üretilmiştir (Çizelge 4.1). Bunlara ek olarak ilk aşamada 4 veri setinde 6 modelin "
         "12600 cevabı toplanmıştır (Bölüm 4.2). 20.12.2026 tarihli mekanizma analizleri (PUM 01–02) yeni model çağrısı yapılmadan, "
@@ -437,8 +455,8 @@ def build(tpl, out):
     # =====================================================================  5. TARTIŞMA VE SONUÇ
     b.clear_chapter("TARTIŞMA VE SONUÇ")
     b.chap = 5
-    b.p("[Bu bölümdeki bulgular, KAYNAK BİLDİRİŞLERİ bölümü yazıldıktan sonra literatürle karşılaştırılacaktır. Aşağıdaki metin, "
-        "deneylerin kendi aralarında değerlendirilmesi ve karşılaştırılmasıdır.]", italic=True)
+    b.p("Bu bölümde bulgular önce kendi aralarında değerlendirilmiş, ardından literatürle karşılaştırılmış ve sonuçlar "
+        "araştırma sorularına göre özetlenmiştir.")
 
     b.h("Bulguların Genel Değerlendirmesi", 2)
     b.p("Tezin sorusu, kural tabanlı DDİ yöntemleriyle isteme dilbilimsel bilgi eklemenin güçlü büyük dil modellerinin soyut "
@@ -507,26 +525,55 @@ def build(tpl, out):
          "ölçeklerde görünmez; G3 bu nedenle büyük örneklemle tasarlanmıştır."),
     ])
 
+    b.h("Literatürle Karşılaştırma", 2)
+    b.p("Bulgular literatürdeki birkaç gözlemle uyumludur. Düşünce zinciriyle istem vermenin çok adımlı akıl yürütme "
+        "görevlerinde başarımı artırdığı bildirilmiştir " + c("wei2022b", "suzgun2023") + ". Bu çalışmada yapılandırılmış "
+        "düşünce zinciri zor sorularda +5.2 puan vermiş, ancak güven aralığı sıfıra dayanmış ve cevapların %78'i özgün istemdeki "
+        "çoğunluk yanlışıyla aynı kalmıştır. Soyut anlatı görevlerinde hatanın akıl yürütme adımlarının eksikliğinden çok, "
+        "seçeneklerden hangisinin \"ders\" sayılacağına ilişkin yorumdan kaynaklandığı görülmektedir.")
+    b.p("İstemin anlamı değiştirmeyen biçim özelliklerine bile duyarlı olduğu gösterilmiştir " + c("sclar2024") + ". Bu "
+        "çalışmada DDİ çıktısı içermeyen rehber cümle kontrolü (C01), DDİ yöntemleriyle aynı büyüklükte ve aynı yönde değişim "
+        "üretmiştir; G2'de yöntemlerin B00'dan farklı cevap verme oranı da aynı istemin kendi tekrarındaki değişimle aynı "
+        "düzeydedir. Bu durum, bilgi bloğunun etkisinin biçim etkisinden ayrıştırılamadığını göstermektedir.")
+    b.p("MORABLES'ı tanıtan çalışmada, büyük modellerin dersi gerçek ahlaki çıkarımdan çok hikâye olaylarıyla tema eşleştirmesine "
+        "dayanarak bulabildiği ileri sürülmüştür " + c("marcuzzo2025") + ". Bu çalışmada MORABLES yanlışlarının %79'unun hikâyenin "
+        "bir alt olayından çıkan ders ve sıfatlara dayanan ders çeldiricilerine gitmesi bu yorumla tutarlıdır; ancak yüzeysel "
+        "sözcük benzerliği yanlışları açıklamamaktadır. AnaloBench'te uzun hikâyelerin modeller için daha zor olduğu bildirilmiştir "
+        + c("ye2024") + "; bu çalışmada da en düşük özgün doğruluk AnaloBench'te (%71.1) ölçülmüştür. BIG-bench görevinde ise "
+        "ortalama doğruluk %89.5 ve modeller arası uyuşma 0.88'dir. Bu, yaşlanan veri setlerinin üst sıradaki modelleri "
+        "ayırt edemez hâle geldiği gözlemiyle " + c("akhtar2026") + " uyumludur ve iyileştirme için sınırlı bir pay bırakmaktadır.")
+    b.p("Küçük alt gruplarda görülen büyük etkilerin bağımsız tekrarda kaybolması (G2'de MORABLES +10.0, G3'te 0.0), düşük güçlü "
+        "çalışmalarda anlamlı bulunan etkilerin şişirilmiş olmasına ilişkin uyarılarla " + c("ioannidis2005", "button2013") +
+        ", zor sorularda ortaya çıkan kendiliğinden artış ise ortalamaya dönüşle " + c("barnett2005") + " örtüşmektedir. Bu "
+        "nedenle çalışmada ön kayıt ve bağımsız doğrulama kümesi kullanılmıştır " + c("nosek2018") + ".")
+
     b.h("Sınırlılıklar", 2)
     b.bullets([
         "Faz G'de üç model (GPT-5.2, Llama-4-Scout, DeepSeek-R1) kullanılmış; Opus-4.5, Gemini-2.5-Pro ve Grok bu aşamada yer almamıştır.",
         "DDİ yöntemleri spaCy küçük modeli ve elle yazılmış sözlüklerle uygulanmıştır. Sonuçlar kural tabanlı DDİ için bir alt sınır niteliğindedir.",
         "Zor 35 küme birçok fazda yeniden kullanılmıştır. G3'te BIG-bench sorusu yer almamış, AnaloBench'ten yalnız 12 bağımsız soru bulunabilmiştir.",
         "Etiket şüphesi ve ilişki denetimi LLM kodlayıcılara dayanmaktadır; insan denetimi tamamlanmamıştır.",
-        "Model sürümleri sağlayıcı tarafında sabitlenememiş, varsayılan örnekleme ayarları kullanılmıştır.",
+        "Model sürümleri sağlayıcı tarafında sabitlenememiştir; sıcaklık 0 istenmesine karşın aynı istemin tekrarında cevaplar değişmiştir.",
+        "Çalışma İngilizce, çoktan seçmeli görevlerle sınırlıdır; açık uçlu yorum ve Türkçe anlatılar incelenmemiştir.",
     ])
 
     b.h("Sonuç ve Öneriler", 2)
-    b.p("Bu çalışmada, kural tabanlı DDİ yöntemleriyle isteme eklenen dilbilimsel ve anlatısal yapı bilgisinin, güçlü büyük dil "
-        "modellerinin soyut anlatı anlama doğruluğunu ölçülebilir biçimde değiştirmediği bulunmuştur. Bu sonuç; gürültü tabanının "
-        "ayrıca ölçüldüğü, kontrol koşullarının kullanıldığı, hipotezlerin önceden kayıt altına alındığı ve en iyi adayın bağımsız "
-        "soru kümesinde doğrulandığı bir protokolle elde edilmiştir. Zor sorularda ve küçük alt gruplarda görülen kazanımların "
-        "seçim etkisi, taban–tavan asimetrisi ve çoklu karşılaştırmayla açıklanabildiği gösterilmiştir. Modellerin hataları "
-        "sistematiktir ve aynı yanlış seçenekte birleşmektedir.")
-    b.p("Gelecek çalışmalar için şu adımlar önerilmektedir: (i) etiket şüphesi taşıyan soruların insan tarafından denetlenmesi ve "
-        "etiket düzeltilmiş duyarlılık analizi; (ii) bilgi etkisini biçim etkisinden ayırmak için önceden kaydı hazırlanan "
-        "B00 / F01 (nötr biçim kontrolü) / D27 deneyinin yürütülmesi; (iii) öğrenilmiş anlamsal çözümleyicilerin ve açık uçlu "
-        "görevlerin denenmesi; (iv) değerlendirmelerde aynı istem tekrarına dayalı gürültü tabanının standart olarak raporlanması.")
+    b.p("Bu çalışmada, kural tabanlı DDİ yöntemleriyle isteme eklenen dilbilimsel ve anlatısal yapı bilgisinin güçlü BDM'lerin "
+        "soyut anlatı anlama doğruluğuna etkisi sınanmıştır. Araştırma sorularına verilen cevaplar şunlardır. AS1: Genel amaçlı "
+        "zenginleştirme doğruluğu artırmamış; pilot modellerde " + M + "5 ile " + M + "14 puan, tez modellerinde NER ve NER+W2V "
+        "için " + M + "4 ile +0.3 puan arasında fark gözlenmiştir. AS2: Hedefli anlatı yöntemleri temel istemden ayrışmamış; "
+        "en umut verici yöntem (ilişkisel soyutlama) önceden kayıtlı bağımsız testte +0.4 [" + M + "1.5, 2.4] puan vermiştir. "
+        "AS3: Hatalar sistematiktir, aynı yanlış seçenekte birleşmekte ve yüzeysel sözcük benzerliğiyle ya da anlatı "
+        "öznitelikleriyle açıklanamamaktadır; zor soruların bir kısmında etiketin kendisi tartışmalıdır. AS4: Gözlenen kazanımlar "
+        "gürültü tabanından ayırt edilememiştir; aynı istemin tekrarında cevapların %3.8–%22.5'i değişmiştir.")
+    b.p("Bu bulgular, soyut anlatı anlamada güçlü BDM'lerin hatasının dil yüzeyindeki bilgi eksikliğinden değil, yorum "
+        "düzeyindeki seçimden kaynaklandığını ve kural tabanlı yapı bilgisinin bu seçimi değiştirmediğini göstermektedir. "
+        "Ayrıca istem müdahalelerinin değerlendirilmesinde gürültü tabanının ölçülmesi, kontrol koşullarının kullanılması ve "
+        "bağımsız doğrulamanın gerekli olduğu ortaya konmuştur.")
+    b.p("Gelecek çalışmalar için şunlar önerilmektedir: (i) etiket şüphesi taşıyan soruların insan tarafından denetlenmesi; "
+        "(ii) bilgi etkisini biçim etkisinden ayırmak için önceden kaydı hazırlanan B00 / F01 (nötr biçim kontrolü) / D27 "
+        "deneyinin yürütülmesi; (iii) öğrenilmiş anlamsal çözümleyicilerin, açık uçlu görevlerin ve Türkçe anlatıların "
+        "denenmesi; (iv) istem değerlendirmelerinde gürültü tabanının standart olarak raporlanması.")
 
     # ---------------- KAYNAKLAR
     kp = next(p for p in b.doc.paragraphs if p.style.style_id == "NumaraszBlmBalSolaYasl" and p.text.strip() == "KAYNAKLAR")
@@ -541,15 +588,14 @@ def build(tpl, out):
         b.body().remove(el)
         el = nxt
     b.anchor = el
-    refs = ["Efron, B. (1979). Bootstrap methods: Another look at the jackknife. The Annals of Statistics, 7(1), 1–26.",
-            "Holm, S. (1979). A simple sequentially rejective multiple test procedure. Scandinavian Journal of Statistics, 6(2), 65–70.",
-            "McNemar, Q. (1947). Note on the sampling error of the difference between correlated proportions or percentages. "
-            "Psychometrika, 12(2), 153–157."]
-    for r in refs:
+    keys = sorted(T.CITED, key=lambda k: ([s.casefold() for _, s in T.REFS[k]["yazarlar"]], T.REFS[k]["yil"]))
+    print("kaynak sayısı:", len(keys))
+    for r in (T.ref_text(k) for k in keys):
         par = b.p(r, style="TezMetin15")
         par.paragraph_format.first_line_indent = Cm(-1)
         par.paragraph_format.left_indent = Cm(1)
 
+    T.ekler_simgeler(b)
     b.update_fields_on_open()
     b.doc.save(out)
     print("yazıldı:", out)

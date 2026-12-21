@@ -435,7 +435,33 @@ def fig_cost():
     return ph
 
 
+def fig_flow():
+    """Şekil 3.1: bir (soru, model, koşul) gözleminin işlem akışı."""
+    from matplotlib.patches import FancyBboxPatch
+    steps = [("Soru kaydı", "hikâye + seçenekler\n(doğru cevap ayrı tutulur)"),
+             ("DDİ yöntemi", "enrich(metin) → ek blok\n(kural tabanlı, yerel)"),
+             ("İstem", "B00 + blok\n(şablon v2.0)"),
+             ("Hedef model", "tek çağrı\n(ağ geçidi üzerinden)"),
+             ("Ayrıştırma", "\"Answer: <harf>\"\n→ doğru / yanlış"),
+             ("Kayıt ve analiz", "PostgreSQL lab_*\nΔ, GA, McNemar, Holm")]
+    fig, ax = plt.subplots(figsize=(6.6, 3.3))
+    ax.set_xlim(0, 3); ax.set_ylim(0, 2); ax.axis("off")
+    pos = [(0, 1), (1, 1), (2, 1), (2, 0), (1, 0), (0, 0)]
+    for i, ((t, sub), (cx, cy)) in enumerate(zip(steps, pos)):
+        x, y = cx + 0.08, cy + 0.14
+        ax.add_patch(FancyBboxPatch((x, y), 0.84, 0.72, boxstyle="round,pad=0.0,rounding_size=0.06",
+                                    fc="#eef5fd" if i != 1 else "#cce3fd", ec=S1, lw=1.2))
+        ax.text(x + 0.42, y + 0.52, f"{i + 1}. {t}", ha="center", va="center", fontsize=10, fontweight="bold", color=INK)
+        ax.text(x + 0.42, y + 0.24, sub, ha="center", va="center", fontsize=8.2, color=INK2, linespacing=1.2)
+    arrows = [((0.92, 1.5), (1.08, 1.5)), ((1.92, 1.5), (2.08, 1.5)), ((2.5, 1.14), (2.5, 0.86)),
+              ((2.08, 0.5), (1.92, 0.5)), ((1.08, 0.5), (0.92, 0.5))]
+    for a, b in arrows:
+        ax.annotate("", xy=b, xytext=a, arrowprops=dict(arrowstyle="-|>", color=INK2, lw=1.2))
+    save(fig, "sekil_3_01_deney_akisi.png")
+
+
 if __name__ == "__main__":
+    fig_flow()
     acc, delta = base_accuracy()
     fig_base(acc)
     fig_ner(delta)
