@@ -165,14 +165,14 @@ def fig_noise():
     a.barh([x[0] for x in m][::-1], [x[1] for x in m][::-1], color=S1, height=0.55, zorder=2)
     for i, (_, v) in enumerate(m[::-1]):
         a.text(v + 0.2, i, f"{v:.1f}", va="center", fontsize=9)
-    a.set_xlabel("Cevap değişimi (%)")
+    a.set_xlabel("Yanıt değişimi (%)")
     a.set_title("(a) Model bazında (tez modelleri, G0)", fontsize=10, color=INK)
     s = [("Tez modelleri, tümü (G0)", 6.0), ("G3 eşzamanlı tekrar", 3.8), ("Zor sorular (G0)", 13.5),
          ("G2 fallback çiftleri", 16.3), ("Pilot modeller (Faz 1)", 22.5)]
     b.barh([x[0] for x in s][::-1], [x[1] for x in s][::-1], color=S1, height=0.55, zorder=2)
     for i, (_, v) in enumerate(s[::-1]):
         b.text(v + 0.3, i, f"{v:.1f}", va="center", fontsize=9)
-    b.set_xlabel("Cevap değişimi (%)")
+    b.set_xlabel("Yanıt değişimi (%)")
     b.set_title("(b) Koşula göre", fontsize=10, color=INK)
     for ax in (a, b):
         ax.xaxis.grid(True, color=GRID, lw=0.6)
@@ -227,14 +227,14 @@ def fig_fazd():
     a.bar([c[0] for c in comp], [c[1] for c in comp], color=S1, width=0.55, zorder=2)
     for i, (_, v) in enumerate(comp):
         a.text(i, v + 3, str(v), ha="center", fontsize=9)
-    a.set_ylabel("Cevap sayısı (n = 210)")
-    a.set_title("(a) Düşünce zinciri cevapları", fontsize=10)
+    a.set_ylabel("Yanıt sayısı (n = 210)")
+    a.set_title("(a) Düşünce zinciri yanıtları", fontsize=10)
     codes = [("Etiket şüphesi", 116), ("S1 öz yanlış", 32), ("Doğru", 26), ("S2 şık yanlış okuma", 13),
              ("S4 sıralama", 13), ("S3 yüzeysel", 7)]
     b.barh([c[0] for c in codes][::-1], [c[1] for c in codes][::-1], color=S1, height=0.55, zorder=2)
     for i, (_, v) in enumerate(codes[::-1]):
         b.text(v + 2, i, str(v), va="center", fontsize=9)
-    b.set_xlabel("Cevap sayısı")
+    b.set_xlabel("Yanıt sayısı")
     b.set_title("(b) Hata kodları (LLM kodlayıcı)", fontsize=10)
     for ax in (a, b):
         ax.set_axisbelow(True)
@@ -274,7 +274,7 @@ def fig_g0():
         ax.text(s["chance_wrong_convergence"] - 0.012, i, f"{s['chance_wrong_convergence']:.2f}", va="center", ha="right", fontsize=9, color=INK2)
     ax.set_yticks(list(y), [name[s["dataset"]] for s in rows])
     ax.set_xlim(0.4, 1.0)
-    ax.set_xlabel("Yanlış cevapların en sık yanlış şıkta toplanma oranı")
+    ax.set_xlabel("Yanlış yanıtların en sık yanlış şıkta toplanma oranı")
     ax.plot([], [], "o", color=S1, label="Gözlenen")
     ax.plot([], [], "o", color=INK2, label="Şans beklentisi")
     ax.legend(frameon=False, loc="lower left", fontsize=9)
@@ -438,7 +438,7 @@ def fig_cost():
 def fig_flow():
     """Şekil 3.1: bir (soru, model, koşul) gözleminin işlem akışı."""
     from matplotlib.patches import FancyBboxPatch
-    steps = [("Soru kaydı", "hikâye + seçenekler\n(doğru cevap ayrı tutulur)"),
+    steps = [("Soru kaydı", "hikâye + seçenekler\n(doğru yanıt ayrı tutulur)"),
              ("DDİ yöntemi", "enrich(metin) → ek blok\n(kural tabanlı, yerel)"),
              ("İstem", "B00 + blok\n(şablon v2.0)"),
              ("Hedef model", "tek çağrı\n(ağ geçidi üzerinden)"),

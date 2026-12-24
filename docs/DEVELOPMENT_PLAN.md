@@ -47,6 +47,9 @@ Durum: ✅ tamam · ⏳ bekliyor · 🔒 kullanıcı onayı gerekli
    - ✅ D27v11 (G3 geliştirme, ön etiket): doğru-merkezi koruma 0,42 → 0,79; değişmeden tutulan yanlış 17 → 7; yanlış eleme 0,69 (değişmedi); `pending_review` 24. Bağımsız kanıt değil.
    - ✅ F01 + ön kayıt taslağı + dry-run (139 soru, 807 çağrı, ≈ $1,88). Doğruluk not_run.
    - 🔒 İnsan denetimi: `Data_export/pum/human_decisions/d27_relations_v1.csv` (80 bağımsız + 29 G3 maddesi) → kabul ölçütleri (≥ %80 / ≥ %70) → D27C'yi dondur → ön kaydı kesinleştir → kullanıcı onayı → B00/F01/D27C koşusu. Ayrıntı: `next_actions.json`.
+0000000. **(2026-12-25) Tez taslağı v2:** `docs/tez/Tez_Taslak_v2.docx` (74 sayfa) esas belgedir; `tez_docx.py` ile yeniden üretilmez.
+   - ✅ Başlık (danışman önerisi: "…İyileştirilmesinin Karşılaştırmalı Analizi"), Özet/Abstract, Giriş ve Sonuç karşılaştırmalı analiz çerçevesine uyarlandı; "cevap" → "yanıt" terim birliği; X01 eşleştirme açıklaması.
+   - 🔒 Sonraki: Teşekkür, Öz Geçmiş, proje desteği ve etik kurul bilgisi (kullanıcı); İngilizce başlık ve AS2 ifadesi (danışman); insan etiket denetimi.
 000000. **(2026-12-22) Tez taslağı, bütün bölümler:** `docs/tez/Tez_Taslak.docx` (65 sayfa, Van YYÜ FBE şablonu).
    - ✅ Giriş (araştırma soruları AS1–AS4), Kaynak Bildirişleri (genelden özele, 7 alt bölüm), Materyal ve Yöntem (Şekil 3.1 akış, Çizelge 3.1 veri setleri, Çizelge 3.2 yöntemler), Bulgular (13 şekil), Tartışma ve Sonuç (literatürle karşılaştırma eklendi, sonuç AS1–AS4'e göre). Özet/Abstract, simgeler ve kısaltmalar, Ek 1 (B00/D22 istem örneği), Ek 2 (veri ve kod), KAYNAKLAR (58 kaynak). Betikler `docs/tez/scripts/` (`tez_metin.py`, `tez_docx.py`, `sekiller.py`). API yok, $0.
    - ✅ Kaynakça doğrulandı (2026-12-22): 58/58 kaynak birincil kayıtlarla eşleşti; tam yazar listeleri, DOI/URL; düzeltmeler `docs/tez/03_KAYNAKCA_DOGRULAMA.md`.
