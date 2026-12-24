@@ -220,3 +220,4 @@ Saatler UTC. Her kayıt: ne yapıldı · sonuç · maliyet · onay.
   - Özet, Abstract, Giriş ve Sonuç yeniden çerçevelendi; Çizelge 5.1'deki aile aralıkları özete ve sonuca taşındı. Sonuca, ailelerin farklı model ve soru kümelerinde sınandığı, aralıkların bir sıralama sayılmayacağı uyarısı eklendi.
   - AS2'nin ifadesine bağlaç tabanlı yöntemler eklendi (önceki ifadede yer almıyordu). Deney ön kayıtları ve hipotezler değişmedi.
   - "cevap" → "yanıt" (63 yer) ve Şekil 3.1, 4.3, 4.6, 4.8 içindeki yazılar. Yazı değişmeden önce betiğin bu dört şekli birebir ürettiği doğrulandı.
+- **(2026-12-25) Tez taslağı v2:** proje desteği olmadığı ve etik kurul onayı gerekmediği için (kullanıcı beyanı) iç kapaktaki proje satırı ve etik kurul belgesi sayfası çıkarıldı. Belge 72 sayfa.
