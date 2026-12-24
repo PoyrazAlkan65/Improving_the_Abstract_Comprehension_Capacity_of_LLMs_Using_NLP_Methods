@@ -212,3 +212,6 @@ Saatler UTC. Her kayıt: ne yapıldı · sonuç · maliyet · onay.
   - İçerik düzeltmeleri: akhtar2026 → ICML 2026 (PMLR 306); zhou2025 → AAAI 2026 (metin içi yıl 2026); wei2022a → TMLR; zhu2023 başlığı ("Tracing Thoughts:"); sap2019 ("Social IQa"); Brown/Kojima/Vaswani/Reimers başlık yazımı; Levesque H. J.
   - Yazar listeleri tamamlandı ("vd." kaldırıldı; 20'den çok yazarda APA 7: ilk 19 + … + son). DOI/URL eklendi. Belge 68 sayfa.
   - Ayrıntı ve düşük güvenli alanlar: `docs/tez/03_KAYNAKCA_DOGRULAMA.md`; künyeler `tez_metin.py` `DOGRULANMIS`.
+- **(2026-12-25) Tez taslağı v2** (`docs/tez/Tez_Taslak_v2.docx`, 74 sayfa). Dil düzenlemesinden geçmiş sürüm esas alındı; yeni model çağrısı 0. Bundan sonra Word dosyası esastır: `tez_docx.py` / `tez_metin.py` elle yapılan düzenlemeleri içermez.
+  - Editör yorumu (X01: %12.4 − %6.0 ≠ +5.2) veritabanından denetlendi. %12.4 = 26/210 (bütün X01 cevapları); %6.0 = ana veride 35 sorunun özgün istem ortalaması; +5.2 = lab B00 (repeat 0) ile eşleşen 172 çift (B00 11, X01 20 doğru; 15 düzelen, 6 bozulan). Grok-4.7 yalnız 1 çiftle yer alıyor. Metin buna göre açıklandı.
+  - Türkçe metinde sayı biçimi kılavuza uyduruldu (12600, 4828, 16.90, +0.4). 5.3'teki "±2 puan" Çizelge 5.1'e göre "−2.3 ile +2.3" yapıldı.
