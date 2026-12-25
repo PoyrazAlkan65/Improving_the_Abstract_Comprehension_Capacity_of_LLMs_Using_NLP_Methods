@@ -1,6 +1,6 @@
 # 4. Bulgular (4.7–4.9)
 
-8 paragraf, 437 kelime. Kaynak: `Tez_Taslak_v2.docx`
+8 paragraf, 482 kelime. Kaynak: `Tez_Akademik.docx`
 
 ## 1. ChatGPT istemi
 
@@ -34,23 +34,23 @@ Bu bölüme özel:
 
 ### 4.7 Faz G0: Mevcut Yanıtlar Üzerinde Tarihsel Analizler
 
-**[4.7-P1]** Ana veri setindeki 12600 yanıt, modellerin hangi sorularda aynı seçeneğe yöneldiğini incelemek için yeniden değerlendirilmiştir. Modeller arası uyuşma katsayısı (Fleiss κ) BIG-bench’te 0.88, ARN’de 0.75, AnaloBench’te 0.74 ve MORABLES’ta 0.71’dir. Birden fazla modelin yanıldığı sorularda, en sık seçilen çeldiricinin yanlış yanıtlar içindeki payı 0.87 ile 0.90 arasında değişmiştir. Rastlantısal seçimde beklenen oran ise 0.54 ile 0.60 arasındadır (Şekil 4.8). ARN’de her soru için tek bir çeldirici bulunduğundan bu veri seti ikinci analize alınmamıştır.
+**[4.7-P1]** Modellerin aynı seçenekte ne ölçüde birleştiğini belirlemek amacıyla ana verideki 12600 yanıt yeniden incelenmiştir. Modeller arası uyuşma katsayısı (Fleiss κ) BIG-bench’te 0.88, ARN’de 0.75, AnaloBench’te 0.74 ve MORABLES’ta 0.71 olarak hesaplanmıştır. Birden fazla modelin yanlış yanıtladığı sorularda en sık seçilen çeldiricinin yanlış yanıtlar içindeki payı 0.87 ile 0.90 arasında değişmiştir. Rastlantısal seçimde beklenen pay ise 0.54 ile 0.60 arasındadır (Şekil 4.8). Her soruda tek çeldirici bulunduğu için ARN bu ikinci analize alınmamıştır.
 
 > *Şekil 4.8 Yanlış yanıtların tek bir yanlış seçenekte toplanma oranı: gözlenen ve şans beklentisi*
 
-**[4.7-P2]** Literalizm. Yanlış yanıtın hikâyeye sözcük düzeyinde en benzer çeldirici olma fazlası +3.8 [−4.1, 12.1] puan (TF-IDF) bulunmuş; lemma, Jaccard ve bigram ölçülerinde de anlamlı fark gözlenmemiştir. MORABLES yanlışlarının %79'u partial_story (64) ve based_on_adjectives (53) çeldiricilerine gitmiştir; partial_story çeldiricisinin hikâyeyle sözcük benzerliği doğru dersinkinden düşüktür (0.018 ve 0.025).
+**[4.7-P2]** Literalizm. Sözcük benzerliği terim sıklığı–ters belge sıklığı (TF-IDF) ile ölçüldüğünde, anlatıya en çok benzeyen çeldiricinin yanlış yanıtlar içindeki payı beklenen değerin +3.8 [−4.1, 12.1] puan üzerinde bulunmuştur. Lemma, Jaccard ve bigram ölçülerinde de istatistiksel olarak anlamlı bir fark saptanmamıştır. MORABLES’taki yanlış yanıtların %79’unda partial_story (64) veya based_on_adjectives (53) çeldiricileri seçilmiştir. Anlatıyla sözcük düzeyindeki benzerlik partial_story çeldiricisinde doğru derse göre daha düşük bulunmuştur (sırasıyla 0.018 ve 0.025).
 
-**[4.7-P3]** Anlatı öznitelikleri. Uzunluk, olay sayısı, olumsuzluk, karşıtlık, zaman işareti ve bağımlılık derinliği gibi 14 öznitelik ile soru hata oranı arasındaki 70 ilişkinin hiçbiri Holm düzeltmesinden sonra anlamlı değildir.
+**[4.7-P3]** Anlatı öznitelikleri. Anlatı uzunluğu, olay sayısı, olumsuzluk, karşıtlık, zaman işaretleri ve bağımlılık derinliğini de içeren 14 öznitelik ile soruların hata oranları arasındaki ilişkiler incelenmiştir. Sınanan 70 ilişkinin hiçbiri Holm düzeltmesinden sonra istatistiksel olarak anlamlı bulunmamıştır.
 
-**[4.7-P4]** Güç. 35 soru × 3 model tasarımında %80 güçle saptanabilir en küçük etki (MDE80) zor havuzda 8.4, tüm havuzda 6.3 puan hesaplanmıştır.
+**[4.7-P4]** Güç. Güç analizinde 35 soru × 3 model için %80 güçle saptanabilecek en küçük etki (MDE80), zor soru havuzunda 8.4 puan, tüm soru havuzunda 6.3 puan olarak hesaplanmıştır.
 
 ### 4.8 Faz G1 ve G2: Hedefli Anlatı Yöntemleri
 
-**[4.8-P1]** Faz G'de anlatının belirli bir yapısını hedefleyen yöntemler önceden kayıt altına alınan hipotezlerle sınanmıştır: amaç–sonuç (D18), kırılma noktası (D19), durum geçişi (D21), ilişkisel soyutlama (D22), hedefsiz yapı kontrolü (D24) ve soruya göre tek yöntem seçen uyarlanabilir yönlendirme (D25). G1 zor 35 soruda, G2 daha önce kullanılmamış 43 dengeli soruda yürütülmüştür (Şekil 4.9).
+**[4.8-P1]** Faz G’de önceden kaydedilen hipotezler doğrultusunda amaç–sonuç (D18), kırılma noktası (D19), durum geçişi (D21) ve ilişkisel soyutlama (D22) yöntemleri sınanmıştır. Belirli bir yapıyı hedeflemeyen kontrol koşulu (D24) ve her soru için tek yöntem seçen uyarlanabilir yönlendirme (D25) de değerlendirilmiştir. G1’de zor 35 soru, G2’de ise daha önce kullanılmamış ve zorluk düzeyine göre dengelenmiş 43 soru kullanılmıştır (Şekil 4.9).
 
 > *Şekil 4.9 Faz G1 ve G2'de hedefli yöntemlerin B00'a göre doğruluk farkı ve %95 güven aralığı*
 
-**[4.8-P2]** G1'de B00 doğruluğu %4.8'dir; Δ değerleri −1.9 (D19, D21, D22) ile +1.0 (D25, D24) arasında kalmıştır. Hedefli yöntemlerle hedefsiz kontrol D24 arasında fark gözlenmemiştir. G2'nin birincil hipotezi (H1: D25 > B00) desteklenmemiştir: Δ −0.8 [−5.4, 4.7], 6 düzelen / 7 bozulan. D22 G2'de +2.3 [−2.3, 7.0] vermiş, MORABLES alt grubunda +10.0 puan (n = 30) ölçülmüştür. Zorluk bandına göre G2 sonuçları Çizelge 4.3'te verilmiştir.
+**[4.8-P2]** G1’de B00 doğruluğu %4.8 olarak ölçülmüştür. Doğruluk farkları −1.9 (D19, D21, D22) ile +1.0 (D25, D24) puan arasında değişmiştir. Hedefli yöntemlerle kontrol koşulu D24 arasında fark gözlenmemiştir. G2’nin birincil hipotezi (H1: D25 > B00) desteklenmemiştir. Bu karşılaştırmada Δ −0.8 [−5.4, 4.7] puan olarak hesaplanmış, 6 yanıt düzelirken 7 yanıt bozulmuştur. G2’de D22 için fark +2.3 [−2.3, 7.0] puandır. MORABLES alt grubunda betimsel olarak +10.0 puanlık fark gözlenmiştir (n = 30). G2 sonuçları zorluk düzeyine göre Çizelge 4.3’te sunulmuştur.
 
 > *Çizelge 4.3 G2'de zorluk bandına göre B00 ve yöntem doğruluğu (%) ve farkı (puan)*
 
@@ -62,7 +62,7 @@ Bu bölüme özel:
 
 ### 4.9 Faz G3: D22'nin Bağımsız ve Önceden Kayıtlı Doğrulaması
 
-**[4.9-P1]** G2’de öne çıkan D22’nin başarısı, önceki deneylerde kullanılmayan 152 soruda yeniden ölçülmüştür. Bu soruların 50’si ARN, 90’ı MORABLES, 12’si AnaloBench veri setinden seçilmiştir. Üç modelin her biri aynı soruları hem B00 hem de D22 ile yanıtlamıştır. Toplam 912 çağrıdan elde edilen sonuçlar, deneyden önce kaydedilen iki hipotezi de desteklememiştir (Çizelge 4.4).
+**[4.9-P1]** G2’de öne çıkan D22, önceki deneylerde kullanılmamış 152 soruda yeniden değerlendirilmiştir. Soruların 50’si ARN’den, 90’ı MORABLES’tan, 12’si AnaloBench’ten seçilmiştir. Üç modelin her birine aynı sorular B00 ve D22 ile ayrı ayrı yöneltilmiştir. Toplam 912 çağrıdan elde edilen bulgular, önceden kaydedilen iki hipotezden hiçbirini desteklememiştir (Çizelge 4.4).
 
 > *Çizelge 4.4 G3 önceden kayıtlı hipotezlerinin sonuçları*
 
@@ -71,7 +71,7 @@ Bu bölüme özel:
 | H1: bütün sorular | 456 | 75.7 → 76.1 | +0.4 [−1.5, 2.4] | 10 / 8 | 1.0 |
 | H2: MORABLES | 270 | 78.5 → 78.5 | 0.0 [−1.9, 2.2] | 4 / 4 | 1.0 |
 
-**[4.9-P2]** B00 ve D22 ile elde edilen 456 yanıt çifti karşılaştırıldığında, 337 çiftte her iki yanıt da doğru, 101 çiftte her iki yanıt da yanlıştır. D22 ile 10 yanlış yanıt düzelirken 8 doğru yanıt yanlış seçeneğe dönmüştür (Şekil 4.10). D22’nin ilişki belirlediği 82 soruda (246 çift) doğruluk farkı +0.8 [−2.0, 4.1] puandır. İstemin B00 ile aynı kaldığı 70 soruda (210 çift) fark 0.0 [−2.9, 2.4] puandır. 300007 numaralı soru çıkarıldığında fark 0.0 [−2.0, 1.8], ana veriyle metin örtüşmesi bulunan 17 soru çıkarıldığında ise −0.2 [−2.2, 1.7] puan olarak hesaplanmıştır. G2 ve G3 birlikte ele alındığında betimsel fark +0.9 [−1.0, 2.7] puandır.
+**[4.9-P2]** B00 ve D22 ile elde edilen 456 yanıt çiftinin 337’sinde her iki yanıt da doğru, 101’inde her iki yanıt da yanlıştır. D22 ile 10 yanlış yanıt düzelmiş, 8 doğru yanıt bozulmuştur (Şekil 4.10). D22’nin ilişki belirlediği 82 soruda (246 çift) doğruluk farkı +0.8 [−2.0, 4.1] puan, istemin B00 ile aynı kaldığı 70 soruda (210 çift) ise 0.0 [−2.9, 2.4] puandır. Duyarlılık analizlerinde 300007 numaralı soru dışlandığında fark 0.0 [−2.0, 1.8] puan, ana veriyle metin örtüşmesi bulunan 17 soru dışlandığında ise −0.2 [−2.2, 1.7] puan olarak hesaplanmıştır. G2 ve G3 verileri birlikte değerlendirildiğinde betimsel doğruluk farkı +0.9 [−1.0, 2.7] puandır.
 
 > *Şekil 4.10 G3: (a) alt gruplarda ve duyarlılık analizlerinde doğruluk farkı, (b) B00 → D22 yanıt geçişleri*
 

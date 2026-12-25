@@ -1,6 +1,6 @@
 # 5. Tartışma ve Sonuç (5.6–5.7)
 
-9 paragraf, 356 kelime. Kaynak: `Tez_Taslak_v2.docx`
+9 paragraf, 421 kelime. Kaynak: `Tez_Akademik.docx`
 
 ## 1. ChatGPT istemi
 
@@ -35,25 +35,25 @@ Bu bölüme özel:
 
 ### 5.6 Sınırlılıklar
 
-**[5.6-P1]** Faz G'de üç model (GPT-5.2, Llama-4-Scout, DeepSeek-R1) kullanılmış; Opus-4.5, Gemini-2.5-Pro ve Grok bu aşamada yer almamıştır.
+**[5.6-P1]** Faz G’de üç model (GPT-5.2, Llama-4-Scout, DeepSeek-R1) kullanılmıştır. Bu aşamada elde edilen sonuçların kapsamı, değerlendirmeye alınmayan Opus-4.5, Gemini-2.5-Pro ve Grok modellerine genişletilemez.
 
-**[5.6-P2]** DDİ yöntemlerinde spaCy’nin küçük dil modeli ve elle hazırlanan sözlükler kullanılmıştır. Daha kapsamlı çözümleyicilerle elde edilecek sonuçlar bu deneylerden kestirilemez.
+**[5.6-P2]** DDİ yöntemlerinde spaCy’nin küçük dil modeli ve elle hazırlanan sözlükler kullanılmıştır. Bu deneylerden hareketle daha kapsamlı çözümleyicilerin nasıl sonuç vereceği kestirilemez.
 
-**[5.6-P3]** “Zor 35” kümesi birden fazla aşamada kullanıldığından bu aşamalar bağımsız tekrarlar olarak değerlendirilemez. G3’te BIG-bench sorusu yer almamış, AnaloBench’ten yalnızca 12 uygun soru seçilebilmiştir.
+**[5.6-P3]** “Zor 35” soru kümesinin birden fazla aşamada kullanılması, bu aşamaların bağımsız tekrarlar olarak değerlendirilmesini engellemektedir. Bağımsız doğrulama aşaması G3’te ise BIG-bench’e yer verilememiş ve AnaloBench’ten yalnızca 12 uygun soru seçilebilmiştir.
 
-**[5.6-P4]** Etiket şüphesi ve ilişki denetimi LLM kodlayıcılara dayanmaktadır; insan denetimi tamamlanmamıştır.
+**[5.6-P4]** Yanıt anahtarındaki olası belirsizlikler ve çıkarılan ilişkilerin doğruluğu, kodlayıcı olarak kullanılan BDM’ler tarafından değerlendirilmiştir. Bu değerlendirmelerin insan denetimi tamamlanmamıştır.
 
-**[5.6-P5]** Model sürümleri sağlayıcı tarafında sabitlenememiştir; sıcaklık 0 istenmesine karşın aynı istemin tekrarında yanıtlar değişmiştir.
+**[5.6-P5]** Model sürümleri sağlayıcı tarafında sabitlenememiştir. İsteklerde sıcaklık değeri 0 olarak belirtilmesine karşın aynı istemin tekrarlarında farklı yanıtlar alınmıştır.
 
-**[5.6-P6]** Çalışma İngilizce, çoktan seçmeli görevlerle sınırlıdır; açık uçlu yorum ve Türkçe anlatılar incelenmemiştir.
+**[5.6-P6]** Araştırma İngilizce çoktan seçmeli görevlerle sınırlandırılmıştır. Açık uçlu yorum gerektiren sorular ve Türkçe anlatılar incelenmemiştir. Diyaloglar için ayrı bir veri seti kullanılmamıştır.
 
 ### 5.7 Sonuç ve Öneriler
 
-**[5.7-P1]** Bu tezde, BDM’lerin soyut anlatı anlama yeteneğini geliştirmek amacıyla isteme bilgi ekleyen DDİ yöntemleri karşılaştırmalı olarak analiz edilmiştir. Yöntem ailelerinin hiçbirinde temel isteme göre tutarlı bir doğruluk artışı saptanmamıştır. Genel amaçlı dilbilimsel zenginleştirmede (AS1) doğruluk pilot modellerde 5–14 puan düşmüş, ana modellerde NER ve NER+W2V için farklar −4 ile +0.3 puan arasında değişmiştir. AS2 kapsamındaki bağlaç tabanlı yöntemlerde fark −2.3 ile +1.9, hedefli anlatı yöntemlerinde −1.9 ile +2.3 puan arasındadır. Aileler farklı model ve soru kümelerinde sınandığından bu aralıklar, ailelerin birbirine üstünlüğünü gösteren bir sıralama olarak yorumlanmamalıdır. Hedefli yöntemlerden D22’nin bağımsız testte sağladığı +0.4 puanlık farkın güven aralığı sıfırı içermektedir (%95 GA [−1.5, 2.4]).
+**[5.7-P1]** Bu tezde, BDM’lerin soyut anlatı anlama görevlerindeki doğruluğunu artırmak amacıyla isteme bilgi ekleyen DDİ yöntemlerinin karşılaştırmalı analizi yapılmıştır. Genel amaçlı dilbilimsel zenginleştirmeyle (AS1) tutarlı bir doğruluk artışı saptanmamıştır. Pilot modellerde doğruluk 5–14 puan düşmüş, ana modellerde NER ve NER+W2V için farklar −4 ile +0.3 puan arasında değişmiştir. Bağlaç tabanlı ve hedefli anlatı yöntemlerinde de (AS2) tutarlı bir artış gözlenmemiştir. Doğruluk farkları bağlaç tabanlı yöntemlerde −2.3 ile +1.9, hedefli yöntemlerde −1.9 ile +2.3 puan arasındadır. Yöntem aileleri farklı model ve soru kümelerinde sınandığından bu aralıklara göre bir üstünlük sıralaması yapılamaz. Aynı soru ve modellerde sınanan bağlaç tabanlı ve hedefli yöntemler arasında da belirgin bir fark gözlenmemiştir (Çizelge 5.2). D22’nin bağımsız testinde gözlenen +0.4 puanlık farkın güven aralığı sıfırı içermektedir (%95 GA [−1.5, 2.4]).
 
-**[5.7-P2]** Hata örüntüleri incelendiğinde (AS3), modellerin genellikle aynı çeldiricide birleştiği görülmüştür. İncelenen sözcük benzerliği ölçüleri ve anlatı özellikleri bu eğilimi açıklayamamıştır. Bazı sorularda doğru kabul edilen seçeneğin tartışmaya açık olması, yorum farklılıklarının ayrıca incelenmesini gerektirmektedir. Aynı istem tekrarlandığında yanıtların deney koşuluna göre %3.8 ile %22.5 arasında değişmesi de yöntemlerin değerlendirilmesi açısından önemlidir (AS4). Bu oran, yanıtın ne sıklıkla değiştiğini gösterir. Doğruluğun artması ise düzeltilen yanlışların, kaybedilen doğru yanıtlardan fazla olmasına bağlıdır. D22’nin bağımsız testinde bu iki sayı birbirine çok yakındır.
+**[5.7-P2]** Hata örüntülerine ilişkin incelemede (AS3) modellerin çoğunlukla aynı çeldiriciyi seçtiği görülmüştür. İncelenen sözcük benzerliği ölçüleri ve anlatı özellikleri bu eğilimi açıklamakta yetersiz kalmıştır. Bazı sorularda doğru kabul edilen seçeneğin tartışmaya açık olması, yorum farklılıklarının ayrıca incelenmesini gerektirmektedir. Gözlenen kazanımların aynı istemin tekrarlarında ortaya çıkan değişkenlikten güvenilir biçimde ayırt edilebildiğine ilişkin yeterli kanıt elde edilememiştir (AS4). Tekrarlarda yanıt değişim oranı deney koşuluna göre %3.8 ile %22.5 arasında değişmiştir. Bu oran, değişimin sıklığını gösterir. Doğruluğun artması için düzelen yanıt sayısının bozulan yanıt sayısını aşması gerekir. D22’nin bağımsız testinde bu iki sayı birbirine yakın bulunmuştur.
 
-**[5.7-P3]** Öncelikle, birden fazla yoruma açık görünen soruların bağımsız insan değerlendiriciler tarafından incelenmesi önerilmektedir. Eklenen bilginin içeriği ile sunuluş biçiminin etkilerini ayırmak için ön kaydı hazırlanan deneyde temel istem (B00), nötr biçim kontrolü (F01) ve bağlama duyarlı ilişkisel soyutlama (D27) karşılaştırılabilir. Yeni deneylerde aynı istemle yapılan tekrarların sonuçları ve doğru ile yanlış yanıtlar arasındaki geçişler birlikte raporlanmalıdır. Öğrenilmiş anlamsal çözümleyicilerin, Türkçe anlatıların ve açık uçlu soruların incelenmesi de bulguların farklı koşullarda ne ölçüde geçerli olduğunu gösterebilir.
+**[5.7-P3]** Birden fazla yoruma açık görünen soruların öncelikle bağımsız insan değerlendiriciler tarafından incelenmesi önerilmektedir. Ek bilginin içeriği ile sunuluş biçiminin etkilerini ayırmak için ön kaydı hazırlanan deneyde temel istem (B00), nötr biçim kontrolü (F01) ve bağlama duyarlı ilişkisel soyutlama (D27) karşılaştırılabilir. Gelecek çalışmalarda aynı istemin tekrarlarından elde edilen sonuçların, doğru ve yanlış yanıtlar arasındaki geçişlerle birlikte raporlanması önerilmektedir. Bulguların farklı koşullarda ne ölçüde geçerli olduğu, öğrenilmiş anlamsal çözümleyiciler, Türkçe anlatılar ve açık uçlu sorular kullanılarak incelenebilir.
 
 ## 3. Korunacak sayılar ve atıflar
 
@@ -63,7 +63,7 @@ Kendi metninizi yazdıktan sonra bu listeyle karşılaştırın.
 |---|---|---|
 | 5.6-P3 | 35, 12 | – |
 | 5.6-P5 | 0 | – |
-| 5.7-P1 | 5–14, −4, +0.3, −2.3, +1.9, −1.9, +2.3, +0.4, %95, −1.5, 2.4 | – |
+| 5.7-P1 | 5–14, −4, +0.3, −2.3, +1.9, −1.9, +2.3, 5.2, +0.4, %95, −1.5, 2.4 | – |
 | 5.7-P2 | %3.8, %22.5 | – |
 
 ## 4. Benim metnim

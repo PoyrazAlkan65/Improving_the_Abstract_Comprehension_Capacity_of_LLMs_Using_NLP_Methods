@@ -1,6 +1,6 @@
 # Ekler
 
-5 paragraf, 126 kelime. Kaynak: `Tez_Taslak_v2.docx`
+5 paragraf, 162 kelime. Kaynak: `Tez_Akademik.docx`
 
 ## 1. ChatGPT istemi
 
@@ -34,7 +34,7 @@ Bu bölüme özel:
 
 #### Ek 1. Temel istem (B00) ve ilişkisel soyutlama (D22) örneği
 
-**[EKLER-P1]** Aşağıdaki istem, BIG-bench görevinden bir soru için B00'ın tam metnidir. D22 isteminde aynı metne, seçeneklerden sonra ve yanıt talimatından önce ilişki bloğu eklenir. Bu örnekte çıkarılan ilişkinin anlatıyı doğru yansıtmadığı görülmektedir; yöntemlerin hata içerebildiği istemde de belirtilmiştir.
+**[EKLER-P1]** Aşağıda BIG-bench görevinden seçilen bir soru için temel istemin (B00) tam metni verilmiştir. İlişkisel soyutlama (D22) koşulunda aynı metne, seçenekler ile yanıt talimatı arasına bir ilişki bloğu eklenmiştir. Bu örnekte otomatik olarak çıkarılan ilişki anlatıyı doğru yansıtmamaktadır. Çıkarılan bilgilerin hata içerebileceği istemde de belirtilmiştir.
 
     Abstract Narrative Understanding Test
 
@@ -64,7 +64,7 @@ Bu bölüme özel:
 
     Answer: <letter>
 
-**[EKLER-P2]** D22 bloğu (yalnız D22 isteminde, yanıt talimatından önce):
+**[EKLER-P2]** Aşağıda D22 ile çıkarılan ilişki bloğu verilmiştir. Bu blok yalnızca D22 isteminde, yanıt talimatından hemen önce yer almıştır.
 
     Additional linguistic structure (automatically extracted from the narrative by NLP tools; it may contain errors):
 
@@ -74,11 +74,11 @@ Bu bölüme özel:
 
 #### Ek 2. Veri, kod ve yeniden üretim
 
-**[EKLER-P3]** Çalışmanın bütün kodu, istemleri, model yanıtları ve raporları açık bir depoda tutulmaktadır: github.com/PoyrazAlkan65/Improving_the_Abstract_Comprehension_Capacity_of_LLMs_Using_NLP_Methods.
+**[EKLER-P3]** Çalışmada kullanılan kodlara, istemlere, model yanıtlarına ve raporlara github.com/PoyrazAlkan65/Improving_the_Abstract_Comprehension_Capacity_of_LLMs_Using_NLP_Methods adresindeki açık depodan erişilebilir.
 
-**[EKLER-P4]** Data_export klasöründe veritabanının bütün tabloları Excel biçiminde ve bir veri sözlüğüyle (README_VERI_SOZLUGU.md) birlikte yer almaktadır: sorular (400 ana, 152 bağımsız), ana veri yanıtları (12600), deney sonuçları (4828 çağrı; istem özeti, yanıt, belirteç ve maliyet), istem metinleri, zenginleştirme çıktıları, örneklem manifestleri, yöntem ve model kayıtları.
+**[EKLER-P4]** Data_export klasöründe veri tabanındaki tüm tablolar Excel biçiminde, veri sözlüğüyle (README_VERI_SOZLUGU.md) birlikte sunulmuştur. Klasörde ana havuzdaki 400 soru, bağımsız doğrulamada kullanılan 152 soru ve ana verideki 12600 yanıt yer almaktadır. Deney sonuçları 4828 çağrıya ait istem özeti, yanıt ve belirteç kullanımı bilgilerini içermektedir. İstem metinleri, zenginleştirme çıktıları, örneklem manifestleri ile yöntem ve model kayıtları da aynı klasördedir.
 
-**[EKLER-P5]** Deney raporları ve ön kayıt belgeleri docs/reports klasöründe, bu tezdeki şekilleri ve Word belgesini üreten betikler docs/tez/scripts klasöründedir. Bütün testler API çağrısı yapmadan çalışır.
+**[EKLER-P5]** Deney raporları ve ön kayıt belgeleri docs/reports klasöründe yer almaktadır. Tezdeki şekilleri ve Word belgesini oluşturmak için kullanılan betikler docs/tez/scripts klasöründedir. Tüm testler uygulama programlama arayüzü (API) çağrısı yapılmadan çalıştırılabilir.
 
 ## 3. Korunacak sayılar ve atıflar
 
@@ -136,6 +136,6 @@ Kendi metninizi yazdıktan sonra bu listeyle karşılaştırın.
 
 **[EKLER-P3]** Çalışmada kullanılan kodlara, istemlere, model yanıtlarına ve raporlara github.com/PoyrazAlkan65/Improving_the_Abstract_Comprehension_Capacity_of_LLMs_Using_NLP_Methods adresindeki açık depodan erişilebilir.
 
-**[EKLER-P4]** Data_export klasöründe veri tabanındaki tüm tablolar Excel biçiminde, veri sözlüğüyle (README_VERI_SOZLUGU.md) birlikte sunulmuştur. Klasörde ana havuzdaki 400 soru, bağımsız doğrulamada kullanılan 152 soru ve ana verideki 12600 yanıt yer almaktadır. Deney sonuçları 4828 çağrıya ait istem özeti, yanıt, belirteç kullanımı ve maliyet bilgilerini içermektedir. İstem metinleri, zenginleştirme çıktıları, örneklem manifestleri ile yöntem ve model kayıtları da aynı klasördedir.
+**[EKLER-P4]** Data_export klasöründe veri tabanındaki tüm tablolar Excel biçiminde, veri sözlüğüyle (README_VERI_SOZLUGU.md) birlikte sunulmuştur. Klasörde ana havuzdaki 400 soru, bağımsız doğrulamada kullanılan 152 soru ve ana verideki 12600 yanıt yer almaktadır. Deney sonuçları 4828 çağrıya ait istem özeti, yanıt ve belirteç kullanımı bilgilerini içermektedir. İstem metinleri, zenginleştirme çıktıları, örneklem manifestleri ile yöntem ve model kayıtları da aynı klasördedir.
 
 **[EKLER-P5]** Deney raporları ve ön kayıt belgeleri docs/reports klasöründe yer almaktadır. Tezdeki şekilleri ve Word belgesini oluşturmak için kullanılan betikler docs/tez/scripts klasöründedir. Tüm testler uygulama programlama arayüzü (API) çağrısı yapılmadan çalıştırılabilir.

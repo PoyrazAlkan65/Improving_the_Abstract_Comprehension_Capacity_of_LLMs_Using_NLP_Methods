@@ -1,6 +1,6 @@
 # 3. Materyal ve Yöntem (3.5–3.8)
 
-17 paragraf, 500 kelime. Kaynak: `Tez_Taslak_v2.docx`
+17 paragraf, 646 kelime. Kaynak: `Tez_Akademik.docx`
 
 ## 1. ChatGPT istemi
 
@@ -33,7 +33,7 @@ Bu bölüme özel:
 
 ### 3.5 DDİ Zenginleştirme Yöntemleri
 
-**[3.5-P1]** Bütün yöntemler deterministik ve yereldir: spaCy en_core_web_sm modeli, NLTK WordNet, GloVe vektörleri ve elle yazılmış sözlükler kullanılmıştır. Üretken dil modeli, bilgi getirme ve ince ayar kullanılmamıştır. Yöntemler, hedefledikleri bilgiye göre dört ailede toplanmıştır (Çizelge 3.2).
+**[3.5-P1]** İstemleri zenginleştiren yöntemlerin tümü yerel ortamda ve aynı girdiye aynı çıktıyı verecek biçimde uygulanmıştır. Bu amaçla spaCy en_core_web_sm modeli, NLTK WordNet, GloVe sözcük vektörleri ve elle hazırlanan sözlükler kullanılmıştır. Zenginleştirme aşamasında üretken dil modeli, bilgi getirme veya ince ayardan yararlanılmamıştır. Yöntemler, çıkarmayı amaçladıkları bilginin türüne göre dört ailede sınıflandırılmıştır (Çizelge 3.2).
 
 > *Çizelge 3.2 Zenginleştirme yöntemleri*
 
@@ -56,43 +56,43 @@ Bu bölüme özel:
 |  | D25 | Uyarlanabilir yönlendirme: kurala göre soru başına tek yöntem, yoksa B00 |
 | Mekanizma (PUM) | D27 | D22 ilişkilerinin anlam, rol/kip ve önem süzgeçleriyle elenmesi |
 
-**[3.5-P2]** Hedefli yöntemlerin tasarımında ilk incelemelerde belirlenen hata türleri esas alınmıştır. Örneğin D18, hikâyenin tek bir olayından hareketle anlatının bütünü için ders çıkarma hatasına (partial_story) yöneliktir. D19, olayların seyrini değiştiren son gelişmeyi vurgular. D22 ise anlatılar arasındaki eşleşmeyi ilişkiler üzerinden kurmayı amaçlar (Gentner, 1983). Belirli bir hata türünü hedeflemeden yapı bilgisi eklemenin etkisini incelemek için D24 kontrol koşulu olarak kullanılmıştır.
+**[3.5-P2]** Hedefli yöntemler, ilk incelemelerde belirlenen hata türleri temel alınarak tasarlanmıştır. D18 ile tek bir olaydan çıkarılan dersin anlatının bütününe genellenmesi (partial_story) ele alınmıştır. D19 ile olayların seyrini değiştiren son gelişme vurgulanmıştır. D22 ile anlatıların, içerdikleri ilişkiler üzerinden eşleştirilmesi amaçlanmıştır (Gentner, 1983). Belirli bir hata türü hedeflenmeden yapı bilgisi eklenmesinin etkisini incelemek üzere D24 kontrol koşulu olarak kullanılmıştır.
 
 ### 3.6 Sızıntı Önleme ve Kalite Denetimi
 
-**[3.6-P1]** Yöntemlere yalnız metin verilmiş; doğru yanıt, soru kimliği ve meta veri hiçbir yönteme aktarılmamıştır. Bu kural, yöntem arayüzü (enrich(metin, ayar)) ve kaynak kodu üzerinde çalışan otomatik testlerle denetlenmiştir. Deneylerden önce Faz 1 yöntemleri (D04–D10) 400 sorunun tamamında çalıştırılmış (Faz 0); işleme hatası görülmemiş ve anlatı metni bütün istemlerde değişmeden korunmuştur. D22'nin bağımsız testte modele gönderdiği ilişkiler ayrıca kör bir LLM denetimiyle doğru, yanlış ve belirsiz olarak etiketlenmiştir (PUM 01). Bu etiketler insan denetimiyle doğrulanmamıştır.
+**[3.6-P1]** Yöntemlere girdi olarak yalnızca metin verilmiştir. Doğru yanıtın, soru kimliğinin ve meta verinin yöntemlere aktarılmadığı, yöntem arayüzü (enrich(metin, ayar)) ve kaynak kodu üzerinde yürütülen otomatik testlerle denetlenmiştir. Deney öncesi denetimde (Faz 0), Faz 1 yöntemleri (D04–D10) 400 sorunun tamamına uygulanmıştır. İşleme hatası saptanmamış ve tüm istemlerde anlatı metninin korunduğu doğrulanmıştır. Bağımsız testte D22 ile modele sunulan ilişkiler ayrıca bir BDM tarafından kör değerlendirmeyle doğru, yanlış veya belirsiz olarak sınıflandırılmıştır (PUM 01). Bu etiketler insan değerlendirmesiyle doğrulanmamıştır.
 
 ### 3.7 Deney Tasarımı
 
-**[3.7-P1]** Deneyler aşamalı olarak yürütülmüş ve her aşamanın raporu onaylanmadan bir sonraki aşamaya geçilmemiştir. Bütün koşullar aynı (soru, model) çiftlerinde temel istemle eşleştirilmiştir. Aşamalar şunlardır:
+**[3.7-P1]** Deneyler aşamalı olarak yürütülmüştür. Her aşamanın raporu onaylandıktan sonra bir sonraki aşamaya geçilmiştir. Karşılaştırmalarda her deney koşulu, aynı soru ve model çiftine ait temel istem koşuluyla eşleştirilmiştir. Aşamaların kapsamı aşağıda açıklanmıştır.
 
-**[3.7-P2]** Temel ölçüm: 400 soru × 6 model × 3 istem türü (özgün, NER, NER+W2V); 7 koşuda 12600 yanıt.
+**[3.7-P2]** Temel ölçümde 400 soru altı modele üç istem türüyle yöneltilmiştir. Bunlar özgün istem, adlandırılmış varlık tanıma ve sözcük türü etiketlerini içeren istem (NER) ve bu etiketlere GloVe komşu sözcüklerinin eklendiği istemdir (NER+W2V). BIG-bench’te yalnızca anlatı zenginleştirilmiş, diğer üç veri setinde anlatının ve seçeneklerin zenginleştirildiği iki ayrı koşu yapılmıştır. Böylece her biri 100 soruluk 7 koşuda toplam 12600 yanıt elde edilmiştir (7 koşu × 100 soru × 6 model × 3 istem).
 
-**[3.7-P3]** Faz 1 (eleme): Zorluğa göre katmanlı 40 soru (her veri setinden 2 kolay, 4 orta, 4 zor) × 2 pilot model. Zorluk, sorunun özgün istemdeki altı model ortalaması doğruluğundan hesaplanmıştır.
+**[3.7-P3]** Faz 1’de (eleme) zorluk düzeyine göre katmanlandırılmış 40 soru × 2 pilot model kullanılmıştır. Her veri setinden 2 kolay, 4 orta ve 4 zor soru seçilmiştir. Soru zorluğu, altı modelin ilgili soruda özgün istemle elde ettiği ortalama doğruluk üzerinden belirlenmiştir.
 
-**[3.7-P4]** Faz D (teşhis): Altı modelin özgün istemde doğruluğu %20 ve altında olan 35 soru (zor 35) × 6 model; yapılandırılmış düşünce zinciri ve hata kodlaması.
+**[3.7-P4]** Faz D’de (teşhis) altı modelin özgün istemle ortalama doğruluğunun %20 veya altında kaldığı 35 soru seçilmiştir. “Zor 35” olarak adlandırılan bu kümede 6 modelden yapılandırılmış düşünce zinciriyle yanıt alınmış ve hatalar kodlanmıştır.
 
-**[3.7-P5]** Faz E/F ve CDPE: Zor 35 üzerinde bağlaç yöntemleri.
+**[3.7-P5]** Faz E/F ve CDPE deneylerinde bağlaç tabanlı yöntemler zor 35 soru kümesinde değerlendirilmiştir.
 
-**[3.7-P6]** Faz G0: Ana verideki yanıtlar üzerinde ücretsiz tarihsel analizler (uyuşma, yanlış birleşmesi, literalizm, anlatı öznitelikleri, güç).
+**[3.7-P6]** Faz G0’da ana verideki yanıtlar kullanılarak yeni model çağrısı yapılmadan tarihsel analizler yürütülmüştür. Modeller arası uyuşma, aynı yanlış seçenekte birleşme, sözcüklerin düz anlamına bağlı kalma (literalizm), anlatı öznitelikleri ve istatistiksel güç incelenmiştir.
 
-**[3.7-P7]** Faz G1–G2: Önceden kayıtlı hipotezlerle hedefli yöntemler; G1 zor 35, G2 daha önce kullanılmamış ve zorluğa göre dengelenmiş 43 soru. B00 her koşuda yöntemlerle eşzamanlı yeniden çekilmiştir.
+**[3.7-P7]** Faz G1–G2’de hedefli yöntemler önceden kaydedilen hipotezler doğrultusunda sınanmıştır. G1’de zor 35 soru kümesi, G2’de ise daha önce kullanılmamış ve zorluk düzeyine göre dengelenmiş 43 soru kullanılmıştır. Her koşuda B00 yanıtları, yöntem yanıtlarıyla eşzamanlı olarak yeniden alınmıştır.
 
-**[3.7-P8]** Faz G3: En umut verici aday D22'nin, önceden kayıtlı iki hipotezle 152 bağımsız soruda doğrulanması.
+**[3.7-P8]** Faz G3’te önceki aşamalarda öne çıkan D22, önceden kaydedilen iki hipotez doğrultusunda 152 bağımsız soruda sınanmıştır.
 
-**[3.7-P9]** PUM 01–02: Yeni model çağrısı yapılmadan, mevcut kayıtlar üzerinde mekanizma analizleri.
+**[3.7-P9]** PUM 01–02 kapsamında yöntemlerin nasıl işlediği, yeni model çağrısı yapılmadan mevcut kayıtlar üzerinden incelenmiştir.
 
-**[3.7-P10]** Faz G'de hipotezler, analiz planı ve karar kuralları koşudan önce sürüm denetimine işlenerek kayıt altına alınmıştır (Nosek vd., 2018). Önceden kayıtlı olmayan bütün alt grup sonuçları keşifsel olarak raporlanmıştır.
+**[3.7-P10]** Faz G’de hipotezler, analiz planı ve karar kuralları her koşudan önce sürüm denetim sistemine kaydedilmiştir (Nosek vd., 2018). Ön kayıtta yer almayan tüm alt grup sonuçları keşifsel bulgular olarak raporlanmıştır.
 
 ### 3.8 İstatistiksel Çözümleme
 
-**[3.8-P1]** Bir yöntemin etkisi, n eşleştirilmiş gözlem üzerinden doğruluk farkı olarak hesaplanmıştır:
+**[3.8-P1]** Her yöntemin temel isteme göre doğruluk farkı (Δ), n eşleştirilmiş gözlem üzerinden yüzde puanı cinsinden hesaplanmıştır.
 
 **[3.8-P2]** Δ = 100 × (1/n) Σ (yᵢᴰ − yᵢᴮ)
 
-**[3.8-P3]** Burada yᵢᴰ ve yᵢᴮ, i. (soru, model) çiftinde sırasıyla yöntemin ve B00'ın doğru (1) ya da yanlış (0) olmasını gösterir. %95 güven aralıkları, aynı soruya ait model yanıtlarının bağımlılığını korumak için soru düzeyinde yeniden örnekleme yapan bootstrap ile 10000 tekrarla hesaplanmıştır (Efron, 1979). Anlamlılık, uyumsuz çiftlere (düzelen ve bozulan) dayanan kesin McNemar testiyle sınanmıştır (McNemar, 1947). Aynı aşamadaki çoklu karşılaştırmalarda Holm düzeltmesi uygulanmıştır (Holm, 1979).
+**[3.8-P3]** Eşitlikte yᵢᴰ ve yᵢᴮ, i. soru ve model çiftinde sırasıyla yöntemle ve B00 ile elde edilen yanıtın doğruluğunu göstermektedir. Doğru yanıtlar 1, yanlış yanıtlar 0 olarak kodlanmıştır. Aynı soruya ait model yanıtları arasındaki bağımlılığı korumak amacıyla yeniden örnekleme soru düzeyinde yapılmıştır. %95 güven aralıkları, 10000 tekrarlı bootstrap yöntemiyle hesaplanmıştır (Efron, 1979). Farkın istatistiksel anlamlılığı, yanıtın doğruluk durumunun değiştiği uyumsuz çiftler üzerinden kesin McNemar testiyle sınanmıştır (McNemar, 1947). Aynı aşamadaki çoklu karşılaştırmalara Holm düzeltmesi uygulanmıştır (Holm, 1979).
 
-**[3.8-P4]** Gürültü tabanı, aynı istemin aynı modele iki kez sorulduğu çiftlerde yanıtın değişme oranı olarak ölçülmüştür. Modeller arası uyuşma Fleiss kappa ile (Fleiss, 1971), %80 güçle saptanabilecek en küçük etki (MDE80) eşleştirilmiş tasarım için hesaplanmıştır. Bütün analizler betiklerle yapılmış ve sonuçlar rapor dosyalarına yazılmıştır.
+**[3.8-P4]** Gürültü tabanı, aynı istemin aynı modele iki kez gönderildiği çiftler içinde yanıtın değiştiği çiftlerin oranı olarak hesaplanmıştır. Modeller arası uyuşma Fleiss kappa katsayısıyla ölçülmüştür (Fleiss, 1971). Eşleştirilmiş tasarımda %80 güçle saptanabilecek en küçük etki (MDE80) hesaplanmıştır. Tüm analizler betiklerle yürütülmüş ve sonuçlar rapor dosyalarına kaydedilmiştir.
 
 ## 3. Korunacak sayılar ve atıflar
 
@@ -102,9 +102,9 @@ Kendi metninizi yazdıktan sonra bu listeyle karşılaştırın.
 |---|---|---|
 | 3.5-P1 | 3.2 | – |
 | 3.5-P2 | – | (Gentner, 1983) |
-| 3.6-P1 | 1, 400, 0, 01 | – |
-| 3.7-P2 | 400, 6, 3, 7, 12600 | – |
-| 3.7-P3 | 1, 40, 2, 4, 4, 2 | – |
+| 3.6-P1 | 0, 1, 400, 01 | – |
+| 3.7-P2 | 400, 100, 7, 12600, 7, 100, 6, 3 | – |
+| 3.7-P3 | 1, 40, 2, 2, 4, 4 | – |
 | 3.7-P4 | %20, 35, 35, 6 | – |
 | 3.7-P5 | 35 | – |
 | 3.7-P7 | 35, 43 | – |
@@ -147,7 +147,7 @@ Kendi metninizi yazdıktan sonra bu listeyle karşılaştırın.
 **[3.7-P5]** Faz E/F ve CDPE deneylerinde bağlaç tabanlı yöntemler zor 35 soru kümesinde değerlendirilmiştir.
 
 
-**[3.7-P6]** Faz G0’da ana verideki yanıtlar kullanılarak ek çağrı maliyeti olmadan tarihsel analizler yapılmıştır. Modeller arası uyuşma, aynı yanlış seçenekte birleşme, sözcüklerin düz anlamına bağlı kalma (literalizm), anlatı öznitelikleri ve istatistiksel güç incelenmiştir.
+**[3.7-P6]** Faz G0’da ana verideki yanıtlar kullanılarak yeni model çağrısı yapılmadan tarihsel analizler yürütülmüştür. Modeller arası uyuşma, aynı yanlış seçenekte birleşme, sözcüklerin düz anlamına bağlı kalma (literalizm), anlatı öznitelikleri ve istatistiksel güç incelenmiştir.
 
 
 **[3.7-P7]** Faz G1–G2’de hedefli yöntemler önceden kaydedilen hipotezler doğrultusunda sınanmıştır. G1’de zor 35 soru kümesi, G2’de ise daha önce kullanılmamış ve zorluk düzeyine göre dengelenmiş 43 soru kullanılmıştır. Her koşuda B00 yanıtları, yöntem yanıtlarıyla eşzamanlı olarak yeniden alınmıştır.

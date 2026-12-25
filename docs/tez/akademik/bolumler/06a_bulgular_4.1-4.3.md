@@ -1,6 +1,6 @@
 # 4. Bulgular (4.1–4.3)
 
-8 paragraf, 434 kelime. Kaynak: `Tez_Taslak_v2.docx`
+8 paragraf, 462 kelime. Kaynak: `Tez_Akademik.docx`
 
 ## 1. ChatGPT istemi
 
@@ -117,10 +117,10 @@ Kendi metninizi yazdıktan sonra bu listeyle karşılaştırın.
 **[4.1-P1]** Her yöntem aynı soru ve model çiftlerinde temel istemle (B00) karşılaştırılmıştır. B00’da anlatı, seçenekler ve yanıtın harfle belirtilmesine ilişkin talimat yer almıştır. Dxx koşullarında bu isteme kural tabanlı DDİ araçlarıyla üretilen ayrı bir bilgi bloğu eklenmiştir. Sonuçlar eşleştirilmiş doğruluk farkı (Δ) olarak yüzde puanı cinsinden verilmiştir. Güven aralıkları (GA), soruların küme olarak alındığı bootstrap yöntemiyle 10000 yeniden örnekleme üzerinden hesaplanmıştır (Efron, 1979). Farkların anlamlılığı eşleştirilmiş McNemar testiyle sınanmış (McNemar, 1947) ve çoklu karşılaştırmalarda Holm düzeltmesi (Holm, 1979) uygulanmıştır. B00 ile yanlış, yöntemle doğru yanıtlanan çiftler “düzelen”, B00 ile doğru, yöntemle yanlış yanıtlanan çiftler “bozulan” olarak sınıflandırılmıştır.
 
 
-**[4.1-P2]** Temel ölçümde dört veri seti için altı modelden 12600 yanıt alınmıştır (Bölüm 4.2). Ardından 3–19 Aralık 2026 tarihleri arasında 13 deney adımında toplam 4828 ücretli çağrı yapılmıştır. Bu çağrıların toplam maliyeti 16.90 ABD dolarıdır. Her koşu ve yöntem birleşimi ayrı değerlendirildiğinde 32 karşılaştırma elde edilmiştir (Çizelge 4.1). Yöntemlerin işleyişine ilişkin 20 Aralık 2026 tarihli analizlerde (PUM 01–02) mevcut kayıtlar kullanılmıştır.
+**[4.1-P2]** Temel ölçümde dört veri seti için altı modelden 12600 yanıt alınmıştır (Bölüm 4.2). Ardından 3–19 Aralık 2026 tarihleri arasında 13 deney adımında toplam 4828 çağrı yapılmıştır. Her koşu ve yöntem birleşimi ayrı değerlendirildiğinde 32 karşılaştırma elde edilmiştir (Çizelge 4.1). Yöntemlerin işleyişine ilişkin 20 Aralık 2026 tarihli analizlerde (PUM 01–02) mevcut kayıtlar kullanılmıştır.
 
 
-**[4.1-P3]** Faz 1 ve D11 pilotunda düşük maliyetli iki pilot model, Faz D’de altı tez modeli, Faz E’de beş tez modeli kullanılmıştır. Sonraki adımlarda deneyler GPT-5.2, Llama-4-Scout ve DeepSeek-R1 ile yürütülmüştür. “Zor 35” olarak adlandırılan küme, altı tez modelinin özgün istemle ortalama doğruluğunun %20 veya altında kaldığı 35 sorudan oluşturulmuştur. Faz G1–G3 için ön kayıt yapılmış, G3 için önceki deneylerde kullanılmamış 152 soru seçilmiştir.
+**[4.1-P3]** Faz 1 ve D11 pilotunda iki pilot model, Faz D’de altı tez modeli, Faz E’de beş tez modeli kullanılmıştır. Sonraki adımlarda deneyler GPT-5.2, Llama-4-Scout ve DeepSeek-R1 ile yürütülmüştür. “Zor 35” olarak adlandırılan küme, altı tez modelinin özgün istemle ortalama doğruluğunun %20 veya altında kaldığı 35 sorudan oluşturulmuştur. Faz G1–G3 için ön kayıt yapılmış, G3 için önceki deneylerde kullanılmamış 152 soru seçilmiştir.
 
 
 ### 4.2 Temel Ölçüm: Özgün, NER ve NER+W2V İstemleri
