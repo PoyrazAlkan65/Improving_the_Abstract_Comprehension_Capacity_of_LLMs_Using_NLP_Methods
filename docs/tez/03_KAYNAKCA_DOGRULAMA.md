@@ -86,3 +86,17 @@ DOI/URL eklenmesi dışında hiçbir alanı değişmeyen kaynaklar:
 - **hoffmann2022:** arXiv sürümü kullanıldı. NeurIPS 2022'de farklı başlıkla yayımlanmış hâli de var: "An empirical analysis of compute-optimal large language model training", 35, 30016–30030.
 - **honnibal2020:** Zenodo kavram DOI'si en yeni sürüme yönleniyor. Kullanılan spaCy sürümü (repoda `requirements`) künyeye eklenebilir.
 - **bommasani2021, kaplan2020, liuy2019, mikolov2013:** hakemli sürümleri yok, arXiv olarak bırakıldı. Mikolov'un ICLR 2013 Workshop'ta sunulduğu DBLP'de kayıtlı.
+
+## Ek kaynaklar (2026-12-25)
+
+Yedi kaynak eklendi. Künye ve özetler ACL Anthology, PMLR ve arXiv sayfalarından doğrulandı; tam metinler okunmadı, atıflar yalnız özetlerdeki bulgulara dayanıyor.
+
+| Kaynak | Tezde kullanılan bulgu | Yer |
+|---|---|---|
+| Jin vd. (2024), NAACL | AMR'yi düşünce zinciri istemine eklemek beş görevde yarardan çok zarar veriyor | 2.5, 5.5 |
+| An vd. (2025), ACL (kısa) | Anlamsal çözümlemeyi doğrudan eklemek BDM başarısını düşürüyor, ipuçları artırıyor | 2.5, 5.5 |
+| Raut vd. (2025), arXiv | AMR kısa bağlamda çoğunlukla düşürüyor, uzun bağlamda artırabiliyor | 2.5, 5.5 |
+| Li ve Peng (2026), ACL | Bağımlılık yapısı diller arası açımlama görevinde yararlı olabiliyor | 2.5 |
+| Shi vd. (2023), ICML | İlgisiz bağlam başarıyı belirgin düşürüyor | 2.5 |
+| Jiayang vd. (2023), EMNLP | StoryAnalogy: hikâye analojisi BDM'ler için zor | 2.5 |
+| Khojasteh vd. (2026), arXiv | BDM ile üretilen soyutlamalar anlatı analojisinde başarıyı artırıyor | 2.5, 5.5 |

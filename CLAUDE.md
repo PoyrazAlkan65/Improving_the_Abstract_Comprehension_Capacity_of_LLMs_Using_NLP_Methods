@@ -27,6 +27,8 @@ D01=original, D02=ner, D03=nerw2v (mevcut) · B00 baseline V2 · C01 instruction
 D05 WSD+WordNet · D06 dependency · **D07-rb** kural tabanlı rol çıkarımı (gerçek SRL değil — öyle raporlanmaz) ·
 D08 discourse · D09 SRPE · D10 dense kontrol. D11 dönüm noktası · D12 örtüşme · D13–D16 bağlaç · CDPE_V1_* · **Faz G:** D17 anonimleştirme (+D17-sup) · D18 amaç–sonuç · D19 kırılma · D20 zaman sırası · D21 durum geçişi · D22 ilişkisel soyutlama · D23 beklenti karşıtlığı · D24 sıkıştırma · D25 uyarlanabilir yönlendirme · D26 hibrit (pilotta kapalı; x18/x21/x22 ablation). Yöntem mantığı değişirse `version` artırılır (önbellek ve istek anahtarı sürüme bağlı).
 
+Tez metninde ve şekillerde bu kodlar değil, `docs/ADLANDIRMA.md` içindeki açık adlar kullanılır; koddaki, veritabanındaki ve ön kayıttaki kimlikler değiştirilmez.
+
 ## Çalıştırma (sunucu: `ssh tez`, dizin `~/tez_deploy`)
 ```
 docker compose --profile eval run --rm lab python -m pytest -q tests            # testler (API yok)

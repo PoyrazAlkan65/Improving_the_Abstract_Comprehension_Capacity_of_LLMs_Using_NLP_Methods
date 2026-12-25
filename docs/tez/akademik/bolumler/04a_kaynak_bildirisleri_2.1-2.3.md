@@ -1,6 +1,6 @@
 # 2. Kaynak Bildirişleri (2.1–2.3)
 
-8 paragraf, 552 kelime. Kaynak: `Tez_Akademik.docx`
+8 paragraf, 558 kelime. Kaynak: `Tez_Akademik.docx`
 
 ## 1. ChatGPT istemi
 
@@ -18,7 +18,7 @@ Değiştirme kuralları:
 - Sayıları, yüzdeleri, güven aralıklarını, p değerlerini ve atıfları aynen koru. Ondalık ayırıcı noktadır (0.4).
 - Yeni bilgi, yorum, sonuç veya kaynak ekleme. Emin olmadığın yeri soru olarak yaz.
 - İddianın gücünü değiştirme: "anlamlı bir artış saptanmamıştır" ifadesi "etkisizdir" veya "etkilidir" olamaz.
-- Yöntem kodları (B00, C01, D04–D27, X01, CDPE) ve faz adları aynen kalır.
+- Yöntem ve deney adları (ör. temel istem, ilişkisel soyutlama, doğrulama deneyi) aynen kalır; eş anlamlısını kullanma.
 - Terimler: istem, temel istem, yanıt, doğruluk, puan, çeldirici, gürültü tabanı, anlatı, DDİ, BDM. "Cevap", "prompt", "tablo" kullanma; "çizelge" kullan.
 - Edilgen ve nesnel anlatım kullan; "ben/biz" kullanma. Süslü ve abartılı ifadelerden kaçın.
 - Şekil ve çizelge başlıkları ile çizelge içerikleri yalnız bağlam içindir, onları yeniden yazma.
@@ -45,7 +45,7 @@ Bu bölüme özel:
 
 **[2.2-P1]** BIG-bench kapsamında 200’den fazla görevde yapılan değerlendirmeler, BDM başarısının görev türüne göre önemli ölçüde değiştiğini göstermiştir (Srivastava vd., 2023). Bu görevlerin zor olarak sınıflandırılan alt kümesinde düşünce zinciri istemleriyle başarı artışı gözlenmiştir (Suzgun vd., 2023). Akıl yürütme sürecini yönlendirmek için istemde ara adımlar örneklenebilmekte (Wei vd., 2022b) veya örnek verilmeden modelden adım adım düşünmesi istenebilmektedir (Kojima vd., 2022). Diğer yaklaşımlarda birden çok akıl yürütme yoluyla ulaşılan yanıtlar oylanmış (Wang vd., 2023) ya da akıl yürütme ile eylem bir arada ele alınmıştır (Yao vd., 2023). Bazı becerilerin yalnızca belirli bir model ölçeği aşıldığında ortaya çıkıp çıkmadığı da tartışılmıştır (Wei vd., 2022a).
 
-**[2.2-P2]** İsteme bilgi eklenmesi, içeriğin yanı sıra metnin biçimini de değiştirir. Anlam korunduğunda bile ayırıcıların, büyük ve küçük harflerin ya da boşlukların kullanımı yanıt doğruluğunu etkileyebilir (Sclar vd., 2024). Bu durum, gözlenen doğruluk artışında ek bilginin payını belirlemeyi güçleştirir. Bu çalışmada söz konusu ayrımı incelemek üzere yalnızca bir rehber cümle ekleyen C01 ile belirli bir hata türünü hedeflemeyen D24 kullanılmıştır.
+**[2.2-P2]** İsteme bilgi eklenmesi, içeriğin yanı sıra metnin biçimini de değiştirir. Anlam korunduğunda bile ayırıcıların, büyük ve küçük harflerin ya da boşlukların kullanımı yanıt doğruluğunu etkileyebilir (Sclar vd., 2024). Bu durum, gözlenen doğruluk artışında ek bilginin payını belirlemeyi güçleştirir. Bu çalışmada söz konusu ayrımı incelemek üzere iki kontrol koşulu kullanılmıştır. Bunlardan birinde isteme yalnızca bir rehber cümle, diğerinde belirli bir hata türünü hedeflemeyen bir yapı bilgisi eklenmiştir.
 
 ### 2.3 Soyut Anlatı Anlama ve Analoji
 
@@ -53,7 +53,7 @@ Bu bölüme özel:
 
 **[2.3-P2]** Mecazların ve atasözlerinin yorumlanmasında soyut anlamın kavramsal ve kültürel boyutları öne çıkar. Kavramsal mecaz kuramına göre soyut kavramlar somut deneyim alanları aracılığıyla anlaşılır (Lakoff ve Johnson, 1980). DDİ alanında mecazları modellemeye yönelik yaklaşımlar sistematik olarak incelenmiştir (Shutova, 2010). Daha sonraki bir çalışmada, incelenen BDM’nin yeni mecazları yorumlamada insanlarınkine yakın bir başarı gösterdiği bildirilmiştir (Ichien vd., 2024).
 
-**[2.3-P3]** Farklı anlatılarda ortak bir ilkenin nasıl belirlendiği, yapı eşleme kuramıyla açıklanabilir. Bu kurama göre analoji, iki durumdaki nesneler arasındaki ilişkilerin birbiriyle eşlenmesine dayanır (Gentner, 1983). Örneğin bir fabldan çıkarılacak ders, karakterlerin adları değişse de aralarındaki güven, aldatma ya da zarar verme ilişkileri korunduğunda aynı kalabilir. Bu tezde ilişkisel soyutlama yöntemi (D22) söz konusu kuram temel alınarak tasarlanmıştır.
+**[2.3-P3]** Farklı anlatılarda ortak bir ilkenin nasıl belirlendiği, yapı eşleme kuramıyla açıklanabilir. Bu kurama göre analoji, iki durumdaki nesneler arasındaki ilişkilerin birbiriyle eşlenmesine dayanır (Gentner, 1983). Örneğin bir fabldan çıkarılacak ders, karakterlerin adları değişse de aralarındaki güven, aldatma ya da zarar verme ilişkileri korunduğunda aynı kalabilir. Bu tezde ilişkisel soyutlama yöntemi söz konusu kuram temel alınarak tasarlanmıştır.
 
 ## 3. Korunacak sayılar ve atıflar
 
@@ -89,7 +89,7 @@ Kendi metninizi yazdıktan sonra bu listeyle karşılaştırın.
 **[2.2-P1]** BIG-bench kapsamında 200’den fazla görevde yapılan değerlendirmeler, BDM başarısının görev türüne göre önemli ölçüde değiştiğini göstermiştir (Srivastava vd., 2023). Bu görevlerin zor olarak sınıflandırılan alt kümesinde düşünce zinciri istemleriyle başarı artışı gözlenmiştir (Suzgun vd., 2023). Akıl yürütme sürecini yönlendirmek için istemde ara adımlar örneklenebilmekte (Wei vd., 2022b) veya örnek verilmeden modelden adım adım düşünmesi istenebilmektedir (Kojima vd., 2022). Diğer yaklaşımlarda birden çok akıl yürütme yoluyla ulaşılan yanıtlar oylanmış (Wang vd., 2023) ya da akıl yürütme ile eylem bir arada ele alınmıştır (Yao vd., 2023). Bazı becerilerin yalnızca belirli bir model ölçeği aşıldığında ortaya çıkıp çıkmadığı da tartışılmıştır (Wei vd., 2022a).
 
 
-**[2.2-P2]** İsteme bilgi eklenmesi, içeriğin yanı sıra metnin biçimini de değiştirir. Anlam korunduğunda bile ayırıcıların, büyük ve küçük harflerin ya da boşlukların kullanımı yanıt doğruluğunu etkileyebilir (Sclar vd., 2024). Bu durum, gözlenen doğruluk artışında ek bilginin payını belirlemeyi güçleştirir. Bu çalışmada söz konusu ayrımı incelemek üzere yalnızca bir rehber cümle ekleyen C01 ile belirli bir hata türünü hedeflemeyen D24 kullanılmıştır.
+**[2.2-P2]** İsteme bilgi eklenmesi, içeriğin yanı sıra metnin biçimini de değiştirir. Anlam korunduğunda bile ayırıcıların, büyük ve küçük harflerin ya da boşlukların kullanımı yanıt doğruluğunu etkileyebilir (Sclar vd., 2024). Bu durum, gözlenen doğruluk artışında ek bilginin payını belirlemeyi güçleştirir. Bu çalışmada söz konusu ayrımı incelemek üzere iki kontrol koşulu kullanılmıştır. Bunlardan birinde isteme yalnızca bir rehber cümle, diğerinde belirli bir hata türünü hedeflemeyen bir yapı bilgisi eklenmiştir.
 
 
 ### 2.3 Soyut Anlatı Anlama ve Analoji
@@ -100,4 +100,4 @@ Kendi metninizi yazdıktan sonra bu listeyle karşılaştırın.
 **[2.3-P2]** Mecazların ve atasözlerinin yorumlanmasında soyut anlamın kavramsal ve kültürel boyutları öne çıkar. Kavramsal mecaz kuramına göre soyut kavramlar somut deneyim alanları aracılığıyla anlaşılır (Lakoff ve Johnson, 1980). DDİ alanında mecazları modellemeye yönelik yaklaşımlar sistematik olarak incelenmiştir (Shutova, 2010). Daha sonraki bir çalışmada, incelenen BDM’nin yeni mecazları yorumlamada insanlarınkine yakın bir başarı gösterdiği bildirilmiştir (Ichien vd., 2024).
 
 
-**[2.3-P3]** Farklı anlatılarda ortak bir ilkenin nasıl belirlendiği, yapı eşleme kuramıyla açıklanabilir. Bu kurama göre analoji, iki durumdaki nesneler arasındaki ilişkilerin birbiriyle eşlenmesine dayanır (Gentner, 1983). Örneğin bir fabldan çıkarılacak ders, karakterlerin adları değişse de aralarındaki güven, aldatma ya da zarar verme ilişkileri korunduğunda aynı kalabilir. Bu tezde ilişkisel soyutlama yöntemi (D22) söz konusu kuram temel alınarak tasarlanmıştır.
+**[2.3-P3]** Farklı anlatılarda ortak bir ilkenin nasıl belirlendiği, yapı eşleme kuramıyla açıklanabilir. Bu kurama göre analoji, iki durumdaki nesneler arasındaki ilişkilerin birbiriyle eşlenmesine dayanır (Gentner, 1983). Örneğin bir fabldan çıkarılacak ders, karakterlerin adları değişse de aralarındaki güven, aldatma ya da zarar verme ilişkileri korunduğunda aynı kalabilir. Bu tezde ilişkisel soyutlama yöntemi söz konusu kuram temel alınarak tasarlanmıştır.

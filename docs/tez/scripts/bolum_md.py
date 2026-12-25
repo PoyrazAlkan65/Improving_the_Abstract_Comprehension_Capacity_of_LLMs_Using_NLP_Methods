@@ -25,7 +25,7 @@ Değiştirme kuralları:
 - Sayıları, yüzdeleri, güven aralıklarını, p değerlerini ve atıfları aynen koru. Ondalık ayırıcı noktadır (0.4).
 - Yeni bilgi, yorum, sonuç veya kaynak ekleme. Emin olmadığın yeri soru olarak yaz.
 - İddianın gücünü değiştirme: "anlamlı bir artış saptanmamıştır" ifadesi "etkisizdir" veya "etkilidir" olamaz.
-- Yöntem kodları (B00, C01, D04–D27, X01, CDPE) ve faz adları aynen kalır.
+- Yöntem ve deney adları (ör. temel istem, ilişkisel soyutlama, doğrulama deneyi) aynen kalır; eş anlamlısını kullanma.
 - Terimler: istem, temel istem, yanıt, doğruluk, puan, çeldirici, gürültü tabanı, anlatı, DDİ, BDM. "Cevap", "prompt", "tablo" kullanma; "çizelge" kullan.
 - Edilgen ve nesnel anlatım kullan; "ben/biz" kullanma. Süslü ve abartılı ifadelerden kaçın.
 - Şekil ve çizelge başlıkları ile çizelge içerikleri yalnız bağlam içindir, onları yeniden yazma.
@@ -42,7 +42,7 @@ For each paragraph, quote its [id] and give:
 3. A warning wherever the suggestion might change the meaning.
 
 Rules:
-- Keep every number, confidence interval and method code (D22) unchanged.
+- Keep every number, confidence interval and method name (relational abstraction) unchanged.
 - Do not add information, interpretation or references.
 - Do not change the strength of any claim: "no statistically significant improvement" must not become "no effect".
 - Use British spelling, past tense for methods and results, and an impersonal style.

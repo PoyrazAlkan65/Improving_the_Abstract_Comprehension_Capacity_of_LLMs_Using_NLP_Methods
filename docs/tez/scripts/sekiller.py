@@ -166,9 +166,9 @@ def fig_noise():
     for i, (_, v) in enumerate(m[::-1]):
         a.text(v + 0.2, i, f"{v:.1f}", va="center", fontsize=9)
     a.set_xlabel("Yanıt değişimi (%)")
-    a.set_title("(a) Model bazında (tez modelleri, G0)", fontsize=10, color=INK)
-    s = [("Tez modelleri, tümü (G0)", 6.0), ("G3 eşzamanlı tekrar", 3.8), ("Zor sorular (G0)", 13.5),
-         ("G2 fallback çiftleri", 16.3), ("Pilot modeller (Faz 1)", 22.5)]
+    a.set_title("(a) Model bazında (tez modelleri)", fontsize=10, color=INK)
+    s = [("Tez modelleri, tümü", 6.0), ("Doğrulama deneyi", 3.8), ("Zor sorular", 13.5),
+         ("Dengeli soru deneyi", 16.3), ("Pilot modeller", 22.5)]
     b.barh([x[0] for x in s][::-1], [x[1] for x in s][::-1], color=S1, height=0.55, zorder=2)
     for i, (_, v) in enumerate(s[::-1]):
         b.text(v + 0.3, i, f"{v:.1f}", va="center", fontsize=9)
@@ -184,12 +184,12 @@ def fig_noise():
 
 
 # ---------------------------------------------------------------- 4.4 Faz 1 (R §5.1, P1)
-FAZ1 = [("D04 WordNet üst kavram", -5.0, -12.5, 2.5), ("D05 WSD + WordNet", -5.0, -13.8, 3.8),
-        ("D07-rb kural tabanlı rol", -7.5, -17.5, 2.5), ("D08 söylem ilişkisi", -8.8, -17.5, -1.2),
-        ("D06 bağımlılık", -10.0, -21.2, 0.0), ("D10 yoğun kontrol", -12.5, -23.8, -1.2),
-        ("D09 SRPE seçici", -13.8, -25.0, -3.8), ("C01 yalnız rehber cümle", -6.2, -17.5, 5.0),
-        ("D04-ng", -5.0, -13.8, 3.8), ("D05-ng", -6.2, -15.0, 1.2), ("D07-rb-ng", -11.2, -18.8, -2.5),
-        ("D11 dönüm noktası", -10.0, -20.0, 0.0), ("D11-ng", -7.5, -16.2, 0.0)]
+FAZ1 = [("Üst kavram", -5.0, -12.5, 2.5), ("Anlam ayrımı", -5.0, -13.8, 3.8),
+        ("Kural tabanlı rol", -7.5, -17.5, 2.5), ("Söylem ilişkisi", -8.8, -17.5, -1.2),
+        ("Bağımlılık", -10.0, -21.2, 0.0), ("Yoğun birleşim", -12.5, -23.8, -1.2),
+        ("Seçici birleşim", -13.8, -25.0, -3.8), ("Rehber cümle kontrolü", -6.2, -17.5, 5.0),
+        ("Üst kavram (rehbersiz)", -5.0, -13.8, 3.8), ("Anlam ayrımı (rehbersiz)", -6.2, -15.0, 1.2), ("Kural tabanlı rol (rehbersiz)", -11.2, -18.8, -2.5),
+        ("Dönüm noktası", -10.0, -20.0, 0.0), ("Dönüm noktası (rehbersiz)", -7.5, -16.2, 0.0)]
 
 
 def fig_faz1():
@@ -199,9 +199,9 @@ def fig_faz1():
 
 
 def fig_faz1_heat():
-    rows = [("D04", [-10, -15, 5, 0]), ("D05", [-10, -15, 10, -5]), ("D07-rb", [-10, -20, 15, -15]),
-            ("D08", [-25, -10, 5, -5]), ("D06", [-15, -5, 5, -25]), ("D10", [-15, -20, 5, -20]),
-            ("D09", [-10, -25, 5, -25]), ("C01", [-10, -5, 10, -20])]
+    rows = [("Üst kavram", [-10, -15, 5, 0]), ("Anlam ayrımı", [-10, -15, 10, -5]), ("Kural tabanlı rol", [-10, -20, 15, -15]),
+            ("Söylem ilişkisi", [-25, -10, 5, -5]), ("Bağımlılık", [-15, -5, 5, -25]), ("Yoğun birleşim", [-15, -20, 5, -20]),
+            ("Seçici birleşim", [-10, -25, 5, -25]), ("Rehber cümle kontrolü", [-10, -5, 10, -20])]
     sets = ["BIG-bench", "ARN", "MORABLES", "AnaloBench"]
     M = [r[1] for r in rows]
     fig, ax = plt.subplots(figsize=(5.6, 3.6))
@@ -223,19 +223,19 @@ def fig_faz1_heat():
 # ---------------------------------------------------------------- 4.6 Faz D (R §5.2)
 def fig_fazd():
     fig, (a, b) = plt.subplots(1, 2, figsize=(6.6, 2.7), gridspec_kw={"width_ratios": [1, 1.2]})
-    comp = [("Çoğunluğun\nyanlışıyla aynı", 163), ("Doğru", 26), ("Başka\nyanlış şık", 21)]
+    comp = [("Çoğunluğun\nyanlışıyla aynı", 163), ("Doğru", 26), ("Diğer", 21)]
     a.bar([c[0] for c in comp], [c[1] for c in comp], color=S1, width=0.55, zorder=2)
     for i, (_, v) in enumerate(comp):
         a.text(i, v + 3, str(v), ha="center", fontsize=9)
     a.set_ylabel("Yanıt sayısı (n = 210)")
     a.set_title("(a) Düşünce zinciri yanıtları", fontsize=10)
-    codes = [("Etiket şüphesi", 116), ("S1 öz yanlış", 32), ("Doğru", 26), ("S2 şık yanlış okuma", 13),
-             ("S4 sıralama", 13), ("S3 yüzeysel", 7)]
+    codes = [("Etiket şüphesi", 116), ("Öz yanlış", 32), ("Doğru", 26), ("Seçeneği yanlış okuma", 13),
+             ("Tercih hatası", 13), ("Yüzeysel eşleşme", 7)]
     b.barh([c[0] for c in codes][::-1], [c[1] for c in codes][::-1], color=S1, height=0.55, zorder=2)
     for i, (_, v) in enumerate(codes[::-1]):
         b.text(v + 2, i, str(v), va="center", fontsize=9)
     b.set_xlabel("Yanıt sayısı")
-    b.set_title("(b) Hata kodları (LLM kodlayıcı)", fontsize=10)
+    b.set_title("(b) Hata türleri (BDM kodlaması)", fontsize=10)
     for ax in (a, b):
         ax.set_axisbelow(True)
         ax.tick_params(length=0)
@@ -247,10 +247,10 @@ def fig_fazd():
 
 
 # ---------------------------------------------------------------- 4.7 bağlaç (R §5.3)
-BAGLAC = [("D08-ng söylem (5 model)", -0.6, -4.0, 3.4), ("D13-ng bağlaç NER (5 model)", -2.3, -5.7, 1.1),
-          ("D14-ng bağlaç NER+GloVe (5 model)", -1.1, -4.6, 2.3), ("D15-ng bağlaç eş anlamlı", 1.9, 0.0, 4.8),
-          ("D16-ng eş anlamlı şık önceliği", -1.0, -6.7, 5.7), ("CDPE MINIMAL", -1.9, -6.7, 2.9),
-          ("CDPE SEMANTIC", -1.0, -4.8, 2.9), ("CDPE EXTENDED", -1.0, -4.8, 2.9)]
+BAGLAC = [("Söylem ilişkisi (5 model)", -0.6, -4.0, 3.4), ("Bağlaç NER (5 model)", -2.3, -5.7, 1.1),
+          ("Bağlaç NER+W2V (5 model)", -1.1, -4.6, 2.3), ("Bağlaç eş anlamlısı", 1.9, 0.0, 4.8),
+          ("Eş anlamlı seçenek önceliği", -1.0, -6.7, 5.7), ("Bağlaç çözümleme: temel", -1.9, -6.7, 2.9),
+          ("Bağlaç çözümleme: açıklamalı", -1.0, -4.8, 2.9), ("Bağlaç çözümleme: genişletilmiş", -1.0, -4.8, 2.9)]
 
 
 def fig_baglac():
@@ -274,7 +274,7 @@ def fig_g0():
         ax.text(s["chance_wrong_convergence"] - 0.012, i, f"{s['chance_wrong_convergence']:.2f}", va="center", ha="right", fontsize=9, color=INK2)
     ax.set_yticks(list(y), [name[s["dataset"]] for s in rows])
     ax.set_xlim(0.4, 1.0)
-    ax.set_xlabel("Yanlış yanıtların en sık yanlış şıkta toplanma oranı")
+    ax.set_xlabel("Yanlış yanıtların en sık seçilen çeldiricide toplanma oranı")
     ax.plot([], [], "o", color=S1, label="Gözlenen")
     ax.plot([], [], "o", color=INK2, label="Şans beklentisi")
     ax.legend(frameon=False, loc="lower left", fontsize=9)
@@ -290,16 +290,20 @@ def g8():
     return json.load(open(os.path.join(ROOT, "docs/reports/phaseG/g8_results.json"), encoding="utf-8"))
 
 
+# Koddaki kimlik -> tezdeki ad (tam karşılık listesi: docs/ADLANDIRMA.md)
+HEDEFLI = {"D25": "Uyarlanabilir yönlendirme", "D18": "Amaç–sonuç", "D19": "Kırılma noktası",
+           "D21": "Durum geçişi", "D22": "İlişkisel soyutlama", "D24": "Hedefsiz kontrol"}
+
+
 def fig_g12(d):
-    lab = {"D25": "D25 uyarlanabilir yönlendirme", "D18": "D18 amaç–sonuç", "D19": "D19 kırılma noktası",
-           "D21": "D21 durum geçişi", "D22": "D22 ilişkisel soyutlama", "D24": "D24 hedefsiz kontrol"}
+    lab = HEDEFLI
     rows = []
     for g, ms in (("G1", ["D25", "D18", "D19", "D21", "D22", "D24"]), ("G2", ["D25", "D18", "D22"])):
         for m in ms:
             a = d[g]["methods"][m]["all"]
             rows.append((lab[m], a["delta_pp"], a["ci"][0], a["ci"][1]))
     fig, ax = plt.subplots(figsize=(6.2, 4.0))
-    forest(ax, rows, groups=[(0, 5, "G1: zor 35 soru × 3 model"), (6, 8, "G2: 43 dengeli soru × 3 model")])
+    forest(ax, rows, groups=[(0, 5, "Zor soru deneyi: 35 soru × 3 model"), (6, 8, "Dengeli soru deneyi: 43 soru × 3 model")])
     save(fig, "sekil_4_09_g1_g2_orman.png")
 
 
@@ -308,33 +312,33 @@ def fig_g2_strata():
     data = {"D25": [2.1, -6.2, 3.0], "D18": [-2.1, -4.2, 9.1], "D22": [2.1, 4.2, 0.0]}
     fig, ax = plt.subplots(figsize=(5.6, 2.8))
     for k, (m, col) in enumerate([("D25", S1), ("D18", S2), ("D22", S3)]):
-        ax.bar([x + (k - 1) * 0.24 for x in range(3)], data[m], width=0.22, color=col, label=m, zorder=2)
+        ax.bar([x + (k - 1) * 0.24 for x in range(3)], data[m], width=0.22, color=col, label=HEDEFLI[m], zorder=2)
     ax.axhline(0, color=AXIS, lw=1)
-    ax.set_xticks(range(3), [f"{s}\n(B00 %{b})" for s, b in zip(st, ["93.8", "52.1", "18.2"])])
+    ax.set_xticks(range(3), [f"{s}\n(temel istem %{b})" for s, b in zip(st, ["93.8", "52.1", "18.2"])])
     ax.set_ylabel("Δ doğruluk (puan)")
     ax.yaxis.grid(True, color=GRID, lw=0.6)
     ax.set_axisbelow(True)
-    ax.legend(frameon=False, ncol=3, loc="upper left")
+    ax.legend(frameon=False, ncol=1, loc="upper left", fontsize=8.5)
     save(fig, "sekil_5_01_zorluk_bandi.png")
 
 
 # ---------------------------------------------------------------- 4.10 G3 (G8, R §5.7, PUM01)
 def fig_g3(d):
     g = d["G3"]["methods"]["D22"]
-    rows = [("Tümü (H1)", g["all"]), ("MORABLES (H2)", g["by_dataset"]["MOR"]), ("ARN", g["by_dataset"]["ARN"]),
-            ("AnaloBench", g["by_dataset"]["ANB"]), ("D22 uygulanan sorular", g["applied"]),
-            ("Fallback (prompt = B00)", g["fallback"]), ("GPT-5.2", g["by_model"]["GPT-5.2"]),
+    rows = [("Tümü (1. hipotez)", g["all"]), ("MORABLES (2. hipotez)", g["by_dataset"]["MOR"]), ("ARN", g["by_dataset"]["ARN"]),
+            ("AnaloBench", g["by_dataset"]["ANB"]), ("İlişki eklenen sorular", g["applied"]),
+            ("İstem değişmeyen sorular", g["fallback"]), ("GPT-5.2", g["by_model"]["GPT-5.2"]),
             ("Llama-4-Scout", g["by_model"]["Llama-4-Scout"]), ("DeepSeek-R1", g["by_model"]["R1"])]
     rr = [(f"{a} (n = {v['n']})", v["delta_pp"], v["ci"][0], v["ci"][1]) for a, v in rows]
-    rr += [("300007 hariç (PUM 01)", 0.0, -2.0, 1.8), ("Örtüşen 17 soru hariç (PUM 01)", -0.2, -2.2, 1.7)]
+    rr += [("Tek etkili soru hariç", 0.0, -2.0, 1.8), ("Örtüşen 17 soru hariç", -0.2, -2.2, 1.7), ("Örtüşen 66 soru hariç", -1.6, -4.7, 1.2)]
     fig, (a, b) = plt.subplots(1, 2, figsize=(6.9, 4.6), gridspec_kw={"width_ratios": [1.9, 1]})
-    forest(a, rr, groups=[(0, 3, "Genel ve veri seti"), (4, 5, "Kapsam"), (6, 8, "Model"), (9, 10, "Duyarlılık")])
+    forest(a, rr, groups=[(0, 3, "Genel ve veri seti"), (4, 5, "Kapsam"), (6, 8, "Model"), (9, 11, "Duyarlılık")])
     tr = [("İkisinde de doğru", 337), ("İkisinde de yanlış", 101), ("Düzelen", 10), ("Bozulan", 8)]
     b.barh([t[0] for t in tr][::-1], [t[1] for t in tr][::-1], color=S1, height=0.55, zorder=2)
     for i, (_, v) in enumerate(tr[::-1]):
         b.text(v + 6, i, str(v), va="center", fontsize=9)
     b.set_xlabel("Çift sayısı (n = 456)")
-    b.set_title("(b) B00 → D22 geçişleri", fontsize=10)
+    b.set_title("(b) Yanıt geçişleri", fontsize=10)
     a.set_title("(a) Δ ve %95 GA", fontsize=10)
     b.xaxis.grid(True, color=GRID, lw=0.6)
     b.set_axisbelow(True)
@@ -353,7 +357,7 @@ def fig_pum01():
     for i, (_, v) in enumerate(aud):
         a.text(i, v + 1.5, str(v), ha="center", fontsize=9)
     a.set_ylabel("İlişki sayısı (n = 154)")
-    a.set_title("(a) Gönderilen D22 ilişkilerinin denetimi", fontsize=10)
+    a.set_title("(a) İsteme eklenen ilişkiler", fontsize=10)
     a.yaxis.grid(True, color=GRID, lw=0.6)
     grp = [("Bütün ilişkileri yanlış\n(18 soru, 54 çift)", 5.6, 4, 1), ("Bütün ilişkileri doğru\n(32 soru, 96 çift)", 0.0, 2, 2)]
     b.barh([g[0] for g in grp][::-1], [g[1] for g in grp][::-1], color=S1, height=0.5, zorder=2)
@@ -362,7 +366,7 @@ def fig_pum01():
     b.axvline(0, color=AXIS, lw=1)
     b.set_xlim(-1, 12)
     b.set_xlabel("Δ doğruluk (puan)")
-    b.set_title("(b) İlişki doğruluğuna göre G3 etkisi", fontsize=10)
+    b.set_title("(b) İlişki doğruluğuna göre fark", fontsize=10)
     b.tick_params(axis="y", length=0)
     b.spines["left"].set_visible(False)
     for ax in (a, b):
@@ -375,6 +379,8 @@ def fig_pum01():
 def fig_pum02():
     p = os.path.join(ROOT, "Data_export/pum/20261220T014956Z-71d5e1a/variant_metrics.csv")
     vm = {r["variant"]: r for r in csv.DictReader(open(p, encoding="utf-8"))}
+    SUZGEC = {"D22": "Süzgeçsiz", "D27": "İlk sürüm", "D27v11-sal": "Aday: önem süzgeci",
+              "D27v11-sr": "Aday: anlam ve rol süzgeci", "D27v11": "Birleşik aday"}
     order = ["D22", "D27", "D27v11-sal", "D27v11-sr", "D27v11"]
 
     def ci(s):
@@ -403,9 +409,9 @@ def fig_pum02():
         ax.set_axisbelow(True)
         ax.tick_params(axis="y", length=0)
         ax.spines["left"].set_visible(False)
-    axes[0].set_yticks(range(len(order)), order[::-1])
+    axes[0].set_yticks(range(len(order)), [SUZGEC[v] for v in order[::-1]])
     axes[0].set_ylim(-0.6, len(order) - 0.2)
-    fig.supxlabel("Oran (G3 geliştirme verisi, LLM ön etiketleri)", fontsize=9.5, color=INK2)
+    fig.supxlabel("Oran (geliştirme verisi, BDM ön etiketleri)", fontsize=9.5, color=INK2)
     fig.tight_layout(w_pad=2)
     save(fig, "sekil_4_12_pum02_d27.png")
 
@@ -414,25 +420,19 @@ def fig_pum02():
 def fig_all(d):
     g = []
     g += [(r[0], *r[1:]) for r in FAZ1]
-    g += [("X01 yapılandırılmış düşünce zinciri", 5.2, 0.0, 11.1)]
+    g += [("Yapılandırılmış düşünce zinciri", 5.2, 0.0, 11.1)]
     g += [(r[0].replace(" (5 model)", ""), *r[1:]) for r in BAGLAC]
     for gg, ms in (("G1", ["D25", "D18", "D19", "D21", "D22", "D24"]), ("G2", ["D25", "D18", "D22"])):
         for m in ms:
             a = d[gg]["methods"][m]["all"]
-            g.append((f"{m} ({gg})", a["delta_pp"], a["ci"][0], a["ci"][1]))
+            g.append((HEDEFLI[m], a["delta_pp"], a["ci"][0], a["ci"][1]))
     a = d["G3"]["methods"]["D22"]["all"]
-    g.append(("D22 (bağımsız, ön kayıtlı)", a["delta_pp"], a["ci"][0], a["ci"][1]))
+    g.append(("İlişkisel soyutlama (ön kayıtlı)", a["delta_pp"], a["ci"][0], a["ci"][1]))
     fig, ax = plt.subplots(figsize=(6.4, 9.2))
-    forest(ax, g, groups=[(0, 12, "Faz 1 (pilot modeller)"), (13, 13, "Faz D (zor 35, 6 model)"), (14, 21, "Bağlaç yöntemleri (zor 35)"), (22, 30, "Faz G1 (zor 35) ve G2 (43 soru)"), (31, 31, "Faz G3 (152 bağımsız soru)")])
+    forest(ax, g, groups=[(0, 12, "Eleme deneyi (pilot modeller)"), (13, 13, "Teşhis deneyi (35 zor soru, 6 model)"), (14, 21, "Bağlaç deneyleri (35 zor soru)"), (22, 27, "Zor soru deneyi (35 soru)"), (28, 30, "Dengeli soru deneyi (43 soru)"), (31, 31, "Doğrulama deneyi (152 soru)")])
     ax.tick_params(axis="y", labelsize=8.5)
     save(fig, "sekil_4_13_toplu_orman.png")
     return len(g)
-
-
-def fig_cost():
-    ph = [("Faz 1 pilot", 1219, 0.087), ("Faz D", 210, 3.376), ("Faz E + D15/16", 921, 6.146),
-          ("CDPE", 315, 1.159), ("Faz G1", 735, 2.357), ("Faz G2", 516, 1.719), ("Faz G3", 912, 2.060)]
-    return ph
 
 
 def fig_flow():
@@ -440,7 +440,7 @@ def fig_flow():
     from matplotlib.patches import FancyBboxPatch
     steps = [("Soru kaydı", "hikâye + seçenekler\n(doğru yanıt ayrı tutulur)"),
              ("DDİ yöntemi", "enrich(metin) → ek blok\n(kural tabanlı, yerel)"),
-             ("İstem", "B00 + blok\n(şablon v2.0)"),
+             ("İstem", "temel istem + blok\n(şablon v2.0)"),
              ("Hedef model", "tek çağrı\n(ağ geçidi üzerinden)"),
              ("Ayrıştırma", "\"Answer: <harf>\"\n→ doğru / yanlış"),
              ("Kayıt ve analiz", "PostgreSQL lab_*\nΔ, GA, McNemar, Holm")]
