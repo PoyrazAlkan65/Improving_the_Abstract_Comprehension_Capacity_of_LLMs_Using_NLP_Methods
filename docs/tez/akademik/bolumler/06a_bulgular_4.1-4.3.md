@@ -33,42 +33,42 @@ Bu bölüme özel:
 
 ### 4. BULGULAR
 
-**[4-P1]** Deney sonuçları yürütülme sırasına göre sunulmuştur. Sayısal bulgular proje veritabanındaki kayıtlara ve bu kayıtlardan üretilen raporlara dayanmaktadır.
+**[4-P1]** Bu bölümde bulgular deneylerin yürütülme sırasına göre sunulmuştur. Sayısal sonuçlar proje veri tabanındaki kayıtlardan ve bu kayıtlara dayalı raporlardan elde edilmiştir.
 
 ### 4.1 Deneylerin Genel Görünümü
 
-**[4.1-P1]** Her yöntem, aynı soru ve model çiftlerinde temel istemle (B00) karşılaştırılmıştır. B00; hikâye, seçenekler ve yanıtın harfle verilmesi talimatından oluşur ve ek bilgi içermez. Yöntemler (Dxx), B00'a kural tabanlı doğal dil işleme (DDİ) araçlarıyla üretilen ayrı bir bilgi bloğu ekler. Etki, eşleştirilmiş doğruluk farkı (Δ, yüzde puanı) olarak raporlanmıştır. Güven aralıkları (GA) soru kümeli bootstrap ile 10000 yeniden örneklemeyle (Efron, 1979), anlamlılık eşleştirilmiş McNemar testiyle (McNemar, 1947) hesaplanmış, çoklu karşılaştırmalar için Holm düzeltmesi (Holm, 1979) uygulanmıştır. B00'da yanlış olup yöntemde doğru olan çiftler "düzelen", tersi "bozulan" olarak adlandırılmıştır.
+**[4.1-P1]** Her yöntem aynı soru ve model çiftlerinde temel istemle (B00) karşılaştırılmıştır. B00’da anlatı, seçenekler ve yanıtın harfle belirtilmesine ilişkin talimat yer almıştır. Dxx koşullarında bu isteme kural tabanlı DDİ araçlarıyla üretilen ayrı bir bilgi bloğu eklenmiştir. Sonuçlar eşleştirilmiş doğruluk farkı (Δ) olarak yüzde puanı cinsinden verilmiştir. Güven aralıkları (GA), soruların küme olarak alındığı bootstrap yöntemiyle 10000 yeniden örnekleme üzerinden hesaplanmıştır (Efron, 1979). Farkların anlamlılığı eşleştirilmiş McNemar testiyle sınanmış (McNemar, 1947) ve çoklu karşılaştırmalarda Holm düzeltmesi (Holm, 1979) uygulanmıştır. B00 ile yanlış, yöntemle doğru yanıtlanan çiftler “düzelen”, B00 ile doğru, yöntemle yanlış yanıtlanan çiftler “bozulan” olarak sınıflandırılmıştır.
 
-**[4.1-P2]** İlk aşamada altı modelden dört veri seti için toplam 12600 yanıt alınmıştır (Bölüm 4.2). Ardından 3–19 Aralık 2026 tarihleri arasında 13 deney adımında 4828 ücretli çağrı yapılmıştır. Toplam maliyet 16.90 ABD dolarıdır. Her koşu ve yöntem birleşimi ayrı bir değerlendirme olarak sayıldığında 32 karşılaştırma elde edilmiştir (Çizelge 4.1). 20 Aralık 2026’da yapılan mekanizma analizlerinde (PUM 01–02) mevcut kayıtlar kullanılmıştır.
+**[4.1-P2]** Temel ölçümde dört veri seti için altı modelden 12600 yanıt alınmıştır (Bölüm 4.2). Ardından 3–19 Aralık 2026 tarihleri arasında 13 deney adımında toplam 4828 çağrı yapılmıştır. Her koşu ve yöntem birleşimi ayrı değerlendirildiğinde 32 karşılaştırma elde edilmiştir (Çizelge 4.1). Yöntemlerin işleyişine ilişkin 20 Aralık 2026 tarihli analizlerde (PUM 01–02) mevcut kayıtlar kullanılmıştır.
 
-> *Çizelge 4.1 Deney adımları, örneklem, çağrı sayısı ve maliyet*
+> *Çizelge 4.1 Deney adımları, örneklem ve çağrı sayısı*
 
-| Adım | Tarih | Soru × model | Koşullar | Çağrı | Maliyet ($) |
-| --- | --- | --- | --- | --- | --- |
-| Faz 0 doğrulama | 03.12 | 400 soru (API yok) | D04–D10 çıktı denetimi | 0 | 0.000 |
-| Faz 1 pilot | 04.12 | 40 × 2 pilot | B00, C01, D04–D10 | 739 | 0.054 |
-| Faz 1b | 04.12 | 40 × 2 pilot | D04/D05/D07-rb -ng | 240 | 0.017 |
-| B00 tekrarı | 05.12 | 40 × 2 pilot | B00 (ikinci çekiliş) | 80 | 0.005 |
-| D11 pilotu | 05.12 | 40 × 2 pilot | D11, D11-ng | 160 | 0.011 |
-| Faz D teşhis | 05.12 | Zor 35 × 6 | X01 düşünce zinciri | 210 | 3.376 |
-| Faz E bağlaç | 06.12 | Zor 35 × 5 | B00, D08/D13/D14-ng | 711 | 5.378 |
-| D15/D16 | 06.12 | Zor 35 × 3 | D15-ng, D16-ng | 210 | 0.768 |
-| CDPE | 07.12 | Zor 35 × 3 | 3 CDPE varyantı | 315 | 1.159 |
-| Faz G0 + G6 | 19.12 | API yok | Tarihsel analiz | 0 | 0.000 |
-| Faz G1 | 19.12 | Zor 35 × 3 | B00, D18–D25 | 735 | 2.357 |
-| Faz G2 | 19.12 | 43 × 3 | B00, D18, D22, D25 | 516 | 1.719 |
-| Faz G3 | 19.12 | 152 × 3 | B00, D22 | 912 | 2.060 |
-| Toplam |  |  |  | 4828 | 16.904 |
+| Adım | Tarih | Soru × model | Koşullar | Çağrı |
+| --- | --- | --- | --- | --- |
+| Faz 0 doğrulama | 03.12 | 400 soru (API yok) | D04–D10 çıktı denetimi | 0 |
+| Faz 1 pilot | 04.12 | 40 × 2 pilot | B00, C01, D04–D10 | 739 |
+| Faz 1b | 04.12 | 40 × 2 pilot | D04/D05/D07-rb -ng | 240 |
+| B00 tekrarı | 05.12 | 40 × 2 pilot | B00 (ikinci çekiliş) | 80 |
+| D11 pilotu | 05.12 | 40 × 2 pilot | D11, D11-ng | 160 |
+| Faz D teşhis | 05.12 | Zor 35 × 6 | X01 düşünce zinciri | 210 |
+| Faz E bağlaç | 06.12 | Zor 35 × 5 | B00, D08/D13/D14-ng | 711 |
+| D15/D16 | 06.12 | Zor 35 × 3 | D15-ng, D16-ng | 210 |
+| CDPE | 07.12 | Zor 35 × 3 | 3 CDPE varyantı | 315 |
+| Faz G0 + G6 | 19.12 | API yok | Tarihsel analiz | 0 |
+| Faz G1 | 19.12 | Zor 35 × 3 | B00, D18–D25 | 735 |
+| Faz G2 | 19.12 | 43 × 3 | B00, D18, D22, D25 | 516 |
+| Faz G3 | 19.12 | 152 × 3 | B00, D22 | 912 |
+| Toplam |  |  |  | 4828 |
 
-**[4.1-P3]** Faz 1 ve D11 pilotunda iki ucuz pilot model, Faz D'de altı tez modeli, Faz E'de beş tez modeli, sonraki adımlarda GPT-5.2, Llama-4-Scout ve DeepSeek-R1 kullanılmıştır. "Zor 35", altı tez modelinin özgün istemde doğruluğu %20 ve altında olan 35 sorudan oluşur. Faz G1–G3 önceden kayıt altına alınmış (ön kayıt) ve G3 için daha önce hiç kullanılmamış 152 soru seçilmiştir.
+**[4.1-P3]** Faz 1 ve D11 pilotunda iki pilot model, Faz D’de altı tez modeli, Faz E’de beş tez modeli kullanılmıştır. Sonraki adımlarda deneyler GPT-5.2, Llama-4-Scout ve DeepSeek-R1 ile yürütülmüştür. “Zor 35” olarak adlandırılan küme, altı tez modelinin özgün istemle ortalama doğruluğunun %20 veya altında kaldığı 35 sorudan oluşturulmuştur. Faz G1–G3 için ön kayıt yapılmış, G3 için önceki deneylerde kullanılmamış 152 soru seçilmiştir.
 
 ### 4.2 Temel Ölçüm: Özgün, NER ve NER+W2V İstemleri
 
-**[4.2-P1]** Dört veri setinin her birinden 100 soru, altı modele üç istem türüyle sorulmuştur: özgün istem, adlandırılmış varlık ve sözcük türü etiketleri eklenmiş istem (NER) ve bunlara GloVe komşu sözcükleri eklenmiş istem (NER+W2V). Özgün istemde model ve veri seti bazında doğruluk Şekil 4.1'de verilmiştir.
+**[4.2-P1]** Dört veri setinin her birinden seçilen 100 soru, altı modele üç farklı istemle yöneltilmiştir. Özgün isteme adlandırılmış varlık ve sözcük türü etiketleri eklenerek NER koşulu oluşturulmuştur. NER+W2V koşulunda bu etiketlere GloVe vektör uzayındaki komşu sözcükler eklenmiştir. Özgün istemle elde edilen doğruluk değerleri model ve veri setine göre Şekil 4.1’de sunulmuştur.
 
 > *Şekil 4.1 Özgün istemde model ve veri seti bazında doğruluk (%). ARN, MORABLES ve AnaloBench için iki özgün koşunun ortalaması alınmıştır; BIG-bench satırında Grok için Grok-3 kullanılmıştır*
 
-**[4.2-P2]** Altı modelin ortalama doğruluğu BIG-bench'te %89.5, ARN'de %79.9, MORABLES'ta %75.0 ve AnaloBench'te %71.1 bulunmuştur. Yedi koşunun (700 yanıt) tamamı birlikte alındığında özgün istemde en yüksek doğruluk Opus-4.5'te (%82.6), en düşük doğruluk Llama-4-Scout'ta (%67.0) ölçülmüştür (Çizelge 4.2).
+**[4.2-P2]** Altı modelin ortalama doğruluğu BIG-bench’te %89.5, ARN’de %79.9, MORABLES’ta %75.0 ve AnaloBench’te %71.1 olarak ölçülmüştür. Özgün istemle yapılan yedi koşu birlikte değerlendirildiğinde (model başına 700 yanıt) en yüksek doğruluk Opus-4.5’te (%82.6), en düşük doğruluk ise Llama-4-Scout’ta (%67.0) elde edilmiştir (Çizelge 4.2).
 
 > *Çizelge 4.2 Modellere göre üç istem türünde doğruluk (%; her hücre 7 koşu, 700 yanıt)*
 
@@ -81,13 +81,13 @@ Bu bölüme özel:
 | DeepSeek-R1 | 74.7 | 75.1 | 74.9 |
 | Llama-4-Scout | 67.0 | 65.0 | 63.0 |
 
-**[4.2-P3]** Koşu bazında NER ve NER+W2V etkisi −4.0 ile +0.3 puan arasında kalmıştır (Şekil 4.2). En büyük düşüş, AnaloBench seçeneklerinin zenginleştirildiği koşuda ölçülmüştür: NER+W2V −4.0 puan (%71.7 → %67.7). Bu koşuda yanlış yanıtların en benzer çeldiriciye gitme oranı %41.5'ten %46.2'ye yükselmiştir.
+**[4.2-P3]** NER ve NER+W2V koşullarında özgün isteme göre doğruluk farkı koşuya göre −4.0 ile +0.3 puan arasında değişmiştir (Şekil 4.2). En büyük düşüş, AnaloBench seçeneklerinin NER+W2V ile zenginleştirildiği koşuda gözlenmiştir. Bu koşuda doğruluktaki değişim −4.0 puandır (%71.7 → %67.7). Aynı koşuda yanlış yanıtlar içinde anlatıya en benzer çeldiricinin payı %41.5’ten %46.2’ye yükselmiştir.
 
 > *Şekil 4.2 NER ve NER+W2V istemlerinin özgün isteme göre doğruluk farkı (koşu bazında). "Soru": zenginleştirme hikâyeye, "şık": seçeneklere uygulanmıştır*
 
 ### 4.3 Gürültü Tabanı: Aynı İstemin Tekrarında Yanıt Değişimi
 
-**[4.3-P1]** Bir yöntemin etkisinin yorumlanabilmesi için aynı istemin aynı modele yeniden sorulmasında yanıtın ne sıklıkla değiştiği ayrıca ölçülmüştür (Şekil 4.3). Tez modellerinde aynı özgün istemin iki çekilişinde yanıtların %6.0'ı [%95 GA 4.8, 7.3] değişmiş, doğruluk farkı −0.2 puan olmuştur. Değişim oranı modele göre %2.7 (Opus-4.5) ile %8.7 (Grok-4.7) arasında, zor sorularda ise %13.5 bulunmuştur. Pilot modellerde aynı istem tekrarında yanıtların %22.5'i değişmiş ve doğruluk %53.8'den %48.8'e düşmüştür. G2'de yöntem bloğunun boş kaldığı (istemin B00 ile birebir aynı olduğu) 141 çiftte değişim %16.3 [7.8, 25.2], G3'te eşzamanlı aynı istem tekrarında %3.8 [1.4, 6.7] olmuştur.
+**[4.3-P1]** Aynı istem aynı modele yeniden gönderildiğinde yanıtların ne sıklıkla değiştiği Şekil 4.3’te gösterilmiştir. Tez modellerinde özgün istemin iki tekrarı arasında yanıtların %6.0’ı [%95 GA 4.8, 7.3] değişmiş, doğruluk farkı −0.2 puan olarak ölçülmüştür. Yanıt değişim oranı modele göre %2.7 (Opus-4.5) ile %8.7 (Grok-4.7) arasında değişmiş, zor sorularda %13.5’e ulaşmıştır. Pilot modellerde yanıtların %22.5’i değişirken doğruluk %53.8’den %48.8’e düşmüştür. G2’de bilgi bloğu boş kaldığı için istemin B00 ile aynı olduğu 141 çiftte yanıt değişim oranı %16.3 [7.8, 25.2] olarak hesaplanmıştır. G3’te aynı istemin eşzamanlı tekrarında bu oran %3.8 [1.4, 6.7] olmuştur.
 
 > *Şekil 4.3 Aynı istemin tekrarında yanıt değişim oranı: (a) tez modelleri, (b) deney koşulları*
 
@@ -98,7 +98,7 @@ Kendi metninizi yazdıktan sonra bu listeyle karşılaştırın.
 | Paragraf | Sayılar | Atıflar |
 |---|---|---|
 | 4.1-P1 | 10000 | (Efron, 1979); (McNemar, 1947); (Holm, 1979) |
-| 4.1-P2 | 12600, 4.2, 3–19, 2026, 13, 4828, 16.90, 32, 4.1, 20, 2026, 01–02 | – |
+| 4.1-P2 | 12600, 4.2, 3–19, 2026, 13, 4828, 32, 4.1, 20, 2026, 01–02 | – |
 | 4.1-P3 | 1, 35, %20, 35, 152 | – |
 | 4.2-P1 | 100, 4.1 | – |
 | 4.2-P2 | %89.5, %79.9, %75.0, %71.1, 700, %82.6, %67.0, 4.2 | – |
