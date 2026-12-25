@@ -44,8 +44,8 @@ Durum: ✅ tamam · ⏳ bekliyor · 🔒 kullanıcı onayı gerekli
 | 38 | Tez metni: karşılaştırmalı analiz amacı, 3.2 seçim gerekçesi, Çizelge 4.5 (D22 model bazında), 5.2 DeepSeek-R1 örneği | ✅ | `docs/tez/akademik/Tez_Akademik.docx` (76 s.) |
 | 39 | Tez: gözden geçirme düzeltmeleri, açık yöntem/deney adları (`docs/ADLANDIRMA.md`, Ek 3), yedi yakın çalışma | ✅ | `docs/tez/akademik/Tez_Akademik.docx` (80 s.) |
 | 40 | Tez: yapay zekâ kullanım beyanı (3.9) ve hata kodlayıcının adı (Claude) | ✅ | `docs/tez/akademik/Tez_Akademik.docx` |
-| 41 | Teşhis deneyi: 210 yanıt + 35 yanıt anahtarı için kör insan incelemesi | ⏳ dosya hazır, inceleme yazarda | `docs/tez/inceleme/hata_turu_inceleme.html` |
-| 42 | Doğrulama deneyi: 154 ilişki için kör insan incelemesi | ⏳ dosya hazır, inceleme yazarda | `docs/tez/inceleme/iliski_inceleme.html` |
+| 41 | Teşhis deneyi: 210 yanıt + 35 yanıt anahtarı için kör insan incelemesi | ⏸ yapılmayacak (yazar kararı, 2026-12-25); tezde sınırlılık olarak yazıldı | `docs/tez/inceleme/hata_turu_inceleme.html` |
+| 42 | Doğrulama deneyi: 154 ilişki için kör insan incelemesi | ⏸ yapılmayacak (yazar kararı, 2026-12-25); tezde sınırlılık olarak yazıldı | `docs/tez/inceleme/iliski_inceleme.html` |
 
 ## Sıradaki adımlar
 000000. **(2026-12-20) PUM 02:**

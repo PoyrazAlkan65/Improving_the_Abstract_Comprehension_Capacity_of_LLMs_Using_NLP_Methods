@@ -1,6 +1,6 @@
 # 5. Tartışma ve Sonuç (5.4–5.5)
 
-10 paragraf, 646 kelime. Kaynak: `Tez_Akademik.docx`
+10 paragraf, 648 kelime. Kaynak: `Tez_Akademik.docx`
 
 ## 1. ChatGPT istemi
 
@@ -39,7 +39,7 @@ Bu bölüme özel:
 
 **[5.4-P3]** İlişkilerin önem sırası. Bir anlatıdaki neden–sonuç ilişkileri, ana ileti açısından farklı önem taşıyabilir. Örneğin bir ilişki tek bir olayın sonucunu açıklarken bir diğeri anlatının bütününden çıkarılacak dersi belirleyebilir. İlişkisel soyutlama, belirlediği ilişkileri önem sırasına koymadan sunmaktadır. Bu nedenle doğru çıkarılan ilişkiler bile ana iletiyi hangi ilişkinin taşıdığı konusunda modele sınırlı ipucu vermiş olabilir.
 
-**[5.4-P4]** Etiket belirsizliği. Bazı sorularda anlatının birden fazla yoruma elverişli olması da değerlendirmeyi güçleştirebilir. Kodlamayı yapan dil modeli (Claude), 35 zor sorunun 19’unda seçilen yanıtı en az yanıt anahtarındaki seçenek kadar savunulabilir bulmuştur. İnsan değerlendirmesi tamamlanmadığından bu 19 sorunun kaçında yanıt anahtarının hatalı olduğu bilinmemektedir.
+**[5.4-P4]** Etiket belirsizliği. Bazı sorularda anlatının birden fazla yoruma elverişli olması da değerlendirmeyi güçleştirebilir. Kodlamayı yapan dil modeli (Claude), 35 zor sorunun 19’unda seçilen yanıtı en az yanıt anahtarındaki seçenek kadar savunulabilir bulmuştur. Bu sorular insan değerlendiriciler tarafından incelenmediğinden 19 sorunun kaçında yanıt anahtarının hatalı olduğu bilinmemektedir.
 
 **[5.4-P5]** İstatistiksel güç. Küçük doğruluk farklarının saptanabilmesi deneyin istatistiksel gücüyle sınırlıdır. Deney tasarımına göre %80 güçle saptanabilecek en küçük fark 3.5 ile 8.4 puan arasında değişmektedir (Bölüm 3.8 ve 4.7). Bu nedenle 1–2 puanlık bir artış gözden kaçmış olabilir. Doğrulama deneyinde daha geniş bir örneklem kullanılarak bu sınırlılığın azaltılması amaçlanmıştır.
 

@@ -1,6 +1,6 @@
 # 5. Tartışma ve Sonuç (5.6–5.7)
 
-9 paragraf, 471 kelime. Kaynak: `Tez_Akademik.docx`
+9 paragraf, 493 kelime. Kaynak: `Tez_Akademik.docx`
 
 ## 1. ChatGPT istemi
 
@@ -41,7 +41,7 @@ Bu bölüme özel:
 
 **[5.6-P3]** Zor soru kümesinin birden fazla deneyde kullanılması, bu deneylerin bağımsız tekrarlar olarak değerlendirilmesini engellemektedir. Doğrulama deneyinde ise BIG-bench’e yer verilememiş ve AnaloBench’ten yalnızca 12 uygun soru seçilebilmiştir. Bu deneydeki soruların bir bölümü ana havuzla ortak metin içerdiğinden soruların ana havuzdan tümüyle bağımsız olduğu söylenemez (Bölüm 3.1 ve 4.9).
 
-**[5.6-P4]** Yanıt anahtarındaki olası belirsizlikler ve çıkarılan ilişkilerin doğruluğu, kodlayıcı olarak kullanılan Claude tarafından değerlendirilmiştir. Claude’un bir sürümü (Opus 4.5) bu çalışmada sınanan modeller arasında yer aldığından kodlamada yanlılık oluşmuş olabilir. Bu değerlendirmelerin insan denetimi tamamlanmamıştır.
+**[5.6-P4]** Yanıtların hata türleri, yanıt anahtarındaki olası belirsizlikler ve çıkarılan ilişkilerin doğruluğu, kodlayıcı olarak kullanılan Claude tarafından değerlendirilmiştir. Claude’un bir sürümü (Opus 4.5) bu çalışmada sınanan modeller arasında yer aldığından kodlamada yanlılık oluşmuş olabilir. Etiketler insan değerlendiriciler tarafından doğrulanmamış ve kodlayıcılar arası uyum ölçülmemiştir. Bu nedenle etiketlere dayanan bulgular keşifseldir. Yöntemlerin temel istemle karşılaştırılması ise bu etiketlerden bağımsızdır.
 
 **[5.6-P5]** Model sürümleri sağlayıcı tarafında sabitlenememiştir. İsteklerde sıcaklık değeri 0 olarak belirtilmesine karşın aynı istemin tekrarlarında farklı yanıtlar alınmıştır.
 

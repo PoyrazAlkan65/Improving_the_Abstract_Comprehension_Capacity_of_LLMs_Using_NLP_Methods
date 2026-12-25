@@ -24,12 +24,12 @@ Bir paragrafı değiştirmek istemiyorsanız altına `AYNI` yazın.
 | [05a_materyal_yontem_3.1-3.4.md](05a_materyal_yontem_3.1-3.4.md) | 3. Materyal ve Yöntem (3.1–3.4) | 670 | ☐ |
 | [05b_materyal_yontem_3.5-3.8.md](05b_materyal_yontem_3.5-3.8.md) | 3. Materyal ve Yöntem (3.5–3.9) | 874 | ☐ |
 | [06a_bulgular_4.1-4.3.md](06a_bulgular_4.1-4.3.md) | 4. Bulgular (4.1–4.3) | 466 | ☐ |
-| [06b_bulgular_4.4-4.6.md](06b_bulgular_4.4-4.6.md) | 4. Bulgular (4.4–4.6) | 455 | ☐ |
+| [06b_bulgular_4.4-4.6.md](06b_bulgular_4.4-4.6.md) | 4. Bulgular (4.4–4.6) | 459 | ☐ |
 | [06c_bulgular_4.7-4.9.md](06c_bulgular_4.7-4.9.md) | 4. Bulgular (4.7–4.9) | 571 | ☐ |
 | [06d_bulgular_4.10-4.11.md](06d_bulgular_4.10-4.11.md) | 4. Bulgular (4.10–4.11) | 300 | ☐ |
 | [07a_tartisma_5.1-5.3.md](07a_tartisma_5.1-5.3.md) | 5. Tartışma ve Sonuç (5.1–5.3) | 738 | ☐ |
-| [07b_tartisma_5.4-5.5.md](07b_tartisma_5.4-5.5.md) | 5. Tartışma ve Sonuç (5.4–5.5) | 646 | ☐ |
-| [07c_tartisma_5.6-5.7.md](07c_tartisma_5.6-5.7.md) | 5. Tartışma ve Sonuç (5.6–5.7) | 471 | ☐ |
+| [07b_tartisma_5.4-5.5.md](07b_tartisma_5.4-5.5.md) | 5. Tartışma ve Sonuç (5.4–5.5) | 648 | ☐ |
+| [07c_tartisma_5.6-5.7.md](07c_tartisma_5.6-5.7.md) | 5. Tartışma ve Sonuç (5.6–5.7) | 493 | ☐ |
 | [08_ekler.md](08_ekler.md) | Ekler | 189 | ☐ |
 
 Önerilen sıra: Giriş → Kaynak Bildirişleri → Materyal ve Yöntem → Bulgular → Tartışma ve Sonuç → Ekler. Özet ve Abstract en sona kalmalı, çünkü diğer bölümlerin son hâlini özetler.
