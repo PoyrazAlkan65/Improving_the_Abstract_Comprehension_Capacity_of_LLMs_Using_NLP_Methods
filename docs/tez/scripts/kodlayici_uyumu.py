@@ -60,7 +60,7 @@ def main():
          olc("Yanıt anahtarı", [(s["soru_id"], cl[Q[s["soru_id"]]], gp[s["etiket"]]) for s in S], ["şüpheli", "belirsiz", "sağlam"]),
          olc("İlişkinin doğruluğu", [(r["soru_id"], A[r["iliski_id"]]["qual_semantic"], r["anlam"]) for r in L], list(I.ANLAM)),
          olc("İlişkinin önemi", [(r["soru_id"], A[r["iliski_id"]]["qual_importance"], r["onem"]) for r in L], list(I.ONEM))]
-    o = ["# Claude ve ChatGPT etiketlerinin uyumu", "", "İki yapay zekâ kodlayıcısının uyumudur, insan doğrulaması değildir.", "",
+    o = ["# Claude ve ChatGPT etiketlerinin uyumu", "", "İki yapay zekâ kodlayıcısının uyumudur, insan doğrulaması değildir. ChatGPT depoya erişebildiğinden Claude etiketlerini görmüş olma olasılığı dışlanamaz; uyum olduğundan yüksek çıkmış olabilir.", "",
          "| Etiket | n | Aynı | Uyum (%) | Cohen κ [%95 GA] |", "|---|---:|---:|---:|---:|"]
     o += [f"| {x['ad']} | {x['n']} | {x['esit']} | {x['yuzde']} | {x['kappa']:.2f} [{x['ga'][0]:.2f}, {x['ga'][1]:.2f}] |" for x in O]
     for x in O:

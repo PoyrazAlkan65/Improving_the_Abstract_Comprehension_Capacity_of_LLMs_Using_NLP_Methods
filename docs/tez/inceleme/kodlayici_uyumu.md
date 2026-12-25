@@ -1,6 +1,6 @@
 # Claude ve ChatGPT etiketlerinin uyumu
 
-İki yapay zekâ kodlayıcısının uyumudur, insan doğrulaması değildir.
+İki yapay zekâ kodlayıcısının uyumudur, insan doğrulaması değildir. ChatGPT depoya erişebildiğinden Claude etiketlerini görmüş olma olasılığı dışlanamaz; uyum olduğundan yüksek çıkmış olabilir.
 
 | Etiket | n | Aynı | Uyum (%) | Cohen κ [%95 GA] |
 |---|---:|---:|---:|---:|

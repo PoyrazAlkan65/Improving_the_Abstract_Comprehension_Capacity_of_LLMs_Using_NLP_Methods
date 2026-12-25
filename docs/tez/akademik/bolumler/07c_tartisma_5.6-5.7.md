@@ -1,6 +1,6 @@
 # 5. Tartışma ve Sonuç (5.6–5.7)
 
-9 paragraf, 514 kelime. Kaynak: `Tez_Akademik.docx`
+9 paragraf, 528 kelime. Kaynak: `Tez_Akademik.docx`
 
 ## 1. ChatGPT istemi
 
@@ -41,7 +41,7 @@ Bu bölüme özel:
 
 **[5.6-P3]** Zor soru kümesinin birden fazla deneyde kullanılması, bu deneylerin bağımsız tekrarlar olarak değerlendirilmesini engellemektedir. Doğrulama deneyinde ise BIG-bench’e yer verilememiş ve AnaloBench’ten yalnızca 12 uygun soru seçilebilmiştir. Bu deneydeki soruların bir bölümü ana havuzla ortak metin içerdiğinden soruların ana havuzdan tümüyle bağımsız olduğu söylenemez (Bölüm 3.1 ve 4.9).
 
-**[5.6-P4]** Yanıtların hata türleri, yanıt anahtarındaki olası belirsizlikler ve çıkarılan ilişkilerin doğruluğu, kodlayıcı olarak kullanılan Claude tarafından değerlendirilmiştir. Claude’un bir sürümü (Opus 4.5) bu çalışmada sınanan modeller arasında yer aldığından kodlamada yanlılık oluşmuş olabilir. İkinci kodlayıcı ChatGPT ile uyum ilişkilerin doğruluğunda yüksek, hata türlerinde ve yanıt anahtarı değerlendirmesinde düşüktür (Bölüm 4.5 ve 4.10). İki kodlayıcı da yapay zekâ modelidir ve etiketler insan değerlendiriciler tarafından doğrulanmamıştır. Bu nedenle etiketlere dayanan bulgular keşifseldir. Yöntemlerin temel istemle karşılaştırılması ise bu etiketlerden bağımsızdır.
+**[5.6-P4]** Yanıtların hata türleri, yanıt anahtarındaki olası belirsizlikler ve çıkarılan ilişkilerin doğruluğu, kodlayıcı olarak kullanılan Claude tarafından değerlendirilmiştir. Claude’un bir sürümü (Opus 4.5) bu çalışmada sınanan modeller arasında yer aldığından kodlamada yanlılık oluşmuş olabilir. İkinci kodlayıcı ChatGPT ile uyum ilişkilerin doğruluğunda yüksek, hata türlerinde ve yanıt anahtarı değerlendirmesinde düşüktür (Bölüm 4.5 ve 4.10). İkinci kodlayıcının önceki etiketleri görmüş olma olasılığı dışlanamadığından hesaplanan uyum gerçekte olduğundan yüksek olabilir. İki kodlayıcı da yapay zekâ modelidir ve etiketler insan değerlendiriciler tarafından doğrulanmamıştır. Bu nedenle etiketlere dayanan bulgular keşifseldir. Yöntemlerin temel istemle karşılaştırılması ise bu etiketlerden bağımsızdır.
 
 **[5.6-P5]** Model sürümleri sağlayıcı tarafında sabitlenememiştir. İsteklerde sıcaklık değeri 0 olarak belirtilmesine karşın aynı istemin tekrarlarında farklı yanıtlar alınmıştır.
 
@@ -80,7 +80,7 @@ Kendi metninizi yazdıktan sonra bu listeyle karşılaştırın.
 **[5.6-P3]** Zor soru kümesinin birden fazla deneyde kullanılması, bu deneylerin bağımsız tekrarlar olarak değerlendirilmesini engellemektedir. Doğrulama deneyinde ise BIG-bench’e yer verilememiş ve AnaloBench’ten yalnızca 12 uygun soru seçilebilmiştir. Bu deneydeki soruların bir bölümü ana havuzla ortak metin içerdiğinden soruların ana havuzdan tümüyle bağımsız olduğu söylenemez (Bölüm 3.1 ve 4.9).
 
 
-**[5.6-P4]** Yanıtların hata türleri, yanıt anahtarındaki olası belirsizlikler ve çıkarılan ilişkilerin doğruluğu, kodlayıcı olarak kullanılan Claude tarafından değerlendirilmiştir. Claude’un bir sürümü (Opus 4.5) bu çalışmada sınanan modeller arasında yer aldığından kodlamada yanlılık oluşmuş olabilir. İkinci kodlayıcı ChatGPT ile uyum ilişkilerin doğruluğunda yüksek, hata türlerinde ve yanıt anahtarı değerlendirmesinde düşüktür (Bölüm 4.5 ve 4.10). İki kodlayıcı da yapay zekâ modelidir ve etiketler insan değerlendiriciler tarafından doğrulanmamıştır. Bu nedenle etiketlere dayanan bulgular keşifseldir. Yöntemlerin temel istemle karşılaştırılması ise bu etiketlerden bağımsızdır.
+**[5.6-P4]** Yanıtların hata türleri, yanıt anahtarındaki olası belirsizlikler ve çıkarılan ilişkilerin doğruluğu, kodlayıcı olarak kullanılan Claude tarafından değerlendirilmiştir. Claude’un bir sürümü (Opus 4.5) bu çalışmada sınanan modeller arasında yer aldığından kodlamada yanlılık oluşmuş olabilir. İkinci kodlayıcı ChatGPT ile uyum ilişkilerin doğruluğunda yüksek, hata türlerinde ve yanıt anahtarı değerlendirmesinde düşüktür (Bölüm 4.5 ve 4.10). İkinci kodlayıcının önceki etiketleri görmüş olma olasılığı dışlanamadığından hesaplanan uyum gerçekte olduğundan yüksek olabilir. İki kodlayıcı da yapay zekâ modelidir ve etiketler insan değerlendiriciler tarafından doğrulanmamıştır. Bu nedenle etiketlere dayanan bulgular keşifseldir. Yöntemlerin temel istemle karşılaştırılması ise bu etiketlerden bağımsızdır.
 
 
 **[5.6-P5]** Model sürümleri sağlayıcı tarafında sabitlenememiştir. İsteklerde sıcaklık değeri 0 olarak belirtilmesine karşın aynı istemin tekrarlarında farklı yanıtlar alınmıştır.
