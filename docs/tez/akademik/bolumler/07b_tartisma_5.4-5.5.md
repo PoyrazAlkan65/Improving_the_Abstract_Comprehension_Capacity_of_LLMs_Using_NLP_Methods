@@ -89,7 +89,7 @@ Kendi metninizi yazdıktan sonra bu listeyle karşılaştırın.
 
 ### 5.5 Literatürle Karşılaştırma
 
-**[5.5-P1]** Çok adımlı akıl yürütme görevlerinde düşünce zinciri kullanımının başarıyı artırabildiği bildirilmiştir (Wei vd., 2022; Suzgun vd., 2023). Bu çalışmada zor sorular için B00 ile eşleştirilen 172 çiftte +5.2 puanlık bir doğruluk farkı gözlenmiştir. Ancak güven aralığının alt sınırı sıfırdır. Ayrıca tüm düşünce zinciri yanıtlarının %78’inde özgün istemde çoğunluğun seçtiği yanlış seçenek tekrarlanmıştır. Bu örüntü, bazı sorularda güçlüğün anlatının ana iletisini en iyi yansıtan seçeneği belirleme aşamasında ortaya çıkabileceğini düşündürmektedir.
+**[5.5-P1]** Çok adımlı akıl yürütme görevlerinde düşünce zinciri kullanımının başarıyı artırabildiği bildirilmiştir (Wei vd., 2022b; Suzgun vd., 2023). Bu çalışmada zor sorular için B00 ile eşleştirilen 172 çiftte +5.2 puanlık bir doğruluk farkı gözlenmiştir. Ancak güven aralığının alt sınırı sıfırdır. Ayrıca tüm düşünce zinciri yanıtlarının %78’inde özgün istemde çoğunluğun seçtiği yanlış seçenek tekrarlanmıştır. Bu örüntü, bazı sorularda güçlüğün anlatının ana iletisini en iyi yansıtan seçeneği belirleme aşamasında ortaya çıkabileceğini düşündürmektedir.
 
 
 **[5.5-P2]** Sclar vd. (2024), anlam korunduğunda bile istemin biçimindeki değişikliklerin model yanıtlarını etkileyebildiğini göstermiştir. Bu çalışmada yalnızca rehber cümle eklenen C01 koşulu ile DDİ yöntemlerinde benzer yönde ve büyüklükte değişimler gözlenmiştir. G2’de yöntemlerle B00 arasındaki yanıt değişim oranı da B00’ın kendi tekrarları arasındaki orana yakındır. Dolayısıyla gözlenen farkın ne kadarının ek bilginin içeriğinden kaynaklandığını belirlemek güçtür.

@@ -116,4 +116,30 @@ Kendi metninizi yazdıktan sonra bu listeyle karşılaştırın.
 **[5.3-P1]** Yöntem aileleri, isteme eklenen bilginin türü ve uzunluğu ile elde edilen sonuçlar bakımından Çizelge 5.1’de karşılaştırılmıştır.
 
 
-**[5.3-P2]** Pilot modellerde doğruluk kayıpları 5 ile 14 puan arasında değişmiştir. Ana deneylerde kullanılan modellerde ise bağlaç tabanlı ve hedefli yöntemlerin doğruluk farkları −2.3 ile +2.3 puan arasında kalmış, yanıtların %84–95’i değişmemiştir. Bu farkları yorumlarken aynı istemin tekrarları arasındaki değişimi de dikkate almak gerekir. G2’de yöntemlerle B00 arasında yanıtların %12–16’sı değişirken aynı istemin tekrarında bu oran %16.3’tür. G3’te karşılık gelen oranlar yaklaşık %5 ve %3.8’dir. Hedefli yöntemlerin sonuçlarında, belirli bir hata türüne odaklanmayan D24 ve yalnızca rehber cümle ekleyen C01 karşısında da belirgin bir üstünlük gözlenmemiştir.
+**[5.3-P2]** Pilot modellerde doğruluk kayıpları 5 ile 14 puan arasında değişmiştir. Ana deneylerde kullanılan modellerde ise bağlaç tabanlı ve hedefli yöntemlerin doğruluk farkları −2.3 ile +2.3 puan arasında kalmış, yanıtların %83–95’i değişmemiştir. Bu farkları yorumlarken aynı istemin tekrarları arasındaki değişimi de dikkate almak gerekir. G2’de yöntemlerle B00 arasında yanıtların %12–16’sı değişirken aynı istemin tekrarında bu oran %16.3’tür. G3’te karşılık gelen oranlar yaklaşık %5 ve %3.8’dir. Hedefli yöntemlerin sonuçlarında, belirli bir hata türüne odaklanmayan D24 karşısında da belirgin bir üstünlük gözlenmemiştir. Yalnızca rehber cümle ekleyen C01 pilot modellerde uygulandığından hedefli yöntemlerle karşılaştırılamamıştır.
+
+**[5.3-P3]** Bağlaç tabanlı ve hedefli yöntemler aynı 35 zor soru ve aynı üç modelde (GPT-5.2, Llama-4-Scout, DeepSeek-R1) sınandığından doğrudan karşılaştırılabilmektedir (Çizelge 5.2). Her koşul, aynı deney adımında alınan ya da o adımla eşleştirilen B00 yanıtlarıyla karşılaştırılmıştır. İki B00 ölçümünün her birinde 105 yanıtın 5’i doğrudur. Beş veya altı modelle yürütülen deneylerden yalnızca ortak üç modelin yanıtları alındığı için değerler Çizelge 5.1’dekilerden farklı olabilir. Genel amaçlı yöntemler pilot modellerde sınandığından bu karşılaştırmaya alınmamıştır.
+
+> *Çizelge 5.2 Bağlaç tabanlı ve hedefli yöntemlerin ortak kümede karşılaştırması (zor 35 soru × 3 model, 105 yanıt çifti)*
+
+| Aile | Yöntem | Doğru yanıt | Δ [%95 GA] | Düzelen / bozulan | B00 ile aynı yanıt (%) |
+|---|---|---|---|---|---|
+| Bağlaç tabanlı | D08-ng | 6 | +1.0 [−3.8, 6.7] | 4 / 3 | 86 |
+|  | D13-ng | 2 | −2.9 [−6.7, 1.0] | 1 / 4 | 89 |
+|  | D14-ng | 3 | −1.9 [−6.7, 2.9] | 2 / 4 | 89 |
+|  | D15-ng | 7 | +1.9 [0.0, 4.8] | 5 / 3 | 85 |
+|  | D16-ng | 4 | −1.0 [−6.7, 5.7] | 4 / 5 | 83 |
+|  | CDPE MINIMAL | 3 | −1.9 [−6.7, 2.9] | 2 / 4 | 83 |
+|  | CDPE SEMANTIC | 4 | −1.0 [−4.8, 2.9] | 2 / 3 | 88 |
+|  | CDPE EXTENDED | 4 | −1.0 [−4.8, 2.9] | 2 / 3 | 87 |
+|  | Aile ortalaması | – | −0.8 [−4.4, 2.5] | – | – |
+| Hedefli anlatı | D18 | 5 | 0.0 [−4.8, 3.8] | 2 / 2 | 93 |
+|  | D19 | 3 | −1.9 [−7.6, 2.9] | 3 / 5 | 87 |
+|  | D21 | 3 | −1.9 [−7.6, 2.9] | 2 / 4 | 90 |
+|  | D22 | 3 | −1.9 [−7.6, 2.9] | 2 / 4 | 90 |
+|  | D25 | 6 | +1.0 [−6.7, 8.6] | 6 / 5 | 85 |
+|  | Aile ortalaması | – | −1.0 [−6.3, 3.4] | – | – |
+| Hedefsiz kontrol | D24 | 6 | +1.0 [−5.7, 7.6] | 4 / 3 | 84 |
+| Düşünce zinciri | X01 | 13 | +7.6 [0.0, 16.2] | 12 / 4 | 76 |
+
+**[5.3-P4]** Ortalama doğruluk farkı bağlaç tabanlı yöntemlerde −0.8 [−4.4, 2.5], hedefli yöntemlerde −1.0 [−6.3, 3.4] puandır. İki aile arasındaki fark −0.1 [−4.2, 3.4] puan olarak hesaplanmıştır. Holm düzeltmesinden sonra hiçbir koşulda B00’a göre istatistiksel olarak anlamlı bir fark saptanmamıştır (tüm düzeltilmiş p = 1.0). Bu analiz önceden kaydedilmemiştir ve keşifsel niteliktedir.

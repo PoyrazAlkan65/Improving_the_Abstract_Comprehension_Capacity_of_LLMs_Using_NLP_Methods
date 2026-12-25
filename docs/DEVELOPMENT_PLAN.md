@@ -50,6 +50,7 @@ Durum: ✅ tamam · ⏳ bekliyor · 🔒 kullanıcı onayı gerekli
 0000000. **(2026-12-25) Tez taslağı v2:** `docs/tez/Tez_Taslak_v2.docx` (72 sayfa) esas belgedir; `tez_docx.py` ile yeniden üretilmez.
    - ✅ Başlık (danışman önerisi: "…İyileştirilmesinin Karşılaştırmalı Analizi"), Özet/Abstract, Giriş ve Sonuç karşılaştırmalı analiz çerçevesine uyarlandı; "cevap" → "yanıt" terim birliği; X01 eşleştirme açıklaması.
    - ⏳ Dil çalışması: `docs/tez/bolumler/` (15 bölüm dosyası + kılavuz). Kullanıcı metni kendi cümleleriyle yazacak; tamamlanan bölümler paragraf kimliğiyle Word'e aktarılacak.
+   - ✅ Güncel belge `docs/tez/akademik/Tez_Akademik.docx` (76 sayfa): içerik düzeltmeleri, "soyut konuşma" tanımı, Çizelge 5.2. ⏳ Giriş, 5.3 yorumu, 5.4 ve Sonuç kullanıcı tarafından yazılacak.
    - 🔒 Sonraki: Teşekkür, Öz Geçmiş (kullanıcı); İngilizce başlık ve AS2 ifadesi (danışman); insan etiket denetimi.
 000000. **(2026-12-22) Tez taslağı, bütün bölümler:** `docs/tez/Tez_Taslak.docx` (65 sayfa, Van YYÜ FBE şablonu).
    - ✅ Giriş (araştırma soruları AS1–AS4), Kaynak Bildirişleri (genelden özele, 7 alt bölüm), Materyal ve Yöntem (Şekil 3.1 akış, Çizelge 3.1 veri setleri, Çizelge 3.2 yöntemler), Bulgular (13 şekil), Tartışma ve Sonuç (literatürle karşılaştırma eklendi, sonuç AS1–AS4'e göre). Özet/Abstract, simgeler ve kısaltmalar, Ek 1 (B00/D22 istem örneği), Ek 2 (veri ve kod), KAYNAKLAR (58 kaynak). Betikler `docs/tez/scripts/` (`tez_metin.py`, `tez_docx.py`, `sekiller.py`). API yok, $0.

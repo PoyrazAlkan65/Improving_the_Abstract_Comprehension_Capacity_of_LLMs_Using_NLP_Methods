@@ -135,7 +135,7 @@ Kendi metninizi yazdıktan sonra bu listeyle karşılaştırın.
 **[3.7-P1]** Deneyler aşamalı olarak yürütülmüştür. Her aşamanın raporu onaylandıktan sonra bir sonraki aşamaya geçilmiştir. Karşılaştırmalarda her deney koşulu, aynı soru ve model çiftine ait temel istem koşuluyla eşleştirilmiştir. Aşamaların kapsamı aşağıda açıklanmıştır.
 
 
-**[3.7-P2]** Temel ölçümde 400 soru × 6 model × 3 istem türü kullanılmıştır. Özgün istem, adlandırılmış varlık tanıma ve sözcük türü etiketlerini içeren istem (NER) ve bu etiketlere GloVe komşu sözcüklerinin eklendiği istem (NER+W2V) ile 7 koşuda toplam 12600 yanıt elde edilmiştir.
+**[3.7-P2]** Temel ölçümde 400 soru altı modele üç istem türüyle yöneltilmiştir. Bunlar özgün istem, adlandırılmış varlık tanıma ve sözcük türü etiketlerini içeren istem (NER) ve bu etiketlere GloVe komşu sözcüklerinin eklendiği istemdir (NER+W2V). BIG-bench’te yalnızca anlatı zenginleştirilmiş, diğer üç veri setinde anlatının ve seçeneklerin zenginleştirildiği iki ayrı koşu yapılmıştır. Böylece her biri 100 soruluk 7 koşuda toplam 12600 yanıt elde edilmiştir (7 koşu × 100 soru × 6 model × 3 istem).
 
 
 **[3.7-P3]** Faz 1’de (eleme) zorluk düzeyine göre katmanlandırılmış 40 soru × 2 pilot model kullanılmıştır. Her veri setinden 2 kolay, 4 orta ve 4 zor soru seçilmiştir. Soru zorluğu, altı modelin ilgili soruda özgün istemle elde ettiği ortalama doğruluk üzerinden belirlenmiştir.
