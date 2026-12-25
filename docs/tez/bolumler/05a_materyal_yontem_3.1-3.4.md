@@ -87,54 +87,36 @@ Kendi metninizi yazdıktan sonra bu listeyle karşılaştırın.
 
 ### 3. MATERYAL VE YÖNTEM
 
-**[3-P1]**
-
-<!-- kendi cümleleriniz -->
+**[3-P1]** Deneylerde gözlem birimi, bir modelin belirli bir deney koşulunda tek bir soruya verdiği yanıt olarak tanımlanmıştır. İstemin hazırlanmasından yanıtın değerlendirilmesine kadar izlenen adımlar Şekil 3.1’de gösterilmiştir.
 
 
 ### 3.1 Veri Setleri
 
-**[3.1-P1]**
-
-<!-- kendi cümleleriniz -->
+**[3.1-P1]** Ana soru havuzu, dört veri setinin her birinden 100’er soru seçilerek oluşturulmuştur (Çizelge 3.1). Seçimin tekrarlanabilmesi için rastgele sayı üretecinin başlangıç değeri 42 olarak belirlenmiştir. Havuzdaki 400 sorunun tamamı çoktan seçmelidir. Temel istemde modelden seçtiği şıkkın harfini belirtmesi istenmiştir.
 
 
-**[3.1-P2]**
-
-<!-- kendi cümleleriniz -->
+**[3.1-P2]** MORABLES veri setindeki çeldiriciler, dersin nasıl türetildiğine göre sınıflandırılmıştır. Bu sınıflar hikâyenin bir alt olayından çıkarılan dersi (partial_story), hikâyedeki sıfatlara dayanan dersi (based_on_adjectives), ilgisiz sıfatlar eklenmiş dersi (injected_adjectives) ve benzer karakterlerin yer aldığı başka bir fablın dersini (similar_characters) kapsamaktadır. Hata çözümlemesinde modellerin yöneldiği çeldirici türleri bu sınıflar üzerinden belirlenmiştir.
 
 
-**[3.1-P3]**
-
-<!-- kendi cümleleriniz -->
+**[3.1-P3]** Bağımsız doğrulama aşamasında (Faz G3) ana havuzun dışında kalan 152 soru kullanılmıştır. Sorular aynı kaynak dosyalardan, ana havuz için uygulanan dönüştürme işlemiyle elde edilmiştir. Ana havuzdaki sorularla kaynak kimliği, sorgu anlatısı, doğru seçenek ya da örtük ders bakımından örtüşen sorular dışlanmıştır. Seçimde başlangıç değeri 2026 olarak belirlenmiş, yöntem çıktıları, soru zorluğu ve model yanıtları dikkate alınmamıştır. Görev dosyası depoda bulunmadığı için BIG-bench G3’e alınmamıştır. AnaloBench’te ise dışlama ölçütleri uygulandıktan sonra 12 uygun soru kalmıştır.
 
 
 ### 3.2 Modeller ve Erişim
 
-**[3.2-P1]**
-
-<!-- kendi cümleleriniz -->
+**[3.2-P1]** Ana veri altı BDM’den elde edilmiştir. Kullanılan modeller Claude Opus 4.5, Gemini 2.5 Pro, GPT-5.2, Grok-4.7 (BIG-bench’in ilk koşusunda Grok-3), DeepSeek-R1 ve Llama-4-Scout’tur. Deney maliyetini sınırlamak amacıyla model sayısı aşamaya göre belirlenmiştir. Faz D’de altı modelin tamamı, bağlaç deneylerinde beş model, sonraki aşamalarda ise GPT-5.2, Llama-4-Scout ve DeepSeek-R1 kullanılmıştır. Yöntemlerin ilk elemesi (Faz 1) düşük maliyetli iki pilot modelle gerçekleştirilmiştir.
 
 
-**[3.2-P2]**
-
-<!-- kendi cümleleriniz -->
+**[3.2-P2]** Tüm modellere Vercel AI Gateway üzerinden erişilmiştir. Her istekte sistem istemi kullanılmadan tek bir kullanıcı iletisi gönderilmiştir. İsteklerde sıcaklık değeri 0 olarak belirtilmiş, çıktı sınırı modele göre 2048–8192 belirteç arasında ayarlanmıştır. Bu ayarlarda da aynı istem tekrarlandığında yanıtların değişebildiği gözlenmiştir. Bu değişim gürültü tabanı olarak ayrıca ölçülmüştür (Bölüm 4.3).
 
 
 ### 3.3 Deney Altyapısı
 
-**[3.3-P1]**
-
-<!-- kendi cümleleriniz -->
+**[3.3-P1]** Sorular, istemler, yanıtlar, belirteç kullanımları ve maliyetler PostgreSQL veri tabanında saklanmıştır. Ana veriyi içeren questions ve model_responses tabloları salt okunur tutulmuş, deney kayıtları yalnızca lab_\* tablolarına yazılmıştır. Örneklem manifestlerinin değiştirilmesi veri tabanı tetikleyicileriyle engellenmiştir. Her istek için istem özeti, üretim ayarları, yöntem sürümü ve tekrar numarasından bir anahtar türetilmiştir. Bu anahtar aracılığıyla önbellekten alınan yanıtlar ile yeni çağrılardan elde edilen yanıtlar ayırt edilmiştir. Ücretli çağrılar açık onay alındıktan sonra başlatılmış ve her deney için bir bütçe sınırı uygulanmıştır. Sonuçlar salt okunur bir panelden izlenmiştir.
 
 
 ### 3.4 İstem Şablonu
 
-**[3.4-P1]**
-
-<!-- kendi cümleleriniz -->
+**[3.4-P1]** Deney koşullarının tümünde istemler aynı şablondan (v2.0) üretilmiş ve anlatı metni değiştirilmeden korunmuştur. Temel istemde (B00) veri setine ait görev talimatına, anlatıya, seçeneklere ve “Answer: \<harf>” biçimindeki yanıt talimatına yer verilmiştir. İstem değişikliğinin etkisini DDİ çıktısının etkisinden ayırabilmek için C01 koşulunda B00’a yalnızca bir rehber cümle eklenmiştir. Dxx yöntemlerinde seçeneklerin ardından “otomatik olarak çıkarılmıştır, hata içerebilir” uyarısıyla başlayan ayrı bir bilgi bloğu sunulmuştur. Faz 1’de bu blokla birlikte bir rehber cümle kullanılmış, -ng varyantlarında ise bu cümle çıkarılmıştır. Faz G’de “adım adım düşün” gibi yönlendirici ifadelerin istemde yer alması testlerle engellenmiştir. B00 ve D22 için örnek istemler EK 1’de sunulmuştur.
 
 
-**[3.4-P2]**
-
-<!-- kendi cümleleriniz -->
+**[3.4-P2]** Aranan yapının anlatıda bulunamadığı durumlarda bilgi bloğu boş bırakılmıştır. Bu durumda modele gönderilen metin B00 ile aynı olduğundan, ilgili yanıt çiftleri deney sırasında aynı isteme verilen yanıtların ne sıklıkla değiştiğini ölçmek için de kullanılmıştır.

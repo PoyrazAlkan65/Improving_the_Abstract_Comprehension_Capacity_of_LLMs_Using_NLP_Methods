@@ -86,52 +86,34 @@ Kendi metninizi yazdıktan sonra bu listeyle karşılaştırın.
 
 ### 5. TARTIŞMA VE SONUÇ
 
-**[5-P1]**
-
-<!-- kendi cümleleriniz -->
+**[5-P1]** Bu bölümde, ilk deneylerde gözlenen doğruluk farklarının sonraki ölçümlerde ne ölçüde korunduğu ve yöntem aileleri arasında nasıl değiştiği incelenmiştir. Bulgular ilgili çalışmalarla karşılaştırılmış, araştırmanın sınırlılıkları dikkate alınarak dört araştırma sorusu yanıtlanmıştır.
 
 
 ### 5.1 Bulguların Genel Değerlendirmesi
 
-**[5.1-P1]**
-
-<!-- kendi cümleleriniz -->
+**[5.1-P1]** İlişkisel soyutlama yönteminin (D22) ilk deneylerde MORABLES alt grubunda gösterdiği 10 puanlık doğruluk artışı, daha geniş bir MORABLES örnekleminde tekrarlanmamıştır. Bu örneklemde yöntem ile temel istem arasındaki fark sıfıra inmiştir. Bağımsız testteki 152 sorunun tamamı değerlendirildiğinde, üç modelden elde edilen 456 yanıt çiftinde D22 ile toplam iki ek doğru yanıt alınmıştır. Bu fark +0.4 yüzde puanına karşılık gelmektedir (%95 GA [−1.5, 2.4]).
 
 
-**[5.1-P2]**
-
-<!-- kendi cümleleriniz -->
+**[5.1-P2]** Genel amaçlı, bağlaç tabanlı ve hedefli yöntemleri kapsayan 32 karşılaştırmanın hiçbirinde Holm düzeltmesinden sonra B00’a göre istatistiksel olarak anlamlı bir doğruluk artışı saptanmamıştır. D22 için G2 ve G3 verilerinden elde edilen ortak betimsel tahmin +0.9 puandır (%95 GA [−1.0, 2.7]). Güven aralığı hem küçük bir düşüşle hem de küçük bir artışla uyumludur. Bu değerlendirme çalışmada kullanılan kural tabanlı yöntemler ve küçük ölçekli çözümleyicilerle sınırlıdır.
 
 
 ### 5.2 Yanıltıcı Kazanımlar: Seçim Etkisi, Taban–Tavan Asimetrisi ve Kazananın Laneti
 
-**[5.2-P1]**
-
-<!-- kendi cümleleriniz -->
+**[5.2-P1]** İlk ölçümlerde gözlenen artışların sonraki deneylerde neden tekrarlanmadığı incelenirken soru seçimi, başlangıç doğruluğu ve karşılaştırılan alt grup sayısı birlikte ele alınmalıdır.
 
 
-**[5.2-P2]**
-
-<!-- kendi cümleleriniz -->
+**[5.2-P2]** “Zor 35” kümesi, özgün istemle doğruluğun %20’yi aşmadığı sorulardan oluşturulmuştur. İlk ölçümde rastlantısal olarak düşük doğruluk gösteren soruların da bu kümeye girmesi mümkündür. Bu durumda yöntem aynı kalsa bile sonraki ölçümde ortalamaya dönüş nedeniyle doğruluk yükselebilir. Ana verideki özgün istem ortalaması (%6.0) ile X01 doğruluğu (%12.4) arasındaki farkın bir bölümü bu süreçle ilişkili olabilir. Faz 1’in zor soru grubunda aynı B00 istemiyle %28.1 ve %18.8 doğruluk elde edilmesi, ölçümler arasındaki değişkenliğe örnektir. G1’de ise önceki B00 ölçümü ile eşzamanlı tekrar arasındaki doğruluk farkı 0.0 puandır. Yöntemlerin önceki ölçümde gözlenen üstünlüğü eşzamanlı karşılaştırmada görülmemiştir.
 
 
-**[5.2-P3]**
-
-<!-- kendi cümleleriniz -->
+**[5.2-P3]** Başlangıç doğruluğu, gözlenebilecek değişimin yönünü ve büyüklüğünü sınırlar. Doğruluk sıfıra yaklaştıkça düşüş, %100’e yaklaştıkça artış için kalan pay azalır. Bu nedenle yanıtlardaki doğal değişkenlik, zor sorularda kazanım ve kolay sorularda kayıp izlenimi verebilir. G2’de D18 için doğruluk farkı zor sorularda +9.1, orta güçlükteki sorularda −4.2 puandır. D25 için aynı gruplardaki farklar sırasıyla +3.0 ve −6.2 puandır (Şekil 5.1).
 
 
-**[5.2-P4]**
-
-<!-- kendi cümleleriniz -->
+**[5.2-P4]** Yöntem, veri seti, zorluk düzeyi ve modele göre çok sayıda alt grup karşılaştırıldığında, en büyük farkın gözlendiği grubun seçilmesi etki büyüklüğünün olduğundan yüksek tahmin edilmesine yol açabilir. G2’de MORABLES için gözlenen 10 puanlık fark, 30 gözlemde üç ek doğru yanıta karşılık gelmektedir. Üç kat genişletilmiş bağımsız MORABLES örnekleminde ise D22 ile B00 arasındaki fark 0.0 puan olarak ölçülmüştür (%95 GA [−1.9, 2.2]).
 
 
 ### 5.3 Yöntem Ailelerinin Karşılaştırılması
 
-**[5.3-P1]**
-
-<!-- kendi cümleleriniz -->
+**[5.3-P1]** Yöntem aileleri, isteme eklenen bilginin türü ve uzunluğu ile elde edilen sonuçlar bakımından Çizelge 5.1’de karşılaştırılmıştır.
 
 
-**[5.3-P2]**
-
-<!-- kendi cümleleriniz -->
+**[5.3-P2]** Pilot modellerde doğruluk kayıpları 5 ile 14 puan arasında değişmiştir. Ana deneylerde kullanılan modellerde ise bağlaç tabanlı ve hedefli yöntemlerin doğruluk farkları −2.3 ile +2.3 puan arasında kalmış, yanıtların %84–95’i değişmemiştir. Bu farkları yorumlarken aynı istemin tekrarları arasındaki değişimi de dikkate almak gerekir. G2’de yöntemlerle B00 arasında yanıtların %12–16’sı değişirken aynı istemin tekrarında bu oran %16.3’tür. G3’te karşılık gelen oranlar yaklaşık %5 ve %3.8’dir. Hedefli yöntemlerin sonuçlarında, belirli bir hata türüne odaklanmayan D24 ve yalnızca rehber cümle ekleyen C01 karşısında da belirgin bir üstünlük gözlenmemiştir.

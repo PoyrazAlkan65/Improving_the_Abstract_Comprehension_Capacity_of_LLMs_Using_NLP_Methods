@@ -92,26 +92,50 @@ Kendi metninizi yazdıktan sonra bu listeyle karşılaştırın.
 
 ### EKLER
 
-**[EKLER-P1]**
+#### Ek 1. Temel istem (B00) ve ilişkisel soyutlama (D22) örneği
 
-<!-- kendi cümleleriniz -->
+**[EKLER-P1]** Aşağıda BIG-bench görevinden seçilen bir soru için temel istemin (B00) tam metni verilmiştir. İlişkisel soyutlama (D22) koşulunda aynı metne, seçenekler ile yanıt talimatı arasına bir ilişki bloğu eklenmiştir. Bu örnekte otomatik olarak çıkarılan ilişki anlatıyı doğru yansıtmamaktadır. Çıkarılan bilgilerin hata içerebileceği istemde de belirtilmiştir.
 
+    Abstract Narrative Understanding Test
 
-**[EKLER-P2]**
+    Below is an abstract narrative. Read it carefully and choose the option from the five multiple-choice answers that best represents the underlying meaning of the narrative.
 
-<!-- kendi cümleleriniz -->
+    Narrative:
 
+    """
 
-**[EKLER-P3]**
+    A man died in a car accident on the beltway. It was a quick death that occurred on impact. After the police cleared the scene of the accident, they found the next of kin contacts in the man's wallet and promptly called them even though they dreaded the process.
 
-<!-- kendi cümleleriniz -->
+    """
 
+    Which of the following interpretations best represents the meaning of this narrative?
 
-**[EKLER-P4]**
+    A) Live for today for tomorrow never comes
 
-<!-- kendi cümleleriniz -->
+    B) Don't shoot the messenger
 
+    C) Dead men tell no tales
 
-**[EKLER-P5]**
+    D) Bad news travels fast
 
-<!-- kendi cümleleriniz -->
+    E) Don't meet troubles half-way
+
+    Respond with only the letter of the correct option (A, B, C, D or E), in exactly this format:
+
+    Answer: <letter>
+
+**[EKLER-P2]** Aşağıda D22 ile çıkarılan ilişki bloğu verilmiştir. Bu blok yalnızca D22 isteminde, yanıt talimatından hemen önce yer almıştır.
+
+    Additional linguistic structure (automatically extracted from the narrative by NLP tools; it may contain errors):
+
+    GAIN(they, ENTITY_1)
+
+    Arguments: ENTITY_1 = next
+
+#### Ek 2. Veri, kod ve yeniden üretim
+
+**[EKLER-P3]** Çalışmada kullanılan kodlara, istemlere, model yanıtlarına ve raporlara github.com/PoyrazAlkan65/Improving_the_Abstract_Comprehension_Capacity_of_LLMs_Using_NLP_Methods adresindeki açık depodan erişilebilir.
+
+**[EKLER-P4]** Data_export klasöründe veri tabanındaki tüm tablolar Excel biçiminde, veri sözlüğüyle (README_VERI_SOZLUGU.md) birlikte sunulmuştur. Klasörde ana havuzdaki 400 soru, bağımsız doğrulamada kullanılan 152 soru ve ana verideki 12600 yanıt yer almaktadır. Deney sonuçları 4828 çağrıya ait istem özeti, yanıt, belirteç kullanımı ve maliyet bilgilerini içermektedir. İstem metinleri, zenginleştirme çıktıları, örneklem manifestleri ile yöntem ve model kayıtları da aynı klasördedir.
+
+**[EKLER-P5]** Deney raporları ve ön kayıt belgeleri docs/reports klasöründe yer almaktadır. Tezdeki şekilleri ve Word belgesini oluşturmak için kullanılan betikler docs/tez/scripts klasöründedir. Tüm testler uygulama programlama arayüzü (API) çağrısı yapılmadan çalıştırılabilir.

@@ -49,11 +49,7 @@ Kendi metninizi yazdıktan sonra bu listeyle karşılaştırın.
 
 ### ÖZET
 
-**[OZET-P1]**
-
-<!-- kendi cümleleriniz -->
+**[OZET-P1]** Bir hikâyeye uygun atasözünü seçmek, bir fabldan ders çıkarmak ve farklı anlatılar arasında benzerlik kurmak, olaylar arasındaki ilişkileri yorumlamayı gerektirir. Bu çalışmada, büyük dil modellerinin (BDM) bu görevlerdeki doğruluğunu artırmak amacıyla isteme bilgi ekleyen doğal dil işleme (DDİ) yöntemleri karşılaştırılmıştır. BIG-bench, ARN, MORABLES ve AnaloBench’ten seçilen 400 soru için altı modelden 12600 yanıt alınmıştır. İlk ölçümlerde varlık etiketleri ve sözcük vektörlerinden elde edilen bilgilerle tutarlı bir doğruluk artışı gözlenmemiştir. Ardından geliştirilen 25’ten fazla yöntem genel amaçlı, bağlaç tabanlı ve hedefli anlatı yöntemleri olarak gruplandırılmıştır. Toplam 4828 çağrıda her yöntem aynı soru ve model çiftlerinde temel istemle karşılaştırılmıştır. Yanıt değişkenliğini ölçmek için aynı istemler tekrarlanmıştır. Temel isteme göre doğruluk farkları iki pilot modelde sınanan genel amaçlı yöntemlerde −13.8 ile −5.0, bağlaç tabanlı yöntemlerde −2.3 ile +1.9, hedefli yöntemlerde −1.9 ile +2.3 yüzde puanı arasında değişmiştir. Holm düzeltmesinden sonra 32 karşılaştırmanın hiçbirinde istatistiksel olarak anlamlı bir artış saptanmamıştır. İlişkisel soyutlama yöntemi (D22), önceden kaydedilen hipotezler doğrultusunda 152 yeni soruda üç modelle sınanmıştır. Toplam 456 yanıt çiftinde 10 yanlış yanıt düzelmiş, 8 doğru yanıt bozulmuştur. Doğruluk farkı +0.4 yüzde puanıdır (%95 güven aralığı −1.5 ile +2.4). Modeller yanlış yanıt verdiklerinde çoğunlukla aynı çeldiriciyi seçmiştir. Sözcük benzerliği bu eğilimi açıklamakta yetersiz kalmıştır. İncelenen görevlerde kural tabanlı yöntemlerle çıkarılan bilgilerin isteme eklenmesinin doğruluğu tutarlı biçimde artırdığına ilişkin yeterli kanıt elde edilememiştir.
 
 
-**[OZET-P2]**
-
-<!-- kendi cümleleriniz -->
+**[OZET-P2]** Anahtar kelimeler: Büyük dil modelleri, Doğal dil işleme, İstem zenginleştirme, Ön kayıt, Soyut anlatı anlama

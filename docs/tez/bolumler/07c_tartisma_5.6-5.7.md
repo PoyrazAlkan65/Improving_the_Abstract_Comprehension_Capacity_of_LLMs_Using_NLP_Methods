@@ -70,48 +70,30 @@ Kendi metninizi yazdıktan sonra bu listeyle karşılaştırın.
 
 ### 5.6 Sınırlılıklar
 
-**[5.6-P1]**
-
-<!-- kendi cümleleriniz -->
+**[5.6-P1]** Faz G’de üç model (GPT-5.2, Llama-4-Scout, DeepSeek-R1) kullanılmıştır. Bu aşamada elde edilen sonuçların kapsamı, değerlendirmeye alınmayan Opus-4.5, Gemini-2.5-Pro ve Grok modellerine genişletilemez.
 
 
-**[5.6-P2]**
-
-<!-- kendi cümleleriniz -->
+**[5.6-P2]** DDİ yöntemlerinde spaCy’nin küçük dil modeli ve elle hazırlanan sözlükler kullanılmıştır. Bu deneylerden hareketle daha kapsamlı çözümleyicilerin nasıl sonuç vereceği kestirilemez.
 
 
-**[5.6-P3]**
-
-<!-- kendi cümleleriniz -->
+**[5.6-P3]** “Zor 35” soru kümesinin birden fazla aşamada kullanılması, bu aşamaların bağımsız tekrarlar olarak değerlendirilmesini engellemektedir. Bağımsız doğrulama aşaması G3’te ise BIG-bench’e yer verilememiş ve AnaloBench’ten yalnızca 12 uygun soru seçilebilmiştir.
 
 
-**[5.6-P4]**
-
-<!-- kendi cümleleriniz -->
+**[5.6-P4]** Yanıt anahtarındaki olası belirsizlikler ve çıkarılan ilişkilerin doğruluğu, kodlayıcı olarak kullanılan BDM’ler tarafından değerlendirilmiştir. Bu değerlendirmelerin insan denetimi tamamlanmamıştır.
 
 
-**[5.6-P5]**
-
-<!-- kendi cümleleriniz -->
+**[5.6-P5]** Model sürümleri sağlayıcı tarafında sabitlenememiştir. İsteklerde sıcaklık değeri 0 olarak belirtilmesine karşın aynı istemin tekrarlarında farklı yanıtlar alınmıştır.
 
 
-**[5.6-P6]**
-
-<!-- kendi cümleleriniz -->
+**[5.6-P6]** Araştırma İngilizce çoktan seçmeli görevlerle sınırlandırılmıştır. Açık uçlu yorum gerektiren sorular ve Türkçe anlatılar incelenmemiştir.
 
 
 ### 5.7 Sonuç ve Öneriler
 
-**[5.7-P1]**
-
-<!-- kendi cümleleriniz -->
+**[5.7-P1]** Bu tezde, anlatıdan çıkarılan bilgilerin isteme eklenmesinin BDM’lerin soyut anlatı anlama görevlerindeki doğruluğunu ne ölçüde değiştirdiği incelenmiştir. Genel amaçlı dilbilimsel zenginleştirmeyle (AS1) tutarlı bir doğruluk artışı saptanmamıştır. Pilot modellerde doğruluk 5–14 puan düşmüş, ana modellerde NER ve NER+W2V için farklar −4 ile +0.3 puan arasında değişmiştir. Bağlaç tabanlı ve hedefli anlatı yöntemlerinde de (AS2) tutarlı bir artış gözlenmemiştir. Doğruluk farkları bağlaç tabanlı yöntemlerde −2.3 ile +1.9, hedefli yöntemlerde −1.9 ile +2.3 puan arasındadır. Yöntem aileleri farklı model ve soru kümelerinde sınandığından bu aralıklara göre bir üstünlük sıralaması yapılamaz. D22’nin bağımsız testinde gözlenen +0.4 puanlık farkın güven aralığı sıfırı içermektedir (%95 GA [−1.5, 2.4]).
 
 
-**[5.7-P2]**
-
-<!-- kendi cümleleriniz -->
+**[5.7-P2]** Hata örüntülerine ilişkin incelemede (AS3) modellerin çoğunlukla aynı çeldiriciyi seçtiği görülmüştür. İncelenen sözcük benzerliği ölçüleri ve anlatı özellikleri bu eğilimi açıklamakta yetersiz kalmıştır. Bazı sorularda doğru kabul edilen seçeneğin tartışmaya açık olması, yorum farklılıklarının ayrıca incelenmesini gerektirmektedir. Gözlenen kazanımların aynı istemin tekrarlarında ortaya çıkan değişkenlikten güvenilir biçimde ayırt edilebildiğine ilişkin yeterli kanıt elde edilememiştir (AS4). Tekrarlarda yanıt değişim oranı deney koşuluna göre %3.8 ile %22.5 arasında değişmiştir. Bu oran, değişimin sıklığını gösterir. Doğruluğun artması için düzelen yanıt sayısının bozulan yanıt sayısını aşması gerekir. D22’nin bağımsız testinde bu iki sayı birbirine yakın bulunmuştur.
 
 
-**[5.7-P3]**
-
-<!-- kendi cümleleriniz -->
+**[5.7-P3]** Birden fazla yoruma açık görünen soruların öncelikle bağımsız insan değerlendiriciler tarafından incelenmesi önerilmektedir. Ek bilginin içeriği ile sunuluş biçiminin etkilerini ayırmak için ön kaydı hazırlanan deneyde temel istem (B00), nötr biçim kontrolü (F01) ve bağlama duyarlı ilişkisel soyutlama (D27) karşılaştırılabilir. Gelecek çalışmalarda aynı istemin tekrarlarından elde edilen sonuçların, doğru ve yanlış yanıtlar arasındaki geçişlerle birlikte raporlanması önerilmektedir. Bulguların farklı koşullarda ne ölçüde geçerli olduğu, öğrenilmiş anlamsal çözümleyiciler, Türkçe anlatılar ve açık uçlu sorular kullanılarak incelenebilir.

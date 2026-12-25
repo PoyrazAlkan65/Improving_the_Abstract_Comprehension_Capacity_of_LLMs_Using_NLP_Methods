@@ -66,51 +66,31 @@ Kendi metninizi yazdıktan sonra bu listeyle karşılaştırın.
 
 ### 1. GİRİŞ
 
-**[1-P1]**
-
-<!-- kendi cümleleriniz -->
+**[1-P1]** Bir anlatının örtük iletisini kavramak, olaylar arasındaki ilişkileri belirlemeyi ve bu ilişkilerin başka durumlarda da geçerli olup olmadığını değerlendirmeyi gerektirir. Örneğin kahramanları, geçtiği yer ve olay örgüsü farklı olan iki hikâyeden aynı ders çıkarılabilir. Bir hikâyeye uygun atasözünü seçerken de olayların ardındaki ortak ilke aranır. Bu tezde söz konusu beceri “soyut anlatı anlama” terimiyle ifade edilmiştir. Tez başlığında yer alan “soyut konuşma anlama” ifadesinin kapsamı, yazılı anlatıların örtük iletisini kavramayla sınırlandırılmıştır.
 
 
-**[1-P2]**
-
-<!-- kendi cümleleriniz -->
+**[1-P2]** Büyük dil modelleri (BDM) soru yanıtlama, özetleme, çeviri ve metin üretimi gibi görevlerde yüksek başarı göstermektedir (Brown vd., 2020; Bommasani vd., 2021). Bununla birlikte, bazı anlatılarda olay örgüsünü izleme ve örtük anlamı yorumlama güçlükleri bildirilmiştir (Zhu vd., 2023; Ichien vd., 2024). Model başarısının göreve ve istemin biçimine göre değişmesi (Srivastava vd., 2023; Wei vd., 2022; Sclar vd., 2024), anlatıdaki ilişkilerin istemde açıkça belirtilmesinin bu güçlükleri azaltıp azaltamayacağı sorusunu gündeme getirmektedir. Bu soruyu incelemek üzere kural tabanlı doğal dil işleme (DDİ) yöntemleri karşılaştırılmıştır. Yöntemlerle anlatıdaki varlıklar, dilbilimsel ilişkiler ve olaylar arasındaki bağlantılar belirlenerek isteme eklenmiştir. Her yöntemle elde edilen yanıtların doğruluğu, ek bilgi içermeyen temel istemle (B00) elde edilen doğrulukla karşılaştırılmıştır.
 
 
-**[1-P3]**
-
-<!-- kendi cümleleriniz -->
+**[1-P3]** Karşılaştırmada aşağıdaki dört araştırma sorusu ele alınmıştır.
 
 
-**[1-P4]**
-
-<!-- kendi cümleleriniz -->
+**[1-P4]** AS1. İstemin varlık etiketleri, WordNet’ten elde edilen bilgiler, bağımlılık ilişkileri, anlamsal roller ve söylem ilişkileriyle zenginleştirilmesi, BDM’lerin soyut anlatı anlama görevlerindeki doğruluğunu artırır mı?
 
 
-**[1-P5]**
-
-<!-- kendi cümleleriniz -->
+**[1-P5]** AS2. Bağlaç tabanlı yöntemler ile anlatının belirli yapılarını hedefleyen yöntemler (amaç–sonuç, kırılma noktası, durum geçişi, ilişkisel soyutlama) yanıt doğruluğunu artırır mı?
 
 
-**[1-P6]**
-
-<!-- kendi cümleleriniz -->
+**[1-P6]** AS3. Modellerin yanlış yanıtları sözcük benzerliği, anlatının yorumlanma biçimi ve doğru kabul edilen seçeneğe ilişkin belirsizlikle ne ölçüde açıklanabilir?
 
 
-**[1-P7]**
-
-<!-- kendi cümleleriniz -->
+**[1-P7]** AS4. Gözlenen doğruluk artışları, aynı istem tekrarlandığında yanıtlarda ortaya çıkan doğal değişimden (gürültü tabanı) ayırt edilebilir mi?
 
 
-**[1-P8]**
-
-<!-- kendi cümleleriniz -->
+**[1-P8]** İlk aşamada dört veri seti ve altı model kullanılarak temel ölçüm yapılmıştır. Elde edilen 12600 yanıt üzerinden model hataları ve doğru yanıt etiketlerindeki olası belirsizlikler incelenmiştir. Ardından üretken model kullanılmadan geliştirilen 25’ten fazla yöntem, aynı soru ve model çiftlerinde temel istemle karşılaştırılmıştır. Sonuçlar hem her yöntem için ayrı ayrı hem de genel amaçlı, bağlaç tabanlı ve hedefli anlatı yöntemleri olmak üzere üç grupta değerlendirilmiştir. Aynı istem tekrarlandığında yanıtların ne ölçüde değiştiği de belirlenmiştir. İlk deneylerde öne çıkan yöntem için hipotezler önceden kaydedilmiş ve yöntem ayrı bir soru kümesinde sınanmıştır. İstemler, yanıtlar ve maliyet kayıtları açık veri olarak sunulmuştur.
 
 
-**[1-P9]**
-
-<!-- kendi cümleleriniz -->
+**[1-P9]** Araştırmanın kapsamı İngilizce çoktan seçmeli sorularla sınırlandırılmıştır. Her soru ve yöntem için hedef modele tek bir çağrı yapılmıştır. İstemlerin zenginleştirilmesinde üretken model, bilgi getirmeyle desteklenmiş üretim (RAG), ajan veya ince ayar kullanılmamıştır. DDİ yöntemlerine doğru yanıt bilgisi verilmemiştir.
 
 
-**[1-P10]**
-
-<!-- kendi cümleleriniz -->
+**[1-P10]** Tezin ikinci bölümünde ilgili çalışmalar, üçüncü bölümünde ise veri setleri, modeller, yöntemler ve deney tasarımı ele alınmıştır. Dördüncü bölümde deneylerden elde edilen bulgular sunulmuştur. Beşinci bölümde bu bulgular araştırma soruları çerçevesinde karşılaştırılarak değerlendirilmiş ve çalışmanın sonuçları özetlenmiştir.
