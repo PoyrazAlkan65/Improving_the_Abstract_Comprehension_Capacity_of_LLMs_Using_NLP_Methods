@@ -48,11 +48,11 @@ Bu bölüme özel:
 
 ### 4.11 Bütün Değerlendirmelerin Karşılaştırılması
 
-**[4.11-P1]** Toplam 32 karşılaştırmada elde edilen doğruluk farkları Şekil 4.13’te ortak bir ölçekte gösterilmiştir. Holm düzeltmesinden sonra hiçbir yöntemde B00’a göre istatistiksel olarak anlamlı bir doğruluk artışı saptanmamıştır. Yöntem gruplarına göre sonuçlar Çizelge 4.5’te özetlenmiştir.
+**[4.11-P1]** Toplam 32 karşılaştırmada elde edilen doğruluk farkları Şekil 4.13’te ortak bir ölçekte gösterilmiştir. Holm düzeltmesinden sonra hiçbir yöntemde B00’a göre istatistiksel olarak anlamlı bir doğruluk artışı saptanmamıştır. Yöntem gruplarına göre sonuçlar Çizelge 4.6’da özetlenmiştir.
 
 > *Şekil 4.13 Bütün değerlendirmelerde B00'a göre doğruluk farkı ve %95 güven aralığı (32 değerlendirme)*
 
-> *Çizelge 4.5 Değerlendirme gruplarının özeti*
+> *Çizelge 4.6 Değerlendirme gruplarının özeti*
 
 | Grup | Değerlendirme | En iyi Δ | En kötü Δ | Anlamlı (Holm) |
 | --- | --- | --- | --- | --- |
@@ -72,7 +72,7 @@ Kendi metninizi yazdıktan sonra bu listeyle karşılaştırın.
 | 4.10-P2 | 18, 54, +5.6, 4, 1, 32, 96, 0.0, 2, 2, 4.11, 10, 7, 3, 7, 5, 300007 | – |
 | 4.10-P3 | 1.1.0, 02, 4.12, 1.0.0, %42, %69, 0.79, 0.66, 0.91, 0.69, 0.59, 0.80, 17, 7 | – |
 | 4.10-P4 | 100782, 10 | – |
-| 4.11-P1 | 32, 4.13, 4.5 | – |
+| 4.11-P1 | 32, 4.13, 4.6 | – |
 
 ## 4. Benim metnim
 
@@ -92,4 +92,4 @@ Kendi metninizi yazdıktan sonra bu listeyle karşılaştırın.
 
 ### 4.11 Bütün Değerlendirmelerin Karşılaştırılması
 
-**[4.11-P1]** Toplam 32 karşılaştırmada elde edilen doğruluk farkları Şekil 4.13’te ortak bir ölçekte gösterilmiştir. Holm düzeltmesinden sonra hiçbir yöntemde B00’a göre istatistiksel olarak anlamlı bir doğruluk artışı saptanmamıştır. Yöntem gruplarına göre sonuçlar Çizelge 4.5’te özetlenmiştir.
+**[4.11-P1]** Toplam 32 karşılaştırmada elde edilen doğruluk farkları Şekil 4.13’te ortak bir ölçekte gösterilmiştir. Holm düzeltmesinden sonra hiçbir yöntemde B00’a göre istatistiksel olarak anlamlı bir doğruluk artışı saptanmamıştır. Yöntem gruplarına göre sonuçlar Çizelge 4.6’da özetlenmiştir.

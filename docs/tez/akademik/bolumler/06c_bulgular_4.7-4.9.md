@@ -1,6 +1,6 @@
 # 4. Bulgular (4.7–4.9)
 
-8 paragraf, 482 kelime. Kaynak: `Tez_Akademik.docx`
+9 paragraf, 513 kelime. Kaynak: `Tez_Akademik.docx`
 
 ## 1. ChatGPT istemi
 
@@ -73,6 +73,22 @@ Bu bölüme özel:
 
 **[4.9-P2]** B00 ve D22 ile elde edilen 456 yanıt çiftinin 337’sinde her iki yanıt da doğru, 101’inde her iki yanıt da yanlıştır. D22 ile 10 yanlış yanıt düzelmiş, 8 doğru yanıt bozulmuştur (Şekil 4.10). D22’nin ilişki belirlediği 82 soruda (246 çift) doğruluk farkı +0.8 [−2.0, 4.1] puan, istemin B00 ile aynı kaldığı 70 soruda (210 çift) ise 0.0 [−2.9, 2.4] puandır. Duyarlılık analizlerinde 300007 numaralı soru dışlandığında fark 0.0 [−2.0, 1.8] puan, ana veriyle metin örtüşmesi bulunan 17 soru dışlandığında ise −0.2 [−2.2, 1.7] puan olarak hesaplanmıştır. G2 ve G3 verileri birlikte değerlendirildiğinde betimsel doğruluk farkı +0.9 [−1.0, 2.7] puandır.
 
+**[4.9-P3]** Model bazındaki keşifsel incelemede, D22 ile B00 arasındaki doğruluk farkının %95 güven aralığı 35 zor soruluk G1’de, 43 soruluk G2’de ve 152 soruluk G3’te üç modelin tümünde sıfırı içermiştir (Çizelge 4.5).
+
+> *Çizelge 4.5 D22’nin G1–G3 aşamalarında model bazındaki sonuçları*
+
+| Aşama | Model | Soru | Doğru yanıt (B00 → D22) | Düzelen / bozulan | Δ [%95 GA] |
+| --- | --- | --- | --- | --- | --- |
+| G1 (zor sorular) | GPT-5.2 | 35 | 1 → 1 | 1 / 1 | 0.0 [−8.6, 8.6] |
+| G1 (zor sorular) | Llama-4-Scout | 35 | 2 → 1 | 1 / 2 | −2.9 [−14.3, 5.7] |
+| G1 (zor sorular) | DeepSeek-R1 | 35 | 2 → 1 | 0 / 1 | −2.9 [−8.6, 0.0] |
+| G2 | GPT-5.2 | 43 | 30 → 29 | 1 / 2 | −2.3 [−11.6, 4.7] |
+| G2 | Llama-4-Scout | 43 | 23 → 24 | 2 / 1 | +2.3 [−4.7, 11.6] |
+| G2 | DeepSeek-R1 | 43 | 23 → 26 | 6 / 3 | +7.0 [−7.0, 20.9] |
+| G3 | GPT-5.2 | 152 | 122 → 123 | 3 / 2 | +0.7 [−2.0, 3.3] |
+| G3 | Llama-4-Scout | 152 | 105 → 106 | 5 / 4 | +0.7 [−3.3, 4.6] |
+| G3 | DeepSeek-R1 | 152 | 118 → 118 | 2 / 2 | 0.0 [−2.6, 2.6] |
+
 > *Şekil 4.10 G3: (a) alt gruplarda ve duyarlılık analizlerinde doğruluk farkı, (b) B00 → D22 yanıt geçişleri*
 
 ## 3. Korunacak sayılar ve atıflar
@@ -89,6 +105,7 @@ Kendi metninizi yazdıktan sonra bu listeyle karşılaştırın.
 | 4.8-P2 | %4.8, −1.9, +1.0, −0.8, −5.4, 4.7, 6, 7, +2.3, −2.3, 7.0, +10.0, 30, 4.3 | – |
 | 4.9-P1 | 152, 50, 90, 12, 912, 4.4 | – |
 | 4.9-P2 | 456, 337, 101, 10, 8, 4.10, 82, 246, +0.8, −2.0, 4.1, 70, 210, 0.0, −2.9, 2.4, 300007, 0.0, −2.0, 1.8, 17, −0.2, −2.2, 1.7, +0.9, −1.0, 2.7 | – |
+| 4.9-P3 | %95, 35, 43, 152, 4.5 | – |
 
 ## 4. Benim metnim
 
@@ -120,3 +137,5 @@ Kendi metninizi yazdıktan sonra bu listeyle karşılaştırın.
 
 
 **[4.9-P2]** B00 ve D22 ile elde edilen 456 yanıt çiftinin 337’sinde her iki yanıt da doğru, 101’inde her iki yanıt da yanlıştır. D22 ile 10 yanlış yanıt düzelmiş, 8 doğru yanıt bozulmuştur (Şekil 4.10). D22’nin ilişki belirlediği 82 soruda (246 çift) doğruluk farkı +0.8 [−2.0, 4.1] puan, istemin B00 ile aynı kaldığı 70 soruda (210 çift) ise 0.0 [−2.9, 2.4] puandır. Duyarlılık analizlerinde 300007 numaralı soru dışlandığında fark 0.0 [−2.0, 1.8] puan, ana veriyle metin örtüşmesi bulunan 17 soru dışlandığında ise −0.2 [−2.2, 1.7] puan olarak hesaplanmıştır. G2 ve G3 verileri birlikte değerlendirildiğinde betimsel doğruluk farkı +0.9 [−1.0, 2.7] puandır.
+
+**[4.9-P3]** Model bazındaki keşifsel incelemede, D22 ile B00 arasındaki doğruluk farkının %95 güven aralığı 35 zor soruluk G1’de, 43 soruluk G2’de ve 152 soruluk G3’te üç modelin tümünde sıfırı içermiştir (Çizelge 4.5).

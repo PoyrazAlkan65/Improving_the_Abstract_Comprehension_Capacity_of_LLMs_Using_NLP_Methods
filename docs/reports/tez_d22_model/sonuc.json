@@ -1,0 +1,128 @@
+[
+ {
+  "asama": "G1 (zor sorular)",
+  "model": "GPT-5.2",
+  "soru": 35,
+  "b00": 1,
+  "d22": 1,
+  "duzelen": 1,
+  "bozulan": 1,
+  "fark": 0.0,
+  "ga": [
+   -8.6,
+   8.6
+  ]
+ },
+ {
+  "asama": "G1 (zor sorular)",
+  "model": "Llama-4-Scout",
+  "soru": 35,
+  "b00": 2,
+  "d22": 1,
+  "duzelen": 1,
+  "bozulan": 2,
+  "fark": -2.9,
+  "ga": [
+   -14.3,
+   5.7
+  ]
+ },
+ {
+  "asama": "G1 (zor sorular)",
+  "model": "DeepSeek-R1",
+  "soru": 35,
+  "b00": 2,
+  "d22": 1,
+  "duzelen": 0,
+  "bozulan": 1,
+  "fark": -2.9,
+  "ga": [
+   -8.6,
+   0.0
+  ]
+ },
+ {
+  "asama": "G2",
+  "model": "GPT-5.2",
+  "soru": 43,
+  "b00": 30,
+  "d22": 29,
+  "duzelen": 1,
+  "bozulan": 2,
+  "fark": -2.3,
+  "ga": [
+   -11.6,
+   4.7
+  ]
+ },
+ {
+  "asama": "G2",
+  "model": "Llama-4-Scout",
+  "soru": 43,
+  "b00": 23,
+  "d22": 24,
+  "duzelen": 2,
+  "bozulan": 1,
+  "fark": 2.3,
+  "ga": [
+   -4.7,
+   11.6
+  ]
+ },
+ {
+  "asama": "G2",
+  "model": "DeepSeek-R1",
+  "soru": 43,
+  "b00": 23,
+  "d22": 26,
+  "duzelen": 6,
+  "bozulan": 3,
+  "fark": 7.0,
+  "ga": [
+   -7.0,
+   20.9
+  ]
+ },
+ {
+  "asama": "G3",
+  "model": "GPT-5.2",
+  "soru": 152,
+  "b00": 122,
+  "d22": 123,
+  "duzelen": 3,
+  "bozulan": 2,
+  "fark": 0.7,
+  "ga": [
+   -2.0,
+   3.3
+  ]
+ },
+ {
+  "asama": "G3",
+  "model": "Llama-4-Scout",
+  "soru": 152,
+  "b00": 105,
+  "d22": 106,
+  "duzelen": 5,
+  "bozulan": 4,
+  "fark": 0.7,
+  "ga": [
+   -3.3,
+   4.6
+  ]
+ },
+ {
+  "asama": "G3",
+  "model": "DeepSeek-R1",
+  "soru": 152,
+  "b00": 118,
+  "d22": 118,
+  "duzelen": 2,
+  "bozulan": 2,
+  "fark": 0.0,
+  "ga": [
+   -2.6,
+   2.6
+  ]
+ }
+]
