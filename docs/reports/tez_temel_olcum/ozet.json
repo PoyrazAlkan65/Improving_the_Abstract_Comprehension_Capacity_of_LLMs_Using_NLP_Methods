@@ -1,0 +1,325 @@
+{
+ "kosu_bazinda": [
+  {
+   "n": 600,
+   "delta": -2.6666666666666665,
+   "ga": [
+    -5.5,
+    0.0
+   ],
+   "duzelen": 24,
+   "bozulan": 40,
+   "p": 0.05994118956699923,
+   "kosu": "analobench_v1_choices_2026-12-02",
+   "istem": "ner",
+   "holm": 0.77923546437099
+  },
+  {
+   "n": 600,
+   "delta": -4.0,
+   "ga": [
+    -6.5,
+    -1.6666666666666667
+   ],
+   "duzelen": 23,
+   "bozulan": 47,
+   "p": 0.005582667351023375,
+   "kosu": "analobench_v1_choices_2026-12-02",
+   "istem": "nerw2v",
+   "holm": 0.07815734291432724
+  },
+  {
+   "n": 600,
+   "delta": 0.16666666666666666,
+   "ga": [
+    -2.5,
+    2.8333333333333335
+   ],
+   "duzelen": 29,
+   "bozulan": 28,
+   "p": 1.0,
+   "kosu": "analobench_v2_question_2026-12-02",
+   "istem": "ner",
+   "holm": 1.0
+  },
+  {
+   "n": 600,
+   "delta": -0.3333333333333333,
+   "ga": [
+    -3.5,
+    2.8333333333333335
+   ],
+   "duzelen": 38,
+   "bozulan": 40,
+   "p": 0.9099464518745243,
+   "kosu": "analobench_v2_question_2026-12-02",
+   "istem": "nerw2v",
+   "holm": 1.0
+  },
+  {
+   "n": 600,
+   "delta": -0.3333333333333333,
+   "ga": [
+    -2.3333333333333335,
+    1.6666666666666667
+   ],
+   "duzelen": 17,
+   "bozulan": 19,
+   "p": 0.8679394004284404,
+   "kosu": "arn_v1_2026-12-02",
+   "istem": "ner",
+   "holm": 1.0
+  },
+  {
+   "n": 600,
+   "delta": 0.0,
+   "ga": [
+    -2.3333333333333335,
+    2.5
+   ],
+   "duzelen": 25,
+   "bozulan": 25,
+   "p": 1.0,
+   "kosu": "arn_v1_2026-12-02",
+   "istem": "nerw2v",
+   "holm": 1.0
+  },
+  {
+   "n": 600,
+   "delta": -1.3333333333333333,
+   "ga": [
+    -3.8333333333333335,
+    1.1666666666666667
+   ],
+   "duzelen": 28,
+   "bozulan": 36,
+   "p": 0.38173279479333766,
+   "kosu": "arn_v2_choices_2026-12-02",
+   "istem": "ner",
+   "holm": 1.0
+  },
+  {
+   "n": 600,
+   "delta": -2.1666666666666665,
+   "ga": [
+    -5.166666666666667,
+    0.6666666666666666
+   ],
+   "duzelen": 31,
+   "bozulan": 44,
+   "p": 0.1654279417242567,
+   "kosu": "arn_v2_choices_2026-12-02",
+   "istem": "nerw2v",
+   "holm": 1.0
+  },
+  {
+   "n": 600,
+   "delta": -0.16666666666666666,
+   "ga": [
+    -2.6666666666666665,
+    2.5
+   ],
+   "duzelen": 31,
+   "bozulan": 32,
+   "p": 1.0,
+   "kosu": "morables_v1_choices_2026-12-02",
+   "istem": "ner",
+   "holm": 1.0
+  },
+  {
+   "n": 600,
+   "delta": -1.5,
+   "ga": [
+    -4.333333333333333,
+    1.5
+   ],
+   "duzelen": 32,
+   "bozulan": 41,
+   "p": 0.3491818381705883,
+   "kosu": "morables_v1_choices_2026-12-02",
+   "istem": "nerw2v",
+   "holm": 1.0
+  },
+  {
+   "n": 600,
+   "delta": -0.16666666666666666,
+   "ga": [
+    -2.3333333333333335,
+    2.0
+   ],
+   "duzelen": 22,
+   "bozulan": 23,
+   "p": 1.0,
+   "kosu": "morables_v2_question_2026-12-02",
+   "istem": "ner",
+   "holm": 1.0
+  },
+  {
+   "n": 600,
+   "delta": -0.3333333333333333,
+   "ga": [
+    -2.5,
+    1.8333333333333333
+   ],
+   "duzelen": 22,
+   "bozulan": 24,
+   "p": 0.8829959121223965,
+   "kosu": "morables_v2_question_2026-12-02",
+   "istem": "nerw2v",
+   "holm": 1.0
+  },
+  {
+   "n": 600,
+   "delta": 0.3333333333333333,
+   "ga": [
+    -1.0,
+    1.6666666666666667
+   ],
+   "duzelen": 12,
+   "bozulan": 10,
+   "p": 0.8318119049072266,
+   "kosu": "v1_bigbench_2026-04",
+   "istem": "ner",
+   "holm": 1.0
+  },
+  {
+   "n": 600,
+   "delta": -0.16666666666666666,
+   "ga": [
+    -1.8333333333333333,
+    1.5
+   ],
+   "duzelen": 10,
+   "bozulan": 11,
+   "p": 1.0,
+   "kosu": "v1_bigbench_2026-04",
+   "istem": "nerw2v",
+   "holm": 1.0
+  }
+ ],
+ "toplam": [
+  {
+   "n": 4200,
+   "delta": -0.5952380952380952,
+   "ga": [
+    -1.4783023366714354,
+    0.29112081513828236
+   ],
+   "duzelen": 163,
+   "bozulan": 188,
+   "p": 0.20011659410072596,
+   "kosu": "tüm koşular",
+   "istem": "ner",
+   "holm": 0.20011659410072596
+  },
+  {
+   "n": 4200,
+   "delta": -1.2142857142857142,
+   "ga": [
+    -2.234902520209225,
+    -0.1422475106685633
+   ],
+   "duzelen": 181,
+   "bozulan": 232,
+   "p": 0.013783363280131047,
+   "kosu": "tüm koşular",
+   "istem": "nerw2v",
+   "holm": 0.027566726560262093
+  }
+ ],
+ "okunamayanlar_haric": [
+  {
+   "n": 4122,
+   "delta": -0.5579815623483746,
+   "ga": [
+    -1.4485637122514117,
+    0.3194103194103194
+   ],
+   "duzelen": 152,
+   "bozulan": 175,
+   "p": 0.22369908270088357,
+   "kosu": "tüm koşular, okunamayanlar hariç",
+   "istem": "ner",
+   "holm": 0.22369908270088357
+  },
+  {
+   "n": 4120,
+   "delta": -1.2378640776699028,
+   "ga": [
+    -2.256361017762842,
+    -0.1688374336710082
+   ],
+   "duzelen": 166,
+   "bozulan": 217,
+   "p": 0.010528477504885099,
+   "kosu": "tüm koşular, okunamayanlar hariç",
+   "istem": "nerw2v",
+   "holm": 0.021056955009770197
+  }
+ ],
+ "okunamayan": {
+  "toplam": 171,
+  "api_hatasi": 4,
+  "model": {
+   "grok-3": 6,
+   "grok-4.7": 162,
+   "gpt-5.2": 3
+  }
+ },
+ "dogruluk": {
+  "gpt-5.2": {
+   "n": 700,
+   "okunamayan": 1,
+   "dogruluk": 79.85714285714286,
+   "okunanlarda": 79.97138769670958
+  },
+  "claude-opus-4.5": {
+   "n": 700,
+   "okunamayan": 0,
+   "dogruluk": 82.57142857142857,
+   "okunanlarda": 82.57142857142857
+  },
+  "gemini-2.5-pro": {
+   "n": 700,
+   "okunamayan": 0,
+   "dogruluk": 80.42857142857143,
+   "okunanlarda": 80.42857142857143
+  },
+  "llama-4-scout": {
+   "n": 700,
+   "okunamayan": 0,
+   "dogruluk": 67.0,
+   "okunanlarda": 67.0
+  },
+  "grok-3": {
+   "n": 100,
+   "okunamayan": 2,
+   "dogruluk": 88.0,
+   "okunanlarda": 89.79591836734694
+  },
+  "grok (3 / 4.7)": {
+   "n": 700,
+   "okunamayan": 60,
+   "dogruluk": 79.57142857142857,
+   "okunanlarda": 87.03125
+  },
+  "deepseek-r1": {
+   "n": 700,
+   "okunamayan": 0,
+   "dogruluk": 74.71428571428571,
+   "okunanlarda": 74.71428571428571
+  },
+  "grok-4.7": {
+   "n": 600,
+   "okunamayan": 58,
+   "dogruluk": 78.16666666666667,
+   "okunanlarda": 86.53136531365314
+  }
+ },
+ "zor_soru": {
+  "soru": 35,
+  "okunamayan_iceren": 8,
+  "esik_disi_kalan_okunanlarda": [],
+  "en_yuksek": 16.666666666666668
+ }
+}

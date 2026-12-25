@@ -1,6 +1,6 @@
 # 4. Bulgular (4.1–4.3)
 
-8 paragraf, 466 kelime. Kaynak: `Tez_Akademik.docx`
+8 paragraf, 595 kelime. Kaynak: `Tez_Akademik.docx`
 
 ## 1. ChatGPT istemi
 
@@ -68,7 +68,7 @@ Bu bölüme özel:
 
 > *Şekil 4.1 Özgün istemde model ve veri seti bazında doğruluk (%). ARN, MORABLES ve AnaloBench için iki özgün koşunun ortalaması alınmıştır; BIG-bench satırında Grok için Grok-3 kullanılmıştır*
 
-**[4.2-P2]** Altı modelin ortalama doğruluğu BIG-bench’te %89.5, ARN’de %79.9, MORABLES’ta %75.0 ve AnaloBench’te %71.1 olarak ölçülmüştür. Özgün istemle yapılan yedi koşu birlikte değerlendirildiğinde (model başına 700 yanıt) en yüksek doğruluk Opus-4.5’te (%82.6), en düşük doğruluk ise Llama-4-Scout’ta (%67.0) elde edilmiştir (Çizelge 4.2).
+**[4.2-P2]** Altı modelin ortalama doğruluğu BIG-bench’te %89.5, ARN’de %79.9, MORABLES’ta %75.0 ve AnaloBench’te %71.1 olarak ölçülmüştür. Özgün istemle yapılan yedi koşu birlikte değerlendirildiğinde (model başına 700 yanıt) en yüksek doğruluk Opus-4.5’te (%82.6), en düşük doğruluk ise Llama-4-Scout’ta (%67.0) elde edilmiştir (Çizelge 4.2). Temel ölçümde 171 yanıttan seçenek bilgisi elde edilememiş ve bu yanıtlar yanlış sayılmıştır. Bunların 162’si Grok-4.7’ye aittir. Model bu yanıtlarda seçeneklerden hiçbirinin uygun olmadığını belirtmiştir. Özgün istemde bu tür yanıtlar dışlandığında Grok satırındaki doğruluk %79.6’dan %87.0’a yükselmektedir. Bu nedenle Grok’un modeller arasındaki sırası, bu yanıtların nasıl değerlendirildiğine bağlıdır. Zor soru kümesindeki 35 sorunun tamamı, bu yanıtlar dışlandığında da %20 ölçütünü karşılamaktadır.
 
 > *Çizelge 4.2 Modellere göre üç istem türünde doğruluk (%; her hücre 7 koşu, 700 yanıt)*
 
@@ -81,7 +81,7 @@ Bu bölüme özel:
 | DeepSeek-R1 | 74.7 | 75.1 | 74.9 |
 | Llama-4-Scout | 67.0 | 65.0 | 63.0 |
 
-**[4.2-P3]** NER ve NER+W2V koşullarında özgün isteme göre doğruluk farkı koşuya göre −4.0 ile +0.3 puan arasında değişmiştir (Şekil 4.2). En büyük düşüş, AnaloBench seçeneklerinin NER+W2V ile zenginleştirildiği koşuda gözlenmiştir. Bu koşuda doğruluktaki değişim −4.0 puandır (%71.7 → %67.7). Aynı koşuda yanlış yanıtlar içinde anlatıya en benzer çeldiricinin payı %41.5’ten %46.2’ye yükselmiştir.
+**[4.2-P3]** NER ve NER+W2V koşullarında özgün isteme göre doğruluk farkı koşuya göre −4.0 ile +0.3 puan arasında değişmiştir (Şekil 4.2). En büyük düşüş, AnaloBench seçeneklerinin NER+W2V ile zenginleştirildiği koşuda gözlenmiştir. Bu koşuda doğruluktaki değişim −4.0 puandır (%71.7 → %67.7). Aynı koşuda yanlış yanıtlar içinde anlatıya en benzer çeldiricinin payı %41.5’ten %46.2’ye yükselmiştir. Yedi koşu birlikte değerlendirildiğinde fark NER için −0.6 [−1.5, 0.3], NER+W2V için −1.2 [−2.2, −0.1] puandır. Bu iki karşılaştırma arasında yapılan Holm düzeltmesinden sonra NER+W2V ile gözlenen düşüş istatistiksel olarak anlamlıdır (p = 0.028), NER için anlamlı bir fark saptanmamıştır (p = 0.20). Koşular ayrı ayrı sınandığında 14 karşılaştırmanın hiçbiri Holm düzeltmesinden sonra anlamlı değildir (en küçük düzeltilmiş p = 0.078). Bu testler önceden kaydedilmemiştir ve keşifsel niteliktedir.
 
 > *Şekil 4.2 NER ve NER+W2V istemlerinin özgün isteme göre doğruluk farkı (koşu bazında). "Soru": zenginleştirme hikâyeye, "şık": seçeneklere uygulanmıştır*
 
@@ -101,8 +101,8 @@ Kendi metninizi yazdıktan sonra bu listeyle karşılaştırın.
 | 4.1-P2 | 12600, 4.2, 3–19, 2026, 13, 4828, 32, 4.1, 20, 2026 | – |
 | 4.1-P3 | %20, 35, 152 | – |
 | 4.2-P1 | 100, 4.1 | – |
-| 4.2-P2 | %89.5, %79.9, %75.0, %71.1, 700, %82.6, %67.0, 4.2 | – |
-| 4.2-P3 | −4.0, +0.3, 4.2, −4.0, %71.7, %67.7, %41.5, %46.2 | – |
+| 4.2-P2 | %89.5, %79.9, %75.0, %71.1, 700, %82.6, %67.0, 4.2, 171, 162, %79.6, %87.0, 35, %20 | – |
+| 4.2-P3 | −4.0, +0.3, 4.2, −4.0, %71.7, %67.7, %41.5, %46.2, −0.6, −1.5, 0.3, −1.2, −2.2, −0.1, 0.028, 0.20, 14, 0.078 | – |
 | 4.3-P1 | 4.3, %6.0, %95, 4.8, 7.3, −0.2, %2.7, %8.7, %13.5, %22.5, %53.8, %48.8, 141, %16.3, 7.8, 25.2, %3.8, 1.4, 6.7 | – |
 
 ## 4. Benim metnim

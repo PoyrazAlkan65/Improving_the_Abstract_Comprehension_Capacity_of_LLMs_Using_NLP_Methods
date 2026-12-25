@@ -277,7 +277,7 @@ def fig_g0():
     ax.set_xlabel("Yanlış yanıtların en sık seçilen çeldiricide toplanma oranı")
     ax.plot([], [], "o", color=S1, label="Gözlenen")
     ax.plot([], [], "o", color=INK2, label="Şans beklentisi")
-    ax.legend(frameon=False, loc="lower left", fontsize=9)
+    ax.legend(frameon=False, loc="lower center", bbox_to_anchor=(0.5, 1.0), ncol=2, fontsize=9)
     ax.xaxis.grid(True, color=GRID, lw=0.6)
     ax.set_axisbelow(True)
     ax.tick_params(axis="y", length=0)

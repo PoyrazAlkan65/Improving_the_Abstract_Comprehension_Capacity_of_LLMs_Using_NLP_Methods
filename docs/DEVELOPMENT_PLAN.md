@@ -47,6 +47,7 @@ Durum: ✅ tamam · ⏳ bekliyor · 🔒 kullanıcı onayı gerekli
 | 41 | Teşhis deneyi: 210 yanıt + 35 yanıt anahtarı için kör insan incelemesi | ⏸ yapılmayacak (yazar kararı, 2026-12-25); tezde sınırlılık olarak yazıldı | `docs/tez/inceleme/hata_turu_inceleme.html` |
 | 42 | Doğrulama deneyi: 154 ilişki için kör insan incelemesi | ⏸ yapılmayacak (yazar kararı, 2026-12-25); tezde sınırlılık olarak yazıldı | `docs/tez/inceleme/iliski_inceleme.html` |
 | 43 | İki yapay zekâ kodlayıcısı (Claude, ChatGPT) arasındaki uyum | ✅ | `docs/tez/inceleme/kodlayici_uyumu.md` |
+| 44 | Tez: ikinci değerlendirmenin düzeltmeleri, temel ölçüm testleri | ✅ | `docs/reports/tez_temel_olcum/ozet.md`, `docs/tez/akademik/Tez_Akademik.docx` (84 s.) |
 
 ## Sıradaki adımlar
 000000. **(2026-12-20) PUM 02:**

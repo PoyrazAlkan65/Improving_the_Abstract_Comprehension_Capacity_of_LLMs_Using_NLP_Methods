@@ -61,8 +61,8 @@ Bu bölüme özel:
 | Aile | Eklenen bilgi | Modeller | Δ aralığı | Gözlem |
 | --- | --- | --- | --- | --- |
 | Genel amaçlı | Üst kavram, anlam ayrımı, bağımlılık, rol, söylem, dönüm noktası | 2 pilot | −13.8 … −5.0 | En büyük fark uzun ve yoğun bloklarda; rehber cümle kontrolünde de benzer örüntü; hiçbiri anlamlı değil |
-| Düşünce zinciri | Yapılandırılmış akıl yürütme talimatı | 6 tez | +5.2 | Yanıtların %78'i aynı yanlış |
-| Bağlaç tabanlı | Bağlaç, söylem ilişkisi, eş anlamlılar | 3–5 tez | −2.3 … +1.9 | Yanıtların %83–89'u temel istemle aynı |
+| Düşünce zinciri | Yapılandırılmış akıl yürütme talimatı | 6 tez | +5.2 | Yanıtların %78’i aynı yanlış |
+| Bağlaç tabanlı | Bağlaç, söylem ilişkisi, eş anlamlılar | 3–5 tez | −2.3 … +1.9 | Yanıtların %83–89’u temel istemle aynı |
 | Hedefli anlatı | Amaç–sonuç, kırılma, durum geçişi, ilişki, yönlendirme | 3 tez | −1.9 … +2.3 | Hedefsiz kontrolden belirgin farkı yok |
 | Doğrulama deneyi | İlişkisel soyutlama | 3 tez | +0.4 | İstemin değişmediği sorularda fark 0.0 |
 
