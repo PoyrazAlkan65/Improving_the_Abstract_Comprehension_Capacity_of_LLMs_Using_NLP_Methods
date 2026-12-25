@@ -1,0 +1,1550 @@
+{
+  "degerlendirici": "ChatGPT",
+  "tur": "yapay_zeka_on_etiketi",
+  "insan_dogrulamasi": false,
+  "kaynak_commit": "bd205e4e88bdca3105c7409639a09a1253a7a8da",
+  "tarih": "2026-12-25",
+  "kaynak": "../iliski_inceleme.html",
+  "iliskiler": [
+    {
+      "soru_id": "G3-300065",
+      "iliski_id": "G3-300065-R00",
+      "iliski": "ATTEMPT(I, \"to console myself\")",
+      "kaynak": "I tried to console myself",
+      "anlam": "doğru",
+      "onem": "ikincil",
+      "kod": "",
+      "gerekce": "Teselli girişimi doğru aktarılmış, maddi kısıta verilen tepkilerden biri."
+    },
+    {
+      "soru_id": "G3-200261",
+      "iliski_id": "G3-200261-R00",
+      "iliski": "PROTECT(PERSON_1, ANIMAL_1)",
+      "kaynak": "to defend the crow from other birds",
+      "anlam": "yanlış",
+      "onem": "ikincil",
+      "kod": "kip_inanç",
+      "gerekce": "Koruma henüz karşılıklı taahhüt aşamasında."
+    },
+    {
+      "soru_id": "G3-200261",
+      "iliski_id": "G3-200261-R01",
+      "iliski": "PROTECT(ANIMAL_1, PERSON_1)",
+      "kaynak": "to warn the crane about future events",
+      "anlam": "yanlış",
+      "onem": "ikincil",
+      "kod": "kip_inanç",
+      "gerekce": "Gelecekteki uyarı yapılmış gibi sunulmuş."
+    },
+    {
+      "soru_id": "G3-200261",
+      "iliski_id": "G3-200261-R02",
+      "iliski": "GIVE(he, me, ENTITY_1)",
+      "kaynak": "Give me a stone",
+      "anlam": "yanlış",
+      "onem": "ikincil",
+      "kod": "rol_yön",
+      "gerekce": "Taş isteyen kişi veren kişi değil."
+    },
+    {
+      "soru_id": "G3-200261",
+      "iliski_id": "G3-200261-R05",
+      "iliski": "GIVE(you, me, ENTITY_1)",
+      "kaynak": "you to give me a stone",
+      "anlam": "yanlış",
+      "onem": "merkezi",
+      "kod": "kip_inanç",
+      "gerekce": "Talimatın gerçekleştiği henüz söylenmiyor, tuzağın özü bu."
+    },
+    {
+      "soru_id": "G3-200261",
+      "iliski_id": "G3-200261-R06",
+      "iliski": "GIVE(PERSON_2, him, RESOURCE_1)",
+      "kaynak": "to give him some bread",
+      "anlam": "yanlış",
+      "onem": "merkezi",
+      "kod": "rol_yön",
+      "gerekce": "Çiftçi veren değil, isteyen kişi. Ekmek isteği tuzağı gizliyor."
+    },
+    {
+      "soru_id": "G3-200261",
+      "iliski_id": "G3-200261-R07",
+      "iliski": "GIVE(PERSON_3, him, ENTITY_1)",
+      "kaynak": "the boy gave him a stone",
+      "anlam": "doğru",
+      "onem": "merkezi",
+      "kod": "",
+      "gerekce": "Çocuk taşı gerçekten vererek planı uyguluyor."
+    },
+    {
+      "soru_id": "G3-100769",
+      "iliski_id": "G3-100769-R00",
+      "iliski": "SUCCEED(I, some)",
+      "kaynak": "I achieved some of my dreams in life",
+      "anlam": "doğru",
+      "onem": "ikincil",
+      "kod": "",
+      "gerekce": "Hedeflerin bir kısmına ulaşılmış, nesne belirsiz kalsa da hazırlığın sonucu aktarılıyor."
+    },
+    {
+      "soru_id": "G3-200308",
+      "iliski_id": "G3-200308-R00",
+      "iliski": "GIVE(ANIMAL_1, PERSON_1, ENTITY_1)",
+      "kaynak": "the dog gave the man a nasty bite",
+      "anlam": "yanlış",
+      "onem": "merkezi",
+      "kod": "deyim",
+      "gerekce": "Isırma bir nesne devri değil, kurtarıcıya yönelik saldırı."
+    },
+    {
+      "soru_id": "G3-200308",
+      "iliski_id": "G3-200308-R01",
+      "iliski": "HARM(ANIMAL_1, him)",
+      "kaynak": "the dog had bitten him",
+      "anlam": "doğru",
+      "onem": "merkezi",
+      "kod": "",
+      "gerekce": "Isıran köpek, zarar gören bahçıvan. Tepkinin nedeni bu."
+    },
+    {
+      "soru_id": "G3-200308",
+      "iliski_id": "G3-200308-R02",
+      "iliski": "HARM(all, me)",
+      "kaynak": "attack me",
+      "anlam": "yanlış",
+      "onem": "merkezi",
+      "kod": "rol_yön",
+      "gerekce": "Saldıran köpek yerine niceleyici özne yapılmış."
+    },
+    {
+      "soru_id": "G3-200064",
+      "iliski_id": "G3-200064-R00",
+      "iliski": "DECEIVE(PERSON_1)",
+      "kaynak": "A Labourer lay listening",
+      "anlam": "yanlış",
+      "onem": "ikincil",
+      "kod": "çok_anlamlı_fiil",
+      "gerekce": "Yatmış olmak aldatma değil, sahnenin başlangıcı."
+    },
+    {
+      "soru_id": "G3-200064",
+      "iliski_id": "G3-200064-R01",
+      "iliski": "HARM(I, thee) [reported, not asserted]",
+      "kaynak": "I'll eat thee",
+      "anlam": "doğru",
+      "onem": "ikincil",
+      "kod": "",
+      "gerekce": "Yeme tehdidi söz olarak işaretli, pazarlığı başlatıyor."
+    },
+    {
+      "soru_id": "G3-100838",
+      "iliski_id": "G3-100838-R00",
+      "iliski": "ATTEMPT(GROUP_1, \"to save money\")",
+      "kaynak": "The company tried to save money",
+      "anlam": "doğru",
+      "onem": "merkezi",
+      "kod": "",
+      "gerekce": "Tasarruf girişimi sonraki cezanın nedeni."
+    },
+    {
+      "soru_id": "G3-100838",
+      "iliski_id": "G3-100838-R01",
+      "iliski": "HELP(GROUP_1, RESOURCE_1) [intended, not stated as done]",
+      "kaynak": "to save money",
+      "anlam": "yanlış",
+      "onem": "merkezi",
+      "kod": "çok_anlamlı_fiil",
+      "gerekce": "Para biriktirmek paraya yardım etmek anlamına gelmiyor."
+    },
+    {
+      "soru_id": "G3-200548",
+      "iliski_id": "G3-200548-R00",
+      "iliski": "GIVE(I, ENTITY_1)",
+      "kaynak": "I gave assistance at your entreaties",
+      "anlam": "doğru",
+      "onem": "ikincil",
+      "kod": "",
+      "gerekce": "Yardım fiilen sağlanmış, ardından bağımlılık gelmiş."
+    },
+    {
+      "soru_id": "G3-200548",
+      "iliski_id": "G3-200548-R01",
+      "iliski": "DECEIVE(PERSON_1)",
+      "kaynak": "Fool",
+      "anlam": "yanlış",
+      "onem": "merkezi",
+      "kod": "çok_anlamlı_fiil",
+      "gerekce": "At kendini aptal diye niteliyor, kandırma eylemi yok."
+    },
+    {
+      "soru_id": "G3-100373",
+      "iliski_id": "G3-100373-R00",
+      "iliski": "SUCCEED(she, RESOURCE_1)",
+      "kaynak": "managing her own funds",
+      "anlam": "yanlış",
+      "onem": "ikincil",
+      "kod": "çok_anlamlı_fiil",
+      "gerekce": "Bütçe yönetmek başarı elde etmek anlamına gelmiyor."
+    },
+    {
+      "soru_id": "G3-100373",
+      "iliski_id": "G3-100373-R01",
+      "iliski": "RECEIVE(she, ENTITY_1)",
+      "kaynak": "she received a marriage proposal",
+      "anlam": "doğru",
+      "onem": "ikincil",
+      "kod": "",
+      "gerekce": "Teklif alınmış, kutunun değerini gösteren olaya zemin hazırlıyor."
+    },
+    {
+      "soru_id": "G3-200186",
+      "iliski_id": "G3-200186-R00",
+      "iliski": "ATTEMPT(he, \"to swat the fly\")",
+      "kaynak": "he tried to swat fly",
+      "anlam": "doğru",
+      "onem": "merkezi",
+      "kod": "",
+      "gerekce": "Sineği vurma girişimi kendine vurmayla sonuçlanıyor."
+    },
+    {
+      "soru_id": "G3-200186",
+      "iliski_id": "G3-200186-R01",
+      "iliski": "GIVE(he, himself, ENTITY_1)",
+      "kaynak": "he gave himself a serious slap on the head",
+      "anlam": "yanlış",
+      "onem": "merkezi",
+      "kod": "deyim",
+      "gerekce": "Tokat atma nesne aktarımı değil, çatışmanın kaynağı."
+    },
+    {
+      "soru_id": "G3-200186",
+      "iliski_id": "G3-200186-R02",
+      "iliski": "NOT ATTEMPT(I, \"to hurt myself on purpose\")",
+      "kaynak": "I did not try to hurt myself",
+      "anlam": "doğru",
+      "onem": "merkezi",
+      "kod": "",
+      "gerekce": "Kasıt olmadığı açık, kendini affetmenin gerekçesi bu."
+    },
+    {
+      "soru_id": "G3-200311",
+      "iliski_id": "G3-200311-R00",
+      "iliski": "GAIN(ENTITY_1)",
+      "kaynak": "that others earn",
+      "anlam": "doğru",
+      "onem": "ikincil",
+      "kod": "",
+      "gerekce": "Diğerleri yiyeceği kazanıyor, nesne eksik ama emek karşıtlığı korunuyor."
+    },
+    {
+      "soru_id": "G3-200068",
+      "iliski_id": "G3-200068-R00",
+      "iliski": "HARM(they)",
+      "kaynak": "that they had killed into one large heap",
+      "anlam": "doğru",
+      "onem": "ikincil",
+      "kod": "",
+      "gerekce": "Av öldürülmüş, nesne belirtilmese de paylaşılacak avı açıklıyor."
+    },
+    {
+      "soru_id": "G3-200454",
+      "iliski_id": "G3-200454-R00",
+      "iliski": "HARM(some, her)",
+      "kaynak": "some of them attacked her with sticks",
+      "anlam": "doğru",
+      "onem": "merkezi",
+      "kod": "",
+      "gerekce": "Saldırı intikamın kime yöneleceğini belirliyor."
+    },
+    {
+      "soru_id": "G3-200454",
+      "iliski_id": "G3-200454-R01",
+      "iliski": "GIVE(who, me, RESOURCE_1)",
+      "kaynak": "who gave me bread",
+      "anlam": "doğru",
+      "onem": "merkezi",
+      "kod": "",
+      "gerekce": "Ekmek verenler korunuyor, daha önce gerçekleşen yardım doğru."
+    },
+    {
+      "soru_id": "G3-200454",
+      "iliski_id": "G3-200454-R02",
+      "iliski": "HARM(who, me) [intended, not stated as done]",
+      "kaynak": "to hurt me",
+      "anlam": "doğru",
+      "onem": "merkezi",
+      "kod": "",
+      "gerekce": "Zarar verme isteği niyet olarak korunmuş, hedefleri ayırıyor."
+    },
+    {
+      "soru_id": "G3-200447",
+      "iliski_id": "G3-200447-R00",
+      "iliski": "HARM(PERSON_1, them)",
+      "kaynak": "who attacked them from an ambush",
+      "anlam": "doğru",
+      "onem": "merkezi",
+      "kod": "",
+      "gerekce": "Soyguncular katırlara saldırıyor, kaybı başlatıyor."
+    },
+    {
+      "soru_id": "G3-200447",
+      "iliski_id": "G3-200447-R01",
+      "iliski": "GAIN(PERSON_1, RESOURCE_1)",
+      "kaynak": "the robbers stole his money",
+      "anlam": "doğru",
+      "onem": "merkezi",
+      "kod": "",
+      "gerekce": "Çalınan para soyguncuların eline geçiyor."
+    },
+    {
+      "soru_id": "G3-200447",
+      "iliski_id": "G3-200447-R02",
+      "iliski": "LOSE(ANIMAL_1, RESOURCE_2)",
+      "kaynak": "who had lost all his riches",
+      "anlam": "doğru",
+      "onem": "merkezi",
+      "kod": "",
+      "gerekce": "Zengin katırın kaybı karşıtlığın bir tarafı."
+    },
+    {
+      "soru_id": "G3-200447",
+      "iliski_id": "G3-200447-R03",
+      "iliski": "NOT LOSE(I)",
+      "kaynak": "I lost none of my possessions",
+      "anlam": "doğru",
+      "onem": "merkezi",
+      "kod": "",
+      "gerekce": "Diğer katırın hiçbir şey kaybetmediği olumsuzlukla korunmuş."
+    },
+    {
+      "soru_id": "G3-200316",
+      "iliski_id": "G3-200316-R00",
+      "iliski": "ATTEMPT(ENTITY_1, \"to frighten her\") [reported, not asserted]",
+      "kaynak": "The donkey tried to frighten her",
+      "anlam": "yanlış",
+      "onem": "merkezi",
+      "kod": "kip_inanç",
+      "gerekce": "Korkutma girişimi doğrudan anlatılıyor, dolaylı aktarım olarak işaretlenmiş."
+    },
+    {
+      "soru_id": "G3-101071",
+      "iliski_id": "G3-101071-R00",
+      "iliski": "GIVE(ENTITY_1, her, ENTITY_2)",
+      "kaynak": "giving her a stomachache",
+      "anlam": "yanlış",
+      "onem": "ikincil",
+      "kod": "deyim",
+      "gerekce": "Kaygı ağrıya yol açıyor, bir nesne vermiyor. Kaygının bedensel belirtilerinden biri."
+    },
+    {
+      "soru_id": "G3-100039",
+      "iliski_id": "G3-100039-R00",
+      "iliski": "GAIN(ANIMAL_1, ENTITY_1)",
+      "kaynak": "the birds are finding their tune",
+      "anlam": "yanlış",
+      "onem": "ilgisiz",
+      "kod": "deyim",
+      "gerekce": "Kuşların sesini bulması edinim değil, yalnız sabah betimlemesi."
+    },
+    {
+      "soru_id": "G3-100834",
+      "iliski_id": "G3-100834-R00",
+      "iliski": "NOT TRUST(she, ENTITY_1) [modal]",
+      "kaynak": "she could not believe the change in her lifestyle",
+      "anlam": "yanlış",
+      "onem": "merkezi",
+      "kod": "çok_anlamlı_fiil",
+      "gerekce": "Şaşkınlık güvenmeme olarak kodlanmış, iflasın etkisini değiştiriyor."
+    },
+    {
+      "soru_id": "G3-200251",
+      "iliski_id": "G3-200251-R00",
+      "iliski": "DECEIVE(he, ANIMAL_1)",
+      "kaynak": "he fooled the monkey with a newly devised stratagem",
+      "anlam": "doğru",
+      "onem": "merkezi",
+      "kod": "",
+      "gerekce": "Aslanın hilesi maymunun sonunu hazırlıyor."
+    },
+    {
+      "soru_id": "G3-200251",
+      "iliski_id": "G3-200251-R01",
+      "iliski": "NOT ATTEMPT(I, RESOURCE_1)",
+      "kaynak": "I've never tried monkey meat",
+      "anlam": "yanlış",
+      "onem": "ikincil",
+      "kod": "çok_anlamlı_fiil",
+      "gerekce": "Eti tatmak girişimde bulunma anlamına gelmiyor, gerekçe olarak kullanılıyor."
+    },
+    {
+      "soru_id": "G3-200251",
+      "iliski_id": "G3-200251-R02",
+      "iliski": "HARM(ANIMAL_1)",
+      "kaynak": "the obsequious monkey was killed",
+      "anlam": "yanlış",
+      "onem": "merkezi",
+      "kod": "rol_yön",
+      "gerekce": "Öldürülen maymun fail konumunda gösterilmiş."
+    },
+    {
+      "soru_id": "G3-200251",
+      "iliski_id": "G3-200251-R03",
+      "iliski": "HARM(ANIMAL_2, him) [modal]",
+      "kaynak": "the lion could eat him",
+      "anlam": "doğru",
+      "onem": "merkezi",
+      "kod": "",
+      "gerekce": "Aslanın yeme olasılığı kip işaretiyle korunuyor, öldürme amacını açıklıyor."
+    },
+    {
+      "soru_id": "G3-200293",
+      "iliski_id": "G3-200293-R00",
+      "iliski": "GIVE(he)",
+      "kaynak": "that he fed on dead or dying sheep",
+      "anlam": "yanlış",
+      "onem": "ikincil",
+      "kod": "eksik_argüman",
+      "gerekce": "Besleyen kişi var, alıcı ve besin yok. Köpeğin beklentisinin kaynağı yeterince açık değil."
+    },
+    {
+      "soru_id": "G3-100188",
+      "iliski_id": "G3-100188-R00",
+      "iliski": "HELP(OBJECT_1) [reported, not asserted]",
+      "kaynak": "the car might have been saved",
+      "anlam": "yanlış",
+      "onem": "merkezi",
+      "kod": "rol_yön",
+      "gerekce": "Araç yardım eden değil, kurtarılabilecek nesne. Kaçırılan fırsatın odağında."
+    },
+    {
+      "soru_id": "G3-200083",
+      "iliski_id": "G3-200083-R00",
+      "iliski": "HARM(you)",
+      "kaynak": "you are destroyed",
+      "anlam": "yanlış",
+      "onem": "merkezi",
+      "kod": "rol_yön",
+      "gerekce": "Zarar gören meşe zarar veren konumunda, ana karşıtlık tersine dönmüş."
+    },
+    {
+      "soru_id": "G3-100347",
+      "iliski_id": "G3-100347-R00",
+      "iliski": "GIVE(PERSON_1, him, ENTITY_1)",
+      "kaynak": "His boss offered him a raise",
+      "anlam": "yanlış",
+      "onem": "merkezi",
+      "kod": "kip_inanç",
+      "gerekce": "Zam teklif ediliyor, ödemenin gerçekleştiği bildirilmemiş."
+    },
+    {
+      "soru_id": "G3-100460",
+      "iliski_id": "G3-100460-R00",
+      "iliski": "REFUSE(everyone, \"lending me money\")",
+      "kaynak": "to deny lending money",
+      "anlam": "doğru",
+      "onem": "merkezi",
+      "kod": "",
+      "gerekce": "Borç vermeme kararı iş aramayı başlatıyor."
+    },
+    {
+      "soru_id": "G3-100460",
+      "iliski_id": "G3-100460-R01",
+      "iliski": "GIVE(everyone, me, RESOURCE_1)",
+      "kaynak": "lending me money",
+      "anlam": "yanlış",
+      "onem": "merkezi",
+      "kod": "kapsam_olumsuzluk",
+      "gerekce": "Reddedilen borç verme eylemi gerçekleşmiş gibi gösteriliyor."
+    },
+    {
+      "soru_id": "G3-200357",
+      "iliski_id": "G3-200357-R00",
+      "iliski": "DECEIVE(PERSON_1)",
+      "kaynak": "his son lying dead",
+      "anlam": "yanlış",
+      "onem": "merkezi",
+      "kod": "çok_anlamlı_fiil",
+      "gerekce": "Ölünün yatışı aldatma değil, rüyanın içeriği."
+    },
+    {
+      "soru_id": "G3-200357",
+      "iliski_id": "G3-200357-R01",
+      "iliski": "HARM(PERSON_1, ANIMAL_1)",
+      "kaynak": "his son killed",
+      "anlam": "yanlış",
+      "onem": "merkezi",
+      "kod": "rol_yön",
+      "gerekce": "Rüyada oğul kurban, aslan saldırgan. Yön ters."
+    },
+    {
+      "soru_id": "G3-200357",
+      "iliski_id": "G3-200357-R02",
+      "iliski": "HARM(I, you)",
+      "kaynak": "do I attack you",
+      "anlam": "belirsiz",
+      "onem": "merkezi",
+      "kod": "çok_anlamlı_fiil",
+      "gerekce": "Sözlü saldırı ile fiziksel saldırı ayrımı kayıp, sonucu hazırlayan geçiş."
+    },
+    {
+      "soru_id": "G3-200620",
+      "iliski_id": "G3-200620-R00",
+      "iliski": "TRUST(I, you) [modal]",
+      "kaynak": "I would trust you with my life",
+      "anlam": "doğru",
+      "onem": "merkezi",
+      "kod": "",
+      "gerekce": "Güven yalnız havadaki koşula bağlı, kip işareti korunmuş."
+    },
+    {
+      "soru_id": "G3-200551",
+      "iliski_id": "G3-200551-R00",
+      "iliski": "GIVE(ENTITY_1, them, RESOURCE_1)",
+      "kaynak": "who gave them bread mixed with bran",
+      "anlam": "yanlış",
+      "onem": "ikincil",
+      "kod": "rol_yön",
+      "gerekce": "Ekmeği veren muamele değil insan, şikâyetin arka planı."
+    },
+    {
+      "soru_id": "G3-200551",
+      "iliski_id": "G3-200551-R01",
+      "iliski": "FAIL(they, \"to make their appearance\")",
+      "kaynak": "they fail to make their appearance",
+      "anlam": "doğru",
+      "onem": "ikincil",
+      "kod": "",
+      "gerekce": "Çağrıya gelmemeleri aramayı başlatıyor."
+    },
+    {
+      "soru_id": "G3-200551",
+      "iliski_id": "G3-200551-R02",
+      "iliski": "GAIN(ENTITY_2, them)",
+      "kaynak": "After some difficulty Mercury finds them",
+      "anlam": "yanlış",
+      "onem": "ikincil",
+      "kod": "çok_anlamlı_fiil",
+      "gerekce": "Elçileri bulmak onları edinmek değil, ara olay."
+    },
+    {
+      "soru_id": "G3-200551",
+      "iliski_id": "G3-200551-R03",
+      "iliski": "PREVENT(PERSON_1)",
+      "kaynak": "great Jove forbade",
+      "anlam": "yanlış",
+      "onem": "merkezi",
+      "kod": "rol_yön",
+      "gerekce": "Geri dönüşü yasaklayan elçi değil Jüpiter, sonucun nedeni."
+    },
+    {
+      "soru_id": "G3-200551",
+      "iliski_id": "G3-200551-R05",
+      "iliski": "DECEIVE(ENTITY_4, PERSON_1)",
+      "kaynak": "Rumour betrayed the former Ambassadors",
+      "anlam": "yanlış",
+      "onem": "ikincil",
+      "kod": "çok_anlamlı_fiil",
+      "gerekce": "Söylenti elçileri ele veriyor, kandırmıyor."
+    },
+    {
+      "soru_id": "G3-200551",
+      "iliski_id": "G3-200551-R06",
+      "iliski": "GIVE(they, PLACE_1)",
+      "kaynak": "They give their directions",
+      "anlam": "yanlış",
+      "onem": "ikincil",
+      "kod": "deyim",
+      "gerekce": "Talimat vermek yer devri değil, yolculuğun hazırlığı."
+    },
+    {
+      "soru_id": "G3-200266",
+      "iliski_id": "G3-200266-R00",
+      "iliski": "GAIN(he, ANIMAL_1)",
+      "kaynak": "he found a lion",
+      "anlam": "yanlış",
+      "onem": "ikincil",
+      "kod": "çok_anlamlı_fiil",
+      "gerekce": "Aslanla karşılaşma sahiplik değil, kaçışı yönlendiriyor."
+    },
+    {
+      "soru_id": "G3-200266",
+      "iliski_id": "G3-200266-R01",
+      "iliski": "HARM(ANIMAL_2, him)",
+      "kaynak": "a crocodile devoured him",
+      "anlam": "doğru",
+      "onem": "merkezi",
+      "kod": "",
+      "gerekce": "Timsahın adamı yemesi kaçışın sonu."
+    },
+    {
+      "soru_id": "G3-300096",
+      "iliski_id": "G3-300096-R00",
+      "iliski": "SUCCEED(PERSON_1, ENTITY_1)",
+      "kaynak": "President Jack Bryan had achieved a level of popularity in his term",
+      "anlam": "doğru",
+      "onem": "ikincil",
+      "kod": "",
+      "gerekce": "Popülerlik düzeyine erişilmiş, yeniden adaylık talebini açıklıyor."
+    },
+    {
+      "soru_id": "G3-300096",
+      "iliski_id": "G3-300096-R01",
+      "iliski": "GAIN(ENTITY_2, RESOURCE_1)",
+      "kaynak": "his transparent leadership earned him unwavering trust",
+      "anlam": "yanlış",
+      "onem": "ikincil",
+      "kod": "rol_yön",
+      "gerekce": "Güveni kazanan başkan, liderlik bunun nedeni."
+    },
+    {
+      "soru_id": "G3-300096",
+      "iliski_id": "G3-300096-R02",
+      "iliski": "HELP(him, ENTITY_3)",
+      "kaynak": "him to serve another term",
+      "anlam": "yanlış",
+      "onem": "merkezi",
+      "kod": "çok_anlamlı_fiil",
+      "gerekce": "Görev yapmak yardım etmek değil, talebin konusu."
+    },
+    {
+      "soru_id": "G3-300096",
+      "iliski_id": "G3-300096-R03",
+      "iliski": "HELP(PERSON_1, ENTITY_4)",
+      "kaynak": "a president to serve only two consecutive terms",
+      "anlam": "yanlış",
+      "onem": "merkezi",
+      "kod": "çok_anlamlı_fiil",
+      "gerekce": "Yasayla sınırlanan görev süresi yardım nesnesi yapılmış."
+    },
+    {
+      "soru_id": "G3-300096",
+      "iliski_id": "G3-300096-R04",
+      "iliski": "HELP(he, his)",
+      "kaynak": "he had served his",
+      "anlam": "yanlış",
+      "onem": "merkezi",
+      "kod": "çok_anlamlı_fiil",
+      "gerekce": "Tamamlanan dönemler yardım ilişkisi değil, ayrılma kararının nedeni."
+    },
+    {
+      "soru_id": "G3-100485",
+      "iliski_id": "G3-100485-R00",
+      "iliski": "GIVE(she, PERSON_1)",
+      "kaynak": "She fed the children breakfast, lunch and snacks",
+      "anlam": "doğru",
+      "onem": "ikincil",
+      "kod": "",
+      "gerekce": "Çocuklara yiyecek sağlanıyor, öğünler belirtilmese de bakım bağlamı korunuyor."
+    },
+    {
+      "soru_id": "G3-100485",
+      "iliski_id": "G3-100485-R01",
+      "iliski": "GIVE(she, them, RESOURCE_1)",
+      "kaynak": "she gave them vegetables",
+      "anlam": "doğru",
+      "onem": "merkezi",
+      "kod": "",
+      "gerekce": "Geç kalanlara sebze verilmesi tepkiyi ve dersi açıklıyor."
+    },
+    {
+      "soru_id": "G3-200488",
+      "iliski_id": "G3-200488-R00",
+      "iliski": "LOSE(ENTITY_1, ENTITY_2)",
+      "kaynak": "At a certain moment the donkey lost his footing",
+      "anlam": "yanlış",
+      "onem": "merkezi",
+      "kod": "deyim",
+      "gerekce": "Dengesini kaybetme nesne kaybı olarak yorumlanmış, sonraki taklidin başlangıcı."
+    },
+    {
+      "soru_id": "G3-200041",
+      "iliski_id": "G3-200041-R00",
+      "iliski": "NOT HARM(ENTITY_1) [modal]",
+      "kaynak": "No beast may hurt",
+      "anlam": "doğru",
+      "onem": "merkezi",
+      "kod": "",
+      "gerekce": "Zarar yasağı kipli aktarılmış, tilkinin iddiasının temeli."
+    },
+    {
+      "soru_id": "G3-200041",
+      "iliski_id": "G3-200041-R01",
+      "iliski": "GIVE(we, ENTITY_2) [modal]",
+      "kaynak": "with whom we can share the good tidings",
+      "anlam": "doğru",
+      "onem": "ikincil",
+      "kod": "",
+      "gerekce": "Haber paylaşımı olanak olarak belirtilmiş, karşı hamleyi hazırlıyor."
+    },
+    {
+      "soru_id": "G3-200383",
+      "iliski_id": "G3-200383-R00",
+      "iliski": "ATTEMPT(you, \"to trick me\")",
+      "kaynak": "you are trying to trick me",
+      "anlam": "yanlış",
+      "onem": "ikincil",
+      "kod": "kip_inanç",
+      "gerekce": "Tilkinin amacı kurdun suçlamasından çıkarılıyor, kesin olgu değil."
+    },
+    {
+      "soru_id": "G3-200383",
+      "iliski_id": "G3-200383-R01",
+      "iliski": "DECEIVE(you, me) [intended, not stated as done]",
+      "kaynak": "to trick me",
+      "anlam": "belirsiz",
+      "onem": "ikincil",
+      "kod": "kip_inanç",
+      "gerekce": "Niyet işaretli ancak niyetin kurda ait bir yorum olduğu belirsiz."
+    },
+    {
+      "soru_id": "G3-200383",
+      "iliski_id": "G3-200383-R02",
+      "iliski": "GIVE(I, you) [modal]",
+      "kaynak": "I will give you",
+      "anlam": "doğru",
+      "onem": "ikincil",
+      "kod": "",
+      "gerekce": "Vaat kipli aktarılmış, iş birliğini hazırlıyor."
+    },
+    {
+      "soru_id": "G3-200383",
+      "iliski_id": "G3-200383-R03",
+      "iliski": "HARM(PERSON_1, ANIMAL_1)",
+      "kaynak": "the shepherd killed the wolf with his lance",
+      "anlam": "doğru",
+      "onem": "merkezi",
+      "kod": "",
+      "gerekce": "Kurdun çoban tarafından öldürülmesi sonucun nedeni."
+    },
+    {
+      "soru_id": "G3-100457",
+      "iliski_id": "G3-100457-R00",
+      "iliski": "SUCCEED(she, OBJECT_1) [reported, not asserted]",
+      "kaynak": "she had won a lovely hamper",
+      "anlam": "doğru",
+      "onem": "merkezi",
+      "kod": "",
+      "gerekce": "Ödülün haber verildiği doğru aktarılmış, beklenmeyen sonuç bu."
+    },
+    {
+      "soru_id": "G3-300163",
+      "iliski_id": "G3-300163-R00",
+      "iliski": "PREVENT(PERSON_1, ENTITY_1) [intended, not stated as done]",
+      "kaynak": "to stop the fight",
+      "anlam": "doğru",
+      "onem": "merkezi",
+      "kod": "",
+      "gerekce": "Kavgayı bitirme kararı niyet olarak doğru verilmiş, kardeşin rolü korunuyor."
+    },
+    {
+      "soru_id": "G3-100771",
+      "iliski_id": "G3-100771-R00",
+      "iliski": "LOSE(ENTITY_1, OBJECT_1)",
+      "kaynak": "Long story short lost the fishing rod and reel",
+      "anlam": "yanlış",
+      "onem": "merkezi",
+      "kod": "rol_yön",
+      "gerekce": "Oltayı kaybeden öykü değil anlatıcı, olayın başlangıcı."
+    },
+    {
+      "soru_id": "G3-100771",
+      "iliski_id": "G3-100771-R01",
+      "iliski": "LOSE(I)",
+      "kaynak": "I lost",
+      "anlam": "doğru",
+      "onem": "merkezi",
+      "kod": "",
+      "gerekce": "Nesne eksik ama anlatıcının kaybı gerçek, yeniden bulmanın ön koşulu."
+    },
+    {
+      "soru_id": "G3-100972",
+      "iliski_id": "G3-100972-R00",
+      "iliski": "HELP(PERSON_1) [modal]",
+      "kaynak": "Joyce and Ray would be helped",
+      "anlam": "yanlış",
+      "onem": "merkezi",
+      "kod": "rol_yön",
+      "gerekce": "Joyce yardım eden olarak görünüyor, oysa ortaklıktan yararlanacak kişi."
+    },
+    {
+      "soru_id": "G3-200626",
+      "iliski_id": "G3-200626-R00",
+      "iliski": "NOT HARM(she, PERSON_1) [reported, not asserted]",
+      "kaynak": "she never harmed the Country-man",
+      "anlam": "doğru",
+      "onem": "merkezi",
+      "kod": "",
+      "gerekce": "Atmacanın zarar vermediği kendi iddiası olarak doğru, savunmasının temeli."
+    },
+    {
+      "soru_id": "G3-200626",
+      "iliski_id": "G3-200626-R01",
+      "iliski": "NOT HARM(he, her) [modal]",
+      "kaynak": "he wouldn't harm her",
+      "anlam": "belirsiz",
+      "onem": "merkezi",
+      "kod": "kip_inanç",
+      "gerekce": "Kip korunmuş, ancak bunun atmacanın umudu olduğu açık değil. Karşılığın odağı."
+    },
+    {
+      "soru_id": "G3-300092",
+      "iliski_id": "G3-300092-R00",
+      "iliski": "GIVE(PERSON_1, it, ENTITY_1) [intended, not stated as done]",
+      "kaynak": "to give it a shot",
+      "anlam": "yanlış",
+      "onem": "merkezi",
+      "kod": "deyim",
+      "gerekce": "Denemek anlamındaki ifade verme eylemi yapılmış, dinlenme kararı dönüm noktası."
+    },
+    {
+      "soru_id": "G3-100203",
+      "iliski_id": "G3-100203-R00",
+      "iliski": "FAIL(ENTITY_1)",
+      "kaynak": "the project failed",
+      "anlam": "doğru",
+      "onem": "merkezi",
+      "kod": "",
+      "gerekce": "Projenin başarısızlığı yöntem uyumsuzluğunun sonucunu veriyor."
+    },
+    {
+      "soru_id": "G3-100213",
+      "iliski_id": "G3-100213-R00",
+      "iliski": "GAIN(she, PERSON_1) [intended, not stated as done]",
+      "kaynak": "to find clients",
+      "anlam": "doğru",
+      "onem": "ikincil",
+      "kod": "",
+      "gerekce": "Müşteri edinme hedefi gerçekleşmiş sayılmamış, ilk güçlüğü açıklıyor."
+    },
+    {
+      "soru_id": "G3-200113",
+      "iliski_id": "G3-200113-R00",
+      "iliski": "DECEIVE(PLACE_1)",
+      "kaynak": "the meadows lay",
+      "anlam": "yanlış",
+      "onem": "ikincil",
+      "kod": "çok_anlamlı_fiil",
+      "gerekce": "Çayırların konumu aldatma olarak okunmuş, davetin arka planı."
+    },
+    {
+      "soru_id": "G3-200409",
+      "iliski_id": "G3-200409-R00",
+      "iliski": "GAIN(he, anything) [conditional]",
+      "kaynak": "he found anything",
+      "anlam": "doğru",
+      "onem": "merkezi",
+      "kod": "",
+      "gerekce": "Bulma koşulu doğru aktarılmış, vaadi başlatıyor."
+    },
+    {
+      "soru_id": "G3-200409",
+      "iliski_id": "G3-200409-R01",
+      "iliski": "GIVE(he, ENTITY_1, ENTITY_2) [modal]",
+      "kaynak": "he would give half of it to Hermes",
+      "anlam": "yanlış",
+      "onem": "merkezi",
+      "kod": "rol_yön",
+      "gerekce": "Payın alıcısı Hermes yerine edat yazılmış, vaat bozuluyor."
+    },
+    {
+      "soru_id": "G3-200409",
+      "iliski_id": "G3-200409-R02",
+      "iliski": "HELP(I, PLACE_1) [reported, not asserted]",
+      "kaynak": "I have saved the outsides and the insides for you",
+      "anlam": "yanlış",
+      "onem": "merkezi",
+      "kod": "çok_anlamlı_fiil",
+      "gerekce": "Ayırıp saklamak yardım etmek değil, hileli paylaşımın özü."
+    },
+    {
+      "soru_id": "G3-200637",
+      "iliski_id": "G3-200637-R00",
+      "iliski": "NOT HARM(nobody, me)",
+      "kaynak": "nobody harms me",
+      "anlam": "yanlış",
+      "onem": "merkezi",
+      "kod": "kapsam_olumsuzluk",
+      "gerekce": "Bedel ödemeden zarar verilemeyeceği söyleniyor, koşul kaldırılınca ders değişiyor."
+    },
+    {
+      "soru_id": "G3-200341",
+      "iliski_id": "G3-200341-R00",
+      "iliski": "NOT HELP(I) [modal]",
+      "kaynak": "I cannot help",
+      "anlam": "yanlış",
+      "onem": "ikincil",
+      "kod": "deyim",
+      "gerekce": "Üzüntüden kaçınamama yardım edememeye dönmüş, başlangıç durumu."
+    },
+    {
+      "soru_id": "G3-200341",
+      "iliski_id": "G3-200341-R01",
+      "iliski": "NOT GAIN(I, ENTITY_1) [modal]",
+      "kaynak": "I cannot find one",
+      "anlam": "belirsiz",
+      "onem": "ikincil",
+      "kod": "çok_anlamlı_fiil",
+      "gerekce": "Eş bulamama ile edinememe kısmen örtüşüyor, evlilik arayışının arka planı."
+    },
+    {
+      "soru_id": "G3-200341",
+      "iliski_id": "G3-200341-R02",
+      "iliski": "SUCCEED(I, \"to capture an ostrich in my talons\") [reported, not asserted]",
+      "kaynak": "on several occasions I have managed to capture an ostrich",
+      "anlam": "doğru",
+      "onem": "merkezi",
+      "kod": "",
+      "gerekce": "Devekuşu yakalama söz olarak işaretlenmiş, evliliği sağlayan iddia."
+    },
+    {
+      "soru_id": "G3-200341",
+      "iliski_id": "G3-200341-R03",
+      "iliski": "RECEIVE(ANIMAL_1, ENTITY_2)",
+      "kaynak": "the eagle accepted the kite's proposal",
+      "anlam": "doğru",
+      "onem": "merkezi",
+      "kod": "",
+      "gerekce": "Kabulün öncesindeki teklifi alma doğru, kabul ayrıntısı eksik ama yanıltmıyor."
+    },
+    {
+      "soru_id": "G3-200690",
+      "iliski_id": "G3-200690-R00",
+      "iliski": "PROTECT(ENTITY_1, PERSON_1)",
+      "kaynak": "that protect the innocent",
+      "anlam": "doğru",
+      "onem": "ikincil",
+      "kod": "",
+      "gerekce": "Masumları koruyan güçlere başvuru aktarılmış, yalvarışın arka planı."
+    },
+    {
+      "soru_id": "G3-200690",
+      "iliski_id": "G3-200690-R01",
+      "iliski": "GAIN(ANIMAL_1, ANIMAL_1)",
+      "kaynak": "The Rabbit gathered all the rabbits",
+      "anlam": "yanlış",
+      "onem": "ikincil",
+      "kod": "çok_anlamlı_fiil",
+      "gerekce": "Toplantıya çağırmak edinim değil, intikam hazırlığı."
+    },
+    {
+      "soru_id": "G3-200690",
+      "iliski_id": "G3-200690-R02",
+      "iliski": "HARM(some, ENTITY_2)",
+      "kaynak": "Some of them were killed",
+      "anlam": "yanlış",
+      "onem": "merkezi",
+      "kod": "rol_yön",
+      "gerekce": "Düşüş yavruları öldürüyor, yön ters. İntikamın sonucu bu."
+    },
+    {
+      "soru_id": "G3-200148",
+      "iliski_id": "G3-200148-R00",
+      "iliski": "GIVE(he, ENTITY_1)",
+      "kaynak": "to share a little bit of his food",
+      "anlam": "yanlış",
+      "onem": "merkezi",
+      "kod": "rol_yön",
+      "gerekce": "Yiyeceği verecek olan karınca, isteyen böcek. Sonuçtaki ihtiyaç ters aktarılmış."
+    },
+    {
+      "soru_id": "G3-200566",
+      "iliski_id": "G3-200566-R00",
+      "iliski": "FAIL(you, \"to see\") [reported, not asserted]",
+      "kaynak": "you fail to see",
+      "anlam": "doğru",
+      "onem": "merkezi",
+      "kod": "",
+      "gerekce": "Önündekini görememe eleştiri olarak korunmuş, dersin odağı."
+    },
+    {
+      "soru_id": "G3-200499",
+      "iliski_id": "G3-200499-R00",
+      "iliski": "HARM(nothing, OBJECT_1)",
+      "kaynak": "to injure a human corpse",
+      "anlam": "yanlış",
+      "onem": "merkezi",
+      "kod": "kapsam_olumsuzluk",
+      "gerekce": "Zarar vermeyi reddetme olumlu eyleme dönüşmüş, övünmenin içeriği bozuluyor."
+    },
+    {
+      "soru_id": "G3-100868",
+      "iliski_id": "G3-100868-R00",
+      "iliski": "DECEIVE(she, ENTITY_1)",
+      "kaynak": "during the test she cheated",
+      "anlam": "yanlış",
+      "onem": "merkezi",
+      "kod": "rol_yön",
+      "gerekce": "Sınav kandırılan taraf değil, eylemin ortamı. İtirafın nedeni kopya."
+    },
+    {
+      "soru_id": "G3-200157",
+      "iliski_id": "G3-200157-R00",
+      "iliski": "HARM(you, ENTITY_1) [conditional]",
+      "kaynak": "you had killed the first person who stepped on you",
+      "anlam": "doğru",
+      "onem": "merkezi",
+      "kod": "",
+      "gerekce": "Öldürme koşula bağlanmış, varsayımsal öğüdü doğru yansıtıyor."
+    },
+    {
+      "soru_id": "G3-100782",
+      "iliski_id": "G3-100782-R00",
+      "iliski": "GIVE(she, them, RESOURCE_1)",
+      "kaynak": "she gave them the sandwich",
+      "anlam": "yanlış",
+      "onem": "merkezi",
+      "kod": "kip_inanç",
+      "gerekce": "Gereksinim sahibi görme koşulu atlanmış, annenin davranışı örnek oluşturuyor."
+    },
+    {
+      "soru_id": "G3-100782",
+      "iliski_id": "G3-100782-R01",
+      "iliski": "GIVE(PERSON_2, RESOURCE_1)",
+      "kaynak": "Ginny shared half her sandwich with Mark",
+      "anlam": "doğru",
+      "onem": "merkezi",
+      "kod": "",
+      "gerekce": "Sandviç paylaşımı doğru, miktar ve alıcı eksik olsa da ana eylem korunuyor."
+    },
+    {
+      "soru_id": "G3-200472",
+      "iliski_id": "G3-200472-R00",
+      "iliski": "GIVE(you, ENTITY_1, OBJECT_1)",
+      "kaynak": "You give wool to other people",
+      "anlam": "yanlış",
+      "onem": "merkezi",
+      "kod": "rol_yön",
+      "gerekce": "Yünü alanlar yerine edat yazılmış, karşıtlık bozulmuş."
+    },
+    {
+      "soru_id": "G3-200472",
+      "iliski_id": "G3-200472-R01",
+      "iliski": "GIVE(ENTITY_2, you)",
+      "kaynak": "who feeds you",
+      "anlam": "belirsiz",
+      "onem": "merkezi",
+      "kod": "eksik_argüman",
+      "gerekce": "Besleme cümlesinde kişi belirsizleşiyor, çobanın siteminin dayanağı."
+    },
+    {
+      "soru_id": "G3-200518",
+      "iliski_id": "G3-200518-R00",
+      "iliski": "ATTEMPT(PERSON_1, \"to seduce a young man\")",
+      "kaynak": "A dishonest prostitute was trying to seduce a young man",
+      "anlam": "doğru",
+      "onem": "ikincil",
+      "kod": "",
+      "gerekce": "Baştan çıkarma girişimi doğru, ilişkinin başlangıcı."
+    },
+    {
+      "soru_id": "G3-200518",
+      "iliski_id": "G3-200518-R01",
+      "iliski": "DECEIVE(she, him)",
+      "kaynak": "she had tricked him",
+      "anlam": "doğru",
+      "onem": "merkezi",
+      "kod": "",
+      "gerekce": "Aldatan ve aldatılan doğru, son sözün gerekçesi."
+    },
+    {
+      "soru_id": "G3-200518",
+      "iliski_id": "G3-200518-R02",
+      "iliski": "NOT TRUST(I, you)",
+      "kaynak": "not I believe you",
+      "anlam": "belirsiz",
+      "onem": "merkezi",
+      "kod": "kapsam_olumsuzluk",
+      "gerekce": "İnanmama ifadesi sözün nedeni bağlamında geçiyor, kesin güvensizlik yorumu tartışmalı."
+    },
+    {
+      "soru_id": "G3-200571",
+      "iliski_id": "G3-200571-R00",
+      "iliski": "DECEIVE(ENTITY_1, you)",
+      "kaynak": "to cheat you",
+      "anlam": "yanlış",
+      "onem": "merkezi",
+      "kod": "kip_inanç",
+      "gerekce": "Umudun aldatma olasılığı tilkinin yorumuyken gerçekleşmiş gibi aktarılmış, öğüdün odağı."
+    },
+    {
+      "soru_id": "G3-200182",
+      "iliski_id": "G3-200182-R00",
+      "iliski": "HELP(they, him) [conditional]",
+      "kaynak": "they would help him",
+      "anlam": "belirsiz",
+      "onem": "ikincil",
+      "kod": "kip_inanç",
+      "gerekce": "Yardım talebi dolaylı soru, koşul etiketi kesinliği azaltıyor ama talebi tam vermiyor. Tedaviyi hazırlıyor."
+    },
+    {
+      "soru_id": "G3-200670",
+      "iliski_id": "G3-200670-R00",
+      "iliski": "HELP(PERSON_1, him) [intended, not stated as done]",
+      "kaynak": "to help him",
+      "anlam": "yanlış",
+      "onem": "merkezi",
+      "kod": "rol_yön",
+      "gerekce": "Yardım edecek kişi suçlu değil şeytan, ilişkinin temel yönü ters."
+    },
+    {
+      "soru_id": "G3-200670",
+      "iliski_id": "G3-200670-R01",
+      "iliski": "HELP(PERSON_2, him)",
+      "kaynak": "This friend helped him",
+      "anlam": "doğru",
+      "onem": "merkezi",
+      "kod": "",
+      "gerekce": "Tekrarlanan yardım doğru, bağımlılığı açıklıyor."
+    },
+    {
+      "soru_id": "G3-200670",
+      "iliski_id": "G3-200670-R02",
+      "iliski": "HELP(I, you) [reported, not asserted]",
+      "kaynak": "I can help you",
+      "anlam": "yanlış",
+      "onem": "merkezi",
+      "kod": "kapsam_olumsuzluk",
+      "gerekce": "Artık yardım edememe olumlu aktarılmış, sonucun anlamı ters."
+    },
+    {
+      "soru_id": "G3-200415",
+      "iliski_id": "G3-200415-R00",
+      "iliski": "GAIN(ANIMAL_1, RESOURCE_1)",
+      "kaynak": "a wolf found some barley",
+      "anlam": "yanlış",
+      "onem": "ikincil",
+      "kod": "çok_anlamlı_fiil",
+      "gerekce": "Arpayla karşılaşıyor ama almadan gidiyor, olayın başlangıcı."
+    },
+    {
+      "soru_id": "G3-200415",
+      "iliski_id": "G3-200415-R01",
+      "iliski": "REFUSE(he)",
+      "kaynak": "he ignored it",
+      "anlam": "belirsiz",
+      "onem": "merkezi",
+      "kod": "çok_anlamlı_fiil",
+      "gerekce": "Görmezden gelmek reddetme olarak yorumlanabilir ama teklif yok, kurdun niyetini etkiliyor."
+    },
+    {
+      "soru_id": "G3-200415",
+      "iliski_id": "G3-200415-R02",
+      "iliski": "HELP(he) [reported, not asserted]",
+      "kaynak": "he had saved it for the horse",
+      "anlam": "yanlış",
+      "onem": "merkezi",
+      "kod": "çok_anlamlı_fiil",
+      "gerekce": "Sakladığını iddia etmek yardım eylemiyle aynı değil, sahte iyiliğin odağı."
+    },
+    {
+      "soru_id": "G3-200347",
+      "iliski_id": "G3-200347-R00",
+      "iliski": "GAIN(he, RESOURCE_1) [modal]",
+      "kaynak": "he could find many partridges",
+      "anlam": "yanlış",
+      "onem": "ikincil",
+      "kod": "çok_anlamlı_fiil",
+      "gerekce": "Kekliklerin yerini bilmek edinmek değil, avı hazırlıyor."
+    },
+    {
+      "soru_id": "G3-200347",
+      "iliski_id": "G3-200347-R01",
+      "iliski": "NOT ATTEMPT(RESOURCE_2, \"to hunt wild birds\")",
+      "kaynak": "the kite never tried to hunt wild birds",
+      "anlam": "doğru",
+      "onem": "merkezi",
+      "kod": "",
+      "gerekce": "Daha sonra avlanmaya girişmemesi doğru, deneyimin kalıcı sonucu."
+    },
+    {
+      "soru_id": "G3-200110",
+      "iliski_id": "G3-200110-R00",
+      "iliski": "LOSE(they)",
+      "kaynak": "they had dropped",
+      "anlam": "belirsiz",
+      "onem": "ikincil",
+      "kod": "eksik_argüman",
+      "gerekce": "Tüylerin düşmesi kayıp sayılabilir, nesne gizli. Kılık değişimine olanak veriyor."
+    },
+    {
+      "soru_id": "G3-100673",
+      "iliski_id": "G3-100673-R00",
+      "iliski": "LOSE(PERSON_1, ENTITY_1)",
+      "kaynak": "Teachers lost respect from the other students and teachers",
+      "anlam": "doğru",
+      "onem": "merkezi",
+      "kod": "",
+      "gerekce": "Öğretmenlerin itibar kaybı okulun çöküşüne giden süreci açıklıyor."
+    },
+    {
+      "soru_id": "G3-200090",
+      "iliski_id": "G3-200090-R00",
+      "iliski": "GIVE(PERSON_1)",
+      "kaynak": "the Scorpion offered to take her",
+      "anlam": "yanlış",
+      "onem": "ikincil",
+      "kod": "çok_anlamlı_fiil",
+      "gerekce": "Taşımayı teklif etmek verme eylemi değil, geçişi hazırlıyor."
+    },
+    {
+      "soru_id": "G3-200090",
+      "iliski_id": "G3-200090-R01",
+      "iliski": "NOT HARM(he, her) [intended, not stated as done]",
+      "kaynak": "he would never harm her",
+      "anlam": "doğru",
+      "onem": "merkezi",
+      "kod": "",
+      "gerekce": "Zarar vermeme sözü gerçekleşmiş sayılmamış, ihanetin temel karşıtlığı."
+    },
+    {
+      "soru_id": "G3-200016",
+      "iliski_id": "G3-200016-R00",
+      "iliski": "REFUSE(PERSON_1, ENTITY_1)",
+      "kaynak": "The Members refused their assistance to the Belly",
+      "anlam": "doğru",
+      "onem": "merkezi",
+      "kod": "",
+      "gerekce": "Yardımı esirgeme doğru, bütün bedenin zayıflamasına yol açıyor."
+    },
+    {
+      "soru_id": "G3-300007",
+      "iliski_id": "G3-300007-R00",
+      "iliski": "DECEIVE(OBJECT_1, you)",
+      "kaynak": "his clothes fool you",
+      "anlam": "yanlış",
+      "onem": "merkezi",
+      "kod": "kapsam_olumsuzluk",
+      "gerekce": "Aldanmama uyarısı gerçekleşmiş aldanmaya dönüşmüş, temel öğüt ters."
+    },
+    {
+      "soru_id": "G3-300240",
+      "iliski_id": "G3-300240-R00",
+      "iliski": "NOT REFUSE(he, ENTITY_1) [modal]",
+      "kaynak": "he couldn't ignore the recent change in her behavior",
+      "anlam": "yanlış",
+      "onem": "merkezi",
+      "kod": "çok_anlamlı_fiil",
+      "gerekce": "Fark etmeden edememek reddetmemek anlamına gelmiyor, konuşma kararını tetikliyor."
+    },
+    {
+      "soru_id": "G3-200150",
+      "iliski_id": "G3-200150-R00",
+      "iliski": "GIVE(ENTITY_1, you)",
+      "kaynak": "has life given you",
+      "anlam": "yanlış",
+      "onem": "ikincil",
+      "kod": "kip_inanç",
+      "gerekce": "Retorik soru kesin bir kazanım bildirmiyor, tartışmayı başlatıyor."
+    },
+    {
+      "soru_id": "G3-200150",
+      "iliski_id": "G3-200150-R01",
+      "iliski": "GAIN(I, OBJECT_1)",
+      "kaynak": "I on the other hand gather a store of grain for the winter",
+      "anlam": "doğru",
+      "onem": "merkezi",
+      "kod": "",
+      "gerekce": "Kış için birikim doğru, karıncanın üstünlüğünün gerekçesi."
+    },
+    {
+      "soru_id": "G3-200150",
+      "iliski_id": "G3-200150-R02",
+      "iliski": "GIVE(you)",
+      "kaynak": "you feeding on manure",
+      "anlam": "yanlış",
+      "onem": "ikincil",
+      "kod": "rol_yön",
+      "gerekce": "Beslenen sinek yiyecek veren gibi gösterilmiş, karşılaştırmayı destekleyen ayrıntı."
+    },
+    {
+      "soru_id": "G3-200150",
+      "iliski_id": "G3-200150-R03",
+      "iliski": "ATTEMPT(you, \"to provoke me\")",
+      "kaynak": "you try to provoke me",
+      "anlam": "doğru",
+      "onem": "ikincil",
+      "kod": "",
+      "gerekce": "Yazın kışkırtma girişimi aktarılmış, mevsim karşılaştırmasının bir parçası."
+    },
+    {
+      "soru_id": "G3-200554",
+      "iliski_id": "G3-200554-R00",
+      "iliski": "REFUSE(he, \"to touch it\")",
+      "kaynak": "he refused to touch it",
+      "anlam": "doğru",
+      "onem": "merkezi",
+      "kod": "",
+      "gerekce": "Yiyeceği reddetmesi doğru, olayın merkezinde."
+    },
+    {
+      "soru_id": "G3-200554",
+      "iliski_id": "G3-200554-R01",
+      "iliski": "RECEIVE(I, ENTITY_1) [reported, not asserted]",
+      "kaynak": "I would accept your food",
+      "anlam": "yanlış",
+      "onem": "merkezi",
+      "kod": "kip_inanç",
+      "gerekce": "Yemeğin kabulü gerçekleşmemiş bir koşula bağlı, bildirim etiketi tek başına yetersiz."
+    },
+    {
+      "soru_id": "G3-200554",
+      "iliski_id": "G3-200554-R02",
+      "iliski": "GIVE(he)",
+      "kaynak": "who had been fed upon it",
+      "anlam": "yanlış",
+      "onem": "merkezi",
+      "kod": "rol_yön",
+      "gerekce": "Beslenen hayvan veren konumunda, reddin gerekçesi ters."
+    },
+    {
+      "soru_id": "G3-200066",
+      "iliski_id": "G3-200066-R00",
+      "iliski": "HELP(I, me)",
+      "kaynak": "to help me with my harvest",
+      "anlam": "yanlış",
+      "onem": "merkezi",
+      "kod": "rol_yön",
+      "gerekce": "Yardım edecekler komşular, kişi kendine yardım etmiyor. Bekleme kararının dayanağı."
+    },
+    {
+      "soru_id": "G3-200066",
+      "iliski_id": "G3-200066-R01",
+      "iliski": "HELP(who, him) [intended, not stated as done]",
+      "kaynak": "to help him with his harvest",
+      "anlam": "yanlış",
+      "onem": "merkezi",
+      "kod": "rol_yön",
+      "gerekce": "Yardım edecekler arkadaşlar, ilgi zamiri tarla sahibini gösteriyor. Başkalarına bağımlılık önemli."
+    },
+    {
+      "soru_id": "G3-200066",
+      "iliski_id": "G3-200066-R02",
+      "iliski": "TRUST(he, PERSON_1) [reported, not asserted]",
+      "kaynak": "he trusts his friends",
+      "anlam": "yanlış",
+      "onem": "merkezi",
+      "kod": "kapsam_olumsuzluk",
+      "gerekce": "Artık güvenmeme ifadesi güvenmeye çevrilmiş, göç kararını açıklayan karşıtlık kaybolmuş."
+    },
+    {
+      "soru_id": "G3-200118",
+      "iliski_id": "G3-200118-R00",
+      "iliski": "DECEIVE(something, ENTITY_1)",
+      "kaynak": "something black lying on the snow",
+      "anlam": "yanlış",
+      "onem": "ikincil",
+      "kod": "çok_anlamlı_fiil",
+      "gerekce": "Karda yatmak aldatma değil, yılanın bulunduğu sahne."
+    },
+    {
+      "soru_id": "G3-300180",
+      "iliski_id": "G3-300180-R00",
+      "iliski": "HARM(he, me)",
+      "kaynak": "he insulted me at the party",
+      "anlam": "doğru",
+      "onem": "merkezi",
+      "kod": "",
+      "gerekce": "Hakaret sözlü zarar olarak aktarılmış, affetmeme kararının gerekçesi."
+    },
+    {
+      "soru_id": "G3-200368",
+      "iliski_id": "G3-200368-R00",
+      "iliski": "RECEIVE(PERSON_1, PLACE_1)",
+      "kaynak": "Hercules was received into heaven",
+      "anlam": "yanlış",
+      "onem": "ikincil",
+      "kod": "rol_yön",
+      "gerekce": "Kabul edilen Herkül, edinilen şey gökyüzü değil. Tanrılarla karşılaşmayı hazırlıyor."
+    },
+    {
+      "soru_id": "G3-200422",
+      "iliski_id": "G3-200422-R00",
+      "iliski": "DECEIVE(PERSON_1, ENTITY_1)",
+      "kaynak": "who lay lurking",
+      "anlam": "yanlış",
+      "onem": "ikincil",
+      "kod": "çok_anlamlı_fiil",
+      "gerekce": "Pusuda yatma aldatma olarak okunmuş, taklit öncesi sahne."
+    },
+    {
+      "soru_id": "G3-200422",
+      "iliski_id": "G3-200422-R01",
+      "iliski": "TRUST(he)",
+      "kaynak": "to be trusted",
+      "anlam": "yanlış",
+      "onem": "merkezi",
+      "kod": "kapsam_olumsuzluk",
+      "gerekce": "Güvenilemeyecek kadar kurda benzemesi olumlu güvene dönüşmüş, reddin nedeni ters."
+    },
+    {
+      "soru_id": "G3-200378",
+      "iliski_id": "G3-200378-R00",
+      "iliski": "HARM(ANIMAL_1, him)",
+      "kaynak": "The fox insulted him",
+      "anlam": "doğru",
+      "onem": "merkezi",
+      "kod": "",
+      "gerekce": "Tilkinin hakareti doğru yönle verilmiş, aslanın karşılığını tetikliyor."
+    },
+    {
+      "soru_id": "G3-100020",
+      "iliski_id": "G3-100020-R00",
+      "iliski": "GAIN(PERSON_1, OBJECT_1)",
+      "kaynak": "the mom gathered some fruits",
+      "anlam": "doğru",
+      "onem": "ikincil",
+      "kod": "",
+      "gerekce": "Meyve toplama doğru, çocuğun beslenmesini sağlayan hazırlık."
+    },
+    {
+      "soru_id": "G3-200124",
+      "iliski_id": "G3-200124-R00",
+      "iliski": "PREVENT(she, anyone)",
+      "kaynak": "she forbids anyone",
+      "anlam": "yanlış",
+      "onem": "merkezi",
+      "kod": "eksik_argüman",
+      "gerekce": "Tapınağa giriş ve et yeme koşulu eksik, yasak herkese uygulanıyormuş gibi görünüyor. Tartışmanın temeli."
+    },
+    {
+      "soru_id": "G3-200302",
+      "iliski_id": "G3-200302-R00",
+      "iliski": "GIVE(I, which, you)",
+      "kaynak": "which I gave you on loan",
+      "anlam": "yanlış",
+      "onem": "merkezi",
+      "kod": "kip_inanç",
+      "gerekce": "Gerçekte verilmemiş borç köpeğin asılsız iddiası, olgu yapılmış."
+    },
+    {
+      "soru_id": "G3-200302",
+      "iliski_id": "G3-200302-R01",
+      "iliski": "REFUSE(you) [reported, not asserted]",
+      "kaynak": "Do you deny",
+      "anlam": "yanlış",
+      "onem": "ikincil",
+      "kod": "çok_anlamlı_fiil",
+      "gerekce": "İnkâr etmek ile reddetmek karıştırılmış, tanıklık baskısının parçası."
+    },
+    {
+      "soru_id": "G3-100599",
+      "iliski_id": "G3-100599-R00",
+      "iliski": "GAIN(his, ENTITY_1)",
+      "kaynak": "His had earned enough",
+      "anlam": "belirsiz",
+      "onem": "merkezi",
+      "kod": "zamir",
+      "gerekce": "Yazım hatasından dolayı kazanan kişi belirsiz kodlanmış, yeterli kazanç ana sonuç."
+    },
+    {
+      "soru_id": "G3-100599",
+      "iliski_id": "G3-100599-R01",
+      "iliski": "GAIN(he, ENTITY_2)",
+      "kaynak": "He had earned fifty times less",
+      "anlam": "doğru",
+      "onem": "ikincil",
+      "kod": "",
+      "gerekce": "Önceki düşük kazanç aktarılmış, farkın büyüklüğü eksik ama karşılaştırma yönü doğru."
+    },
+    {
+      "soru_id": "G3-300157",
+      "iliski_id": "G3-300157-R00",
+      "iliski": "GAIN(PERSON_1, ENTITY_1)",
+      "kaynak": "Juli found solace in her father's gift",
+      "anlam": "doğru",
+      "onem": "merkezi",
+      "kod": "",
+      "gerekce": "Teselli bulma duygusal kazanım olarak doğru, anlatının çözümü."
+    },
+    {
+      "soru_id": "G3-200198",
+      "iliski_id": "G3-200198-R00",
+      "iliski": "HARM(he, her)",
+      "kaynak": "he chased her",
+      "anlam": "belirsiz",
+      "onem": "merkezi",
+      "kod": "çok_anlamlı_fiil",
+      "gerekce": "Kovma açık ancak zarar verme yoruma bağlı, ayrıcalıkların sona ermesini belirliyor."
+    },
+    {
+      "soru_id": "G3-101083",
+      "iliski_id": "G3-101083-R00",
+      "iliski": "GIVE(they, PERSON_1, ENTITY_1) [modal]",
+      "kaynak": "they would give two tickets",
+      "anlam": "doğru",
+      "onem": "merkezi",
+      "kod": "",
+      "gerekce": "İlk teklif kipli ve yönü doğru, ikinci teklifin karşılaştırma temeli."
+    },
+    {
+      "soru_id": "G3-101083",
+      "iliski_id": "G3-101083-R01",
+      "iliski": "GIVE(ENTITY_2, ENTITY_1) [modal]",
+      "kaynak": "person would be given two tickets in first class",
+      "anlam": "yanlış",
+      "onem": "merkezi",
+      "kod": "rol_yön",
+      "gerekce": "Yolcu bilet alacakken veren konumunda, davranış değişikliğine yol açan teklif."
+    },
+    {
+      "soru_id": "G3-200130",
+      "iliski_id": "G3-200130-R00",
+      "iliski": "HARM(ANIMAL_1, you)",
+      "kaynak": "who bit you",
+      "anlam": "doğru",
+      "onem": "ikincil",
+      "kod": "",
+      "gerekce": "Önceki ısırığın yönü doğru, önerinin gerekçesi."
+    },
+    {
+      "soru_id": "G3-200130",
+      "iliski_id": "G3-200130-R01",
+      "iliski": "HARM(ANIMAL_1, me) [intended, not stated as done]",
+      "kaynak": "to bite me",
+      "anlam": "belirsiz",
+      "onem": "merkezi",
+      "kod": "kip_inanç",
+      "gerekce": "Isırma isteği varsayımsal sonuca bağlı, niyet işareti koşulu tam yansıtmıyor. Ana itiraz bu."
+    },
+    {
+      "soru_id": "G3-100604",
+      "iliski_id": "G3-100604-R00",
+      "iliski": "GAIN(GROUP_1, RESOURCE_1)",
+      "kaynak": "who earned their money from the stock market",
+      "anlam": "doğru",
+      "onem": "ikincil",
+      "kod": "",
+      "gerekce": "Ailenin para kazanması doğru, başlangıçtaki zenginliği açıklıyor."
+    },
+    {
+      "soru_id": "G3-100604",
+      "iliski_id": "G3-100604-R01",
+      "iliski": "ATTEMPT(PERSON_1, \"to cheer her\")",
+      "kaynak": "Her friends tried to cheer her",
+      "anlam": "doğru",
+      "onem": "merkezi",
+      "kod": "",
+      "gerekce": "Arkadaşların çabası doğru, duygusal değişimin başlangıcı."
+    },
+    {
+      "soru_id": "G3-100604",
+      "iliski_id": "G3-100604-R02",
+      "iliski": "LOSE(she, everything) [intended, not stated as done]",
+      "kaynak": "she had lost everything",
+      "anlam": "yanlış",
+      "onem": "merkezi",
+      "kod": "kip_inanç",
+      "gerekce": "Kaybettiğini düşünme kaybetme niyetine çevrilmiş, sonuçtaki karşıtlık bozulmuş."
+    },
+    {
+      "soru_id": "G3-200350",
+      "iliski_id": "G3-200350-R00",
+      "iliski": "HARM(ANIMAL_1, ANIMAL_2)",
+      "kaynak": "lion devoured all the sheep",
+      "anlam": "doğru",
+      "onem": "merkezi",
+      "kod": "",
+      "gerekce": "Aslanın koyunları yemesi doğru, çiftçinin kararının bedeli."
+    }
+  ]
+}

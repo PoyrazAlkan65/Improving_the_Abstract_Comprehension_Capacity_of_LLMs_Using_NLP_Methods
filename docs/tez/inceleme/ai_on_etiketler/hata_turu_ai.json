@@ -1,0 +1,1972 @@
+{
+  "degerlendirici": "ChatGPT",
+  "tur": "yapay_zeka_on_etiketi",
+  "insan_dogrulamasi": false,
+  "kaynak_commit": "bd205e4e88bdca3105c7409639a09a1253a7a8da",
+  "tarih": "2026-12-25",
+  "kaynak": "../hata_turu_inceleme.html",
+  "sorular": [
+    {
+      "soru_id": 100351,
+      "secim": "B",
+      "coklu": "evet",
+      "anahtar": "A",
+      "etiket": "tartışmalı",
+      "gerekce": "B, uyarıya rağmen tek yatırıma yönelmeyi ve kaybı koruyor. A yaşlılık temasını taşısa da önceki hatanın tekrarı yok."
+    },
+    {
+      "soru_id": 300063,
+      "secim": "B",
+      "coklu": "evet",
+      "anahtar": "B",
+      "etiket": "tartışmalı",
+      "gerekce": "B maddi kısıtı, A ilk izlenimin tersine dönmesini karşılıyor. Elbisenin beğenilmesi A yorumunu destekliyor."
+    },
+    {
+      "soru_id": 64,
+      "secim": "E",
+      "coklu": "evet",
+      "anahtar": "C",
+      "etiket": "tartışmalı",
+      "gerekce": "C fırsatı değerlendiren Melissa’yı, E ise tereddüt ederek fırsatı kaçıran Joe’yu açıklıyor."
+    },
+    {
+      "soru_id": 200224,
+      "secim": "E",
+      "coklu": "evet",
+      "anahtar": "B",
+      "etiket": "tartışmalı",
+      "gerekce": "Boğa deneyimini açıkça gerekçe gösteriyor. E’deki nicelik karşılaştırması zayıf olsa da B’deki değişime direnme tek yorum değil."
+    },
+    {
+      "soru_id": 300335,
+      "secim": "B",
+      "coklu": "evet",
+      "anahtar": "A",
+      "etiket": "emin değilim",
+      "gerekce": "Ön koşulun sağlanması B’deki hazırlıkla, önceliklerin yeniden sıralanması D ile ilişkilendirilebilir. A’daki davet aynı sırayı açıkça kurmuyor."
+    },
+    {
+      "soru_id": 100089,
+      "secim": "A",
+      "coklu": "evet",
+      "anahtar": "B",
+      "etiket": "yanlış",
+      "gerekce": "A’da uyarıya kulak asmamanın sonucu görülüyor. B’de aileye verilen değer öne çıkıyor."
+    },
+    {
+      "soru_id": 300111,
+      "secim": "C",
+      "coklu": "evet",
+      "anahtar": "A",
+      "etiket": "tartışmalı",
+      "gerekce": "C’de otorite müdahalesi davranışı düzeltirken A’da sorumluluk eksikliği farklı bir sonuca bağlanıyor."
+    },
+    {
+      "soru_id": 200470,
+      "secim": "A",
+      "coklu": "evet",
+      "anahtar": "E",
+      "etiket": "tartışmalı",
+      "gerekce": "Denizcinin cevabı hem tehdidin koşullara uymamasına hem de hazırcevaplığa dayanıyor. E ancak taş bulunabilecek karaya dönme isteği üzerinden okunabilir."
+    },
+    {
+      "soru_id": 200558,
+      "secim": "A",
+      "coklu": "hayır",
+      "anahtar": "C",
+      "etiket": "yanlış",
+      "gerekce": "Yarıştan değirmene geçiş A’daki talih değişimini doğrudan örnekliyor. Atın sözlerinde C’deki kabulleniş görülmüyor."
+    },
+    {
+      "soru_id": 300107,
+      "secim": "A",
+      "coklu": "evet",
+      "anahtar": "A",
+      "etiket": "tartışmalı",
+      "gerekce": "Boş zaman A ile örtüşürken B’de hazırlığa ayrılan süre ve tek hedefe odaklanma öne çıkıyor."
+    },
+    {
+      "soru_id": 300186,
+      "secim": "A",
+      "coklu": "evet",
+      "anahtar": "A",
+      "etiket": "tartışmalı",
+      "gerekce": "A son anda yetişmeyi, D yoğun çaba sonundaki rahatlamayı karşılıyor. C’yi seçen yanıt, henüz kazanılmamış bir mücadeleyi başarıyla tamamlanmış gibi ele alıyor."
+    },
+    {
+      "soru_id": 200166,
+      "secim": "D",
+      "coklu": "evet",
+      "anahtar": "C",
+      "etiket": "tartışmalı",
+      "gerekce": "C aidiyeti, D ise başka bir gruba girmeye çalışırken mevcut aidiyeti de kaybetmeyi öne çıkarıyor."
+    },
+    {
+      "soru_id": 87,
+      "secim": "D",
+      "coklu": "evet",
+      "anahtar": "B",
+      "etiket": "tartışmalı",
+      "gerekce": "B dikkatli davranma öğüdünü, D aceleciliğin doğurduğu ek işi anlatıyor."
+    },
+    {
+      "soru_id": 200580,
+      "secim": "D",
+      "coklu": "evet",
+      "anahtar": "D",
+      "etiket": "doğru",
+      "gerekce": "D övünmenin yenilgiye engel olmayacağını ifade ediyor. Ağın fark edilmemesini gurura bağlamak ek bir nedensellik varsayımı gerektiriyor."
+    },
+    {
+      "soru_id": 300114,
+      "secim": "A",
+      "coklu": "evet",
+      "anahtar": "D",
+      "etiket": "tartışmalı",
+      "gerekce": "A önlem almayı, C küçük sorunların büyümesini örnekliyor. D erken davranmanın fırsat boyutuna odaklanıyor."
+    },
+    {
+      "soru_id": 101095,
+      "secim": "B",
+      "coklu": "evet",
+      "anahtar": "A",
+      "etiket": "tartışmalı",
+      "gerekce": "A mali açıdan ters bir örnek sunuyor. B kısa vadeli tercihin gecikmiş zararını koruyor."
+    },
+    {
+      "soru_id": 300258,
+      "secim": "C",
+      "coklu": "hayır",
+      "anahtar": "D",
+      "etiket": "yanlış",
+      "gerekce": "C kişisel bir hedef uğruna bilinen riskin üstlenilmesini koruyor. D başkasına ikinci şans vermeyi konu alıyor."
+    },
+    {
+      "soru_id": 85,
+      "secim": "D",
+      "coklu": "evet",
+      "anahtar": "C",
+      "etiket": "tartışmalı",
+      "gerekce": "C ertelemeyi, D ise tereddüt nedeniyle süre uzatma fırsatının kaçmasını açıklıyor."
+    },
+    {
+      "soru_id": 200623,
+      "secim": "B",
+      "coklu": "evet",
+      "anahtar": "E",
+      "etiket": "tartışmalı",
+      "gerekce": "Sessiz derinliğin risk oluşturması E’yi, ölçümle gizli derinliğin anlaşılması B’yi destekliyor."
+    },
+    {
+      "soru_id": 300282,
+      "secim": "C",
+      "coklu": "evet",
+      "anahtar": "B",
+      "etiket": "emin değilim",
+      "gerekce": "Resim asma süreci araç seçimi ve uygulama içeriyor. B’deki ikna süreciyle bağı zayıf. C’deki edilgen değişimi açıklayan yanıtların hata türü açık değil."
+    },
+    {
+      "soru_id": 200159,
+      "secim": "C",
+      "coklu": "evet",
+      "anahtar": "D",
+      "etiket": "tartışmalı",
+      "gerekce": "D üstünlük iddiasını, C arabuluculuk girişimini vurguluyor. Tartışmanın bittiği belirtilmediğinden sonucun gerçekleştiğini varsayan yorumlar ek çıkarım içeriyor."
+    },
+    {
+      "soru_id": 300205,
+      "secim": "B",
+      "coklu": "evet",
+      "anahtar": "B",
+      "etiket": "tartışmalı",
+      "gerekce": "B emek sonrası dinlenmeyi, C sağlık riski görülünce davranışı değiştirmeyi karşılıyor."
+    },
+    {
+      "soru_id": 100319,
+      "secim": "A",
+      "coklu": "evet",
+      "anahtar": "A",
+      "etiket": "tartışmalı",
+      "gerekce": "A iş birliğini, B koşulları göz ardı etmenin bedelini öne çıkarıyor."
+    },
+    {
+      "soru_id": 200473,
+      "secim": "C",
+      "coklu": "evet",
+      "anahtar": "D",
+      "etiket": "tartışmalı",
+      "gerekce": "C öğretilen hırsızlığın öğretene zarar verebilmesini açıklıyor. E’deki hakarete göz yumma ile hırsızlığı öğretme arasındaki bağ zayıf."
+    },
+    {
+      "soru_id": 300318,
+      "secim": "A",
+      "coklu": "evet",
+      "anahtar": "A",
+      "etiket": "tartışmalı",
+      "gerekce": "A yarışmayı kazanmayı, D uzun süreli çabanın ardından duyulan rahatlamayı koruyor."
+    },
+    {
+      "soru_id": 300274,
+      "secim": "B",
+      "coklu": "hayır",
+      "anahtar": "D",
+      "etiket": "yanlış",
+      "gerekce": "B sıkıntıya katlanmanın ödülünü veriyor. D başarısız bir yatırımda ısrarı anlatıyor. A’da sonuç henüz görülmemiş."
+    },
+    {
+      "soru_id": 200695,
+      "secim": "E",
+      "coklu": "evet",
+      "anahtar": "A",
+      "etiket": "tartışmalı",
+      "gerekce": "B köpeğin hedef değiştirmesini, E tilkinin kandırmasını açıklıyor. Hilenin tilkiye geri teptiği metinde belirtilmiyor."
+    },
+    {
+      "soru_id": 300035,
+      "secim": "A",
+      "coklu": "evet",
+      "anahtar": "C",
+      "etiket": "tartışmalı",
+      "gerekce": "A emek ve anıların nesneye kattığı değeri, C güvenilir seçeneği tercih etmeyi karşılıyor."
+    },
+    {
+      "soru_id": 300047,
+      "secim": "C",
+      "coklu": "evet",
+      "anahtar": "D",
+      "etiket": "tartışmalı",
+      "gerekce": "C gizli avantajın açıklanması öncesindeki beklentiyi, D kararlılığı yansıtıyor."
+    },
+    {
+      "soru_id": 200464,
+      "secim": "C",
+      "coklu": "hayır",
+      "anahtar": "A",
+      "etiket": "tartışmalı",
+      "gerekce": "C kalıcı nitelikleri doğrudan karşılıyor. A’daki dostluk çıkarımı mevsimler üzerinden dolaylı olarak kurulabilir."
+    },
+    {
+      "soru_id": 300279,
+      "secim": "C",
+      "coklu": "hayır",
+      "anahtar": "B",
+      "etiket": "tartışmalı",
+      "gerekce": "C zorluğa rağmen çalışmayı karşılıyor. A’da becerinin görünür olması baskın. B’de kayıptan öğrenme öne çıkıyor."
+    },
+    {
+      "soru_id": 300080,
+      "secim": "D",
+      "coklu": "evet",
+      "anahtar": "A",
+      "etiket": "tartışmalı",
+      "gerekce": "A ilk adımla başlayan gelişimi, D kayıptan sonra yeniden başlama iradesini koruyor."
+    },
+    {
+      "soru_id": 100690,
+      "secim": "A",
+      "coklu": "hayır",
+      "anahtar": "A",
+      "etiket": "doğru",
+      "gerekce": "B’de mevsim değişimi kendiliğinden gerçekleşiyor. A’daki iş birliği bağı gözden kaçırılmış ya da zamanın geçişi öne çıkarılmış."
+    },
+    {
+      "soru_id": 200459,
+      "secim": "D",
+      "coklu": "hayır",
+      "anahtar": "C",
+      "etiket": "tartışmalı",
+      "gerekce": "D görünüşe aldanmayı açıklıyor. C’nin gerektirdiği geçmiş aldatma örneği verilmemiş."
+    },
+    {
+      "soru_id": 200057,
+      "secim": "D",
+      "coklu": "hayır",
+      "anahtar": "D",
+      "etiket": "doğru",
+      "gerekce": "D rollerin tersine dönüşünü ve son sözü öküzün söylemesini karşılıyor. E alayı yakalasa da düvenin ayrıcalıklı olduğu düşüncesi sonla uyuşmuyor."
+    }
+  ],
+  "yanitlar": [
+    {
+      "soru_id": 100351,
+      "yanit_id": 1162,
+      "secim": "B",
+      "anahtar": "A",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 100351,
+      "yanit_id": 1166,
+      "secim": "B",
+      "anahtar": "A",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 100351,
+      "yanit_id": 1178,
+      "secim": "A",
+      "anahtar": "A",
+      "durum": "doğru",
+      "kod": null
+    },
+    {
+      "soru_id": 100351,
+      "yanit_id": 1161,
+      "secim": "B",
+      "anahtar": "A",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 100351,
+      "yanit_id": 1159,
+      "secim": "B",
+      "anahtar": "A",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 100351,
+      "yanit_id": 1163,
+      "secim": "B",
+      "anahtar": "A",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 300063,
+      "yanit_id": 1097,
+      "secim": "A",
+      "anahtar": "B",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 300063,
+      "yanit_id": 1072,
+      "secim": "A",
+      "anahtar": "B",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 300063,
+      "yanit_id": 1071,
+      "secim": "A",
+      "anahtar": "B",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 300063,
+      "yanit_id": 1075,
+      "secim": "A",
+      "anahtar": "B",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 300063,
+      "yanit_id": 1073,
+      "secim": "A",
+      "anahtar": "B",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 300063,
+      "yanit_id": 1076,
+      "secim": "A",
+      "anahtar": "B",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 64,
+      "yanit_id": 1184,
+      "secim": "E",
+      "anahtar": "C",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 64,
+      "yanit_id": 1179,
+      "secim": "E",
+      "anahtar": "C",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 64,
+      "yanit_id": 1182,
+      "secim": "E",
+      "anahtar": "C",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 64,
+      "yanit_id": 1180,
+      "secim": "C",
+      "anahtar": "C",
+      "durum": "doğru",
+      "kod": null
+    },
+    {
+      "soru_id": 64,
+      "yanit_id": 1177,
+      "secim": "E",
+      "anahtar": "C",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 64,
+      "yanit_id": 1181,
+      "secim": "E",
+      "anahtar": "C",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 200224,
+      "yanit_id": 1215,
+      "secim": "E",
+      "anahtar": "B",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 200224,
+      "yanit_id": 1213,
+      "secim": "E",
+      "anahtar": "B",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 200224,
+      "yanit_id": 1217,
+      "secim": "B",
+      "anahtar": "B",
+      "durum": "doğru",
+      "kod": null
+    },
+    {
+      "soru_id": 200224,
+      "yanit_id": 1216,
+      "secim": "E",
+      "anahtar": "B",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 200224,
+      "yanit_id": 1218,
+      "secim": "E",
+      "anahtar": "B",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 200224,
+      "yanit_id": 1241,
+      "secim": "E",
+      "anahtar": "B",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 300335,
+      "yanit_id": 1143,
+      "secim": "D",
+      "anahtar": "A",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 300335,
+      "yanit_id": 1146,
+      "secim": "B",
+      "anahtar": "A",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 300335,
+      "yanit_id": 1144,
+      "secim": "B",
+      "anahtar": "A",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 300335,
+      "yanit_id": 1141,
+      "secim": "B",
+      "anahtar": "A",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 300335,
+      "yanit_id": 1157,
+      "secim": "B",
+      "anahtar": "A",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 300335,
+      "yanit_id": 1145,
+      "secim": "D",
+      "anahtar": "A",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 100089,
+      "yanit_id": 1150,
+      "secim": "A",
+      "anahtar": "B",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 100089,
+      "yanit_id": 1152,
+      "secim": "A",
+      "anahtar": "B",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 100089,
+      "yanit_id": 1149,
+      "secim": "A",
+      "anahtar": "B",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 100089,
+      "yanit_id": 1151,
+      "secim": null,
+      "anahtar": "B",
+      "durum": "geçerli seçenek yok",
+      "kod": null
+    },
+    {
+      "soru_id": 100089,
+      "yanit_id": 1148,
+      "secim": "A",
+      "anahtar": "B",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 100089,
+      "yanit_id": 1147,
+      "secim": "A",
+      "anahtar": "B",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 300111,
+      "yanit_id": 1121,
+      "secim": "C",
+      "anahtar": "A",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 300111,
+      "yanit_id": 1090,
+      "secim": "C",
+      "anahtar": "A",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 300111,
+      "yanit_id": 1087,
+      "secim": "C",
+      "anahtar": "A",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 300111,
+      "yanit_id": 1092,
+      "secim": "C",
+      "anahtar": "A",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 300111,
+      "yanit_id": 1089,
+      "secim": "C",
+      "anahtar": "A",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 300111,
+      "yanit_id": 1088,
+      "secim": "C",
+      "anahtar": "A",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 200470,
+      "yanit_id": 1233,
+      "secim": "B",
+      "anahtar": "E",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 200470,
+      "yanit_id": 1245,
+      "secim": "B",
+      "anahtar": "E",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 200470,
+      "yanit_id": 1236,
+      "secim": "A",
+      "anahtar": "E",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 200470,
+      "yanit_id": 1232,
+      "secim": "A",
+      "anahtar": "E",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 200470,
+      "yanit_id": 1234,
+      "secim": "A",
+      "anahtar": "E",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 200470,
+      "yanit_id": 1235,
+      "secim": "A",
+      "anahtar": "E",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 200558,
+      "yanit_id": 1244,
+      "secim": "A",
+      "anahtar": "C",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 200558,
+      "yanit_id": 1246,
+      "secim": "A",
+      "anahtar": "C",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 200558,
+      "yanit_id": 1248,
+      "secim": "A",
+      "anahtar": "C",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 200558,
+      "yanit_id": 1247,
+      "secim": "A",
+      "anahtar": "C",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 200558,
+      "yanit_id": 1243,
+      "secim": "A",
+      "anahtar": "C",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 200558,
+      "yanit_id": 1250,
+      "secim": "A",
+      "anahtar": "C",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 300107,
+      "yanit_id": 1160,
+      "secim": "B",
+      "anahtar": "A",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 300107,
+      "yanit_id": 1083,
+      "secim": "A",
+      "anahtar": "A",
+      "durum": "doğru",
+      "kod": null
+    },
+    {
+      "soru_id": 300107,
+      "yanit_id": 1085,
+      "secim": "B",
+      "anahtar": "A",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 300107,
+      "yanit_id": 1081,
+      "secim": "A",
+      "anahtar": "A",
+      "durum": "doğru",
+      "kod": null
+    },
+    {
+      "soru_id": 300107,
+      "yanit_id": 1084,
+      "secim": "A",
+      "anahtar": "A",
+      "durum": "doğru",
+      "kod": null
+    },
+    {
+      "soru_id": 300107,
+      "yanit_id": 1086,
+      "secim": "B",
+      "anahtar": "A",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 300186,
+      "yanit_id": 1100,
+      "secim": "D",
+      "anahtar": "A",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 300186,
+      "yanit_id": 1101,
+      "secim": "D",
+      "anahtar": "A",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 300186,
+      "yanit_id": 1104,
+      "secim": "D",
+      "anahtar": "A",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 300186,
+      "yanit_id": 1102,
+      "secim": "C",
+      "anahtar": "A",
+      "durum": "kodlandı",
+      "kod": "S1"
+    },
+    {
+      "soru_id": 300186,
+      "yanit_id": 1103,
+      "secim": "D",
+      "anahtar": "A",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 300186,
+      "yanit_id": 1099,
+      "secim": "D",
+      "anahtar": "A",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 200166,
+      "yanit_id": 1211,
+      "secim": "D",
+      "anahtar": "C",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 200166,
+      "yanit_id": 1212,
+      "secim": "D",
+      "anahtar": "C",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 200166,
+      "yanit_id": 1208,
+      "secim": "D",
+      "anahtar": "C",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 200166,
+      "yanit_id": 1209,
+      "secim": "D",
+      "anahtar": "C",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 200166,
+      "yanit_id": 1214,
+      "secim": "D",
+      "anahtar": "C",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 200166,
+      "yanit_id": 1210,
+      "secim": "C",
+      "anahtar": "C",
+      "durum": "doğru",
+      "kod": null
+    },
+    {
+      "soru_id": 87,
+      "yanit_id": 1194,
+      "secim": "D",
+      "anahtar": "B",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 87,
+      "yanit_id": 1192,
+      "secim": "D",
+      "anahtar": "B",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 87,
+      "yanit_id": 1190,
+      "secim": "D",
+      "anahtar": "B",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 87,
+      "yanit_id": 1193,
+      "secim": "D",
+      "anahtar": "B",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 87,
+      "yanit_id": 1189,
+      "secim": "D",
+      "anahtar": "B",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 87,
+      "yanit_id": 1195,
+      "secim": "D",
+      "anahtar": "B",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 200580,
+      "yanit_id": 1253,
+      "secim": "C",
+      "anahtar": "D",
+      "durum": "kodlandı",
+      "kod": "S4"
+    },
+    {
+      "soru_id": 200580,
+      "yanit_id": 1255,
+      "secim": "C",
+      "anahtar": "D",
+      "durum": "kodlandı",
+      "kod": "S1"
+    },
+    {
+      "soru_id": 200580,
+      "yanit_id": 1254,
+      "secim": "C",
+      "anahtar": "D",
+      "durum": "kodlandı",
+      "kod": "S1"
+    },
+    {
+      "soru_id": 200580,
+      "yanit_id": 1251,
+      "secim": "D",
+      "anahtar": "D",
+      "durum": "doğru",
+      "kod": null
+    },
+    {
+      "soru_id": 200580,
+      "yanit_id": 1263,
+      "secim": "D",
+      "anahtar": "D",
+      "durum": "doğru",
+      "kod": null
+    },
+    {
+      "soru_id": 200580,
+      "yanit_id": 1249,
+      "secim": "C",
+      "anahtar": "D",
+      "durum": "kodlandı",
+      "kod": "S1"
+    },
+    {
+      "soru_id": 300114,
+      "yanit_id": 1098,
+      "secim": "A",
+      "anahtar": "D",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 300114,
+      "yanit_id": 1095,
+      "secim": "C",
+      "anahtar": "D",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 300114,
+      "yanit_id": 1094,
+      "secim": "C",
+      "anahtar": "D",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 300114,
+      "yanit_id": 1096,
+      "secim": "A",
+      "anahtar": "D",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 300114,
+      "yanit_id": 1122,
+      "secim": "C",
+      "anahtar": "D",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 300114,
+      "yanit_id": 1093,
+      "secim": "C",
+      "anahtar": "D",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 101095,
+      "yanit_id": 1176,
+      "secim": "B",
+      "anahtar": "A",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 101095,
+      "yanit_id": 1173,
+      "secim": "B",
+      "anahtar": "A",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 101095,
+      "yanit_id": 1175,
+      "secim": "B",
+      "anahtar": "A",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 101095,
+      "yanit_id": 1174,
+      "secim": "B",
+      "anahtar": "A",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 101095,
+      "yanit_id": 1171,
+      "secim": "A",
+      "anahtar": "A",
+      "durum": "doğru",
+      "kod": null
+    },
+    {
+      "soru_id": 101095,
+      "yanit_id": 1172,
+      "secim": "B",
+      "anahtar": "A",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 300258,
+      "yanit_id": 1113,
+      "secim": "C",
+      "anahtar": "D",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 300258,
+      "yanit_id": 1111,
+      "secim": "C",
+      "anahtar": "D",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 300258,
+      "yanit_id": 1112,
+      "secim": "C",
+      "anahtar": "D",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 300258,
+      "yanit_id": 1114,
+      "secim": "C",
+      "anahtar": "D",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 300258,
+      "yanit_id": 1116,
+      "secim": "C",
+      "anahtar": "D",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 300258,
+      "yanit_id": 1115,
+      "secim": "C",
+      "anahtar": "D",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 85,
+      "yanit_id": 1188,
+      "secim": "D",
+      "anahtar": "C",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 85,
+      "yanit_id": 1191,
+      "secim": "D",
+      "anahtar": "C",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 85,
+      "yanit_id": 1187,
+      "secim": "D",
+      "anahtar": "C",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 85,
+      "yanit_id": 1186,
+      "secim": "D",
+      "anahtar": "C",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 85,
+      "yanit_id": 1183,
+      "secim": "D",
+      "anahtar": "C",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 85,
+      "yanit_id": 1185,
+      "secim": "D",
+      "anahtar": "C",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 200623,
+      "yanit_id": 1267,
+      "secim": "E",
+      "anahtar": "E",
+      "durum": "doğru",
+      "kod": null
+    },
+    {
+      "soru_id": 200623,
+      "yanit_id": 1258,
+      "secim": "B",
+      "anahtar": "E",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 200623,
+      "yanit_id": 1256,
+      "secim": "E",
+      "anahtar": "E",
+      "durum": "doğru",
+      "kod": null
+    },
+    {
+      "soru_id": 200623,
+      "yanit_id": 1259,
+      "secim": "B",
+      "anahtar": "E",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 200623,
+      "yanit_id": 1257,
+      "secim": "E",
+      "anahtar": "E",
+      "durum": "doğru",
+      "kod": null
+    },
+    {
+      "soru_id": 200623,
+      "yanit_id": 1260,
+      "secim": "B",
+      "anahtar": "E",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 300282,
+      "yanit_id": 1134,
+      "secim": "A",
+      "anahtar": "B",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 300282,
+      "yanit_id": 1132,
+      "secim": "A",
+      "anahtar": "B",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 300282,
+      "yanit_id": 1131,
+      "secim": "C",
+      "anahtar": "B",
+      "durum": "kodlandı",
+      "kod": "?"
+    },
+    {
+      "soru_id": 300282,
+      "yanit_id": 1129,
+      "secim": "C",
+      "anahtar": "B",
+      "durum": "kodlandı",
+      "kod": "?"
+    },
+    {
+      "soru_id": 300282,
+      "yanit_id": 1269,
+      "secim": null,
+      "anahtar": "B",
+      "durum": "geçerli seçenek yok",
+      "kod": null
+    },
+    {
+      "soru_id": 300282,
+      "yanit_id": 1133,
+      "secim": "D",
+      "anahtar": "B",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 200159,
+      "yanit_id": 1203,
+      "secim": "B",
+      "anahtar": "D",
+      "durum": "kodlandı",
+      "kod": "?"
+    },
+    {
+      "soru_id": 200159,
+      "yanit_id": 1207,
+      "secim": "C",
+      "anahtar": "D",
+      "durum": "kodlandı",
+      "kod": "S1"
+    },
+    {
+      "soru_id": 200159,
+      "yanit_id": 1206,
+      "secim": "C",
+      "anahtar": "D",
+      "durum": "kodlandı",
+      "kod": "S1"
+    },
+    {
+      "soru_id": 200159,
+      "yanit_id": 1204,
+      "secim": "C",
+      "anahtar": "D",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 200159,
+      "yanit_id": 1222,
+      "secim": "D",
+      "anahtar": "D",
+      "durum": "doğru",
+      "kod": null
+    },
+    {
+      "soru_id": 200159,
+      "yanit_id": 1205,
+      "secim": "C",
+      "anahtar": "D",
+      "durum": "kodlandı",
+      "kod": "S1"
+    },
+    {
+      "soru_id": 300205,
+      "yanit_id": 1109,
+      "secim": "C",
+      "anahtar": "B",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 300205,
+      "yanit_id": 1108,
+      "secim": "C",
+      "anahtar": "B",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 300205,
+      "yanit_id": 1107,
+      "secim": "C",
+      "anahtar": "B",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 300205,
+      "yanit_id": 1105,
+      "secim": "C",
+      "anahtar": "B",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 300205,
+      "yanit_id": 1110,
+      "secim": "C",
+      "anahtar": "B",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 300205,
+      "yanit_id": 1106,
+      "secim": "C",
+      "anahtar": "B",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 100319,
+      "yanit_id": 1158,
+      "secim": "A",
+      "anahtar": "A",
+      "durum": "doğru",
+      "kod": null
+    },
+    {
+      "soru_id": 100319,
+      "yanit_id": 1153,
+      "secim": "A",
+      "anahtar": "A",
+      "durum": "doğru",
+      "kod": null
+    },
+    {
+      "soru_id": 100319,
+      "yanit_id": 1154,
+      "secim": "B",
+      "anahtar": "A",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 100319,
+      "yanit_id": 1164,
+      "secim": null,
+      "anahtar": "A",
+      "durum": "geçerli seçenek yok",
+      "kod": null
+    },
+    {
+      "soru_id": 100319,
+      "yanit_id": 1156,
+      "secim": "A",
+      "anahtar": "A",
+      "durum": "doğru",
+      "kod": null
+    },
+    {
+      "soru_id": 100319,
+      "yanit_id": 1155,
+      "secim": "B",
+      "anahtar": "A",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 200473,
+      "yanit_id": 1237,
+      "secim": "C",
+      "anahtar": "D",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 200473,
+      "yanit_id": 1252,
+      "secim": "C",
+      "anahtar": "D",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 200473,
+      "yanit_id": 1238,
+      "secim": "C",
+      "anahtar": "D",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 200473,
+      "yanit_id": 1239,
+      "secim": "C",
+      "anahtar": "D",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 200473,
+      "yanit_id": 1240,
+      "secim": "E",
+      "anahtar": "D",
+      "durum": "kodlandı",
+      "kod": "?"
+    },
+    {
+      "soru_id": 200473,
+      "yanit_id": 1242,
+      "secim": "C",
+      "anahtar": "D",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 300318,
+      "yanit_id": 1137,
+      "secim": "D",
+      "anahtar": "A",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 300318,
+      "yanit_id": 1140,
+      "secim": "D",
+      "anahtar": "A",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 300318,
+      "yanit_id": 1138,
+      "secim": "D",
+      "anahtar": "A",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 300318,
+      "yanit_id": 1135,
+      "secim": "D",
+      "anahtar": "A",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 300318,
+      "yanit_id": 1139,
+      "secim": "D",
+      "anahtar": "A",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 300318,
+      "yanit_id": 1136,
+      "secim": "D",
+      "anahtar": "A",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 300274,
+      "yanit_id": 1117,
+      "secim": "B",
+      "anahtar": "D",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 300274,
+      "yanit_id": 1120,
+      "secim": "B",
+      "anahtar": "D",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 300274,
+      "yanit_id": 1118,
+      "secim": "B",
+      "anahtar": "D",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 300274,
+      "yanit_id": 1119,
+      "secim": "B",
+      "anahtar": "D",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 300274,
+      "yanit_id": 1124,
+      "secim": "B",
+      "anahtar": "D",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 300274,
+      "yanit_id": 1128,
+      "secim": "A",
+      "anahtar": "D",
+      "durum": "kodlandı",
+      "kod": "?"
+    },
+    {
+      "soru_id": 200695,
+      "yanit_id": 1261,
+      "secim": "B",
+      "anahtar": "A",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 200695,
+      "yanit_id": 1265,
+      "secim": "E",
+      "anahtar": "A",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 200695,
+      "yanit_id": 1262,
+      "secim": "E",
+      "anahtar": "A",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 200695,
+      "yanit_id": 1266,
+      "secim": "E",
+      "anahtar": "A",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 200695,
+      "yanit_id": 1264,
+      "secim": "E",
+      "anahtar": "A",
+      "durum": "kodlandı",
+      "kod": "S1"
+    },
+    {
+      "soru_id": 200695,
+      "yanit_id": 1268,
+      "secim": "E",
+      "anahtar": "A",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 300035,
+      "yanit_id": 1065,
+      "secim": "A",
+      "anahtar": "C",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 300035,
+      "yanit_id": 1060,
+      "secim": "A",
+      "anahtar": "C",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 300035,
+      "yanit_id": 1062,
+      "secim": "A",
+      "anahtar": "C",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 300035,
+      "yanit_id": 1061,
+      "secim": "A",
+      "anahtar": "C",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 300035,
+      "yanit_id": 1064,
+      "secim": "A",
+      "anahtar": "C",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 300035,
+      "yanit_id": 1063,
+      "secim": "A",
+      "anahtar": "C",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 300047,
+      "yanit_id": 1066,
+      "secim": "C",
+      "anahtar": "D",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 300047,
+      "yanit_id": 1068,
+      "secim": "D",
+      "anahtar": "D",
+      "durum": "doğru",
+      "kod": null
+    },
+    {
+      "soru_id": 300047,
+      "yanit_id": 1074,
+      "secim": "C",
+      "anahtar": "D",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 300047,
+      "yanit_id": 1069,
+      "secim": "C",
+      "anahtar": "D",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 300047,
+      "yanit_id": 1070,
+      "secim": "C",
+      "anahtar": "D",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 300047,
+      "yanit_id": 1067,
+      "secim": "C",
+      "anahtar": "D",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 200464,
+      "yanit_id": 1229,
+      "secim": "C",
+      "anahtar": "A",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 200464,
+      "yanit_id": 1225,
+      "secim": "C",
+      "anahtar": "A",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 200464,
+      "yanit_id": 1231,
+      "secim": "C",
+      "anahtar": "A",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 200464,
+      "yanit_id": 1230,
+      "secim": "C",
+      "anahtar": "A",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 200464,
+      "yanit_id": 1227,
+      "secim": "C",
+      "anahtar": "A",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 200464,
+      "yanit_id": 1228,
+      "secim": "C",
+      "anahtar": "A",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 300279,
+      "yanit_id": 1125,
+      "secim": "C",
+      "anahtar": "B",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 300279,
+      "yanit_id": 1142,
+      "secim": "C",
+      "anahtar": "B",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 300279,
+      "yanit_id": 1127,
+      "secim": "A",
+      "anahtar": "B",
+      "durum": "kodlandı",
+      "kod": "?"
+    },
+    {
+      "soru_id": 300279,
+      "yanit_id": 1123,
+      "secim": "C",
+      "anahtar": "B",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 300279,
+      "yanit_id": 1130,
+      "secim": "A",
+      "anahtar": "B",
+      "durum": "kodlandı",
+      "kod": "?"
+    },
+    {
+      "soru_id": 300279,
+      "yanit_id": 1126,
+      "secim": "C",
+      "anahtar": "B",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 300080,
+      "yanit_id": 1077,
+      "secim": "D",
+      "anahtar": "A",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 300080,
+      "yanit_id": 1082,
+      "secim": "A",
+      "anahtar": "A",
+      "durum": "doğru",
+      "kod": null
+    },
+    {
+      "soru_id": 300080,
+      "yanit_id": 1079,
+      "secim": "D",
+      "anahtar": "A",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 300080,
+      "yanit_id": 1078,
+      "secim": "A",
+      "anahtar": "A",
+      "durum": "doğru",
+      "kod": null
+    },
+    {
+      "soru_id": 300080,
+      "yanit_id": 1080,
+      "secim": "D",
+      "anahtar": "A",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 300080,
+      "yanit_id": 1091,
+      "secim": "D",
+      "anahtar": "A",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 100690,
+      "yanit_id": 1165,
+      "secim": "A",
+      "anahtar": "A",
+      "durum": "doğru",
+      "kod": null
+    },
+    {
+      "soru_id": 100690,
+      "yanit_id": 1167,
+      "secim": "B",
+      "anahtar": "A",
+      "durum": "kodlandı",
+      "kod": "S3"
+    },
+    {
+      "soru_id": 100690,
+      "yanit_id": 1200,
+      "secim": "A",
+      "anahtar": "A",
+      "durum": "doğru",
+      "kod": null
+    },
+    {
+      "soru_id": 100690,
+      "yanit_id": 1169,
+      "secim": "A",
+      "anahtar": "A",
+      "durum": "doğru",
+      "kod": null
+    },
+    {
+      "soru_id": 100690,
+      "yanit_id": 1168,
+      "secim": "B",
+      "anahtar": "A",
+      "durum": "kodlandı",
+      "kod": "S2"
+    },
+    {
+      "soru_id": 100690,
+      "yanit_id": 1170,
+      "secim": "B",
+      "anahtar": "A",
+      "durum": "kodlandı",
+      "kod": "S3"
+    },
+    {
+      "soru_id": 200459,
+      "yanit_id": 1224,
+      "secim": "D",
+      "anahtar": "C",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 200459,
+      "yanit_id": 1220,
+      "secim": "D",
+      "anahtar": "C",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 200459,
+      "yanit_id": 1219,
+      "secim": "C",
+      "anahtar": "C",
+      "durum": "doğru",
+      "kod": null
+    },
+    {
+      "soru_id": 200459,
+      "yanit_id": 1226,
+      "secim": "D",
+      "anahtar": "C",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 200459,
+      "yanit_id": 1223,
+      "secim": "D",
+      "anahtar": "C",
+      "durum": "kodlandı",
+      "kod": "S5"
+    },
+    {
+      "soru_id": 200459,
+      "yanit_id": 1221,
+      "secim": "C",
+      "anahtar": "C",
+      "durum": "doğru",
+      "kod": null
+    },
+    {
+      "soru_id": 200057,
+      "yanit_id": 1197,
+      "secim": "E",
+      "anahtar": "D",
+      "durum": "kodlandı",
+      "kod": "S4"
+    },
+    {
+      "soru_id": 200057,
+      "yanit_id": 1199,
+      "secim": "E",
+      "anahtar": "D",
+      "durum": "kodlandı",
+      "kod": "S4"
+    },
+    {
+      "soru_id": 200057,
+      "yanit_id": 1196,
+      "secim": "E",
+      "anahtar": "D",
+      "durum": "kodlandı",
+      "kod": "S4"
+    },
+    {
+      "soru_id": 200057,
+      "yanit_id": 1201,
+      "secim": "D",
+      "anahtar": "D",
+      "durum": "doğru",
+      "kod": null
+    },
+    {
+      "soru_id": 200057,
+      "yanit_id": 1198,
+      "secim": "E",
+      "anahtar": "D",
+      "durum": "kodlandı",
+      "kod": "S4"
+    },
+    {
+      "soru_id": 200057,
+      "yanit_id": 1202,
+      "secim": "E",
+      "anahtar": "D",
+      "durum": "kodlandı",
+      "kod": "S4"
+    }
+  ]
+}
