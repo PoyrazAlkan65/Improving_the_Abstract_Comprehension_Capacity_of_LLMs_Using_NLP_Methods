@@ -1,0 +1,117 @@
+# 5. Tartışma ve Sonuç (5.6–5.7)
+
+9 paragraf, 356 kelime. Kaynak: `Tez_Taslak_v2.docx`
+
+## 1. ChatGPT istemi
+
+```text
+Sen Türkçe akademik yazım konusunda deneyimli bir tez editörüsün. Aşağıda bir yüksek lisans tezinin "5. Tartışma ve Sonuç (5.6–5.7)" bölümü var.
+Tez: Büyük Dil Modellerinin Soyut Konuşma Anlama Yeteneğinin Doğal Dil İşleme Yöntemleri ile İyileştirilmesinin Karşılaştırmalı Analizi.
+Son metni ben kendi cümlelerimle yazacağım; senden dil önerisi ve gerekçe istiyorum.
+
+Her paragraf için [kimlik] vererek şunları yaz:
+1. Dil ve anlatım sorunları (belirsiz özne, uzun cümle, tekrar, çeviri kokan ifade, kopuk geçiş).
+2. Daha açık ve akademik bir anlatım önerisi.
+3. Önerinin anlamı değiştirebileceği yer varsa uyarı.
+
+Değiştirme kuralları:
+- Sayıları, yüzdeleri, güven aralıklarını, p değerlerini ve atıfları aynen koru. Ondalık ayırıcı noktadır (0.4).
+- Yeni bilgi, yorum, sonuç veya kaynak ekleme. Emin olmadığın yeri soru olarak yaz.
+- İddianın gücünü değiştirme: "anlamlı bir artış saptanmamıştır" ifadesi "etkisizdir" veya "etkilidir" olamaz.
+- Yöntem kodları (B00, C01, D04–D27, X01, CDPE) ve faz adları aynen kalır.
+- Terimler: istem, temel istem, yanıt, doğruluk, puan, çeldirici, gürültü tabanı, anlatı, DDİ, BDM. "Cevap", "prompt", "tablo" kullanma; "çizelge" kullan.
+- Edilgen ve nesnel anlatım kullan; "ben/biz" kullanma. Süslü ve abartılı ifadelerden kaçın.
+- Şekil ve çizelge başlıkları ile çizelge içerikleri yalnız bağlam içindir, onları yeniden yazma.
+
+Bu bölüme özel:
+- Bulguyu tekrarlayan cümle ile yorumlayan cümleyi ayırt et; gereksiz tekrarı göster.
+- Nedensellik bildiren ifadeleri denetle; veriyle desteklenmeyen kesinlik varsa uyar.
+- Sonuç bölümünün AS1–AS4'ün her birine açık yanıt verip vermediğini denetle.
+- Sınırlılıkları yumuşatma; önerilerin bulgulardan çıkıp çıkmadığını değerlendir.
+- Yöntem ailelerinin aralıkları bir üstünlük sıralaması değildir; bu uyarıyı koru.
+```
+
+## 2. Mevcut metin
+
+### 5.6 Sınırlılıklar
+
+**[5.6-P1]** Faz G'de üç model (GPT-5.2, Llama-4-Scout, DeepSeek-R1) kullanılmış; Opus-4.5, Gemini-2.5-Pro ve Grok bu aşamada yer almamıştır.
+
+**[5.6-P2]** DDİ yöntemlerinde spaCy’nin küçük dil modeli ve elle hazırlanan sözlükler kullanılmıştır. Daha kapsamlı çözümleyicilerle elde edilecek sonuçlar bu deneylerden kestirilemez.
+
+**[5.6-P3]** “Zor 35” kümesi birden fazla aşamada kullanıldığından bu aşamalar bağımsız tekrarlar olarak değerlendirilemez. G3’te BIG-bench sorusu yer almamış, AnaloBench’ten yalnızca 12 uygun soru seçilebilmiştir.
+
+**[5.6-P4]** Etiket şüphesi ve ilişki denetimi LLM kodlayıcılara dayanmaktadır; insan denetimi tamamlanmamıştır.
+
+**[5.6-P5]** Model sürümleri sağlayıcı tarafında sabitlenememiştir; sıcaklık 0 istenmesine karşın aynı istemin tekrarında yanıtlar değişmiştir.
+
+**[5.6-P6]** Çalışma İngilizce, çoktan seçmeli görevlerle sınırlıdır; açık uçlu yorum ve Türkçe anlatılar incelenmemiştir.
+
+### 5.7 Sonuç ve Öneriler
+
+**[5.7-P1]** Bu tezde, BDM’lerin soyut anlatı anlama yeteneğini geliştirmek amacıyla isteme bilgi ekleyen DDİ yöntemleri karşılaştırmalı olarak analiz edilmiştir. Yöntem ailelerinin hiçbirinde temel isteme göre tutarlı bir doğruluk artışı saptanmamıştır. Genel amaçlı dilbilimsel zenginleştirmede (AS1) doğruluk pilot modellerde 5–14 puan düşmüş, ana modellerde NER ve NER+W2V için farklar −4 ile +0.3 puan arasında değişmiştir. AS2 kapsamındaki bağlaç tabanlı yöntemlerde fark −2.3 ile +1.9, hedefli anlatı yöntemlerinde −1.9 ile +2.3 puan arasındadır. Aileler farklı model ve soru kümelerinde sınandığından bu aralıklar, ailelerin birbirine üstünlüğünü gösteren bir sıralama olarak yorumlanmamalıdır. Hedefli yöntemlerden D22’nin bağımsız testte sağladığı +0.4 puanlık farkın güven aralığı sıfırı içermektedir (%95 GA [−1.5, 2.4]).
+
+**[5.7-P2]** Hata örüntüleri incelendiğinde (AS3), modellerin genellikle aynı çeldiricide birleştiği görülmüştür. İncelenen sözcük benzerliği ölçüleri ve anlatı özellikleri bu eğilimi açıklayamamıştır. Bazı sorularda doğru kabul edilen seçeneğin tartışmaya açık olması, yorum farklılıklarının ayrıca incelenmesini gerektirmektedir. Aynı istem tekrarlandığında yanıtların deney koşuluna göre %3.8 ile %22.5 arasında değişmesi de yöntemlerin değerlendirilmesi açısından önemlidir (AS4). Bu oran, yanıtın ne sıklıkla değiştiğini gösterir. Doğruluğun artması ise düzeltilen yanlışların, kaybedilen doğru yanıtlardan fazla olmasına bağlıdır. D22’nin bağımsız testinde bu iki sayı birbirine çok yakındır.
+
+**[5.7-P3]** Öncelikle, birden fazla yoruma açık görünen soruların bağımsız insan değerlendiriciler tarafından incelenmesi önerilmektedir. Eklenen bilginin içeriği ile sunuluş biçiminin etkilerini ayırmak için ön kaydı hazırlanan deneyde temel istem (B00), nötr biçim kontrolü (F01) ve bağlama duyarlı ilişkisel soyutlama (D27) karşılaştırılabilir. Yeni deneylerde aynı istemle yapılan tekrarların sonuçları ve doğru ile yanlış yanıtlar arasındaki geçişler birlikte raporlanmalıdır. Öğrenilmiş anlamsal çözümleyicilerin, Türkçe anlatıların ve açık uçlu soruların incelenmesi de bulguların farklı koşullarda ne ölçüde geçerli olduğunu gösterebilir.
+
+## 3. Korunacak sayılar ve atıflar
+
+Kendi metninizi yazdıktan sonra bu listeyle karşılaştırın.
+
+| Paragraf | Sayılar | Atıflar |
+|---|---|---|
+| 5.6-P3 | 35, 12 | – |
+| 5.6-P5 | 0 | – |
+| 5.7-P1 | 5–14, −4, +0.3, −2.3, +1.9, −1.9, +2.3, +0.4, %95, −1.5, 2.4 | – |
+| 5.7-P2 | %3.8, %22.5 | – |
+
+## 4. Benim metnim
+
+### 5.6 Sınırlılıklar
+
+**[5.6-P1]**
+
+<!-- kendi cümleleriniz -->
+
+
+**[5.6-P2]**
+
+<!-- kendi cümleleriniz -->
+
+
+**[5.6-P3]**
+
+<!-- kendi cümleleriniz -->
+
+
+**[5.6-P4]**
+
+<!-- kendi cümleleriniz -->
+
+
+**[5.6-P5]**
+
+<!-- kendi cümleleriniz -->
+
+
+**[5.6-P6]**
+
+<!-- kendi cümleleriniz -->
+
+
+### 5.7 Sonuç ve Öneriler
+
+**[5.7-P1]**
+
+<!-- kendi cümleleriniz -->
+
+
+**[5.7-P2]**
+
+<!-- kendi cümleleriniz -->
+
+
+**[5.7-P3]**
+
+<!-- kendi cümleleriniz -->

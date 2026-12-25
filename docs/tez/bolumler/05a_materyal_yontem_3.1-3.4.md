@@ -1,0 +1,140 @@
+# 3. Materyal ve Yöntem (3.1–3.4)
+
+9 paragraf, 483 kelime. Kaynak: `Tez_Taslak_v2.docx`
+
+## 1. ChatGPT istemi
+
+```text
+Sen Türkçe akademik yazım konusunda deneyimli bir tez editörüsün. Aşağıda bir yüksek lisans tezinin "3. Materyal ve Yöntem (3.1–3.4)" bölümü var.
+Tez: Büyük Dil Modellerinin Soyut Konuşma Anlama Yeteneğinin Doğal Dil İşleme Yöntemleri ile İyileştirilmesinin Karşılaştırmalı Analizi.
+Son metni ben kendi cümlelerimle yazacağım; senden dil önerisi ve gerekçe istiyorum.
+
+Her paragraf için [kimlik] vererek şunları yaz:
+1. Dil ve anlatım sorunları (belirsiz özne, uzun cümle, tekrar, çeviri kokan ifade, kopuk geçiş).
+2. Daha açık ve akademik bir anlatım önerisi.
+3. Önerinin anlamı değiştirebileceği yer varsa uyarı.
+
+Değiştirme kuralları:
+- Sayıları, yüzdeleri, güven aralıklarını, p değerlerini ve atıfları aynen koru. Ondalık ayırıcı noktadır (0.4).
+- Yeni bilgi, yorum, sonuç veya kaynak ekleme. Emin olmadığın yeri soru olarak yaz.
+- İddianın gücünü değiştirme: "anlamlı bir artış saptanmamıştır" ifadesi "etkisizdir" veya "etkilidir" olamaz.
+- Yöntem kodları (B00, C01, D04–D27, X01, CDPE) ve faz adları aynen kalır.
+- Terimler: istem, temel istem, yanıt, doğruluk, puan, çeldirici, gürültü tabanı, anlatı, DDİ, BDM. "Cevap", "prompt", "tablo" kullanma; "çizelge" kullan.
+- Edilgen ve nesnel anlatım kullan; "ben/biz" kullanma. Süslü ve abartılı ifadelerden kaçın.
+- Şekil ve çizelge başlıkları ile çizelge içerikleri yalnız bağlam içindir, onları yeniden yazma.
+
+Bu bölüme özel:
+- Ölçüt tekrarlanabilirliktir: başka bir araştırmacının deneyi yinelemesi için belirsiz kalan yeri soru olarak yaz.
+- Teknik adları (Vercel AI Gateway, PostgreSQL, tablo ve şablon adları) değiştirme.
+- Geçmiş zamanlı edilgen anlatımı koru.
+```
+
+## 2. Mevcut metin
+
+### 3. MATERYAL VE YÖNTEM
+
+**[3-P1]** Deneylerde her gözlem, belirli bir modelin bir soruya tek bir deney koşulunda verdiği yanıttır. Şekil 3.1, istemin hazırlanmasından yanıtın değerlendirilmesine kadar bu gözlemin nasıl elde edildiğini göstermektedir.
+
+> *Şekil 3.1 Bir gözlemin işlem akışı. Doğru yanıt yalnız 5. adımda, ayrıştırılan yanıtla karşılaştırmak için kullanılır*
+
+### 3.1 Veri Setleri
+
+**[3.1-P1]** Ana soru havuzu, dört veri setinin her birinden 100’er soru seçilerek oluşturulmuştur (Çizelge 3.1). Seçimin tekrarlanabilmesi için rastgele sayı üretecinin başlangıç değeri 42 olarak sabitlenmiştir. Toplam 400 sorunun tümü çoktan seçmelidir. Temel istemde modelden seçtiği şıkkın harfini vermesi istenmiştir.
+
+> *Çizelge 3.1 Kullanılan veri setleri*
+
+| Veri seti | Görev | Seçenek | Soru (ana / G3) | Kaynak |
+| --- | --- | --- | --- | --- |
+| BIG-bench (BB) | Anlatıya uyan atasözünü seçme | 5 | 100 / — | Srivastava vd. (2023) |
+| ARN | Analojik anlatıyı seçme | 2 | 100 / 50 | Sourati vd. (2024) |
+| MORABLES (MOR) | Fablın dersini seçme | 5 | 100 / 90 | Marcuzzo vd. (2025) |
+| AnaloBench (ANB) | Uzun hikâyede analojik eşi seçme | 4 | 100 / 12 | Ye vd. (2024) |
+
+**[3.1-P2]** MORABLES seçenekleri denetimli çeldirici sınıfları içerir: hikâyenin bir alt olayından çıkan ders (partial_story), hikâyedeki sıfatlara dayanan ders (based_on_adjectives), ilgisiz sıfatlar eklenmiş ders (injected_adjectives) ve benzer karakterli başka bir fablın dersi (similar_characters). Bu sınıflar, hata çözümlemesinde modelin hangi tür çeldiriciye yöneldiğini belirlemek için kullanılmıştır.
+
+**[3.1-P3]** Bağımsız doğrulama (Faz G3) için ana havuzda yer almayan 152 soru, aynı kaynak dosyalardan ve aynı dönüştürmeyle seçilmiştir. Aynı kaynak kimliğine sahip, sorgu anlatısı ya da doğru seçeneği ana sorularda geçen ve aynı gizli dersi taşıyan sorular dışlanmıştır. Seçim, 2026 tohum değeriyle, yöntem çıktısına, zorluğa ve model yanıtına bakılmadan yapılmıştır. BIG-bench görev dosyası depoda bulunmadığından G3'e dahil edilmemiş; AnaloBench'te dışlama kurallarından sonra yalnız 12 uygun soru kalmıştır.
+
+### 3.2 Modeller ve Erişim
+
+**[3.2-P1]** Ana veride altı güncel BDM kullanılmıştır: Claude Opus 4.5, Gemini 2.5 Pro, GPT-5.2, Grok-4.7 (BIG-bench'in ilk koşusunda Grok-3), DeepSeek-R1 ve Llama-4-Scout. Deney aşamasında maliyet nedeniyle model sayısı azaltılmıştır: Faz D'de altı modelin tamamı, bağlaç deneylerinde beş model, sonraki aşamalarda GPT-5.2, Llama-4-Scout ve DeepSeek-R1 kullanılmıştır. Yöntemlerin ilk elemesi (Faz 1) iki düşük maliyetli pilot modelle yapılmıştır.
+
+**[3.2-P2]** Modellere tek bir ağ geçidi (Vercel AI Gateway) üzerinden, sistem istemi olmadan tek bir kullanıcı mesajıyla erişilmiştir. Deney yapılandırmasında sıcaklık 0 ve model bazında 2048–8192 çıktı belirteci sınırı istenmiştir. Buna rağmen aynı istemin tekrarında yanıtların değişebildiği görülmüş ve bu değişim gürültü tabanı olarak ayrıca ölçülmüştür (Bölüm 4.3).
+
+### 3.3 Deney Altyapısı
+
+**[3.3-P1]** Bütün sorular, istemler, yanıtlar, belirteç kullanımları ve maliyetler bir PostgreSQL veritabanında saklanmıştır. Ana veri (questions ve model_responses tabloları) salt okunur tutulmuş, deneyler yalnız lab_\* tablolarına yazılmıştır. Örneklem manifestleri veritabanı tetikleyicileriyle değiştirilemez kılınmıştır. Her istek; istem özeti, üretim ayarları, yöntem sürümü ve tekrar numarasından türetilen bir anahtarla kaydedilmiş, böylece önbellek ile gerçek tekrarlar birbirinden ayrılmıştır. Ücretli çağrılar yalnız açık onayla başlatılmış ve her deney için bütçe sınırı uygulanmıştır. Sonuçlar salt okunur bir panelde izlenmiştir.
+
+### 3.4 İstem Şablonu
+
+**[3.4-P1]** Deney aşamasındaki bütün koşullar aynı şablondan (v2.0) üretilmiştir. Temel istem B00; veri setinin görev talimatını, anlatıyı, seçenekleri ve "Answer: \<harf>" biçimindeki yanıt talimatını içerir. C01, B00'a yalnız bir rehber cümle ekler ve DDİ çıktısı içermez; istem değişikliğinin etkisini DDİ bilgisinin etkisinden ayırmak için kullanılmıştır. Dxx yöntemleri, seçeneklerden sonra "otomatik olarak çıkarılmıştır, hata içerebilir" uyarısıyla başlayan ayrı bir bilgi bloğu ekler. Faz 1'de bloğa rehber cümle de eşlik etmiş, -ng varyantlarında rehber cümle çıkarılmıştır. Faz G'de istemde yönlendirici ifadeler (örneğin "adım adım düşün") kullanılması testle engellenmiştir. Anlatının kendisi hiçbir yöntemde değiştirilmemiştir. Bir B00 ve D22 istem örneği EK 1'de verilmiştir.
+
+**[3.4-P2]** Yöntem, aradığı yapıyı anlatıda bulamadığında bilgi bloğu boş kalır. Bu durumda modele gönderilen metin B00 ile aynıdır. Böylece bu çiftler, deney sürerken aynı isteme verilen yanıtların ne sıklıkla değiştiğini ölçmeye de olanak sağlamıştır.
+
+## 3. Korunacak sayılar ve atıflar
+
+Kendi metninizi yazdıktan sonra bu listeyle karşılaştırın.
+
+| Paragraf | Sayılar | Atıflar |
+|---|---|---|
+| 3-P1 | 3.1 | – |
+| 3.1-P1 | 100, 3.1, 42, 400 | – |
+| 3.1-P3 | 152, 2026, 12 | – |
+| 3.2-P1 | 4.5, 2.5, 1 | – |
+| 3.2-P2 | 0, 2048–8192, 4.3 | – |
+| 3.4-P1 | 1, 1 | – |
+
+## 4. Benim metnim
+
+### 3. MATERYAL VE YÖNTEM
+
+**[3-P1]**
+
+<!-- kendi cümleleriniz -->
+
+
+### 3.1 Veri Setleri
+
+**[3.1-P1]**
+
+<!-- kendi cümleleriniz -->
+
+
+**[3.1-P2]**
+
+<!-- kendi cümleleriniz -->
+
+
+**[3.1-P3]**
+
+<!-- kendi cümleleriniz -->
+
+
+### 3.2 Modeller ve Erişim
+
+**[3.2-P1]**
+
+<!-- kendi cümleleriniz -->
+
+
+**[3.2-P2]**
+
+<!-- kendi cümleleriniz -->
+
+
+### 3.3 Deney Altyapısı
+
+**[3.3-P1]**
+
+<!-- kendi cümleleriniz -->
+
+
+### 3.4 İstem Şablonu
+
+**[3.4-P1]**
+
+<!-- kendi cümleleriniz -->
+
+
+**[3.4-P2]**
+
+<!-- kendi cümleleriniz -->
