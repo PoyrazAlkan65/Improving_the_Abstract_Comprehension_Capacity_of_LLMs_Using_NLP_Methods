@@ -1,6 +1,6 @@
 # 4. Bulgular (4.4–4.6)
 
-5 paragraf, 459 kelime. Kaynak: `Tez_Akademik.docx`
+5 paragraf, 512 kelime. Kaynak: `Tez_Akademik.docx`
 
 ## 1. ChatGPT istemi
 
@@ -46,7 +46,7 @@ Bu bölüme özel:
 
 **[4.5-P1]** Hatanın hangi aşamada ortaya çıktığını incelemek amacıyla 35 zor soru altı tez modeline yapılandırılmış düşünce zinciri istemiyle yöneltilmiştir (öz → seçenek analizi → karar). Tüm yanıtlar üzerinden hesaplanan düşünce zinciri doğruluğu %12.4’tür (26/210). Aynı sorular için ana verideki özgün istem doğruluğu ortalama %6.0’dır. Bu oranlar farklı ölçümlerden elde edildiği için yöntem etkisi yalnızca deney ortamında temel istemle eşleştirilebilen 172 soru ve model çifti üzerinden hesaplanmıştır. Eşleştirilmiş çiftlerde doğruluk temel istemle %6.4 (11/172), yapılandırılmış düşünce zinciriyle %11.6 (20/172) olarak ölçülmüştür (Δ +5.2 [0.0, 11.1], Holm p = 1.0). Grok-4.7 için yalnızca bir çift eşleştirilebilmiştir. Toplam 210 yanıtın 163’ü (%78) özgün istemde modellerin çoğunluğunun seçtiği yanlış seçenekle aynıdır (Şekil 4.6a).
 
-**[4.5-P2]** Yanıtlar bir BDM (Claude) tarafından hata türlerine göre kodlanmıştır (Şekil 4.6b). Kodlar insan değerlendiriciler tarafından doğrulanmadığından bu dağılım keşifsel niteliktedir. Yanıtların 116’sında doğru yanıt etiketine ilişkin şüphe, 32’sinde anlatının özünü yanlış çıkarma, 13’ünde doğru seçeneği yanlış okuma, 13’ünde doğru seçeneği belirlediği hâlde başka bir seçeneği tercih etme ve 7’sinde yüzeysel eşleşme kaydedilmiştir. Kalan yanıtların 26’sı doğrudur, 3’ünden ise seçenek bilgisi elde edilememiştir. Soru düzeyindeki etiket değerlendirmesinde 19 soru “evet”, 8 soru “belirsiz”, 8 soru ise “sağlam” olarak sınıflandırılmıştır.
+**[4.5-P2]** Yanıtlar bir BDM (Claude) tarafından hata türlerine göre kodlanmıştır (Şekil 4.6b). Kodlar insan değerlendiriciler tarafından doğrulanmadığından aşağıdaki dağılım keşifsel niteliktedir. Yanıtların 116’sında doğru yanıt etiketine ilişkin şüphe, 32’sinde anlatının özünü yanlış çıkarma, 13’ünde doğru seçeneği yanlış okuma, 13’ünde doğru seçeneği belirlediği hâlde başka bir seçeneği tercih etme ve 7’sinde yüzeysel eşleşme kaydedilmiştir. Kalan yanıtların 26’sı doğrudur, 3’ünden ise seçenek bilgisi elde edilememiştir. Soru düzeyindeki etiket değerlendirmesinde 19 soru “evet”, 8 soru “belirsiz”, 8 soru ise “sağlam” olarak sınıflandırılmıştır. İkinci kodlayıcı olan ChatGPT ile uyum, 181 yanlış yanıtın hata türünde %65.2 (κ = 0.20 [0.01, 0.41]), 35 sorunun yanıt anahtarı değerlendirmesinde %51.4 (κ = 0.03 [−0.18, 0.26]) olarak hesaplanmıştır. ChatGPT, yanlış yanıtların 157’sini doğru yanıt etiketine ilişkin şüphe olarak kodlamıştır. Uyumun düşük olması nedeniyle hata türlerinin oranları hakkında kesin bir sonuca varılamamıştır.
 
 > *Şekil 4.6 Teşhis deneyi: (a) düşünce zinciri yanıtlarının dağılımı, (b) BDM kodlamasına göre hata türleri*
 
@@ -65,7 +65,7 @@ Kendi metninizi yazdıktan sonra bu listeyle karşılaştırın.
 | 4.4-P1 | 8, 16, 16, 40, %53.8, −5.0, −13.8, 4.4, 0.40 | – |
 | 4.4-P2 | 4.5, +10, −20, 10, 5, %28.1, %18.8, %15.6 | – |
 | 4.5-P1 | 35, %12.4, 26, 210, %6.0, 172, %6.4, 11, 172, %11.6, 20, 172, +5.2, 0.0, 11.1, 1.0, 210, 163, %78, 4.6 | – |
-| 4.5-P2 | 4.6, 116, 32, 13, 13, 7, 26, 3, 19, 8, 8 | – |
+| 4.5-P2 | 4.6, 116, 32, 13, 13, 7, 26, 3, 19, 8, 8, 181, %65.2, 0.20, 0.01, 0.41, 35, %51.4, 0.03, −0.18, 0.26, 157 | – |
 | 4.6-P1 | 4.7, %6.3, %4.8, −2.3, +1.9, 0.0, 4.8, %83–89, 30, 35, 31–32, 35, %33, %35 | – |
 
 ## 4. Benim metnim

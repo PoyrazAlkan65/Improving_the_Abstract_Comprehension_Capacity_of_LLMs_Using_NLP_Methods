@@ -100,3 +100,4 @@ Yedi kaynak eklendi. Künye ve özetler ACL Anthology, PMLR ve arXiv sayfaların
 | Shi vd. (2023), ICML | İlgisiz bağlam başarıyı belirgin düşürüyor | 2.5 |
 | Jiayang vd. (2023), EMNLP | StoryAnalogy: hikâye analojisi BDM'ler için zor | 2.5 |
 | Khojasteh vd. (2026), arXiv | BDM ile üretilen soyutlamalar anlatı analojisinde başarıyı artırıyor | 2.5, 5.5 |
+| Cohen (1960), Educational and Psychological Measurement | Uyum katsayısı κ (künye Crossref'ten doğrulandı) | 3.9 |

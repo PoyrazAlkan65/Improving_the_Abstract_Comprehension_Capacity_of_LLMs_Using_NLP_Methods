@@ -46,6 +46,7 @@ Durum: ✅ tamam · ⏳ bekliyor · 🔒 kullanıcı onayı gerekli
 | 40 | Tez: yapay zekâ kullanım beyanı (3.9) ve hata kodlayıcının adı (Claude) | ✅ | `docs/tez/akademik/Tez_Akademik.docx` |
 | 41 | Teşhis deneyi: 210 yanıt + 35 yanıt anahtarı için kör insan incelemesi | ⏸ yapılmayacak (yazar kararı, 2026-12-25); tezde sınırlılık olarak yazıldı | `docs/tez/inceleme/hata_turu_inceleme.html` |
 | 42 | Doğrulama deneyi: 154 ilişki için kör insan incelemesi | ⏸ yapılmayacak (yazar kararı, 2026-12-25); tezde sınırlılık olarak yazıldı | `docs/tez/inceleme/iliski_inceleme.html` |
+| 43 | İki yapay zekâ kodlayıcısı (Claude, ChatGPT) arasındaki uyum | ✅ | `docs/tez/inceleme/kodlayici_uyumu.md` |
 
 ## Sıradaki adımlar
 000000. **(2026-12-20) PUM 02:**

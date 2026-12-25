@@ -1,6 +1,6 @@
 # 3. Materyal ve Yöntem (3.5–3.9)
 
-20 paragraf, 874 kelime. Kaynak: `Tez_Akademik.docx`
+20 paragraf, 909 kelime. Kaynak: `Tez_Akademik.docx`
 
 ## 1. ChatGPT istemi
 
@@ -98,7 +98,7 @@ Bu bölüme özel:
 
 **[3.9-P1]** Bu tezin hazırlanmasında ve verilerin işlenmesinde üretken yapay zekâ araçlarından yararlanılmıştır. Claude (Anthropic), DDİ yöntemlerinin ve deney altyapısının kodlanmasında, verilerin işlenmesinde, istatistiksel analiz betiklerinin ve şekillerin hazırlanmasında, kaynak taramasında ve tez metninin taslağının oluşturulup düzenlenmesinde kullanılmıştır. ChatGPT’den (OpenAI) dil ve anlatım önerileri için yararlanılmıştır. Deney aşamalarına yazarın onayıyla geçilmiştir.
 
-**[3.9-P2]** Claude ayrıca araştırma verisinin bir bölümünü etiketlemiştir. Teşhis deneyindeki yanıtların hata türleri, zor soruların yanıt anahtarına ilişkin belirsizlikler ve doğrulama deneyinde isteme eklenen ilişkilerin doğruluğu Claude ile kodlanmıştır. Bu etiketler insan değerlendiriciler tarafından doğrulanmamıştır. Yöntemlerin doğruluk oranları ve temel istemle karşılaştırmaları ise bu etiketlere değil, veri setlerindeki yanıt anahtarlarına dayanmaktadır.
+**[3.9-P2]** Claude ayrıca araştırma verisinin bir bölümünü etiketlemiştir. Teşhis deneyindeki yanıtların hata türleri, zor soruların yanıt anahtarına ilişkin belirsizlikler ve doğrulama deneyinde isteme eklenen ilişkilerin doğruluğu Claude ile kodlanmıştır. Aynı kayıtlar ikinci kodlayıcı olarak ChatGPT ile de etiketlenmiş ve iki kodlama arasındaki uyum Cohen κ katsayısıyla hesaplanmıştır (Cohen, 1960). ChatGPT, önceki kodlamanın kayıt bazındaki etiketleri değil, toplu sonuçları bilinerek kullanıldığından bu kodlama tam kör değildir. Etiketler insan değerlendiriciler tarafından doğrulanmamıştır. Yöntemlerin doğruluk oranları ve temel istemle karşılaştırmaları ise bu etiketlere değil, veri setlerindeki yanıt anahtarlarına dayanmaktadır.
 
 **[3.9-P3]** Bu kullanım, sınanan yöntemlerin çalışma biçiminden ayrıdır. DDİ yöntemleri kural tabanlıdır ve isteme eklenen bilgileri üretken model kullanmadan çıkarır. Tezin içeriğine ilişkin sorumluluk yazara aittir.
 
@@ -120,6 +120,7 @@ Kendi metninizi yazdıktan sonra bu listeyle karşılaştırın.
 | 3.8-P2 | 100, 1 | – |
 | 3.8-P3 | 1, 0, %95, 10000 | (Efron, 1979); (McNemar, 1947); (Holm, 1979) |
 | 3.8-P4 | %80, 3.5 | (Fleiss, 1971) |
+| 3.9-P2 | – | (Cohen, 1960) |
 
 ## 4. Benim metnim
 
@@ -187,7 +188,7 @@ Kendi metninizi yazdıktan sonra bu listeyle karşılaştırın.
 **[3.9-P1]** Bu tezin hazırlanmasında ve verilerin işlenmesinde üretken yapay zekâ araçlarından yararlanılmıştır. Claude (Anthropic), DDİ yöntemlerinin ve deney altyapısının kodlanmasında, verilerin işlenmesinde, istatistiksel analiz betiklerinin ve şekillerin hazırlanmasında, kaynak taramasında ve tez metninin taslağının oluşturulup düzenlenmesinde kullanılmıştır. ChatGPT’den (OpenAI) dil ve anlatım önerileri için yararlanılmıştır. Deney aşamalarına yazarın onayıyla geçilmiştir.
 
 
-**[3.9-P2]** Claude ayrıca araştırma verisinin bir bölümünü etiketlemiştir. Teşhis deneyindeki yanıtların hata türleri, zor soruların yanıt anahtarına ilişkin belirsizlikler ve doğrulama deneyinde isteme eklenen ilişkilerin doğruluğu Claude ile kodlanmıştır. Bu etiketler insan değerlendiriciler tarafından doğrulanmamıştır. Yöntemlerin doğruluk oranları ve temel istemle karşılaştırmaları ise bu etiketlere değil, veri setlerindeki yanıt anahtarlarına dayanmaktadır.
+**[3.9-P2]** Claude ayrıca araştırma verisinin bir bölümünü etiketlemiştir. Teşhis deneyindeki yanıtların hata türleri, zor soruların yanıt anahtarına ilişkin belirsizlikler ve doğrulama deneyinde isteme eklenen ilişkilerin doğruluğu Claude ile kodlanmıştır. Aynı kayıtlar ikinci kodlayıcı olarak ChatGPT ile de etiketlenmiş ve iki kodlama arasındaki uyum Cohen κ katsayısıyla hesaplanmıştır (Cohen, 1960). ChatGPT, önceki kodlamanın kayıt bazındaki etiketleri değil, toplu sonuçları bilinerek kullanıldığından bu kodlama tam kör değildir. Etiketler insan değerlendiriciler tarafından doğrulanmamıştır. Yöntemlerin doğruluk oranları ve temel istemle karşılaştırmaları ise bu etiketlere değil, veri setlerindeki yanıt anahtarlarına dayanmaktadır.
 
 
 **[3.9-P3]** Bu kullanım, sınanan yöntemlerin çalışma biçiminden ayrıdır. DDİ yöntemleri kural tabanlıdır ve isteme eklenen bilgileri üretken model kullanmadan çıkarır. Tezin içeriğine ilişkin sorumluluk yazara aittir.
