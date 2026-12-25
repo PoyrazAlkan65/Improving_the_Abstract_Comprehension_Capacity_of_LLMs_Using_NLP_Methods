@@ -85,7 +85,7 @@ Kendi metninizi yazdıktan sonra bu listeyle karşılaştırın.
 **[5.6-P5]** Model sürümleri sağlayıcı tarafında sabitlenememiştir. İsteklerde sıcaklık değeri 0 olarak belirtilmesine karşın aynı istemin tekrarlarında farklı yanıtlar alınmıştır.
 
 
-**[5.6-P6]** Araştırma İngilizce çoktan seçmeli görevlerle sınırlandırılmıştır. Açık uçlu yorum gerektiren sorular ve Türkçe anlatılar incelenmemiştir.
+**[5.6-P6]** Araştırma İngilizce çoktan seçmeli görevlerle sınırlandırılmıştır. Açık uçlu yorum gerektiren sorular ve Türkçe anlatılar incelenmemiştir. Diyaloglar için ayrı bir veri seti kullanılmamıştır.
 
 
 ### 5.7 Sonuç ve Öneriler
