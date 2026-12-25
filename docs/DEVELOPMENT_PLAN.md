@@ -41,7 +41,7 @@ Durum: ✅ tamam · ⏳ bekliyor · 🔒 kullanıcı onayı gerekli
 | 36 | PUM 01 (`pum_prompt/01_D22_D27.md`): D22 G3 ilişki denetimi (kör, kayıtlı), kazanım/kayıp yeniden analizi, örtüşme ve duyarlılık, D27 CARA 1.0.0 (önizleme + ablation), maliyetsiz dry-run planı, `Data_export/pum/` | ✅ | Koşu `20261220T001555Z-6c00905`; `Data_export/LATEST.md`; `docs/reports/PUM_01_D22_D27_RAPORU_2026-12-20.md`; yeni model çağrısı 0; testler 501/501 |
 | 37 | PUM 02 (`pum_prompt/02_D27_Filtreleme_ve_Prompt_Kontrolu.md`): D27 aşırı/eksik süzme denetimi, 8+8 filtre kombinasyonu, D27 1.1.0 adayları (`D27v11`, `-sal`, `-sr`; 1.0.0 değişmedi), F01 biçim kontrolü, bağımsız insan denetim formu, B00/F01/D27C ön kayıt taslağı + dry-run, yanıt çelişkisi taraması | ✅ | Koşu `20261220T014956Z-71d5e1a`; `docs/reports/PUM_02_D27_FILTRE_PROMPT_KONTROLU_RAPORU_2026-12-20.md`; yeni model çağrısı 0; testler 540/540 |
 | 34 | G8 ücretli koşular (kullanıcı onayı +$8): ön kayıt → G1 (735 çağrı) + G2 (516 çağrı) | ✅ | `PG1-20261219-002935` $2,357, `PG2-20261219-002951` $1,719; H1 desteklenmedi (D25 −0,8 [−5,4, 4,7]); 9 değerlendirmenin hepsi "işe yaramadı"; D26 kural gereği çalıştırılmadı; `phaseG_conclusion_TR.md` |
-| 38 | Tez metni: karşılaştırmalı analiz amacı, 3.2 seçim gerekçesi, Çizelge 4.5 (D22 model bazında) | ✅ | `docs/tez/akademik/Tez_Akademik.docx` (76 s.) |
+| 38 | Tez metni: karşılaştırmalı analiz amacı, 3.2 seçim gerekçesi, Çizelge 4.5 (D22 model bazında), 5.2 DeepSeek-R1 örneği | ✅ | `docs/tez/akademik/Tez_Akademik.docx` (76 s.) |
 
 ## Sıradaki adımlar
 000000. **(2026-12-20) PUM 02:**

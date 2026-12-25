@@ -1,6 +1,6 @@
 # 5. Tartışma ve Sonuç (5.1–5.3)
 
-11 paragraf, 627 kelime. Kaynak: `Tez_Akademik.docx`
+11 paragraf, 696 kelime. Kaynak: `Tez_Akademik.docx`
 
 ## 1. ChatGPT istemi
 
@@ -48,7 +48,7 @@ Bu bölüme özel:
 
 **[5.2-P3]** Taban–tavan asimetrisi. Başlangıç doğruluğu, gözlenebilecek değişimin yönünü ve büyüklüğünü sınırlar. Doğruluk sıfıra yaklaştıkça düşüş, %100’e yaklaştıkça artış için kalan pay azalır. Bu nedenle yanıtlardaki doğal değişkenlik, zor sorularda kazanım ve kolay sorularda kayıp izlenimi verebilir. G2’de D18 için doğruluk farkı zor sorularda +9.1, orta güçlükteki sorularda −4.2 puandır. D25 için aynı gruplardaki farklar sırasıyla +3.0 ve −6.2 puandır (Şekil 5.1).
 
-**[5.2-P4]** Kazananın laneti. Yöntem, veri seti, zorluk düzeyi ve modele göre çok sayıda alt grup karşılaştırıldığında, en büyük farkın gözlendiği grubun seçilmesi etki büyüklüğünün olduğundan yüksek tahmin edilmesine yol açabilir. G2’de MORABLES için gözlenen 10 puanlık fark, 30 gözlemde üç ek doğru yanıta karşılık gelmektedir. Üç kat genişletilmiş bağımsız MORABLES örnekleminde ise D22 ile B00 arasındaki fark 0.0 puan olarak ölçülmüştür (%95 GA [−1.9, 2.2]).
+**[5.2-P4]** Kazananın laneti. Yöntem, veri seti, zorluk düzeyi ve modele göre çok sayıda alt grup karşılaştırıldığında, en büyük farkın gözlendiği grubun seçilmesi etki büyüklüğünün olduğundan yüksek tahmin edilmesine yol açabilir. G2’de MORABLES için gözlenen 10 puanlık fark, 30 gözlemde üç ek doğru yanıta karşılık gelmektedir. Üç kat genişletilmiş bağımsız MORABLES örnekleminde ise D22 ile B00 arasındaki fark 0.0 puan olarak ölçülmüştür (%95 GA [−1.9, 2.2]). Model düzeyinde de benzer bir durum görülmüştür. DeepSeek-R1’de D22 ile B00 arasındaki fark, G2’nin 43 sorusunda +7.0 puan (üç net doğru yanıt) iken G3’ün 152 yeni sorusunda 0.0 puandır (%95 GA [−2.6, 2.6]; Çizelge 4.5). Daha büyük örneklemde güven aralığı daralmış, ancak başlangıçta gözlenen artış doğrulanmamıştır. İki aşamanın soruları ve veri seti dağılımları farklı olduğundan bu değişimin tamamı seçim etkisine bağlanamaz. Küçük bir etkinin varlığı da bu verilerle dışlanamaz.
 
 > *Şekil 5.1 G2'de zorluk bandına göre doğruluk farkı. Parantez içinde bandın B00 doğruluğu verilmiştir*
 
@@ -104,7 +104,7 @@ Kendi metninizi yazdıktan sonra bu listeyle karşılaştırın.
 | 5.1-P2 | 32, +0.9, %95, −1.0, 2.7 | – |
 | 5.2-P2 | 35, %20, %6.0, %12.4, 1, %28.1, %18.8, 0.0 | – |
 | 5.2-P3 | %100, +9.1, −4.2, +3.0, −6.2, 5.1 | – |
-| 5.2-P4 | 10, 30, 0.0, %95, −1.9, 2.2 | – |
+| 5.2-P4 | 10, 30, 0.0, %95, −1.9, 2.2, 43, +7.0, 152, 0.0, %95, −2.6, 2.6, 4.5 | – |
 | 5.3-P1 | 5.1 | – |
 | 5.3-P2 | 5, 14, −2.3, +2.3, %83–95, %12–16, %16.3, %5, %3.8 | – |
 | 5.3-P3 | 35, 5.2, 105, 5, 5.1 | – |
@@ -136,7 +136,7 @@ Kendi metninizi yazdıktan sonra bu listeyle karşılaştırın.
 **[5.2-P3]** **Taban–tavan asimetrisi.** Başlangıç doğruluğu, gözlenebilecek değişimin yönünü ve büyüklüğünü sınırlar. Doğruluk sıfıra yaklaştıkça düşüş, %100’e yaklaştıkça artış için kalan pay azalır. Bu nedenle yanıtlardaki doğal değişkenlik, zor sorularda kazanım ve kolay sorularda kayıp izlenimi verebilir. G2’de D18 için doğruluk farkı zor sorularda +9.1, orta güçlükteki sorularda −4.2 puandır. D25 için aynı gruplardaki farklar sırasıyla +3.0 ve −6.2 puandır (Şekil 5.1).
 
 
-**[5.2-P4]** **Kazananın laneti.** Yöntem, veri seti, zorluk düzeyi ve modele göre çok sayıda alt grup karşılaştırıldığında, en büyük farkın gözlendiği grubun seçilmesi etki büyüklüğünün olduğundan yüksek tahmin edilmesine yol açabilir. G2’de MORABLES için gözlenen 10 puanlık fark, 30 gözlemde üç ek doğru yanıta karşılık gelmektedir. Üç kat genişletilmiş bağımsız MORABLES örnekleminde ise D22 ile B00 arasındaki fark 0.0 puan olarak ölçülmüştür (%95 GA [−1.9, 2.2]).
+**[5.2-P4]** **Kazananın laneti.** Yöntem, veri seti, zorluk düzeyi ve modele göre çok sayıda alt grup karşılaştırıldığında, en büyük farkın gözlendiği grubun seçilmesi etki büyüklüğünün olduğundan yüksek tahmin edilmesine yol açabilir. G2’de MORABLES için gözlenen 10 puanlık fark, 30 gözlemde üç ek doğru yanıta karşılık gelmektedir. Üç kat genişletilmiş bağımsız MORABLES örnekleminde ise D22 ile B00 arasındaki fark 0.0 puan olarak ölçülmüştür (%95 GA [−1.9, 2.2]). Model düzeyinde de benzer bir durum görülmüştür. DeepSeek-R1’de D22 ile B00 arasındaki fark, G2’nin 43 sorusunda +7.0 puan (üç net doğru yanıt) iken G3’ün 152 yeni sorusunda 0.0 puandır (%95 GA [−2.6, 2.6]; Çizelge 4.5). Daha büyük örneklemde güven aralığı daralmış, ancak başlangıçta gözlenen artış doğrulanmamıştır. İki aşamanın soruları ve veri seti dağılımları farklı olduğundan bu değişimin tamamı seçim etkisine bağlanamaz. Küçük bir etkinin varlığı da bu verilerle dışlanamaz.
 
 
 ### 5.3 Yöntem Ailelerinin Karşılaştırılması
