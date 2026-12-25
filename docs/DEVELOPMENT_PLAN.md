@@ -45,6 +45,7 @@ Durum: ✅ tamam · ⏳ bekliyor · 🔒 kullanıcı onayı gerekli
 | 39 | Tez: gözden geçirme düzeltmeleri, açık yöntem/deney adları (`docs/ADLANDIRMA.md`, Ek 3), yedi yakın çalışma | ✅ | `docs/tez/akademik/Tez_Akademik.docx` (80 s.) |
 | 40 | Tez: yapay zekâ kullanım beyanı (3.9) ve hata kodlayıcının adı (Claude) | ✅ | `docs/tez/akademik/Tez_Akademik.docx` |
 | 41 | Teşhis deneyi: 210 yanıt + 35 yanıt anahtarı için kör insan incelemesi | ⏳ dosya hazır, inceleme yazarda | `docs/tez/inceleme/hata_turu_inceleme.html` |
+| 42 | Doğrulama deneyi: 154 ilişki için kör insan incelemesi | ⏳ dosya hazır, inceleme yazarda | `docs/tez/inceleme/iliski_inceleme.html` |
 
 ## Sıradaki adımlar
 000000. **(2026-12-20) PUM 02:**
