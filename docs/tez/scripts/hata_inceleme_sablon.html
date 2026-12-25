@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Hata türü incelemesi</title>
+<style>
+:root{--z:#f5f6f4;--k:#fff;--y:#1f2624;--s:#5d6864;--c:#d5dad7;--v:#17635a;--vb:#e2efec;--d:#8a5a00;--db:#fbf1dc}
+*{box-sizing:border-box}body{margin:0;background:var(--z);color:var(--y);font:16px/1.6 "Segoe UI",system-ui,sans-serif}
+header{position:sticky;top:0;z-index:2;background:var(--k);border-bottom:1px solid var(--c);padding:10px 20px;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+header b{margin-right:auto}button,.btn{font:inherit;padding:6px 14px;border:1px solid var(--c);border-radius:6px;background:var(--k);color:var(--y);cursor:pointer}
+button:hover{border-color:var(--v)}button.a{background:var(--v);border-color:var(--v);color:#fff}button:disabled{opacity:.45;cursor:default}
+:focus-visible{outline:3px solid #6fb3a8;outline-offset:2px}
+main{max-width:860px;margin:0 auto;padding:20px}nav{display:flex;flex-wrap:wrap;gap:4px;margin-bottom:20px}
+nav button{width:38px;padding:3px 0;font-size:14px}nav .t{background:var(--vb);border-color:var(--v)}nav .y{background:var(--db);border-color:#d9b469}nav .s{outline:2px solid var(--y)}
+section{background:var(--k);border:1px solid var(--c);border-radius:8px;padding:18px 20px;margin-bottom:16px}h2{font-size:19px;margin:0 0 10px}h3{font-size:16px;margin:0 0 8px}
+.m{white-space:pre-wrap}.o{border-top:1px solid var(--c);padding:10px 0;display:flex;gap:10px}.o>b{flex:0 0 22px}.g{background:var(--vb);margin:0 -10px;padding:10px}
+fieldset{border:0;padding:0;margin:14px 0 0}legend{font-weight:600;padding:0;margin-bottom:6px}label.r{display:block;padding:5px 8px;border-radius:6px;cursor:pointer}label.r:hover{background:var(--z)}label.r:has(:checked){background:var(--vb)}
+.sat{display:flex;gap:6px;flex-wrap:wrap}.k{color:var(--s);font-size:14px}textarea{width:100%;font:inherit;border:1px solid var(--c);border-radius:6px;padding:6px 8px;margin-top:8px}
+summary{cursor:pointer;font-weight:600}table{border-collapse:collapse}td{padding:4px 12px 4px 0;vertical-align:top}.alt{display:flex;justify-content:space-between}
+</style></head><body>
+<header><b id="durum"></b><button id="dil"></button><label class="btn">Yedekten yükle<input id="yukle" type="file" accept=".json" hidden></label><button id="indir" class="a">Kararları indir</button></header>
+<main><details id="yardim" class="kutu"><summary>Nasıl yapılır, hata türleri</summary><section>
+<p>Her soruda önce kendi seçiminizi yapın ve kilitleyin. Sonra veri setinin yanıtı ile altı model yanıtı açılır. Model adları ve Claude’un kodları gösterilmez.</p>
+<table id="tan"></table>
+<p>Birden çok tür uyuyorsa ilk başlayan hatayı seçin. Örneğin öz yanlış çıkarıldıysa sonraki adımlar da bozulur, S1 seçilir.</p>
+<p>Kararlar bu tarayıcıda otomatik saklanır. Her oturumun sonunda “Kararları indir” ile yedek alın.</p>
+<fieldset><legend>Claude’un hata kodlarını veya önerilerini daha önce gördünüz mü?</legend><div class="sat" id="once"></div></fieldset></section></details>
+<nav id="nav" aria-label="Sorular"></nav><div id="ic"></div></main>
+<script>
+const V=/*VERI*/[];
+const KOD=[["S1","Öz yanlış","Model hikâyenin ana fikrini yanlış veya eksik çıkarmış."],["S2","Doğru seçenek yanlış okunmuş","Ana fikir doğru, ama model doğru seçeneğin anlamını yanlış yorumlamış."],["S3","Yüzeysel eşleme","Seçim ortak konu, karakter, mekân veya sözcüğe dayanıyor; anlam benzerliğine değil."],["S4","Doğruyu görüp başkasını seçme","Model doğru seçeneğin uyduğunu kabul etmiş, yine de başka seçeneği üstün tutmuş."],["S5","Yanıt anahtarı şüpheli","Modelin seçimi en az veri setinin yanıtı kadar savunulabilir."],["?","Emin değilim","Karar verilemiyor. Tahmin etmek yerine bunu seçin."]];
+const A="hata_turu_inceleme_v1",$=i=>document.getElementById(i);let D={surum:1,onceden:"",soru:{},yanit:{}},n=0,dil="tr";
+try{D=JSON.parse(localStorage.getItem(A))||D}catch(e){}
+const now=()=>new Date().toISOString();
+function kaydet(){try{localStorage.setItem(A,JSON.stringify(D))}catch(e){alert("Tarayıcı kaydedemedi. Kararları şimdi indirin.")}ust()}
+const el=(t,o={},...c)=>{const e=document.createElement(t);for(const k in o)k in e?e[k]=o[k]:e.setAttribute(k,o[k]);e.append(...c);return e};
+const gerek=s=>s.y.filter(y=>y.p&&y.p!==s.g);
+const say=s=>gerek(s).filter(y=>D.yanit[y.id]?.kod).length;
+const tamam=s=>D.soru[s.q]?.etiket&&say(s)===gerek(s).length;
+function ust(){const t=V.reduce((a,s)=>a+gerek(s).length,0),k=V.reduce((a,s)=>a+say(s),0);$("durum").textContent=`${V.filter(tamam).length}/${V.length} soru, ${k}/${t} yanıt`;$("dil").textContent=dil==="tr"?"İngilizce özgün metin":"Türkçe çeviri";
+$("nav").replaceChildren(...V.map((s,i)=>el("button",{textContent:i+1,className:(tamam(s)?"t":D.soru[s.q]?.kilit?"y":"")+(i===n?" s":""),ariaLabel:`Soru ${i+1}${tamam(s)?", tamamlandı":""}`,onclick:()=>git(i)})))}
+function git(i){n=i;ciz();scrollTo(0,0)}
+function radyo(ad,liste,deger,f){return liste.map(([v,...m])=>el("label",{className:"r"},el("input",{type:"radio",name:ad,value:v,checked:deger===v,onchange:()=>f(v)})," ",...m))}
+function ciz(){const s=V[n],q=D.soru[s.q]??={},L="ABCDE".slice(0,s.sen.length).split(""),op=dil==="tr"?s.str:s.sen,K=q.kilit;
+const b1=el("section",{},el("h2",{textContent:`Soru ${n+1}`}),el("div",{className:"m",lang:dil,textContent:s[dil]}),el("h3",{textContent:"Seçenekler",style:"margin-top:16px"}),...L.map((l,i)=>el("div",{className:"o"+(K&&l===s.g?" g":"")},el("b",{textContent:l}),el("div",{className:"m",lang:dil,textContent:op[i]+(K&&l===s.g?"\n(veri setinin yanıtı)":"")}))));
+const p=[b1];
+if(!K){const b=el("button",{className:"a",textContent:"Kilitle ve yanıtları göster",disabled:!(q.secim&&q.coklu),onclick:()=>{q.kilit=now();kaydet();ciz()}});const f=k=>v=>{q[k]=v;kaydet();b.disabled=!(q.secim&&q.coklu)};
+const f1=el("fieldset",{},el("legend",{textContent:"Sizce hangi seçenek doğru?"}),el("div",{className:"sat"},...radyo("sec",L.map(l=>[l,l]),q.secim,f("secim")))),f2=el("fieldset",{},el("legend",{textContent:"Birden çok seçenek savunulabilir mi?"}),el("div",{className:"sat"},...radyo("cok",[["evet","Evet"],["hayır","Hayır"]],q.coklu,f("coklu"))));
+p.push(el("section",{},f1,f2,el("p",{className:"k",textContent:"Kilitledikten sonra bu iki yanıt değiştirilemez."}),b))}
+else{p.push(el("section",{},el("p",{style:"margin:0",textContent:`Sizin seçiminiz: ${q.secim}. Veri setinin yanıtı: ${s.g}.`}),el("fieldset",{},el("legend",{textContent:"Veri setinin yanıtı için kararınız"}),el("div",{className:"sat"},...radyo("etk",[["doğru","Doğru"],["tartışmalı","Tartışmalı"],["yanlış","Yanlış"],["emin değilim","Emin değilim"]],q.etiket,v=>{q.etiket=v;q.zaman=now();kaydet()})))));
+s.y.forEach((y,i)=>{const c=el("section",{},el("h3",{textContent:`Yanıt ${i+1}: `+(y.p?`model ${y.p} seçmiş`:"geçerli seçenek yok")}));const m=el("div",{className:"m",lang:"en",textContent:y.t});
+if(!y.p||y.p===s.g){c.append(el("p",{className:"k",textContent:y.p?"Yanıt doğru, hata türü gerekmez.":"Seçenek belirtilmemiş, hata türü gerekmez."}),el("details",{},el("summary",{textContent:"Yanıtı göster"}),m))}
+else{const r=D.yanit[y.id]??={};c.append(m,el("fieldset",{},el("legend",{textContent:"Hata türü"}),...radyo("y"+y.id,KOD.map(k=>[k[0],k[0]==="?"?k[1]:`${k[0]} ${k[1]}`]),r.kod,v=>{r.kod=v;r.zaman=now();kaydet()})),el("textarea",{rows:1,placeholder:"Not (isteğe bağlı)",ariaLabel:"Not",value:r.not||"",onchange:e=>{r.not=e.target.value;kaydet()}}))}p.push(c)})}
+p.push(el("div",{className:"alt"},el("button",{textContent:"Önceki soru",disabled:!n,onclick:()=>git(n-1)}),el("button",{textContent:"Sonraki soru",disabled:n===V.length-1,onclick:()=>git(n+1)})));$("ic").replaceChildren(...p);ust()}
+$("dil").onclick=()=>{dil=dil==="tr"?"en":"tr";ciz()};
+$("indir").onclick=()=>{const a=el("a",{href:URL.createObjectURL(new Blob([JSON.stringify(D,null,1)],{type:"application/json"})),download:"hata_turu_kararlari.json"});a.click()};
+$("yukle").onchange=async e=>{try{const d=JSON.parse(await e.target.files[0].text());if(!d.soru||!d.yanit)throw 0;if(confirm("Bu tarayıcıdaki kararların yerine yedek yüklensin mi?")){D=d;kaydet();ciz()}}catch(x){alert("Dosya okunamadı. “Kararları indir” ile alınmış bir dosya seçin.")}e.target.value=""};
+$("tan").append(...KOD.map(k=>el("tr",{},el("td",{},el("b",{textContent:k[0]==="?"?k[1]:`${k[0]} ${k[1]}`})),el("td",{textContent:k[2]}))));
+$("once").append(...radyo("once",[["evet","Evet"],["kısmen","Kısmen"],["hayır","Hayır"]],D.onceden,v=>{D.onceden=v;kaydet()}));$("yardim").open=!D.onceden;
+n=Math.max(0,V.findIndex(s=>!tamam(s)));ciz();
+</script></body></html>
