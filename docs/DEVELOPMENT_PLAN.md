@@ -43,6 +43,7 @@ Durum: ✅ tamam · ⏳ bekliyor · 🔒 kullanıcı onayı gerekli
 | 34 | G8 ücretli koşular (kullanıcı onayı +$8): ön kayıt → G1 (735 çağrı) + G2 (516 çağrı) | ✅ | `PG1-20261219-002935` $2,357, `PG2-20261219-002951` $1,719; H1 desteklenmedi (D25 −0,8 [−5,4, 4,7]); 9 değerlendirmenin hepsi "işe yaramadı"; D26 kural gereği çalıştırılmadı; `phaseG_conclusion_TR.md` |
 | 38 | Tez metni: karşılaştırmalı analiz amacı, 3.2 seçim gerekçesi, Çizelge 4.5 (D22 model bazında), 5.2 DeepSeek-R1 örneği | ✅ | `docs/tez/akademik/Tez_Akademik.docx` (76 s.) |
 | 39 | Tez: gözden geçirme düzeltmeleri, açık yöntem/deney adları (`docs/ADLANDIRMA.md`, Ek 3), yedi yakın çalışma | ✅ | `docs/tez/akademik/Tez_Akademik.docx` (80 s.) |
+| 40 | Tez: yapay zekâ kullanım beyanı (3.9) ve hata kodlayıcının adı (Claude) | ✅ | `docs/tez/akademik/Tez_Akademik.docx` |
 
 ## Sıradaki adımlar
 000000. **(2026-12-20) PUM 02:**

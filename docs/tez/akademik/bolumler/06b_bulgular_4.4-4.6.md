@@ -1,6 +1,6 @@
 # 4. Bulgular (4.4–4.6)
 
-5 paragraf, 454 kelime. Kaynak: `Tez_Akademik.docx`
+5 paragraf, 455 kelime. Kaynak: `Tez_Akademik.docx`
 
 ## 1. ChatGPT istemi
 
@@ -46,7 +46,7 @@ Bu bölüme özel:
 
 **[4.5-P1]** Hatanın hangi aşamada ortaya çıktığını incelemek amacıyla 35 zor soru altı tez modeline yapılandırılmış düşünce zinciri istemiyle yöneltilmiştir (öz → seçenek analizi → karar). Tüm yanıtlar üzerinden hesaplanan düşünce zinciri doğruluğu %12.4’tür (26/210). Aynı sorular için ana verideki özgün istem doğruluğu ortalama %6.0’dır. Bu oranlar farklı ölçümlerden elde edildiği için yöntem etkisi yalnızca deney ortamında temel istemle eşleştirilebilen 172 soru ve model çifti üzerinden hesaplanmıştır. Eşleştirilmiş çiftlerde doğruluk temel istemle %6.4 (11/172), yapılandırılmış düşünce zinciriyle %11.6 (20/172) olarak ölçülmüştür (Δ +5.2 [0.0, 11.1], Holm p = 1.0). Grok-4.7 için yalnızca bir çift eşleştirilebilmiştir. Toplam 210 yanıtın 163’ü (%78) özgün istemde modellerin çoğunluğunun seçtiği yanlış seçenekle aynıdır (Şekil 4.6a).
 
-**[4.5-P2]** Yanıtlar bir BDM tarafından hata türlerine göre kodlanmıştır (Şekil 4.6b). Kodlar insan değerlendiriciler tarafından doğrulanmamıştır. Yanıtların 116’sında doğru yanıt etiketine ilişkin şüphe, 32’sinde anlatının özünü yanlış çıkarma, 13’ünde doğru seçeneği yanlış okuma, 13’ünde doğru seçeneği belirlediği hâlde başka bir seçeneği tercih etme ve 7’sinde yüzeysel eşleşme kaydedilmiştir. Kalan yanıtların 26’sı doğrudur, 3’ünden ise seçenek bilgisi elde edilememiştir. Soru düzeyindeki etiket değerlendirmesinde 19 soru “evet”, 8 soru “belirsiz”, 8 soru ise “sağlam” olarak sınıflandırılmıştır.
+**[4.5-P2]** Yanıtlar bir BDM (Claude) tarafından hata türlerine göre kodlanmıştır (Şekil 4.6b). Kodlar insan değerlendiriciler tarafından doğrulanmamıştır. Yanıtların 116’sında doğru yanıt etiketine ilişkin şüphe, 32’sinde anlatının özünü yanlış çıkarma, 13’ünde doğru seçeneği yanlış okuma, 13’ünde doğru seçeneği belirlediği hâlde başka bir seçeneği tercih etme ve 7’sinde yüzeysel eşleşme kaydedilmiştir. Kalan yanıtların 26’sı doğrudur, 3’ünden ise seçenek bilgisi elde edilememiştir. Soru düzeyindeki etiket değerlendirmesinde 19 soru “evet”, 8 soru “belirsiz”, 8 soru ise “sağlam” olarak sınıflandırılmıştır.
 
 > *Şekil 4.6 Teşhis deneyi: (a) düşünce zinciri yanıtlarının dağılımı, (b) BDM kodlamasına göre hata türleri*
 
@@ -83,7 +83,7 @@ Kendi metninizi yazdıktan sonra bu listeyle karşılaştırın.
 **[4.5-P1]** Hatanın hangi aşamada ortaya çıktığını incelemek amacıyla 35 zor soru altı tez modeline yapılandırılmış düşünce zinciri istemiyle yöneltilmiştir (öz → seçenek analizi → karar). Tüm yanıtlar üzerinden hesaplanan düşünce zinciri doğruluğu %12.4’tür (26/210). Aynı sorular için ana verideki özgün istem doğruluğu ortalama %6.0’dır. Bu oranlar farklı ölçümlerden elde edildiği için yöntem etkisi yalnızca deney ortamında temel istemle eşleştirilebilen 172 soru ve model çifti üzerinden hesaplanmıştır. Eşleştirilmiş çiftlerde doğruluk temel istemle %6.4 (11/172), yapılandırılmış düşünce zinciriyle %11.6 (20/172) olarak ölçülmüştür (Δ +5.2 [0.0, 11.1], Holm p = 1.0). Grok-4.7 için yalnızca bir çift eşleştirilebilmiştir. Toplam 210 yanıtın 163’ü (%78) özgün istemde modellerin çoğunluğunun seçtiği yanlış seçenekle aynıdır (Şekil 4.6a).
 
 
-**[4.5-P2]** Yanıtlar bir BDM tarafından hata türlerine göre kodlanmıştır (Şekil 4.6b). Kodlar insan değerlendiriciler tarafından doğrulanmamıştır. Yanıtların 116’sında doğru yanıt etiketine ilişkin şüphe, 32’sinde anlatının özünü yanlış çıkarma, 13’ünde doğru seçeneği yanlış okuma, 13’ünde doğru seçeneği belirlediği hâlde başka bir seçeneği tercih etme ve 7’sinde yüzeysel eşleşme kaydedilmiştir. Kalan yanıtların 26’sı doğrudur, 3’ünden ise seçenek bilgisi elde edilememiştir. Soru düzeyindeki etiket değerlendirmesinde 19 soru “evet”, 8 soru “belirsiz”, 8 soru ise “sağlam” olarak sınıflandırılmıştır.
+**[4.5-P2]** Yanıtlar bir BDM (Claude) tarafından hata türlerine göre kodlanmıştır (Şekil 4.6b). Kodlar insan değerlendiriciler tarafından doğrulanmamıştır. Yanıtların 116’sında doğru yanıt etiketine ilişkin şüphe, 32’sinde anlatının özünü yanlış çıkarma, 13’ünde doğru seçeneği yanlış okuma, 13’ünde doğru seçeneği belirlediği hâlde başka bir seçeneği tercih etme ve 7’sinde yüzeysel eşleşme kaydedilmiştir. Kalan yanıtların 26’sı doğrudur, 3’ünden ise seçenek bilgisi elde edilememiştir. Soru düzeyindeki etiket değerlendirmesinde 19 soru “evet”, 8 soru “belirsiz”, 8 soru ise “sağlam” olarak sınıflandırılmıştır.
 
 
 ### 4.6 Bağlaç Deneyleri: Bağlaç Tabanlı Yöntemler

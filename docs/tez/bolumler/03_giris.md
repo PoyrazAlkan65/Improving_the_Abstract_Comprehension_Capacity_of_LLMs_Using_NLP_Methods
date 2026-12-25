@@ -1,6 +1,6 @@
 # 1. Giriş
 
-10 paragraf, 516 kelime. Kaynak: `Tez_Akademik.docx`
+10 paragraf, 533 kelime. Kaynak: `Tez_Akademik.docx`
 
 ## 1. ChatGPT istemi
 
@@ -47,9 +47,9 @@ Bu bölüme özel:
 
 **[1-P7]** AS4. Gözlenen doğruluk artışları, aynı istem tekrarlandığında yanıtlarda ortaya çıkan doğal değişimden (gürültü tabanı) ayırt edilebilir mi?
 
-**[1-P8]** İlk aşamada dört veri seti ve altı model kullanılarak temel ölçüm yapılmıştır. Elde edilen 12600 yanıt üzerinden model hataları ve doğru yanıt etiketlerindeki olası belirsizlikler incelenmiştir. Ardından üretken model kullanılmadan geliştirilen 25’ten fazla yöntem, aynı soru ve model çiftlerinde temel istemle karşılaştırılmıştır. Sonuçlar hem her yöntem için ayrı ayrı hem de genel amaçlı, bağlaç tabanlı ve hedefli anlatı yöntemleri olmak üzere üç grupta değerlendirilmiştir. Aynı istem tekrarlandığında yanıtların ne ölçüde değiştiği de belirlenmiştir. İlk deneylerde öne çıkan yöntem için hipotezler önceden kaydedilmiş ve yöntem yeni sorulardan oluşan bir kümede sınanmıştır. İstemler ve yanıtlar açık veri olarak sunulmuştur.
+**[1-P8]** İlk aşamada dört veri seti ve altı model kullanılarak temel ölçüm yapılmıştır. Elde edilen 12600 yanıt üzerinden model hataları ve doğru yanıt etiketlerindeki olası belirsizlikler incelenmiştir. Ardından çalışırken üretken model kullanmayan, kural tabanlı 25’ten fazla yöntem geliştirilmiş ve bunlar aynı soru ve model çiftlerinde temel istemle karşılaştırılmıştır. Sonuçlar hem her yöntem için ayrı ayrı hem de genel amaçlı, bağlaç tabanlı ve hedefli anlatı yöntemleri olmak üzere üç grupta değerlendirilmiştir. Aynı istem tekrarlandığında yanıtların ne ölçüde değiştiği de belirlenmiştir. İlk deneylerde öne çıkan yöntem için hipotezler önceden kaydedilmiş ve yöntem yeni sorulardan oluşan bir kümede sınanmıştır. İstemler ve yanıtlar açık veri olarak sunulmuştur.
 
-**[1-P9]** Araştırmanın kapsamı İngilizce çoktan seçmeli sorularla sınırlandırılmıştır. Her soru ve yöntem için hedef modele tek bir çağrı yapılmıştır. İstemlerin zenginleştirilmesinde üretken model, bilgi getirmeyle desteklenmiş üretim (RAG), ajan veya ince ayar kullanılmamıştır. DDİ yöntemlerine doğru yanıt bilgisi verilmemiştir.
+**[1-P9]** Araştırmanın kapsamı İngilizce çoktan seçmeli sorularla sınırlandırılmıştır. Her soru ve yöntem için hedef modele tek bir çağrı yapılmıştır. İstemlerin zenginleştirilmesinde üretken model, bilgi getirmeyle desteklenmiş üretim (RAG), ajan veya ince ayar kullanılmamıştır. DDİ yöntemlerine doğru yanıt bilgisi verilmemiştir. Tezin hazırlanmasında ve verilerin işlenmesinde ise yapay zekâ araçlarından yararlanılmıştır (Bölüm 3.9).
 
 **[1-P10]** Tezin ikinci bölümünde ilgili çalışmalar, üçüncü bölümünde ise veri setleri, modeller, yöntemler ve deney tasarımı ele alınmıştır. Dördüncü bölümde deneylerden elde edilen bulgular sunulmuştur. Beşinci bölümde bu bulgular araştırma soruları çerçevesinde karşılaştırılarak değerlendirilmiş ve çalışmanın sonuçları özetlenmiştir.
 
@@ -61,6 +61,7 @@ Kendi metninizi yazdıktan sonra bu listeyle karşılaştırın.
 |---|---|---|
 | 1-P2 | – | (Brown vd., 2020; Bommasani vd., 2021); (Zhu vd., 2023); (Ichien vd., 2024); (Srivastava vd., 2023; Wei vd., 2022b; Sclar vd., 2024) |
 | 1-P8 | 12600, 25 | – |
+| 1-P9 | 3.9 | – |
 
 ## 4. Benim metnim
 

@@ -70,7 +70,7 @@ P = [
  ("05a_materyal_yontem_3.1-3.4", "3. Materyal ve Yöntem (3.1–3.4)", ["3", "3.1", "3.2", "3.3", "3.4"],
   ["Ölçüt tekrarlanabilirliktir: başka bir araştırmacının deneyi yinelemesi için belirsiz kalan yeri soru olarak yaz.",
    "Teknik adları (Vercel AI Gateway, PostgreSQL, tablo ve şablon adları) değiştirme.", "Geçmiş zamanlı edilgen anlatımı koru."]),
- ("05b_materyal_yontem_3.5-3.8", "3. Materyal ve Yöntem (3.5–3.8)", ["3.5", "3.6", "3.7", "3.8"],
+ ("05b_materyal_yontem_3.5-3.8", "3. Materyal ve Yöntem (3.5–3.9)", ["3.5", "3.6", "3.7", "3.8", "3.9"],
   ["Yöntem açıklamalarında ne yapıldığı ile neden yapıldığını ayır.",
    "İstatistik terimlerini (eşleştirilmiş fark, bootstrap, McNemar, Holm, MDE80) ve formülleri değiştirme.",
    "Listelerde maddelerin dilbilgisi yapısını birbirine uydur."]),

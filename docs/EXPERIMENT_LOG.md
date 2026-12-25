@@ -235,3 +235,4 @@ Saatler UTC. Her kayıt: ne yapıldı · sonuç · maliyet · onay.
   - 3.1: G3 dışlamasının yalnız aynı veri seti içinde yapıldığı yazıldı (3 ortak hikâye, 17 ve 66 örtüşen soru). 4.9 ve Şekil 4.10'a 66 soruluk duyarlılık sonucu eklendi: −1.6 [−4.7, 1.2].
   - 3.2: bağlaç deneylerinin model sayısı düzeltildi, pilot modeller adlandırıldı. 3.4: boş blok = temel istem kuralının yalnız hedefli yöntemlerde geçerli olduğu yazıldı. 3.5: üç aile. 3.8 ve 5.6: McNemar bağımlılığı, MDE 3.5, etiketleyen modeller.
   - 5.3 ve 5.7: eleme deneyindeki düşüşlerin anlamlı olmadığı belirtildi. 5.4 başlığı yumuşatıldı. 2.5, 2.7 ve 5.5'e yedi yakın çalışma eklendi. Çizelge 5.2 listeye eklendi.
+- **(2026-12-25) Tez: yapay zekâ kullanım beyanı** (yeni model çağrısı 0; bilimsel sonuçlar değişmedi). Yeni bölüm 3.9 eklendi; 1. bölümden atıf verildi. Teşhis deneyindeki hata türlerini Claude'un kodladığı yazar beyanıyla 3.7, 4.5, 5.4 ve 5.6'ya işlendi; sürümü kayıtlarda yok.

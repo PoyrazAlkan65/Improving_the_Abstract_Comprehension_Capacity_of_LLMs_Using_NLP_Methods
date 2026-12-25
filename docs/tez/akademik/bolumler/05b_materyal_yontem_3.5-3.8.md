@@ -1,11 +1,11 @@
-# 3. Materyal ve Yöntem (3.5–3.8)
+# 3. Materyal ve Yöntem (3.5–3.9)
 
-17 paragraf, 748 kelime. Kaynak: `Tez_Akademik.docx`
+20 paragraf, 874 kelime. Kaynak: `Tez_Akademik.docx`
 
 ## 1. ChatGPT istemi
 
 ```text
-Sen Türkçe akademik yazım konusunda deneyimli bir tez editörüsün. Aşağıda bir yüksek lisans tezinin "3. Materyal ve Yöntem (3.5–3.8)" bölümü var.
+Sen Türkçe akademik yazım konusunda deneyimli bir tez editörüsün. Aşağıda bir yüksek lisans tezinin "3. Materyal ve Yöntem (3.5–3.9)" bölümü var.
 Tez: Büyük Dil Modellerinin Soyut Konuşma Anlama Yeteneğinin Doğal Dil İşleme Yöntemleri ile İyileştirilmesinin Karşılaştırmalı Analizi.
 Son metni ben kendi cümlelerimle yazacağım; senden dil önerisi ve gerekçe istiyorum.
 
@@ -70,7 +70,7 @@ Bu bölüme özel:
 
 **[3.7-P3]** Eleme deneyinde zorluk düzeyine göre katmanlandırılmış 40 soru × 2 pilot model kullanılmıştır. Her veri setinden 2 kolay, 4 orta ve 4 zor soru seçilmiştir. Soru zorluğu, altı modelin ilgili soruda özgün istemle elde ettiği ortalama doğruluk üzerinden belirlenmiştir.
 
-**[3.7-P4]** Teşhis deneyinde altı modelin özgün istemle ortalama doğruluğunun %20 veya altında kaldığı 35 soru seçilmiştir. Zor soru kümesi olarak adlandırılan bu kümede 6 modelden yapılandırılmış düşünce zinciriyle yanıt alınmış ve hatalar kodlanmıştır.
+**[3.7-P4]** Teşhis deneyinde altı modelin özgün istemle ortalama doğruluğunun %20 veya altında kaldığı 35 soru seçilmiştir. Zor soru kümesi olarak adlandırılan bu kümede 6 modelden yapılandırılmış düşünce zinciriyle yanıt alınmış ve hatalar Claude ile kodlanmıştır.
 
 **[3.7-P5]** Bağlaç deneylerinde bağlaç tabanlı yöntemler üç ayrı koşuda zor soru kümesinde değerlendirilmiştir.
 
@@ -93,6 +93,14 @@ Bu bölüme özel:
 **[3.8-P3]** Eşitlikte yᵢᴰ ve yᵢᴮ, i. soru ve model çiftinde sırasıyla yöntemle ve temel istemle elde edilen yanıtın doğruluğunu göstermektedir. Doğru yanıtlar 1, yanlış yanıtlar 0 olarak kodlanmıştır. Aynı soruya ait model yanıtları arasındaki bağımlılığı korumak amacıyla yeniden örnekleme soru düzeyinde yapılmıştır. %95 güven aralıkları, 10000 tekrarlı bootstrap yöntemiyle hesaplanmıştır (Efron, 1979). Farkın istatistiksel anlamlılığı, yanıtın doğruluk durumunun değiştiği uyumsuz çiftler üzerinden kesin McNemar testiyle sınanmıştır (McNemar, 1947). Bu test soru ve model çiftlerini bağımsız kabul ettiğinden, aynı sorunun birden fazla modele yöneltilmesinden doğan bağımlılığı hesaba katmamaktadır. Aynı aşamadaki çoklu karşılaştırmalara Holm düzeltmesi uygulanmıştır (Holm, 1979).
 
 **[3.8-P4]** Gürültü tabanı, aynı istemin aynı modele iki kez gönderildiği çiftler içinde yanıtın değiştiği çiftlerin oranı olarak hesaplanmıştır. Modeller arası uyuşma Fleiss kappa katsayısıyla ölçülmüştür (Fleiss, 1971). Eşleştirilmiş tasarımda %80 güçle saptanabilecek en küçük etki (MDE80) hesaplanmıştır. Doğrulama deneyi için bu değer, ön kayıtta yaklaşık 3.5 puan olarak öngörülmüştür. Tüm analizler betiklerle yürütülmüş ve sonuçlar rapor dosyalarına kaydedilmiştir.
+
+### 3.9 Yapay Zekâ Araçlarının Kullanımı
+
+**[3.9-P1]** Bu tezin hazırlanmasında ve verilerin işlenmesinde üretken yapay zekâ araçlarından yararlanılmıştır. Claude (Anthropic), DDİ yöntemlerinin ve deney altyapısının kodlanmasında, verilerin işlenmesinde, istatistiksel analiz betiklerinin ve şekillerin hazırlanmasında, kaynak taramasında ve tez metninin taslağının oluşturulup düzenlenmesinde kullanılmıştır. ChatGPT’den (OpenAI) dil ve anlatım önerileri için yararlanılmıştır. Deney aşamalarına yazarın onayıyla geçilmiştir.
+
+**[3.9-P2]** Claude ayrıca araştırma verisinin bir bölümünü etiketlemiştir. Teşhis deneyindeki yanıtların hata türleri, zor soruların yanıt anahtarına ilişkin belirsizlikler ve doğrulama deneyinde isteme eklenen ilişkilerin doğruluğu Claude ile kodlanmıştır. Bu etiketler insan değerlendiriciler tarafından doğrulanmamıştır. Yöntemlerin doğruluk oranları ve temel istemle karşılaştırmaları ise bu etiketlere değil, veri setlerindeki yanıt anahtarlarına dayanmaktadır.
+
+**[3.9-P3]** Bu kullanım, sınanan yöntemlerin çalışma biçiminden ayrıdır. DDİ yöntemleri kural tabanlıdır ve isteme eklenen bilgileri üretken model kullanmadan çıkarır. Tezin içeriğine ilişkin sorumluluk yazara aittir.
 
 ## 3. Korunacak sayılar ve atıflar
 
@@ -139,7 +147,7 @@ Kendi metninizi yazdıktan sonra bu listeyle karşılaştırın.
 **[3.7-P3]** **Eleme deneyinde** zorluk düzeyine göre katmanlandırılmış 40 soru × 2 pilot model kullanılmıştır. Her veri setinden 2 kolay, 4 orta ve 4 zor soru seçilmiştir. Soru zorluğu, altı modelin ilgili soruda özgün istemle elde ettiği ortalama doğruluk üzerinden belirlenmiştir.
 
 
-**[3.7-P4]** **Teşhis deneyinde** altı modelin özgün istemle ortalama doğruluğunun %20 veya altında kaldığı 35 soru seçilmiştir. Zor soru kümesi olarak adlandırılan bu kümede 6 modelden yapılandırılmış düşünce zinciriyle yanıt alınmış ve hatalar kodlanmıştır.
+**[3.7-P4]** **Teşhis deneyinde** altı modelin özgün istemle ortalama doğruluğunun %20 veya altında kaldığı 35 soru seçilmiştir. Zor soru kümesi olarak adlandırılan bu kümede 6 modelden yapılandırılmış düşünce zinciriyle yanıt alınmış ve hatalar Claude ile kodlanmıştır.
 
 
 **[3.7-P5]** **Bağlaç deneylerinde** bağlaç tabanlı yöntemler üç ayrı koşuda zor soru kümesinde değerlendirilmiştir.
@@ -172,3 +180,14 @@ Kendi metninizi yazdıktan sonra bu listeyle karşılaştırın.
 
 
 **[3.8-P4]** Gürültü tabanı, aynı istemin aynı modele iki kez gönderildiği çiftler içinde yanıtın değiştiği çiftlerin oranı olarak hesaplanmıştır. Modeller arası uyuşma Fleiss kappa katsayısıyla ölçülmüştür (Fleiss, 1971). Eşleştirilmiş tasarımda %80 güçle saptanabilecek en küçük etki (MDE80) hesaplanmıştır. Doğrulama deneyi için bu değer, ön kayıtta yaklaşık 3.5 puan olarak öngörülmüştür. Tüm analizler betiklerle yürütülmüş ve sonuçlar rapor dosyalarına kaydedilmiştir.
+
+
+### 3.9 Yapay Zekâ Araçlarının Kullanımı
+
+**[3.9-P1]** Bu tezin hazırlanmasında ve verilerin işlenmesinde üretken yapay zekâ araçlarından yararlanılmıştır. Claude (Anthropic), DDİ yöntemlerinin ve deney altyapısının kodlanmasında, verilerin işlenmesinde, istatistiksel analiz betiklerinin ve şekillerin hazırlanmasında, kaynak taramasında ve tez metninin taslağının oluşturulup düzenlenmesinde kullanılmıştır. ChatGPT’den (OpenAI) dil ve anlatım önerileri için yararlanılmıştır. Deney aşamalarına yazarın onayıyla geçilmiştir.
+
+
+**[3.9-P2]** Claude ayrıca araştırma verisinin bir bölümünü etiketlemiştir. Teşhis deneyindeki yanıtların hata türleri, zor soruların yanıt anahtarına ilişkin belirsizlikler ve doğrulama deneyinde isteme eklenen ilişkilerin doğruluğu Claude ile kodlanmıştır. Bu etiketler insan değerlendiriciler tarafından doğrulanmamıştır. Yöntemlerin doğruluk oranları ve temel istemle karşılaştırmaları ise bu etiketlere değil, veri setlerindeki yanıt anahtarlarına dayanmaktadır.
+
+
+**[3.9-P3]** Bu kullanım, sınanan yöntemlerin çalışma biçiminden ayrıdır. DDİ yöntemleri kural tabanlıdır ve isteme eklenen bilgileri üretken model kullanmadan çıkarır. Tezin içeriğine ilişkin sorumluluk yazara aittir.
