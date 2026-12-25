@@ -1,6 +1,6 @@
 # 3. Materyal ve Yöntem (3.1–3.4)
 
-9 paragraf, 494 kelime. Kaynak: `Tez_Akademik.docx`
+10 paragraf, 599 kelime. Kaynak: `Tez_Akademik.docx`
 
 ## 1. ChatGPT istemi
 
@@ -56,9 +56,11 @@ Bu bölüme özel:
 
 ### 3.2 Modeller ve Erişim
 
-**[3.2-P1]** Ana veri altı BDM’den elde edilmiştir. Kullanılan modeller Claude Opus 4.5, Gemini 2.5 Pro, GPT-5.2, Grok-4.7 (BIG-bench’in ilk koşusunda Grok-3), DeepSeek-R1 ve Llama-4-Scout’tur. Kullanılan model sayısı aşamaya göre değişmiştir. Faz D’de altı modelin tamamı, bağlaç deneylerinde beş model, sonraki aşamalarda ise GPT-5.2, Llama-4-Scout ve DeepSeek-R1 kullanılmıştır. Yöntemlerin ilk elemesi (Faz 1) iki pilot modelle gerçekleştirilmiştir.
+**[3.2-P1]** Ana veri altı BDM’den elde edilmiştir. Kullanılan modeller Claude Opus 4.5, Gemini 2.5 Pro, GPT-5.2, Grok-4.7 (BIG-bench’in ilk koşusunda Grok-3), DeepSeek-R1 ve Llama-4-Scout’tur. Faz D’de altı modelin tamamı, bağlaç deneylerinde beş model, sonraki aşamalarda ise GPT-5.2, Llama-4-Scout ve DeepSeek-R1 kullanılmıştır. Yöntemlerin ilk elemesi (Faz 1) iki pilot modelle gerçekleştirilmiştir.
 
-**[3.2-P2]** Tüm modellere Vercel AI Gateway üzerinden erişilmiştir. Her istekte sistem istemi kullanılmadan tek bir kullanıcı iletisi gönderilmiştir. İsteklerde sıcaklık değeri 0 olarak belirtilmiş, çıktı sınırı modele göre 2048–8192 belirteç arasında ayarlanmıştır. Bu ayarlarda da aynı istem tekrarlandığında yanıtların değişebildiği gözlenmiştir. Bu değişim gürültü tabanı olarak ayrıca ölçülmüştür (Bölüm 4.3).
+**[3.2-P2]** Özgün istemle ana havuzdaki 400 sorunun 217’si altı model tarafından bütün koşularda doğru yanıtlanmıştır. Bu sorularda doğruluk artışı gözlenemeyeceğinden, Faz 1’in ardından bağlaç tabanlı ve hedefli yöntemler öncelikle modellerin en çok zorlandığı 35 soruda sınanmıştır (Bölüm 3.7). Araştırma kaynaklarının sınırlı olması nedeniyle Faz E’den sonraki aşamalar üç modelle yürütülmüştür. Bu modellerden Llama-4-Scout ve DeepSeek-R1, özgün istemle genel doğruluğu en düşük iki modeldir. GPT-5.2 ise düşünce zinciri denemesinde en çok doğru yanıt veren iki modelden biridir (35 soruda 6). Böylece yöntemlerin etkisi, hem genel doğruluğu düşük modellerde hem de düşünce zinciriyle görece yüksek sonuç veren bir modelde incelenebilmiştir. Üç modelle yapılan deneylerde anlamlı bir doğruluk artışı saptanmamış ve deneyler altı modele genişletilmemiştir.
+
+**[3.2-P3]** Tüm modellere Vercel AI Gateway üzerinden erişilmiştir. Her istekte sistem istemi kullanılmadan tek bir kullanıcı iletisi gönderilmiştir. İsteklerde sıcaklık değeri 0 olarak belirtilmiş, çıktı sınırı modele göre 2048–8192 belirteç arasında ayarlanmıştır. Bu ayarlarda da aynı istem tekrarlandığında yanıtların değişebildiği gözlenmiştir. Bu değişim gürültü tabanı olarak ayrıca ölçülmüştür (Bölüm 4.3).
 
 ### 3.3 Deney Altyapısı
 
@@ -80,7 +82,8 @@ Kendi metninizi yazdıktan sonra bu listeyle karşılaştırın.
 | 3.1-P1 | 100, 3.1, 42, 400 | – |
 | 3.1-P3 | 152, 2026, 12 | – |
 | 3.2-P1 | 4.5, 2.5, 1 | – |
-| 3.2-P2 | 0, 2048–8192, 4.3 | – |
+| 3.2-P2 | 400, 217, 1, 35, 3.7, 35, 6 | – |
+| 3.2-P3 | 0, 2048–8192, 4.3 | – |
 | 3.4-P1 | 1, 1 | – |
 
 ## 4. Benim metnim
@@ -117,6 +120,11 @@ Kendi metninizi yazdıktan sonra bu listeyle karşılaştırın.
 
 
 **[3.2-P2]**
+
+<!-- kendi cümleleriniz -->
+
+
+**[3.2-P3]**
 
 <!-- kendi cümleleriniz -->
 

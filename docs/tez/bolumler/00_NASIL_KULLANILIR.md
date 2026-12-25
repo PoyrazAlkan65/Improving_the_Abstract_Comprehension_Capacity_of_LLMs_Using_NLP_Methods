@@ -21,7 +21,7 @@ Bir paragrafı değiştirmek istemiyorsanız altına `AYNI` yazın.
 | [03_giris.md](03_giris.md) | 1. Giriş | 516 | ☐ |
 | [04a_kaynak_bildirisleri_2.1-2.3.md](04a_kaynak_bildirisleri_2.1-2.3.md) | 2. Kaynak Bildirişleri (2.1–2.3) | 552 | ☐ |
 | [04b_kaynak_bildirisleri_2.4-2.7.md](04b_kaynak_bildirisleri_2.4-2.7.md) | 2. Kaynak Bildirişleri (2.4–2.7) | 681 | ☐ |
-| [05a_materyal_yontem_3.1-3.4.md](05a_materyal_yontem_3.1-3.4.md) | 3. Materyal ve Yöntem (3.1–3.4) | 494 | ☐ |
+| [05a_materyal_yontem_3.1-3.4.md](05a_materyal_yontem_3.1-3.4.md) | 3. Materyal ve Yöntem (3.1–3.4) | 599 | ☐ |
 | [05b_materyal_yontem_3.5-3.8.md](05b_materyal_yontem_3.5-3.8.md) | 3. Materyal ve Yöntem (3.5–3.8) | 646 | ☐ |
 | [06a_bulgular_4.1-4.3.md](06a_bulgular_4.1-4.3.md) | 4. Bulgular (4.1–4.3) | 462 | ☐ |
 | [06b_bulgular_4.4-4.6.md](06b_bulgular_4.4-4.6.md) | 4. Bulgular (4.4–4.6) | 444 | ☐ |
