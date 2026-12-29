@@ -2,6 +2,7 @@
 
 Yüksek lisans tezi: *Improving Large Language Models' Abstract Narrative Understanding through Advanced NLP Techniques*.
 Ayrıntılı durum: `docs/CURRENT_STATE.md` · plan: `docs/DEVELOPMENT_PLAN.md` · deney günlüğü: `docs/EXPERIMENT_LOG.md`.
+Yeni bilgisayarda ilk açılış (eksik `.env`, SSH anahtarı vb.): `docs/YENI_BILGISAYAR_KURULUMU.md`.
 
 ## Dokunulmazlar
 - `questions` ve `model_responses` tabloları ile içindeki **12.600 mevcut sonuç** değiştirilmez, silinmez. Lab yalnızca `lab_*` tablolarına yazar.
